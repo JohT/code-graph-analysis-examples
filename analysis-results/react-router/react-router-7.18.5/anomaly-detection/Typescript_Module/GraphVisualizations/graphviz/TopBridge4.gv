@@ -12,26 +12,10 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 Typescript Module Bridge\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router-dev/config/config.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	graph   [label="Top Rank #4 Typescript Module Bridge\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router-dev/config.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
 	central [label="🌉 bridge #4\nconfig"];
-	"plugin_14815" [label = "plugin"; ]; "plugin_14815" -> central [label=7; weight=7; penwidth=0.4];
-	"generate_14798" [label = "generate"; ]; "generate_14798" -> central [label=6; weight=6; penwidth=0.4];
-	"optimize-deps-entries_14814" [label = "optimize-deps-entries"; ]; "optimize-deps-entries_14814" -> central [label=6; weight=6; penwidth=0.4];
-	"commands_14785" [label = "commands"; ]; "commands_14785" -> central [label=4; weight=4; penwidth=0.4];
-	"plugin_14831" [label = "plugin"; ]; "plugin_14831" -> central [label=4; weight=4; penwidth=0.4];
-	"build_14804" [label = "build"; ]; "build_14804" -> central [label=2; weight=2; penwidth=0.4];
-	"cloudflare-dev-proxy_14806" [label = "cloudflare-dev-proxy"; ]; "cloudflare-dev-proxy_14806" -> central [label=2; weight=2; penwidth=0.4];
-	"config_14778" [label = "config"; color = 5; fillcolor = 1; ]; central -> "config_14778" [label=8; weight=8; penwidth=0.4; color = 5];
-	"routes_14795" [label = "routes"; color = 5; fillcolor = 1; ]; central -> "routes_14795" [label=8; weight=8; penwidth=0.4; color = 5];
-	"detectPackageManager_14787" [label = "detectPackageManager"; color = 5; fillcolor = 1; ]; central -> "detectPackageManager_14787" [label=2; weight=2; penwidth=0.4; color = 5];
-	"vite-node_14824" [label = "vite-node"; color = 5; fillcolor = 1; ]; central -> "vite-node_14824" [label=2; weight=2; penwidth=0.4; color = 5];
-	"plugin_14815" -> "routes_14795" [label=60; weight=60; penwidth=0.3; color = 3]
-	"build_14804" -> "plugin_14815" [label=14; weight=14; penwidth=0.3; color = 3]
-	"generate_14798" -> "routes_14795" [label=10; weight=10; penwidth=0.3; color = 3]
-	"plugin_14815" -> "optimize-deps-entries_14814" [label=2; weight=2; penwidth=0.3; color = 3]
-	"plugin_14831" -> "plugin_14815" [label=2; weight=2; penwidth=0.3; color = 3]
-	"plugin_14831" -> "optimize-deps-entries_14814" [label=2; weight=2; penwidth=0.3; color = 3]
-	"commands_14785" -> "build_14804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin_14815" -> "config_14778" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin_14831" -> "routes_14795" [label=1; weight=1; penwidth=0.3; color = 3]
+	"config_97172" [label = "config"; ]; "config_97172" -> central [label=48; weight=48; penwidth=0.4];
+	"plugin_97196" [label = "plugin"; ]; "plugin_97196" -> central [label=2; weight=2; penwidth=0.4];
+	"config_97172" [label = "config"; color = 5; fillcolor = 1; ]; central -> "config_97172" [label=1; weight=1; penwidth=0.4; color = 5];
+	"plugin_97196" -> "config_97172" [label=15; weight=15; penwidth=0.3; color = 3]
 }

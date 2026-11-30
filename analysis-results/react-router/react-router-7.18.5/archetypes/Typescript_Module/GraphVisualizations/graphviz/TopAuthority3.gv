@@ -12,7 +12,63 @@ strict digraph TopAuthority3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router-dev/config/is-react-router-repo.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
-	central [label="🏛️ authority #3\nis-react-router-repo"];
-	"vite_14825"  [label = "vite\n(18.27%)"; penwidth = 2; ]; "vite_14825" -> central [label=2; weight=2; penwidth=0.4];
+	graph   [label="Top Rank #3 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/rsc/server.rsc.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
+	central [label="🏛️ authority #3\nserver"];
+	"react-router_90922"  [shape = "circle"; height=2; label = "react-router\n(100.0%)"; penwidth = 2; ]; "react-router_90922" -> central [label=15; weight=15; penwidth=0.4];
+	"react-router_90921"  [shape = "circle"; height=2; label = "react-router\n(63.15%)"; penwidth = 5; ]; "react-router_90921" -> central [label=9; weight=9; penwidth=0.4];
+	"react-router_90922"  [shape = "circle"; height=2; label = "react-router\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "react-router_90922" [label=561; weight=561; penwidth=0.8; color = 5];
+	"router_90946"  [label = "router\n(17.3%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "router_90946" [label=406; weight=406; penwidth=0.7; color = 5];
+	"utils_90948"  [shape = "circle"; height=2; label = "utils\n(46.26%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "utils_90948" [label=214; weight=214; penwidth=0.5; color = 5];
+	"dom-export_90919"  [label = "dom-export\n(4.94%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "dom-export_90919" [label=195; weight=195; penwidth=0.5; color = 5];
+	"react-router_90921"  [shape = "circle"; height=2; label = "react-router\n(63.15%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90921" [label=60; weight=60; penwidth=0.4; color = 5];
+	"routeModules_90940"  [label = "routeModules\n(5.32%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routeModules_90940" [label=25; weight=25; penwidth=0.4; color = 5];
+	"react-router_90920"  [label = "react-router\n(4.05%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90920" [label=24; weight=24; penwidth=0.4; color = 5];
+	"fog-of-war_90936"  [label = "fog-of-war\n(1.76%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "fog-of-war_90936" [label=18; weight=18; penwidth=0.4; color = 5];
+	"errors_90928"  [label = "errors\n(0.18%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "errors_90928" [label=12; weight=12; penwidth=0.4; color = 5];
+	"urls_90972"  [label = "urls\n(0.21%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "urls_90972" [label=12; weight=12; penwidth=0.4; color = 5];
+	"actions_90925"  [label = "actions\n(0.1%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "actions_90925" [label=6; weight=6; penwidth=0.4; color = 5];
+	"headers_90963"  [label = "headers\n(0.11%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "headers_90963" [label=6; weight=6; penwidth=0.4; color = 5];
+	"history_90941"  [label = "history\n(20.88%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "history_90941" [label=1; weight=1; penwidth=0.4; color = 5];
+	"router_90946" -> "utils_90948" [label=3745; weight=3745; penwidth=0.3; color = 3]
+	"router_90946" -> "react-router_90922" [label=2635; weight=2635; penwidth=0.3; color = 3]
+	"history_90941" -> "react-router_90922" [label=1805; weight=1805; penwidth=0.3; color = 3]
+	"router_90946" -> "history_90941" [label=1701; weight=1701; penwidth=0.3; color = 3]
+	"utils_90948" -> "react-router_90921" [label=930; weight=930; penwidth=0.3; color = 3]
+	"utils_90948" -> "history_90941" [label=214; weight=214; penwidth=0.3; color = 3]
+	"fog-of-war_90936" -> "react-router_90922" [label=193; weight=193; penwidth=0.3; color = 3]
+	"router_90946" -> "react-router_90921" [label=147; weight=147; penwidth=0.3; color = 3]
+	"errors_90928" -> "utils_90948" [label=126; weight=126; penwidth=0.3; color = 3]
+	"errors_90928" -> "react-router_90922" [label=126; weight=126; penwidth=0.3; color = 3]
+	"fog-of-war_90936" -> "router_90946" [label=112; weight=112; penwidth=0.3; color = 3]
+	"utils_90948" -> "react-router_90922" [label=94; weight=94; penwidth=0.3; color = 3]
+	"headers_90963" -> "react-router_90922" [label=88; weight=88; penwidth=0.3; color = 3]
+	"headers_90963" -> "router_90946" [label=75; weight=75; penwidth=0.3; color = 3]
+	"routeModules_90940" -> "react-router_90922" [label=47; weight=47; penwidth=0.3; color = 3]
+	"routeModules_90940" -> "utils_90948" [label=42; weight=42; penwidth=0.3; color = 3]
+	"react-router_90922" -> "react-router_90921" [label=30; weight=30; penwidth=0.3; color = 3]
+	"fog-of-war_90936" -> "utils_90948" [label=25; weight=25; penwidth=0.3; color = 3]
+	"react-router_90922" -> "utils_90948" [label=21; weight=21; penwidth=0.3; color = 3]
+	"react-router_90921" -> "react-router_90922" [label=18; weight=18; penwidth=0.3; color = 3]
+	"urls_90972" -> "utils_90948" [label=12; weight=12; penwidth=0.3; color = 3]
+	"headers_90963" -> "routeModules_90940" [label=10; weight=10; penwidth=0.3; color = 3]
+	"react-router_90922" -> "history_90941" [label=10; weight=10; penwidth=0.3; color = 3]
+	"routeModules_90940" -> "react-router_90921" [label=10; weight=10; penwidth=0.3; color = 3]
+	"react-router_90922" -> "router_90946" [label=8; weight=8; penwidth=0.3; color = 3]
+	"errors_90928" -> "router_90946" [label=6; weight=6; penwidth=0.3; color = 3]
+	"fog-of-war_90936" -> "history_90941" [label=6; weight=6; penwidth=0.3; color = 3]
+	"react-router_90921" -> "utils_90948" [label=6; weight=6; penwidth=0.3; color = 3]
+	"react-router_90922" -> "react-router_90920" [label=5; weight=5; penwidth=0.3; color = 3]
+	"react-router_90920" -> "react-router_90922" [label=5; weight=5; penwidth=0.3; color = 3]
+	"routeModules_90940" -> "history_90941" [label=5; weight=5; penwidth=0.3; color = 3]
+	"fog-of-war_90936" -> "routeModules_90940" [label=4; weight=4; penwidth=0.3; color = 3]
+	"react-router_90922" -> "routeModules_90940" [label=3; weight=3; penwidth=0.3; color = 3]
+	"react-router_90922" -> "fog-of-war_90936" [label=2; weight=2; penwidth=0.3; color = 3]
+	"dom-export_90919" -> "react-router_90922" [label=1; weight=1; penwidth=0.3; color = 3]
+	"dom-export_90919" -> "react-router_90921" [label=1; weight=1; penwidth=0.3; color = 3]
+	"headers_90963" -> "utils_90948" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_90922" -> "dom-export_90919" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_90921" -> "router_90946" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_90921" -> "dom-export_90919" [label=1; weight=1; penwidth=0.3; color = 3]
+	"urls_90972" -> "react-router_90922" [label=1; weight=1; penwidth=0.3; color = 3]
+	"urls_90972" -> "history_90941" [label=1; weight=1; penwidth=0.3; color = 3]
 }
