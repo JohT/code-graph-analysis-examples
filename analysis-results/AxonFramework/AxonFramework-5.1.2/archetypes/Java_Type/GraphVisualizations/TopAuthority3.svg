@@ -9,13 +9,13 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.39 473.8)">
 <title>TopAuthority3</title>
 <polygon fill="white" stroke="none" points="-65.39,7.2 -65.39,-473.8 471.39,-473.8 471.39,7.2 -65.39,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="203" y="-450" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #3 Java Type Authority</text>
-<text xml:space="preserve" text-anchor="middle" x="203" y="-433.2" font-family="Helvetica,Arial,sans-serif" font-size="14.00">org.axonframework.common.TypeReference$1</text>
-<text xml:space="preserve" text-anchor="middle" x="203" y="-400.4" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="203" y="-383.6" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="203" y="-366.8" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: Page Rank (normalized)</text>
-<text xml:space="preserve" text-anchor="middle" x="203" y="-350" font-family="Helvetica,Arial,sans-serif" font-size="14.00">large circle: &gt; 80% percentile of Page Rank</text>
-<text xml:space="preserve" text-anchor="middle" x="203" y="-333.2" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &gt; 80% percentile of Page Rank to Article Rank Difference</text>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-450" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #3 Java Type Authority</text>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-433.2" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">org.axonframework.common.TypeReference$1</text>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-400.4" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-383.6" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-366.8" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: Page Rank (normalized)</text>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-350" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">large circle: &gt; 80% percentile of Page Rank</text>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-333.2" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &gt; 80% percentile of Page Rank to Article Rank Difference</text>
 <!-- central&#45;&gt;TypeReference_3688 -->
 <g id="edge2" class="edge">
 <title>central&#45;&gt;TypeReference_3688</title>

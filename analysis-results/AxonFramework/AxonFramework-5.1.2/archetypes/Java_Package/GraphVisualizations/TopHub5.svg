@@ -9,11 +9,11 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 1390)">
 <title>TopHub5</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-1390 1354.81,-1390 1354.81,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1366.2" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #5 Java Package Hub</text>
-<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1349.4" font-family="Helvetica,Arial,sans-serif" font-size="14.00">org.axonframework.messaging.core.unitofwork</text>
-<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1316.6" font-family="Helvetica,Arial,sans-serif" font-size="14.00">nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1299.8" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: local clustering coefficient</text>
-<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1283" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &lt;10% percentile of local clustering coefficient</text>
+<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1366.2" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #5 Java Package Hub</text>
+<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1349.4" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">org.axonframework.messaging.core.unitofwork</text>
+<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1316.6" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1299.8" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: local clustering coefficient</text>
+<text xml:space="preserve" text-anchor="middle" x="648.6" y="-1283" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &lt;10% percentile of local clustering coefficient</text>
 <!-- central&#45;&gt;core_18939 -->
 <g id="edge41" class="edge">
 <title>central&#45;&gt;core_18939</title>

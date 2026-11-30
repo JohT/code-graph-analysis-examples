@@ -9,11 +9,11 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 1388.53)">
 <title>TopHub3</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-1388.53 1103.88,-1388.53 1103.88,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1364.73" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #3 Java Package Hub</text>
-<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1347.93" font-family="Helvetica,Arial,sans-serif" font-size="14.00">org.axonframework.common.infra</text>
-<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1315.13" font-family="Helvetica,Arial,sans-serif" font-size="14.00">nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1298.33" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: local clustering coefficient</text>
-<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1281.53" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &lt;10% percentile of local clustering coefficient</text>
+<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1364.73" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #3 Java Package Hub</text>
+<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1347.93" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">org.axonframework.common.infra</text>
+<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1315.13" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1298.33" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: local clustering coefficient</text>
+<text xml:space="preserve" text-anchor="middle" x="523.14" y="-1281.53" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &lt;10% percentile of local clustering coefficient</text>
 <!-- central&#45;&gt;configuration_2070 -->
 <g id="edge41" class="edge">
 <title>central&#45;&gt;configuration_2070</title>

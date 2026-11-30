@@ -9,12 +9,12 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 1289.71)">
 <title>TopBottleneck2</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-1289.71 1383.65,-1289.71 1383.65,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1265.91" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #2 Java Package Bottleneck</text>
-<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1249.11" font-family="Helvetica,Arial,sans-serif" font-size="14.00">org.axonframework.messaging.core</text>
-<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1216.31" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1199.51" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1182.71" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: Betweenness centrality</text>
-<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1165.91" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &gt; 90% percentile of Betweenness centrality</text>
+<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1265.91" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #2 Java Package Bottleneck</text>
+<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1249.11" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">org.axonframework.messaging.core</text>
+<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1216.31" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1199.51" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1182.71" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: Betweenness centrality</text>
+<text xml:space="preserve" text-anchor="middle" x="663.02" y="-1165.91" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &gt; 90% percentile of Betweenness centrality</text>
 <!-- central&#45;&gt;annotation_18940 -->
 <g id="edge45" class="edge">
 <title>central&#45;&gt;annotation_18940</title>

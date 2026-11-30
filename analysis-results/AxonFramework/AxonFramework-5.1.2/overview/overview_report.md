@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
 generated: "2026-11-30"
-model_version: "v5.0.1"
+model_version: "v6.0.0"
 dataset: "AxonFramework-5.1.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---

@@ -9,10 +9,10 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 1523.31)">
 <title>TopBridge4</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-1523.31 1676.78,-1523.31 1676.78,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="809.59" y="-1499.51" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #4 Java Package Bridge</text>
-<text xml:space="preserve" text-anchor="middle" x="809.59" y="-1482.71" font-family="Helvetica,Arial,sans-serif" font-size="14.00">org.axonframework.messaging.eventhandling</text>
-<text xml:space="preserve" text-anchor="middle" x="809.59" y="-1449.91" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="809.59" y="-1433.11" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="809.59" y="-1499.51" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #4 Java Package Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="809.59" y="-1482.71" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">org.axonframework.messaging.eventhandling</text>
+<text xml:space="preserve" text-anchor="middle" x="809.59" y="-1449.91" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="809.59" y="-1433.11" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
 <!-- central&#45;&gt;replay_18913 -->
 <g id="edge45" class="edge">
 <title>central&#45;&gt;replay_18913</title>
@@ -1071,14 +1071,14 @@
 <text xml:space="preserve" text-anchor="middle" x="1136.52" y="-849.68" font-family="Times,serif" font-size="4.00">1</text>
 </g>
 <!-- eventsourcing_13171&#45;&gt;handler_13178 -->
-<g id="edge149" class="edge">
+<g id="edge148" class="edge">
 <title>eventsourcing_13171&#45;&gt;handler_13178</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M1398.43,-947.96C1350.1,-920.74 1265.43,-873.05 1215.35,-844.83"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="1216.07,-843.63 1211.9,-842.89 1214.7,-846.07 1216.07,-843.63"/>
 <text xml:space="preserve" text-anchor="middle" x="1304.19" y="-896.64" font-family="Times,serif" font-size="4.00">5</text>
 </g>
 <!-- eventsourcing_13171&#45;&gt;unitofwork_18948 -->
-<g id="edge148" class="edge">
+<g id="edge149" class="edge">
 <title>eventsourcing_13171&#45;&gt;unitofwork_18948</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M1392.71,-954.17C1296.53,-921.34 1062.63,-841.52 962.82,-807.46"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="963.41,-806.18 959.17,-806.22 962.51,-808.83 963.41,-806.18"/>

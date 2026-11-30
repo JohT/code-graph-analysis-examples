@@ -9,11 +9,11 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 795.51)">
 <title>TopHub1</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-795.51 789.62,-795.51 789.62,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="366.01" y="-771.71" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #1 Java Artifact Hub</text>
-<text xml:space="preserve" text-anchor="middle" x="366.01" y="-754.91" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/axon&#45;common&#45;5.1.2.jar</text>
-<text xml:space="preserve" text-anchor="middle" x="366.01" y="-722.11" font-family="Helvetica,Arial,sans-serif" font-size="14.00">nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="366.01" y="-705.31" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: local clustering coefficient</text>
-<text xml:space="preserve" text-anchor="middle" x="366.01" y="-688.51" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &lt;10% percentile of local clustering coefficient</text>
+<text xml:space="preserve" text-anchor="middle" x="366.01" y="-771.71" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #1 Java Artifact Hub</text>
+<text xml:space="preserve" text-anchor="middle" x="366.01" y="-754.91" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/axon&#45;common&#45;5.1.2.jar</text>
+<text xml:space="preserve" text-anchor="middle" x="366.01" y="-722.11" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="366.01" y="-705.31" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: local clustering coefficient</text>
+<text xml:space="preserve" text-anchor="middle" x="366.01" y="-688.51" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &lt;10% percentile of local clustering coefficient</text>
 <!-- axon&#45;messaging&#45;5.1.2_18134&#45;&gt;central -->
 <g id="edge1" class="edge">
 <title>axon&#45;messaging&#45;5.1.2_18134&#45;&gt;central</title>

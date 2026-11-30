@@ -9,10 +9,10 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 1413.6)">
 <title>TopBridge3</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-1413.6 1364.82,-1413.6 1364.82,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="653.61" y="-1389.8" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #3 Java Package Bridge</text>
-<text xml:space="preserve" text-anchor="middle" x="653.61" y="-1373" font-family="Helvetica,Arial,sans-serif" font-size="14.00">org.axonframework.common.configuration</text>
-<text xml:space="preserve" text-anchor="middle" x="653.61" y="-1340.2" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="653.61" y="-1323.4" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="653.61" y="-1389.8" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #3 Java Package Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="653.61" y="-1373" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">org.axonframework.common.configuration</text>
+<text xml:space="preserve" text-anchor="middle" x="653.61" y="-1340.2" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="653.61" y="-1323.4" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
 <!-- central&#45;&gt;infra_2066 -->
 <g id="edge33" class="edge">
 <title>central&#45;&gt;infra_2066</title>

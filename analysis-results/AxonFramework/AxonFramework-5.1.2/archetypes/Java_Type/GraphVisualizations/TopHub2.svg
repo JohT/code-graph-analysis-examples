@@ -9,11 +9,11 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 818.87)">
 <title>TopHub2</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-818.87 946.35,-818.87 946.35,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="444.38" y="-795.07" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #2 Java Type Hub</text>
-<text xml:space="preserve" text-anchor="middle" x="444.38" y="-778.27" font-family="Helvetica,Arial,sans-serif" font-size="14.00">org.axonframework.common.Priority</text>
-<text xml:space="preserve" text-anchor="middle" x="444.38" y="-745.47" font-family="Helvetica,Arial,sans-serif" font-size="14.00">nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="444.38" y="-728.67" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: local clustering coefficient</text>
-<text xml:space="preserve" text-anchor="middle" x="444.38" y="-711.87" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &lt;10% percentile of local clustering coefficient</text>
+<text xml:space="preserve" text-anchor="middle" x="444.38" y="-795.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #2 Java Type Hub</text>
+<text xml:space="preserve" text-anchor="middle" x="444.38" y="-778.27" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">org.axonframework.common.Priority</text>
+<text xml:space="preserve" text-anchor="middle" x="444.38" y="-745.47" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="444.38" y="-728.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: local clustering coefficient</text>
+<text xml:space="preserve" text-anchor="middle" x="444.38" y="-711.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &lt;10% percentile of local clustering coefficient</text>
 <!-- AggregateTypeParameterResolverFactory_31237&#45;&gt;central -->
 <g id="edge1" class="edge">
 <title>AggregateTypeParameterResolverFactory_31237&#45;&gt;central</title>

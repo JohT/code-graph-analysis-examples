@@ -9,12 +9,12 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 1277.29)">
 <title>TopBottleneck5</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-1277.29 914.02,-1277.29 914.02,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1253.49" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #5 Java Package Bottleneck</text>
-<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1236.69" font-family="Helvetica,Arial,sans-serif" font-size="14.00">org.axonframework.messaging.core.conversion</text>
-<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1203.89" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1187.09" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1170.29" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: Betweenness centrality</text>
-<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1153.49" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &gt; 90% percentile of Betweenness centrality</text>
+<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1253.49" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #5 Java Package Bottleneck</text>
+<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1236.69" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">org.axonframework.messaging.core.conversion</text>
+<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1203.89" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1187.09" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1170.29" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: Betweenness centrality</text>
+<text xml:space="preserve" text-anchor="middle" x="428.21" y="-1153.49" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &gt; 90% percentile of Betweenness centrality</text>
 <!-- central&#45;&gt;core_18939 -->
 <g id="edge17" class="edge">
 <title>central&#45;&gt;core_18939</title>

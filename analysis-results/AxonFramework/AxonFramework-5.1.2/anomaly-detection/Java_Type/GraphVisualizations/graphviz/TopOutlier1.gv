@@ -12,70 +12,10 @@ strict digraph TopOutlier1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Type Outlier\norg.axonframework.common.Assert\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #1\nAssert"];
-	"ReflectionUtils_1659"  [label = "ReflectionUtils\n(50.39%)"; penwidth = 2; ]; "ReflectionUtils_1659" -> central [label=4; weight=4; penwidth=0.5];
-	"GlobalSequenceTrackingToken_22769"  [label = "GlobalSequenceTrackingToken\n(26.17%)"; penwidth = 5; ]; "GlobalSequenceTrackingToken_22769" -> central [label=3; weight=3; penwidth=0.4];
-	"PessimisticLockFactory$Builder_4611"  [label = "PessimisticLockFactory$\nBuilder\n(72.55%)"; penwidth = 2; ]; "PessimisticLockFactory$Builder_4611" -> central [label=3; weight=3; penwidth=0.4];
-	"AbstractAnnotatedParameterResolverFactory_20906"  [label = "AbstractAnnotatedParameterResolverFactory\n(100.0%)"; penwidth = 2; ]; "AbstractAnnotatedParameterResolverFactory_20906" -> central [label=2; weight=2; penwidth=0.4];
-	"AnnotatedEntityMetamodel_44009"  [label = "AnnotatedEntityMetamodel\n(81.89%)"; penwidth = 2; ]; "AnnotatedEntityMetamodel_44009" -> central [label=2; weight=2; penwidth=0.4];
-	"ChainedConverter_39932"  [label = "ChainedConverter\n(100.0%)"; penwidth = 2; ]; "ChainedConverter_39932" -> central [label=2; weight=2; penwidth=0.4];
-	"GapAwareTrackingToken_22764"  [label = "GapAwareTrackingToken\n(25.83%)"; penwidth = 2; ]; "GapAwareTrackingToken_22764" -> central [label=2; weight=2; penwidth=0.4];
-	"GenericTaggedEventMessage_15797"  [label = "GenericTaggedEventMessage\n(100.0%)"; penwidth = 2; ]; "GenericTaggedEventMessage_15797" -> central [label=2; weight=2; penwidth=0.4];
-	"MessageType_19165"  [label = "MessageType\n(46.85%)"; penwidth = 2; ]; "MessageType_19165" -> central [label=2; weight=2; penwidth=0.4];
-	"PooledStreamingEventProcessor_25066"  [label = "PooledStreamingEventProcessor\n(100.0%)"; penwidth = 2; ]; "PooledStreamingEventProcessor_25066" -> central [label=2; weight=2; penwidth=0.4];
-	"QualifiedName_19161"  [shape = "circle"; height=1.8; label = "QualifiedName\n(0.0%)"; penwidth = 2; ]; "QualifiedName_19161" -> central [label=2; weight=2; penwidth=0.4];
-	"Segment_22792"  [label = "Segment\n(21.39%)"; penwidth = 2; ]; "Segment_22792" -> central [label=2; weight=2; penwidth=0.4];
-	"Tag_28342"  [label = "Tag\n(100.0%)"; penwidth = 2; ]; "Tag_28342" -> central [label=2; weight=2; penwidth=0.4];
-	"WeakReferenceCache_3608"  [label = "WeakReferenceCache\n(24.11%)"; penwidth = 2; ]; "WeakReferenceCache_3608" -> central [label=2; weight=2; penwidth=0.4];
-	"AnnotatedEventSourcedEntityModule_17237"  [label = "AnnotatedEventSourcedEntityModule\n(100.0%)"; penwidth = 2; ]; "AnnotatedEventSourcedEntityModule_17237" -> central [label=1; weight=1; penwidth=0.4];
-	"AxonServerCommandBusConnector_12564"  [shape = "circle"; height=1.8; label = "AxonServerCommandBusConnector\n(15.03%)"; penwidth = 2; ]; "AxonServerCommandBusConnector_12564" -> central [label=1; weight=1; penwidth=0.4];
-	"AxonThreadFactory_1933"  [label = "AxonThreadFactory\n(100.0%)"; penwidth = 2; ]; "AxonThreadFactory_1933" -> central [label=1; weight=1; penwidth=0.4];
-	"BaseModule_5254"  [label = "BaseModule\n(59.43%)"; penwidth = 5; ]; "BaseModule_5254" -> central [label=1; weight=1; penwidth=0.4];
-	"BuilderUtils_6492"  [label = "BuilderUtils\n(23.03%)"; penwidth = 2; ]; "BuilderUtils_6492" -> central [label=1; weight=1; penwidth=0.4];
-	"ChainedConverter$Route_38856"  [label = "ChainedConverter$\nRoute\n(87.37%)"; penwidth = 5; ]; "ChainedConverter$Route_38856" -> central [label=1; weight=1; penwidth=0.4];
-	"Component$Identifier_4105"  [label = "Component$\nIdentifier\n(100.0%)"; penwidth = 2; ]; "Component$Identifier_4105" -> central [label=1; weight=1; penwidth=0.4];
-	"DecoratorDefinition_5146"  [shape = "circle"; height=1.8; label = "DecoratorDefinition\n(17.62%)"; penwidth = 2; ]; "DecoratorDefinition_5146" -> central [label=1; weight=1; penwidth=0.4];
-	"DefaultAxonApplication_4616"  [label = "DefaultAxonApplication\n(100.0%)"; penwidth = 2; ]; "DefaultAxonApplication_4616" -> central [label=1; weight=1; penwidth=0.4];
-	"DefaultComponentRegistry$LocalConfiguration_4688"  [label = "DefaultComponentRegistry$\nLocalConfiguration\n(100.0%)"; penwidth = 2; ]; "DefaultComponentRegistry$LocalConfiguration_4688" -> central [label=1; weight=1; penwidth=0.4];
-	"EventProcessorConfiguration_23812"  [label = "EventProcessorConfiguration\n(62.72%)"; penwidth = 5; ]; "EventProcessorConfiguration_23812" -> central [label=1; weight=1; penwidth=0.4];
-	"MultiMessageMonitor_18960"  [shape = "circle"; height=1.8; label = "MultiMessageMonitor\n(0.0%)"; penwidth = 2; ]; "MultiMessageMonitor_18960" -> central [label=1; weight=1; penwidth=0.4];
-	"PessimisticLockFactory_4610"  [label = "PessimisticLockFactory\n(100.0%)"; penwidth = 2; ]; "PessimisticLockFactory_4610" -> central [label=1; weight=1; penwidth=0.4];
-	"PropertyBasedEntityIdResolver_44065"  [label = "PropertyBasedEntityIdResolver\n(63.63%)"; penwidth = 2; ]; "PropertyBasedEntityIdResolver_44065" -> central [label=1; weight=1; penwidth=0.4];
-	"SimpleCommandHandlingComponent_19829"  [label = "SimpleCommandHandlingComponent\n(61.85%)"; penwidth = 5; ]; "SimpleCommandHandlingComponent_19829" -> central [label=1; weight=1; penwidth=0.4];
-	"SimpleEntityManagerProvider_4613"  [shape = "circle"; height=1.8; label = "SimpleEntityManagerProvider\n(0.0%)"; penwidth = 2; ]; "SimpleEntityManagerProvider_4613" -> central [label=1; weight=1; penwidth=0.4];
-	"SimpleEventHandlingComponent_20875"  [label = "SimpleEventHandlingComponent\n(94.32%)"; penwidth = 2; ]; "SimpleEventHandlingComponent_20875" -> central [label=1; weight=1; penwidth=0.4];
-	"SimpleQueryHandlingComponent_28335"  [label = "SimpleQueryHandlingComponent\n(100.0%)"; penwidth = 2; ]; "SimpleQueryHandlingComponent_28335" -> central [label=1; weight=1; penwidth=0.4];
-	"WorkPackage_25078"  [label = "WorkPackage\n(72.7%)"; penwidth = 2; ]; "WorkPackage_25078" -> central [label=1; weight=1; penwidth=0.4];
-	"StringUtils_1930"  [shape = "circle"; height=1.8; label = "StringUtils\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StringUtils_1930" [label=1; weight=1; penwidth=0.4; color = 5];
-	"WorkPackage_25078" -> "Segment_22792" [label=17; weight=17; penwidth=0.3; color = 3]
-	"DefaultComponentRegistry$LocalConfiguration_4688" -> "Component$Identifier_4105" [label=16; weight=16; penwidth=0.3; color = 3]
-	"MessageType_19165" -> "QualifiedName_19161" [label=15; weight=15; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "QualifiedName_19161" [label=11; weight=11; penwidth=0.3; color = 3]
-	"PessimisticLockFactory_4610" -> "PessimisticLockFactory$Builder_4611" [label=9; weight=9; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_25066" -> "Segment_22792" [label=7; weight=7; penwidth=0.3; color = 3]
-	"SimpleCommandHandlingComponent_19829" -> "QualifiedName_19161" [label=7; weight=7; penwidth=0.3; color = 3]
-	"SimpleEventHandlingComponent_20875" -> "QualifiedName_19161" [label=7; weight=7; penwidth=0.3; color = 3]
-	"SimpleQueryHandlingComponent_28335" -> "QualifiedName_19161" [label=6; weight=6; penwidth=0.3; color = 3]
-	"GenericTaggedEventMessage_15797" -> "Tag_28342" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "ReflectionUtils_1659" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotatedEventSourcedEntityModule_17237" -> "AnnotatedEntityMetamodel_44009" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AxonServerCommandBusConnector_12564" -> "QualifiedName_19161" [label=4; weight=4; penwidth=0.3; color = 3]
-	"QualifiedName_19161" -> "StringUtils_1930" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "MessageType_19165" [label=3; weight=3; penwidth=0.3; color = 3]
-	"ChainedConverter_39932" -> "ChainedConverter$Route_38856" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventProcessorConfiguration_23812" -> "BuilderUtils_6492" [label=3; weight=3; penwidth=0.3; color = 3]
-	"PessimisticLockFactory$Builder_4611" -> "PessimisticLockFactory_4610" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnnotatedEventSourcedEntityModule_17237" -> "BaseModule_5254" [label=2; weight=2; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_25066" -> "MessageType_19165" [label=2; weight=2; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_25066" -> "WorkPackage_25078" [label=2; weight=2; penwidth=0.3; color = 3]
-	"SimpleEventHandlingComponent_20875" -> "MessageType_19165" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AbstractAnnotatedParameterResolverFactory_20906" -> "ReflectionUtils_1659" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedEventSourcedEntityModule_17237" -> "ReflectionUtils_1659" [label=1; weight=1; penwidth=0.3; color = 3]
-	"BuilderUtils_6492" -> "StringUtils_1930" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageType_19165" -> "StringUtils_1930" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_25066" -> "BuilderUtils_6492" [label=1; weight=1; penwidth=0.3; color = 3]
-	"QualifiedName_19161" -> "ReflectionUtils_1659" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleCommandHandlingComponent_19829" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleQueryHandlingComponent_28335" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Type Outlier\norg.axonframework.common.caching.EhCacheAdapter$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #1\nEhCacheAdapter$1"];
+	"EhCacheAdapter$CacheEventListenerAdapter_3606"  [label = "EhCacheAdapter$\nCacheEventListenerAdapter\n(100.0%)"; penwidth = 2; ]; "EhCacheAdapter$CacheEventListenerAdapter_3606" -> central [label=2; weight=2; penwidth=0.4];
+	"EhCacheAdapter_3605"  [shape = "circle"; height=1.8; label = "EhCacheAdapter\n(17.59%)"; penwidth = 2; ]; "EhCacheAdapter_3605" -> central [label=1; weight=1; penwidth=0.4];
+	"EhCacheAdapter_3605"  [shape = "circle"; height=1.8; label = "EhCacheAdapter\n(17.59%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "EhCacheAdapter_3605" [label=1; weight=1; penwidth=0.4; color = 5];
+	"EhCacheAdapter_3605" -> "EhCacheAdapter$CacheEventListenerAdapter_3606" [label=3; weight=3; penwidth=0.3; color = 3]
 }
