@@ -55,13 +55,12 @@ jobs:
         org.axonframework:axon-messaging:${{ needs.prepare-code-to-analyze.outputs.project-version }},
         org.axonframework:axon-modelling:${{ needs.prepare-code-to-analyze.outputs.project-version }},
         org.axonframework:axon-test:${{ needs.prepare-code-to-analyze.outputs.project-version }},
-        io.axoniq.framework:axon-server-connector:${{ needs.prepare-code-to-analyze.outputs.project-version }},
         org.axonframework:axon-common:${{ needs.prepare-code-to-analyze.outputs.project-version }},
         org.axonframework:axon-update:${{ needs.prepare-code-to-analyze.outputs.project-version }},
         org.axonframework:axon-conversion:${{ needs.prepare-code-to-analyze.outputs.project-version }},
+        io.axoniq.framework:axon-server-connector:${{ needs.prepare-code-to-analyze.outputs.project-version }},
         io.axoniq.framework:axoniq-spring-boot-autoconfigure:${{ needs.prepare-code-to-analyze.outputs.project-version }},
-        org.axonframework.extensions.tracing:axon-tracing-opentelemetry:${{ needs.prepare-code-to-analyze.outputs.project-version }},
-        org.axonframework.extensions.metrics:axon-metrics-micrometer:${{ needs.prepare-code-to-analyze.outputs.project-version }}
+        io.axoniq.framework:axoniq-tracing-micrometer:${{ needs.prepare-code-to-analyze.outputs.project-version }}
       source-repository: https://github.com/AxonFramework/AxonFramework.git
       source-repository-branch: axon-${{ needs.prepare-code-to-analyze.outputs.project-version }}
       source-repository-history-only: true
