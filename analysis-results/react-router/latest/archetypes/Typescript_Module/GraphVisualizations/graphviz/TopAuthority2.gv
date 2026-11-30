@@ -12,10 +12,10 @@ strict digraph TopAuthority2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router-dev/routes.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
+	graph   [label="Top Rank #2 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/routes.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #2\nroutes"];
-	"routes_97176"  [shape = "circle"; height=2; label = "routes\n(55.23%)"; penwidth = 5; ]; "routes_97176" -> central [label=786; weight=786; penwidth=0.9];
-	"virtual-route-config_97214"  [label = "virtual-route-config\n(0.05%)"; penwidth = 2; ]; "virtual-route-config_97214" -> central [label=37; weight=37; penwidth=0.4];
-	"routes_97176"  [shape = "circle"; height=2; label = "routes\n(55.23%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "routes_97176" [label=6; weight=6; penwidth=0.4; color = 5];
-	"virtual-route-config_97214" -> "routes_97176" [label=37; weight=37; penwidth=0.3; color = 3]
+	"routes_97194"  [shape = "circle"; height=2; label = "routes\n(55.06%)"; penwidth = 5; ]; "routes_97194" -> central [label=786; weight=786; penwidth=0.9];
+	"virtual-route-config_97233"  [label = "virtual-route-config\n(0.05%)"; penwidth = 2; ]; "virtual-route-config_97233" -> central [label=37; weight=37; penwidth=0.4];
+	"routes_97194"  [shape = "circle"; height=2; label = "routes\n(55.06%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "routes_97194" [label=6; weight=6; penwidth=0.4; color = 5];
+	"virtual-route-config_97233" -> "routes_97194" [label=37; weight=37; penwidth=0.3; color = 3]
 }

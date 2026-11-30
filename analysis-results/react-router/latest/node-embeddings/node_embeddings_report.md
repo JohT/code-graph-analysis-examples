@@ -2,7 +2,7 @@
 title: "Node Embeddings Report"
 generated: "2026-11-30"
 model_version: "v6.0.0"
-dataset: "react-router-7.18.5"
+dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -38,7 +38,7 @@ Shows which embedding properties exist and on how many nodes per label.
 
 | nodeLabels | nodeCount | fastRandomProjectionCount | hashGNNCount | node2VecCount | fastRandomProjectionDimensions | hashGNNDimensions | node2VecDimensions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ["TS","Local","Module"] | 132 | 132 | 132 | 132 | 32 | 32 | 32 |
+| ["TS","Local","Module"] | 133 | 133 | 133 | 133 | 32 | 32 | 32 |
 
 ---
 
@@ -49,15 +49,15 @@ Useful to verify that the embedding pipeline ran end-to-end and that the propert
 
 | nodeLabels | nodeName | embeddingDimensions | communityLeidenId | pageRankScore |
 | --- | --- | --- | --- | --- |
-| ["TS","Local","Module"] | ./index.ts | 32 | 5 | 8.190229939583029 |
-| ["TS","Local","Module"] | ./index-react-server.ts | 32 | 5 | 5.227391375051671 |
-| ["TS","Local","Module"] | ./config/routes.ts | 32 | 13 | 4.590541454489806 |
-| ["TS","Local","Module"] | ./routes.ts | 32 | 13 | 4.117128388905979 |
-| ["TS","Local","Module"] | ./lib/router/utils.ts | 32 | 5 | 3.869709398283889 |
-| ["TS","Local","Module"] | ./lib/rsc/server.rsc.ts | 32 | 5 | 2.1341892930723043 |
-| ["TS","Local","Module"] | ./lib/router/history.ts | 32 | 5 | 1.8284064360398942 |
-| ["TS","Local","Module"] | ./lib/router/router.ts | 32 | 5 | 1.5411518756586755 |
-| ["TS","Local","Module"] | ./config/config.ts | 32 | 13 | 1.3778280655650803 |
+| ["TS","Local","Module"] | ./index.ts | 32 | 5 | 8.204586592348544 |
+| ["TS","Local","Module"] | ./index-react-server.ts | 32 | 5 | 5.219621896677364 |
+| ["TS","Local","Module"] | ./config/routes.ts | 32 | 13 | 4.5847493202424126 |
+| ["TS","Local","Module"] | ./routes.ts | 32 | 13 | 4.112152494666397 |
+| ["TS","Local","Module"] | ./lib/router/utils.ts | 32 | 5 | 3.880452227571293 |
+| ["TS","Local","Module"] | ./lib/rsc/server.rsc.ts | 32 | 5 | 2.136531636571805 |
+| ["TS","Local","Module"] | ./lib/router/history.ts | 32 | 5 | 1.829134375151504 |
+| ["TS","Local","Module"] | ./lib/router/router.ts | 32 | 5 | 1.529108124277447 |
+| ["TS","Local","Module"] | ./config/config.ts | 32 | 13 | 1.3768565207277814 |
 | ["TS","Local","Module"] | ./utils.ts | 32 | 2 | 1.2269413226782617 |
 
 ---

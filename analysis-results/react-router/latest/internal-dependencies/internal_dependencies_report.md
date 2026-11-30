@@ -2,7 +2,7 @@
 title: "Internal Dependencies Report"
 generated: "2026-11-30"
 model_version: "v6.0.0"
-dataset: "react-router-7.18.5"
+dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -77,11 +77,11 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 
 | directoryDistance | numberOfDependencies | percentageOfDependencies | numberOfDependencyUsers | numberOfDependencyProviders | examples |
 | --- | --- | --- | --- | --- | --- |
-| 0 | 155 | 41.78 | 71 | 89 | ["./worker.ts uses ./index.ts","./index.ts uses ./worker.ts","./index.ts uses ./copy-template.ts","./index.ts uses ./loading-indicator.ts"] |
-| 3 | 44 | 11.86 | 23 | 33 | ["./index.ts uses ./sessions/workersKVStorage.ts","./index.ts uses ./sessions/fileStorage.ts","./lib/errors.ts uses ./index.ts","./lib/context.ts uses ./index.ts"] |
-| 4 | 122 | 32.88 | 44 | 41 | ["./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/server-runtime/routes.ts uses ./index-react-server.ts"] |
-| 5 | 48 | 12.94 | 23 | 17 | ["./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/memoryStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/memoryStorage.ts uses ./index.ts"] |
-| 6 | 2 | 0.54 | 2 | 2 | ["./vendor/turbo-stream-v2/unflatten.ts uses ./lib/router/utils.ts","./lib/server-runtime/single-fetch.ts uses ./vendor/turbo-stream-v2/turbo-stream.ts"] |
+| 0 | 158 | 42.02 | 72 | 90 | ["./worker.ts uses ./index.ts","./index.ts uses ./worker.ts","./index.ts uses ./copy-template.ts","./index.ts uses ./loading-indicator.ts"] |
+| 3 | 46 | 12.23 | 23 | 35 | ["./index.ts uses ./sessions/workersKVStorage.ts","./index.ts uses ./sessions/fileStorage.ts","./lib/context.ts uses ./index.ts","./lib/errors.ts uses ./index.ts"] |
+| 4 | 122 | 32.45 | 44 | 41 | ["./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/types/route-module-annotations.ts uses ./index-react-server.ts"] |
+| 5 | 48 | 12.77 | 23 | 17 | ["./lib/server-runtime/sessions/memoryStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts","./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index.ts"] |
+| 6 | 2 | 0.53 | 2 | 2 | ["./vendor/turbo-stream-v2/unflatten.ts uses ./lib/router/utils.ts","./lib/server-runtime/single-fetch.ts uses ./vendor/turbo-stream-v2/turbo-stream.ts"] |
 
 [Full data](./Distance_distribution_between_dependent_files.csv)
 
@@ -95,16 +95,16 @@ Modules by element count and dependency connectivity. Reveals central and comple
 
 | rootProjectName | moduleName | numberOfElements | numberOfGitCommits | incomingDependencies | outgoingDependencies |
 | --- | --- | --- | --- | --- | --- |
-| react-router-7.18.5 | react-router-cloudflare | 6 | 0 | 5 | 0 |
-| react-router-7.18.5 | worker | 5 | 0 | 5 | 18 |
-| react-router-7.18.5 | workersKVStorage | 1 | 0 | 1 | 5 |
-| react-router-7.18.5 | copy-template | 2 | 0 | 2 | 33 |
-| react-router-7.18.5 | create-react-router | 2 | 0 | 0 | 28 |
-| react-router-7.18.5 | loading-indicator | 1 | 0 | 1 | 12 |
-| react-router-7.18.5 | prompt | 1 | 0 | 1 | 2 |
-| react-router-7.18.5 | prompts-confirm | 3 | 0 | 1 | 5 |
-| react-router-7.18.5 | prompts-multi-select | 2 | 0 | 1 | 5 |
-| react-router-7.18.5 | prompts-prompt-base | 2 | 0 | 8 | 14 |
+| react-router-7.18.7 | react-router-cloudflare | 6 | 0 | 5 | 0 |
+| react-router-7.18.7 | worker | 5 | 0 | 5 | 18 |
+| react-router-7.18.7 | workersKVStorage | 1 | 0 | 1 | 5 |
+| react-router-7.18.7 | copy-template | 2 | 0 | 2 | 33 |
+| react-router-7.18.7 | create-react-router | 2 | 0 | 0 | 28 |
+| react-router-7.18.7 | loading-indicator | 1 | 0 | 1 | 12 |
+| react-router-7.18.7 | prompt | 1 | 0 | 1 | 2 |
+| react-router-7.18.7 | prompts-confirm | 3 | 0 | 1 | 5 |
+| react-router-7.18.7 | prompts-multi-select | 2 | 0 | 1 | 5 |
+| react-router-7.18.7 | prompts-prompt-base | 2 | 0 | 8 | 14 |
 
 [Full data](./Typescript_Module/List_all_Typescript_modules.csv)
 
@@ -114,16 +114,16 @@ Elements imported by most modules (high ripple risk). Shared utilities or core d
 
 | fullQualifiedDependentElementName | dependentElementModuleName | dependentElementName | dependentElementLabels | numberOfUsingModules |
 | --- | --- | --- | --- | --- |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router-dev/vite/vite.ts".getVite | vite.ts | getVite | Function | 11 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router-dev/vite/vite.ts".preloadVite | vite.ts | preloadVite | Function | 10 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/history.ts".Location | history.ts | Location | Interface | 9 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router-dev/config/routes.ts".RouteManifestEntry | routes.ts | RouteManifestEntry | Interface | 9 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/utils.ts".DataRouteObject | utils.ts | DataRouteObject | TypeAlias | 8 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/utils.ts".RouteMatch | utils.ts | RouteMatch | Interface | 8 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/dom/ssr/entry.ts".FutureConfig | entry.ts | FutureConfig | Interface | 7 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/dom/ssr/routeModules.ts".RouteModules | routeModules.ts | RouteModules | Interface | 7 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/router.ts".StaticHandlerContext | router.ts | StaticHandlerContext | Interface | 7 |
-| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/create-react-router/utils.ts".color | utils.ts | color | Variable | 7 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/vite/vite.ts".getVite | vite.ts | getVite | Function | 11 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/vite/vite.ts".preloadVite | vite.ts | preloadVite | Function | 10 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/history.ts".Location | history.ts | Location | Interface | 9 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/config/routes.ts".RouteManifestEntry | routes.ts | RouteManifestEntry | Interface | 9 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/utils.ts".DataRouteObject | utils.ts | DataRouteObject | TypeAlias | 8 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/utils.ts".RouteMatch | utils.ts | RouteMatch | Interface | 8 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/dom/ssr/entry.ts".FutureConfig | entry.ts | FutureConfig | Interface | 7 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/dom/ssr/routeModules.ts".RouteModules | routeModules.ts | RouteModules | Interface | 7 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/router.ts".StaticHandlerContext | router.ts | StaticHandlerContext | Interface | 7 |
+| "/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/create-react-router/utils.ts".color | utils.ts | color | Variable | 7 |
 
 [Full data](./Typescript_Module/WidelyUsedTypescriptElements.csv)
 
@@ -133,16 +133,16 @@ Low `usedElementsPercent` = public API wider than needed. Candidates for narrowe
 
 | sourceModuleName | dependentModuleName | dependentElementsCount | dependentModuleElementsCount | elementUsagePercentage | dependentElementFullNameExamples | dependentElementNameExamples |
 | --- | --- | --- | --- | --- | --- | --- |
-| memoryStorage | react-router | 1 | 178 | 0.0056179775280898875 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/server-runtime/sessions\".SessionStorage"] | ["SessionStorage"] |
-| mode | react-router | 1 | 170 | 0.0058823529411764705 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/server-runtime/mode.ts\".ServerMode"] | ["ServerMode"] |
-| route-data | react-router | 1 | 170 | 0.0058823529411764705 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/server-runtime/data.ts\".AppLoadContext"] | ["AppLoadContext"] |
-| urls | react-router | 1 | 170 | 0.0058823529411764705 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/history.ts\".Path"] | ["Path"] |
-| navigation | react-router | 1 | 170 | 0.0058823529411764705 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/context.ts\".Navigator"] | ["Navigator"] |
-| urls | utils | 1 | 91 | 0.01098901098901099 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/utils.ts\".stripBasename"] | ["stripBasename"] |
-| links | utils | 1 | 91 | 0.01098901098901099 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/utils.ts\".DataRouteMatch"] | ["DataRouteMatch"] |
-| headers | utils | 1 | 91 | 0.01098901098901099 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/utils.ts\".DataRouteMatch"] | ["DataRouteMatch"] |
-| route-module-annotations | react-router | 2 | 170 | 0.011764705882352941 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/dom/ssr/routeModules.ts\".MetaDescriptor","\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/links.ts\".LinkDescriptor"] | ["MetaDescriptor","LinkDescriptor"] |
-| internal | react-router | 2 | 170 | 0.011764705882352941 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/dom/ssr/routeModules.ts\".MetaDescriptor","\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router/lib/router/links.ts\".LinkDescriptor"] | ["MetaDescriptor","LinkDescriptor"] |
+| memoryStorage | react-router | 1 | 178 | 0.0056179775280898875 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/server-runtime/sessions\".SessionStorage"] | ["SessionStorage"] |
+| mode | react-router | 1 | 170 | 0.0058823529411764705 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/server-runtime/mode.ts\".ServerMode"] | ["ServerMode"] |
+| navigation | react-router | 1 | 170 | 0.0058823529411764705 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/context.ts\".Navigator"] | ["Navigator"] |
+| route-data | react-router | 1 | 170 | 0.0058823529411764705 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/server-runtime/data.ts\".AppLoadContext"] | ["AppLoadContext"] |
+| urls | react-router | 1 | 170 | 0.0058823529411764705 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/history.ts\".Path"] | ["Path"] |
+| urls | utils | 1 | 91 | 0.01098901098901099 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/utils.ts\".stripBasename"] | ["stripBasename"] |
+| links | utils | 1 | 91 | 0.01098901098901099 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/utils.ts\".DataRouteMatch"] | ["DataRouteMatch"] |
+| headers | utils | 1 | 91 | 0.01098901098901099 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/utils.ts\".DataRouteMatch"] | ["DataRouteMatch"] |
+| route-module-annotations | react-router | 2 | 170 | 0.011764705882352941 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/links.ts\".LinkDescriptor","\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/dom/ssr/routeModules.ts\".MetaDescriptor"] | ["LinkDescriptor","MetaDescriptor"] |
+| internal | react-router | 2 | 170 | 0.011764705882352941 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/links.ts\".LinkDescriptor","\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/dom/ssr/routeModules.ts\".MetaDescriptor"] | ["LinkDescriptor","MetaDescriptor"] |
 
 [Full data](./Typescript_Module/ModuleElementsUsageTypescript.csv)
 
@@ -207,12 +207,12 @@ Graph diameter = longest shortest path among module pairs. Higher = deeper trans
 | distance | pairCount | sourceNodeCount | targetNodeCount | examples |
 | --- | --- | --- | --- | --- |
 | 7 | 1 | 1 | 1 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/types/utils.ts"] |
-| 6 | 7 | 3 | 6 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/dom/ssr/markup.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/types/route-module.ts"] |
-| 5 | 139 | 38 | 24 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/actions.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/errors.ts"] |
-| 4 | 185 | 45 | 70 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./dom-export.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./index-react-server-client.ts"] |
-| 3 | 598 | 52 | 82 | ["./vendor/turbo-stream-v2/unflatten.ts ->./dom-export.ts","./vendor/turbo-stream-v2/unflatten.ts ->./index-react-server-client.ts"] |
-| 2 | 986 | 64 | 100 | ["./lib/types/route-data.ts ->./dom-export.ts","./lib/types/route-module-annotations.ts ->./dom-export.ts"] |
-| 1 | 357 | 90 | 120 | ["./defineRoutes.ts ->./manifest.ts","./worker.ts ->./index.ts"] |
+| 6 | 11 | 4 | 6 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/dom/ssr/markup.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/types/route-module.ts"] |
+| 5 | 141 | 39 | 23 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/actions.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/errors.ts"] |
+| 4 | 200 | 46 | 70 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./dom-export.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./index-react-server-client.ts"] |
+| 3 | 613 | 53 | 84 | ["./vendor/turbo-stream-v2/unflatten.ts ->./dom-export.ts","./vendor/turbo-stream-v2/unflatten.ts ->./index-react-server-client.ts"] |
+| 2 | 1000 | 65 | 101 | ["./server.ts ->./sessions/arcTableSessionStorage.ts","./worker.ts ->./sessions/workersKVStorage.ts"] |
+| 1 | 362 | 90 | 121 | ["./worker.ts ->./index.ts","./server.ts ->./binaryTypes.ts"] |
 
 [Full data per project](./Typescript_Module/Module_all_pairs_shortest_paths_distribution_per_project.csv)
 
@@ -237,7 +237,7 @@ Deepest sequential TypeScript import chain.
 | 4 | 2 |
 | 3 | 6 |
 | 2 | 15 |
-| 1 | 28 |
+| 1 | 29 |
 | 0 | 12 |
 
 [Full data per project](./Typescript_Module/Module_longest_paths_distribution.csv)

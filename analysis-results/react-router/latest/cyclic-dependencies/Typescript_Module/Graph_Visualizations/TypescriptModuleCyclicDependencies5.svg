@@ -20,7 +20,7 @@
 <text xml:space="preserve" text-anchor="middle" x="228.03" y="-277.9" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">./index.ts</text>
 </g>
 <!-- fetchAndApplyManifestPatches&#45;&gt;AssetsManifest -->
-<g id="edge4" class="edge">
+<g id="edge3" class="edge">
 <title>fetchAndApplyManifestPatches&#45;&gt;AssetsManifest</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M154.23,-357.67C317.94,-205.89 333.02,-190.56 380.71,-109.17"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="382.31,-110.6 383.52,-104.36 378.68,-108.48 382.31,-110.6"/>
@@ -32,7 +32,7 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="282.32,-153.58 285.23,-147.93 279.43,-150.53 282.32,-153.58"/>
 </g>
 <!-- fetchAndApplyManifestPatches&#45;&gt;Router -->
-<g id="edge2" class="edge">
+<g id="edge1" class="edge">
 <title>fetchAndApplyManifestPatches&#45;&gt;Router</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M137.07,-357.1C161.02,-150.79 164.9,-134.42 245.26,-46.34"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="246.63,-47.95 249.13,-42.1 243.53,-45.11 246.63,-47.95"/>
@@ -50,7 +50,7 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="392.38,-110.8 391.28,-104.54 388.24,-110.12 392.38,-110.8"/>
 </g>
 <!-- getPartialManifest&#45;&gt;RouterState -->
-<g id="edge10" class="edge">
+<g id="edge12" class="edge">
 <title>getPartialManifest&#45;&gt;RouterState</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M167.3,-409.8C141.14,-342.35 141.7,-328.98 169.12,-205.22"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="171.12,-205.91 170.37,-199.59 167.02,-205 171.12,-205.91"/>
@@ -80,7 +80,7 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="401.84,-110.04 398.5,-104.62 397.73,-110.93 401.84,-110.04"/>
 </g>
 <!-- useFogOFWarDiscovery_pkg&#45;&gt;RouteModules -->
-<g id="edge12" class="edge">
+<g id="edge10" class="edge">
 <title>useFogOFWarDiscovery_pkg&#45;&gt;RouteModules</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M339.83,-380.93C370.18,-279.32 369.13,-267.01 314.87,-154.28"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="316.9,-153.66 312.4,-149.17 313.12,-155.49 316.9,-153.66"/>
@@ -92,13 +92,13 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="280.63,-46.91 275.53,-43.12 277.15,-49.26 280.63,-46.91"/>
 </g>
 <!-- getPatchRoutesOnNavigationFunction_pkg&#45;&gt;AssetsManifest -->
-<g id="edge3" class="edge">
+<g id="edge4" class="edge">
 <title>getPatchRoutesOnNavigationFunction_pkg&#45;&gt;AssetsManifest</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M316.9,-311.08C390.92,-200.82 397.51,-187.01 395.23,-110.69"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="397.34,-110.79 395.05,-104.86 393.14,-110.92 397.34,-110.79"/>
 </g>
 <!-- getPatchRoutesOnNavigationFunction_pkg&#45;&gt;RouterState -->
-<g id="edge11" class="edge">
+<g id="edge13" class="edge">
 <title>getPatchRoutesOnNavigationFunction_pkg&#45;&gt;RouterState</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M296.37,-311.09C277.81,-270.56 267.86,-259.81 198.25,-200.71"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="199.65,-199.14 193.71,-196.86 196.93,-202.34 199.65,-199.14"/>
@@ -116,13 +116,13 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="315.81,-153.84 311.52,-149.15 311.96,-155.49 315.81,-153.84"/>
 </g>
 <!-- getPatchRoutesOnNavigationFunction_pkg&#45;&gt;Router -->
-<g id="edge1" class="edge">
+<g id="edge2" class="edge">
 <title>getPatchRoutesOnNavigationFunction_pkg&#45;&gt;Router</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M306.13,-310.93C320.12,-143.99 319.79,-127.54 276.64,-48.9"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="278.56,-48.03 273.83,-43.79 274.88,-50.06 278.56,-48.03"/>
 </g>
 <!-- getPatchRoutesOnNavigationFunction_pkg&#45;&gt;createPath -->
-<g id="edge13" class="edge">
+<g id="edge11" class="edge">
 <title>getPatchRoutesOnNavigationFunction_pkg&#45;&gt;createPath</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M326.67,-311.43C388.81,-260.6 398.01,-249.38 410.06,-201.16"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="412.05,-201.83 411.44,-195.5 407.98,-200.83 412.05,-201.83"/>

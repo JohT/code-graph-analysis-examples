@@ -12,11 +12,11 @@ strict digraph TopOutlier2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Typescript Module Outlier\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.5/source/react-router-7.18.5/packages/react-router-dev/vite/dev.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	graph   [label="Top Rank #2 Typescript Module Outlier\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/vite/dev.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
 	central [label="🧩 outlier #2\ndev"];
-	"commands_97166"  [label = "commands\n(12.93%)"; penwidth = 2; ]; "commands_97166" -> central [label=5; weight=5; penwidth=0.4];
-	"profiler_97197"  [shape = "circle"; height=1.8; label = "profiler\n(3.35%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "profiler_97197" [label=12; weight=12; penwidth=0.4; color = 5];
-	"vite_97206"  [label = "vite\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "vite_97206" [label=8; weight=8; penwidth=0.4; color = 5];
-	"commands_97166" -> "profiler_97197" [label=16; weight=16; penwidth=0.3; color = 3]
-	"commands_97166" -> "vite_97206" [label=8; weight=8; penwidth=0.3; color = 3]
+	"commands_97184"  [label = "commands\n(7.83%)"; penwidth = 2; ]; "commands_97184" -> central [label=5; weight=5; penwidth=0.4];
+	"profiler_97216"  [shape = "circle"; height=1.8; label = "profiler\n(2.1%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "profiler_97216" [label=12; weight=12; penwidth=0.4; color = 5];
+	"vite_97225"  [label = "vite\n(66.44%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "vite_97225" [label=8; weight=8; penwidth=0.4; color = 5];
+	"commands_97184" -> "profiler_97216" [label=16; weight=16; penwidth=0.3; color = 3]
+	"commands_97184" -> "vite_97225" [label=8; weight=8; penwidth=0.3; color = 3]
 }
