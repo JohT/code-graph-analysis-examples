@@ -1,0 +1,604 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800">
+<style>text{font-family:'Droid Sans Mono';font-weight:normal;font-style:normal;}</style>
+<rect width="100%" height="100%" style="fill:white"></rect>
+<text transform="translate(121,504)" font-size="119" style="fill:rgb(152, 216, 62)">component</text>
+<text transform="translate(116,413)" font-size="81" style="fill:rgb(72, 20, 103)">artifact</text>
+<text transform="translate(563,568)" font-size="77" style="fill:rgb(108, 205, 90)">group</text>
+<text transform="translate(403,193)" font-size="74" style="fill:rgb(234, 229, 26)">command</text>
+<text transform="translate(562,66)" font-size="71" style="fill:rgb(72, 26, 108)">query</text>
+<text transform="translate(225,671)" font-size="70" style="fill:rgb(44, 113, 142)">dependency</text>
+<text transform="translate(317,745)" font-size="70" style="fill:rgb(42, 120, 142)">entity</text>
+<text transform="translate(19,256)" font-size="68" style="fill:rgb(63, 71, 136)">register</text>
+<text transform="translate(3,741)" font-size="68" style="fill:rgb(52, 96, 141)">token</text>
+<text transform="translate(150,138)" font-size="67" style="fill:rgb(92, 200, 99)">resolver</text>
+<text transform="translate(142,326)" font-size="66" style="fill:rgb(112, 207, 87)">configuration</text>
+<text transform="translate(7,600)" font-size="63" style="fill:rgb(34, 167, 133)">interceptor</text>
+<text transform="translate(793,336) rotate(-90)" font-size="56" style="fill:rgb(52, 96, 141)">axon</text>
+<text transform="translate(627,709)" font-size="56" style="fill:rgb(43, 117, 142)">scope</text>
+<text transform="translate(255,64)" font-size="54" style="fill:rgb(70, 7, 90)">segment</text>
+<text transform="translate(532,383)" font-size="53" style="fill:rgb(59, 187, 117)">version</text>
+<text transform="translate(413,236)" font-size="52" style="fill:rgb(78, 195, 107)">handling</text>
+<text transform="translate(315,782)" font-size="51" style="fill:rgb(178, 221, 45)">stream</text>
+<text transform="translate(35,548)" font-size="49" style="fill:rgb(47, 107, 142)">describe</text>
+<text transform="translate(23,71)" font-size="48" style="fill:rgb(41, 175, 127)">payload</text>
+<text transform="translate(483,630)" font-size="48" style="fill:rgb(39, 173, 129)">definition</text>
+<text transform="translate(48,453) rotate(-90)" font-size="46" style="fill:rgb(101, 203, 94)">handle</text>
+<text transform="translate(17,686)" font-size="46" style="fill:rgb(70, 48, 126)">default</text>
+<text transform="translate(75,194)" font-size="44" style="fill:rgb(45, 112, 142)">converter</text>
+<text transform="translate(458,580)" font-size="44" style="fill:rgb(103, 204, 92)">code</text>
+<text transform="translate(561,131)" font-size="44" style="fill:rgb(105, 205, 91)">metadata</text>
+<text transform="translate(528,786)" font-size="44" style="fill:rgb(173, 220, 48)">processor</text>
+<text transform="translate(86,783)" font-size="43" style="fill:rgb(119, 209, 83)">string</text>
+<text transform="translate(24,636)" font-size="42" style="fill:rgb(34, 139, 141)">optional</text>
+<text transform="translate(393,533)" font-size="41" style="fill:rgb(36, 134, 142)">store</text>
+<text transform="translate(701,351) rotate(-90)" font-size="40" style="fill:rgb(244, 230, 30)">source</text>
+<text transform="translate(358,267)" font-size="40" style="fill:rgb(47, 180, 124)">provider</text>
+<text transform="translate(86,355)" font-size="40" style="fill:rgb(67, 62, 133)">convert</text>
+<text transform="translate(174,437)" font-size="40" style="fill:rgb(41, 123, 142)">server</text>
+<text transform="translate(40,31)" font-size="40" style="fill:rgb(53, 94, 141)">around</text>
+<text transform="translate(654,418)" font-size="40" style="fill:rgb(72, 33, 115)">events</text>
+<text transform="translate(588,757)" font-size="40" style="fill:rgb(142, 214, 69)">enhancer</text>
+<text transform="translate(7,123)" font-size="40" style="fill:rgb(71, 44, 122)">update</text>
+<text transform="translate(750,329) rotate(-90)" font-size="40" style="fill:rgb(48, 105, 142)">tracing</text>
+<text transform="translate(674,661)" font-size="40" style="fill:rgb(54, 92, 141)">cycle</text>
+<text transform="translate(412,97)" font-size="40" style="fill:rgb(39, 173, 129)">resolve</text>
+<text transform="translate(507,414)" font-size="40" style="fill:rgb(57, 86, 140)">equal</text>
+<text transform="translate(78,492) rotate(-90)" font-size="39" style="fill:rgb(197, 224, 33)">delegate</text>
+<text transform="translate(217,732)" font-size="39" style="fill:rgb(33, 165, 133)">key</text>
+<text transform="translate(61,165)" font-size="39" style="fill:rgb(72, 37, 118)">bus</text>
+<text transform="translate(192,31)" font-size="39" style="fill:rgb(31, 153, 138)">enhance</text>
+<text transform="translate(377,364)" font-size="39" style="fill:rgb(205, 225, 29)">work</text>
+<text transform="translate(119,92)" font-size="27" style="fill:rgb(129, 211, 77)">subscription</text>
+<text transform="translate(374,22)" font-size="27" style="fill:rgb(33, 145, 140)">identifier</text>
+<text transform="translate(253,161)" font-size="27" style="fill:rgb(72, 26, 108)">dispatch</text>
+<text transform="translate(322,624)" font-size="27" style="fill:rgb(92, 200, 99)">registry</text>
+<text transform="translate(438,554)" font-size="27" style="fill:rgb(72, 27, 109)">hash</text>
+<text transform="translate(55,293)" font-size="27" style="fill:rgb(137, 213, 72)">tag</text>
+<text transform="translate(477,350)" font-size="27" style="fill:rgb(53, 183, 121)">monitor</text>
+<text transform="translate(618,22)" font-size="27" style="fill:rgb(32, 146, 140)">annotation</text>
+<text transform="translate(792,203) rotate(-90)" font-size="27" style="fill:rgb(132, 212, 75)">processing</text>
+<text transform="translate(621,523)" font-size="27" style="fill:rgb(127, 211, 78)">resource</text>
+<text transform="translate(362,437)" font-size="27" style="fill:rgb(218, 227, 25)">converted</text>
+<text transform="translate(263,215)" font-size="27" style="fill:rgb(60, 79, 138)">attribute</text>
+<text transform="translate(545,273)" font-size="27" style="fill:rgb(41, 122, 142)">handlers</text>
+<text transform="translate(414,601)" font-size="27" style="fill:rgb(43, 117, 142)">claim</text>
+<text transform="translate(603,94)" font-size="27" style="fill:rgb(231, 228, 25)">enabled</text>
+<text transform="translate(110,517) rotate(-90)" font-size="27" style="fill:rgb(54, 92, 141)">lifecycle</text>
+<text transform="translate(1,215)" font-size="27" style="fill:rgb(71, 42, 122)">subscribe</text>
+<text transform="translate(149,281)" font-size="26" style="fill:rgb(39, 127, 142)">property</text>
+<text transform="translate(508,693)" font-size="26" style="fill:rgb(46, 110, 142)">policy</text>
+<text transform="translate(224,700)" font-size="26" style="fill:rgb(33, 165, 133)">child</text>
+<text transform="translate(450,150)" font-size="26" style="fill:rgb(71, 46, 124)">timeout</text>
+<text transform="translate(129,159)" font-size="23" style="fill:rgb(72, 23, 105)">complete</text>
+<text transform="translate(5,798)" font-size="23" style="fill:rgb(71, 47, 125)">fetch</text>
+<text transform="translate(336,555)" font-size="23" style="fill:rgb(47, 180, 124)">based</text>
+<text transform="translate(612,589)" font-size="23" style="fill:rgb(32, 147, 140)">shutdown</text>
+<text transform="translate(472,116)" font-size="23" style="fill:rgb(35, 136, 142)">logger</text>
+<text transform="translate(348,690)" font-size="23" style="fill:rgb(32, 146, 140)">instance</text>
+<text transform="translate(561,61) rotate(-90)" font-size="23" style="fill:rgb(200, 224, 32)">next</text>
+<text transform="translate(728,432)" font-size="23" style="fill:rgb(71, 13, 96)">run</text>
+<text transform="translate(573,436)" font-size="23" style="fill:rgb(46, 109, 142)">member</text>
+<text transform="translate(319,180)" font-size="23" style="fill:rgb(241, 229, 29)">append</text>
+<text transform="translate(368,288)" font-size="23" style="fill:rgb(53, 183, 121)">connection</text>
+<text transform="translate(576,518)" font-size="23" style="fill:rgb(31, 148, 140)">map</text>
+<text transform="translate(246,767)" font-size="23" style="fill:rgb(42, 119, 142)">phase</text>
+<text transform="translate(6,186)" font-size="23" style="fill:rgb(33, 142, 141)">utils</text>
+<text transform="translate(342,317) rotate(-90)" font-size="23" style="fill:rgb(72, 38, 119)">method</text>
+<text transform="translate(255,342)" font-size="18" style="fill:rgb(127, 211, 78)">snapshot</text>
+<text transform="translate(569,146)" font-size="18" style="fill:rgb(61, 77, 138)">intercept</text>
+<text transform="translate(114,797)" font-size="18" style="fill:rgb(162, 218, 55)">execution</text>
+<text transform="translate(6,754)" font-size="15" style="fill:rgb(55, 91, 141)">intercepting</text>
+<text transform="translate(671,723)" font-size="15" style="fill:rgb(44, 177, 126)">target</text>
+<text transform="translate(612,723)" font-size="15" style="fill:rgb(32, 164, 134)">load</text>
+<text transform="translate(249,793)" font-size="15" style="fill:rgb(43, 117, 142)">sequence</text>
+<text transform="translate(731,474)" font-size="15" style="fill:rgb(176, 221, 47)">matches</text>
+<text transform="translate(246,520)" font-size="15" style="fill:rgb(56, 89, 140)">initialize</text>
+<text transform="translate(361,194)" font-size="15" style="fill:rgb(62, 74, 137)">model</text>
+<text transform="translate(19,269)" font-size="15" style="fill:rgb(56, 89, 140)">aggregate</text>
+<text transform="translate(6,776)" font-size="15" style="fill:rgb(46, 109, 142)">commit</text>
+<text transform="translate(341,89)" font-size="15" style="fill:rgb(72, 24, 106)">strategy</text>
+<text transform="translate(106,284)" font-size="15" style="fill:rgb(31, 154, 138)">unit</text>
+<text transform="translate(467,51)" font-size="15" style="fill:rgb(41, 121, 142)">position</text>
+<text transform="translate(358,796)" font-size="15" style="fill:rgb(55, 91, 141)">criteria</text>
+<text transform="translate(717,343)" font-size="15" style="fill:rgb(192, 223, 37)">replay</text>
+<text transform="translate(12,292) rotate(-90)" font-size="15" style="fill:rgb(63, 188, 115)">entry</text>
+<text transform="translate(90,320)" font-size="15" style="fill:rgb(221, 227, 24)">spring</text>
+<text transform="translate(267,783)" font-size="15" style="fill:rgb(72, 35, 116)">count</text>
+<text transform="translate(266,548)" font-size="15" style="fill:rgb(208, 225, 28)">reset</text>
+<text transform="translate(729,98) rotate(-90)" font-size="15" style="fill:rgb(31, 150, 139)">matcher</text>
+<text transform="translate(595,346)" font-size="15" style="fill:rgb(70, 52, 128)">simple</text>
+<text transform="translate(547,247)" font-size="15" style="fill:rgb(37, 132, 142)">executor</text>
+<text transform="translate(101,698)" font-size="15" style="fill:rgb(34, 141, 141)">manager</text>
+<text transform="translate(168,207)" font-size="15" style="fill:rgb(47, 108, 142)">storage</text>
+<text transform="translate(658,431)" font-size="15" style="fill:rgb(68, 57, 131)">axoniq</text>
+<text transform="translate(640,287)" font-size="15" style="fill:rgb(200, 224, 32)">task</text>
+<text transform="translate(68,137)" font-size="15" style="fill:rgb(127, 211, 78)">priority</text>
+<text transform="translate(357,236)" font-size="15" style="fill:rgb(70, 8, 92)">batch</text>
+<text transform="translate(122,563)" font-size="15" style="fill:rgb(57, 85, 140)">field</text>
+<text transform="translate(104,655)" font-size="15" style="fill:rgb(68, 191, 112)">cache</text>
+<text transform="translate(223,682) rotate(-90)" font-size="15" style="fill:rgb(71, 47, 125)">auto</text>
+<text transform="translate(176,367)" font-size="15" style="fill:rgb(69, 53, 129)">add</text>
+<text transform="translate(6,145)" font-size="15" style="fill:rgb(144, 215, 67)">engine</text>
+<text transform="translate(639,676)" font-size="15" style="fill:rgb(165, 219, 54)">schema</text>
+<text transform="translate(673,206)" font-size="15" style="fill:rgb(31, 162, 135)">state</text>
+<text transform="translate(486,724) rotate(-90)" font-size="15" style="fill:rgb(44, 115, 142)">thread</text>
+<text transform="translate(287,626)" font-size="15" style="fill:rgb(33, 142, 141)">goal</text>
+<text transform="translate(606,798)" font-size="15" style="fill:rgb(34, 140, 141)">transaction</text>
+<text transform="translate(189,559)" font-size="15" style="fill:rgb(71, 17, 100)">status</text>
+<text transform="translate(751,361)" font-size="15" style="fill:rgb(43, 117, 142)">chain</text>
+<text transform="translate(716,324) rotate(-90)" font-size="15" style="fill:rgb(170, 220, 50)">repository</text>
+<text transform="translate(3,503)" font-size="15" style="fill:rgb(192, 223, 37)">supported</text>
+<text transform="translate(1,94)" font-size="15" style="fill:rgb(50, 101, 142)">parent</text>
+<text transform="translate(14,442) rotate(-90)" font-size="15" style="fill:rgb(72, 33, 115)">persistent</text>
+<text transform="translate(709,143)" font-size="15" style="fill:rgb(40, 125, 142)">routing</text>
+<text transform="translate(148,483)" font-size="15" style="fill:rgb(45, 112, 142)">bound</text>
+<text transform="translate(16,672) rotate(-90)" font-size="15" style="fill:rgb(58, 186, 118)">interval</text>
+<text transform="translate(321,701)" font-size="14" style="fill:rgb(71, 16, 99)">sequencing</text>
+<text transform="translate(243,404)" font-size="14" style="fill:rgb(80, 196, 106)">size</text>
+<text transform="translate(429,795)" font-size="14" style="fill:rgb(72, 32, 113)">completed</text>
+<text transform="translate(516,537)" font-size="14" style="fill:rgb(59, 81, 139)">report</text>
+<text transform="translate(706,602)" font-size="14" style="fill:rgb(186, 222, 40)">threshold</text>
+<text transform="translate(124,517)" font-size="14" style="fill:rgb(50, 101, 142)">sourcing</text>
+<text transform="translate(186,754)" font-size="14" style="fill:rgb(71, 42, 122)">exclude</text>
+<text transform="translate(487,62)" font-size="14" style="fill:rgb(137, 213, 72)">include</text>
+<text transform="translate(720,672)" font-size="14" style="fill:rgb(50, 182, 122)">metamodel</text>
+<text transform="translate(744,797)" font-size="14" style="fill:rgb(63, 71, 136)">values</text>
+<text transform="translate(754,449)" font-size="14" style="fill:rgb(30, 156, 137)">multi</text>
+<text transform="translate(114,426)" font-size="14" style="fill:rgb(66, 65, 134)">lock</text>
+<text transform="translate(243,559)" font-size="13" style="fill:rgb(170, 220, 50)">properties</text>
+<text transform="translate(186,400)" font-size="13" style="fill:rgb(31, 151, 139)">retry</text>
+<text transform="translate(571,284)" font-size="13" style="fill:rgb(34, 139, 141)">release</text>
+<text transform="translate(83,370)" font-size="13" style="fill:rgb(43, 117, 142)">close</text>
+<text transform="translate(551,519) rotate(-90)" font-size="13" style="fill:rgb(112, 207, 87)">dependencies</text>
+<text transform="translate(269,532)" font-size="13" style="fill:rgb(71, 13, 96)">streaming</text>
+<text transform="translate(387,32)" font-size="13" style="fill:rgb(70, 7, 90)">listener</text>
+<text transform="translate(647,392)" font-size="13" style="fill:rgb(66, 63, 133)">response</text>
+<text transform="translate(376,341)" font-size="13" style="fill:rgb(117, 208, 84)">connector</text>
+<text transform="translate(727,484)" font-size="13" style="fill:rgb(62, 76, 138)">messaging</text>
+<text transform="translate(430,204)" font-size="13" style="fill:rgb(70, 7, 90)">automatic</text>
+<text transform="translate(28,697)" font-size="13" style="fill:rgb(66, 64, 134)">process</text>
+<text transform="translate(708,733)" font-size="13" style="fill:rgb(59, 82, 139)">coordinator</text>
+<text transform="translate(3,160)" font-size="13" style="fill:rgb(76, 194, 108)">generic</text>
+<text transform="translate(7,40)" font-size="12" style="fill:rgb(112, 207, 87)">description</text>
+<text transform="translate(147,645)" font-size="12" style="fill:rgb(62, 74, 137)">manifest</text>
+<text transform="translate(18,283)" font-size="12" style="fill:rgb(72, 29, 111)">class</text>
+<text transform="translate(522,705)" font-size="12" style="fill:rgb(33, 144, 141)">filter</text>
+<text transform="translate(507,590)" font-size="12" style="fill:rgb(165, 219, 54)">entries</text>
+<text transform="translate(476,131)" font-size="12" style="fill:rgb(90, 200, 100)">annotated</text>
+<text transform="translate(128,43)" font-size="12" style="fill:rgb(39, 128, 142)">condition</text>
+<text transform="translate(496,386)" font-size="12" style="fill:rgb(53, 94, 141)">apply</text>
+<text transform="translate(3,12)" font-size="12" style="fill:rgb(226, 228, 24)">empty</text>
+<text transform="translate(216,611)" font-size="12" style="fill:rgb(41, 123, 142)">tracking</text>
+<text transform="translate(41,609)" font-size="12" style="fill:rgb(70, 10, 93)">node</text>
+<text transform="translate(593,203)" font-size="12" style="fill:rgb(72, 22, 104)">extension</text>
+<text transform="translate(676,326) rotate(-90)" font-size="12" style="fill:rgb(200, 224, 32)">cloud</text>
+<text transform="translate(559,795)" font-size="12" style="fill:rgb(72, 20, 103)">jpa</text>
+<text transform="translate(580,738) rotate(-90)" font-size="12" style="fill:rgb(31, 160, 136)">find</text>
+<text transform="translate(294,360)" font-size="12" style="fill:rgb(30, 155, 138)">non</text>
+<text transform="translate(350,75)" font-size="12" style="fill:rgb(52, 96, 141)">assert</text>
+<text transform="translate(314,492) rotate(-90)" font-size="12" style="fill:rgb(72, 193, 110)">max</text>
+<text transform="translate(163,695)" font-size="12" style="fill:rgb(244, 230, 30)">initial</text>
+<text transform="translate(496,359)" font-size="12" style="fill:rgb(70, 51, 127)">order</text>
+<text transform="translate(12,485)" font-size="12" style="fill:rgb(68, 58, 131)">marker</text>
+<text transform="translate(121,488) rotate(-90)" font-size="12" style="fill:rgb(66, 190, 113)">details</text>
+<text transform="translate(234,709)" font-size="12" style="fill:rgb(66, 64, 134)">correlation</text>
+<text transform="translate(481,37)" font-size="12" style="fill:rgb(52, 96, 141)">decorator</text>
+<text transform="translate(536,74)" font-size="12" style="fill:rgb(244, 230, 30)">emit</text>
+<text transform="translate(140,610)" font-size="12" style="fill:rgb(39, 173, 129)">workflow</text>
+<text transform="translate(428,699)" font-size="12" style="fill:rgb(69, 5, 89)">org</text>
+<text transform="translate(405,74)" font-size="12" style="fill:rgb(58, 84, 140)">invocation</text>
+<text transform="translate(724,157)" font-size="12" style="fill:rgb(45, 112, 142)">gateway</text>
+<text transform="translate(10,591) rotate(-90)" font-size="12" style="fill:rgb(59, 82, 139)">dispatcher</text>
+<text transform="translate(507,423)" font-size="12" style="fill:rgb(99, 203, 95)">first</text>
+<text transform="translate(170,424) rotate(-90)" font-size="12" style="fill:rgb(31, 151, 139)">duplicate</text>
+<text transform="translate(566,257)" font-size="12" style="fill:rgb(70, 50, 126)">lower</text>
+<text transform="translate(745,459)" font-size="12" style="fill:rgb(68, 59, 132)">execute</text>
+<text transform="translate(355,288) rotate(-90)" font-size="12" style="fill:rgb(70, 48, 126)">customized</text>
+<text transform="translate(381,149)" font-size="12" style="fill:rgb(45, 112, 142)">micrometer</text>
+<text transform="translate(561,10)" font-size="12" style="fill:rgb(31, 158, 137)">tenancy</text>
+<text transform="translate(759,282) rotate(-90)" font-size="12" style="fill:rgb(52, 96, 141)">axonframework</text>
+<text transform="translate(60,643)" font-size="8" style="fill:rgb(90, 200, 100)">implementation</text>
+<text transform="translate(750,518)" font-size="8" style="fill:rgb(66, 190, 113)">change</text>
+<text transform="translate(768,577)" font-size="8" style="fill:rgb(61, 188, 116)">absent</text>
+<text transform="translate(123,308)" font-size="8" style="fill:rgb(66, 64, 134)">sink</text>
+<text transform="translate(641,646)" font-size="8" style="fill:rgb(84, 197, 104)">archive</text>
+<text transform="translate(778,746)" font-size="8" style="fill:rgb(72, 37, 118)">jdbc</text>
+<text transform="translate(169,212)" font-size="8" style="fill:rgb(71, 19, 101)">progress</text>
+<text transform="translate(29,728)" font-size="8" style="fill:rgb(176, 221, 47)">gap</text>
+<text transform="translate(605,728)" font-size="8" style="fill:rgb(59, 82, 139)">upper</text>
+<text transform="translate(757,497)" font-size="8" style="fill:rgb(101, 203, 94)">service</text>
+<text transform="translate(31,560)" font-size="8" style="fill:rgb(71, 46, 124)">configurer</text>
+<text transform="translate(128,749)" font-size="8" style="fill:rgb(39, 173, 129)">warning</text>
+<text transform="translate(590,310)" font-size="8" style="fill:rgb(51, 99, 141)">val</text>
+<text transform="translate(275,267)" font-size="8" style="fill:rgb(68, 59, 132)">timestamp</text>
+<text transform="translate(245,386)" font-size="8" style="fill:rgb(72, 29, 111)">publish</text>
+<text transform="translate(118,434)" font-size="8" style="fill:rgb(70, 10, 93)">column</text>
+<text transform="translate(439,389)" font-size="8" style="fill:rgb(221, 227, 24)">queue</text>
+<text transform="translate(742,98)" font-size="8" style="fill:rgb(68, 2, 86)">adapter</text>
+<text transform="translate(307,430)" font-size="8" style="fill:rgb(72, 22, 104)">settings</text>
+<text transform="translate(282,740)" font-size="8" style="fill:rgb(157, 217, 59)">client</text>
+<text transform="translate(218,259)" font-size="8" style="fill:rgb(63, 188, 115)">wrap</text>
+<text transform="translate(21,491)" font-size="8" style="fill:rgb(33, 142, 141)">compute</text>
+<text transform="translate(392,243)" font-size="8" style="fill:rgb(70, 10, 93)">schedule</text>
+<text transform="translate(287,749)" font-size="8" style="fill:rgb(38, 129, 142)">invoke</text>
+<text transform="translate(580,483)" font-size="8" style="fill:rgb(64, 69, 136)">expected</text>
+<text transform="translate(436,322)" font-size="8" style="fill:rgb(33, 166, 133)">list</text>
+<text transform="translate(216,622)" font-size="8" style="fill:rgb(39, 126, 142)">sourced</text>
+<text transform="translate(510,599)" font-size="8" style="fill:rgb(40, 124, 142)">single</text>
+<text transform="translate(670,597)" font-size="8" style="fill:rgb(67, 61, 132)">send</text>
+<text transform="translate(12,468)" font-size="8" style="fill:rgb(69, 4, 87)">scheduler</text>
+<text transform="translate(504,460)" font-size="8" style="fill:rgb(55, 90, 140)">put</text>
+<text transform="translate(365,518)" font-size="8" style="fill:rgb(37, 171, 130)">split</text>
+<text transform="translate(662,368) rotate(-90)" font-size="8" style="fill:rgb(40, 124, 142)">contains</text>
+<text transform="translate(147,264)" font-size="8" style="fill:rgb(31, 159, 136)">customization</text>
+<text transform="translate(50,301)" font-size="8" style="fill:rgb(74, 193, 109)">attach</text>
+<text transform="translate(767,585)" font-size="8" style="fill:rgb(45, 112, 142)">unwrap</text>
+<text transform="translate(127,247)" font-size="8" style="fill:rgb(52, 96, 141)">remove</text>
+<text transform="translate(678,637)" font-size="8" style="fill:rgb(41, 123, 142)">available</text>
+<text transform="translate(174,166)" font-size="8" style="fill:rgb(39, 173, 129)">exceptionally</text>
+<text transform="translate(573,23)" font-size="8" style="fill:rgb(66, 64, 134)">transient</text>
+<text transform="translate(440,580)" font-size="8" style="fill:rgb(53, 183, 121)">path</text>
+<text transform="translate(767,550)" font-size="8" style="fill:rgb(72, 28, 110)">op</text>
+<text transform="translate(151,489)" font-size="8" style="fill:rgb(162, 218, 55)">construct</text>
+<text transform="translate(436,573) rotate(-90)" font-size="8" style="fill:rgb(50, 100, 142)">merge</text>
+<text transform="translate(750,783)" font-size="8" style="fill:rgb(147, 215, 65)">fail</text>
+<text transform="translate(453,486) rotate(-90)" font-size="8" style="fill:rgb(41, 175, 127)">common</text>
+<text transform="translate(753,506)" font-size="8" style="fill:rgb(42, 118, 142)">success</text>
+<text transform="translate(76,790)" font-size="8" style="fill:rgb(48, 106, 142)">ignored</text>
+<text transform="translate(253,65) rotate(-90)" font-size="8" style="fill:rgb(33, 166, 133)">index</text>
+<text transform="translate(102,580)" font-size="8" style="fill:rgb(72, 35, 116)">read</text>
+<text transform="translate(471,730)" font-size="8" style="fill:rgb(71, 47, 125)">local</text>
+<text transform="translate(620,402)" font-size="8" style="fill:rgb(54, 92, 141)">present</text>
+<text transform="translate(452,611)" font-size="8" style="fill:rgb(110, 206, 88)">byte</text>
+<text transform="translate(643,732)" font-size="8" style="fill:rgb(31, 161, 135)">evolver</text>
+<text transform="translate(356,535)" font-size="8" style="fill:rgb(162, 218, 55)">managed</text>
+<text transform="translate(744,716)" font-size="8" style="fill:rgb(34, 141, 141)">namespace</text>
+<text transform="translate(250,356)" font-size="8" style="fill:rgb(32, 163, 134)">extend</text>
+<text transform="translate(720,389)" font-size="8" style="fill:rgb(45, 178, 125)">current</text>
+<text transform="translate(204,739)" font-size="8" style="fill:rgb(223, 227, 24)">application</text>
+<text transform="translate(500,761)" font-size="8" style="fill:rgb(253, 231, 37)">abort</text>
+<text transform="translate(157,314)" font-size="8" style="fill:rgb(34, 139, 141)">time</text>
+<text transform="translate(7,457)" font-size="8" style="fill:rgb(40, 124, 142)">modelling</text>
+<text transform="translate(341,98)" font-size="8" style="fill:rgb(68, 59, 132)">creational</text>
+<text transform="translate(764,383)" font-size="8" style="fill:rgb(46, 111, 142)">control</text>
+<text transform="translate(1,515)" font-size="8" style="fill:rgb(68, 2, 86)">consistency</text>
+<text transform="translate(183,411)" font-size="8" style="fill:rgb(82, 197, 105)">recording</text>
+<text transform="translate(293,610)" font-size="8" style="fill:rgb(63, 72, 137)">failed</text>
+<text transform="translate(23,253) rotate(-90)" font-size="8" style="fill:rgb(46, 179, 124)">number</text>
+<text transform="translate(255,365)" font-size="8" style="fill:rgb(194, 223, 35)">wrapper</text>
+<text transform="translate(553,104)" font-size="8" style="fill:rgb(202, 225, 31)">transactional</text>
+<text transform="translate(598,598)" font-size="8" style="fill:rgb(101, 203, 94)">validate</text>
+<text transform="translate(631,102)" font-size="8" style="fill:rgb(46, 109, 142)">distributed</text>
+<text transform="translate(102,292)" font-size="8" style="fill:rgb(56, 89, 140)">framework</text>
+<text transform="translate(664,146)" font-size="8" style="fill:rgb(68, 58, 131)">project</text>
+<text transform="translate(301,391)" font-size="8" style="fill:rgb(43, 116, 142)">rules</text>
+<text transform="translate(386,420)" font-size="8" style="fill:rgb(72, 23, 105)">banned</text>
+<text transform="translate(76,94)" font-size="8" style="fill:rgb(34, 141, 141)">jackson</text>
+<text transform="translate(455,659) rotate(-90)" font-size="8" style="fill:rgb(221, 227, 24)">avro</text>
+<text transform="translate(154,463)" font-size="8" style="fill:rgb(173, 220, 48)">fixture</text>
+<text transform="translate(395,448)" font-size="8" style="fill:rgb(68, 59, 132)">dead</text>
+<text transform="translate(537,546)" font-size="8" style="fill:rgb(244, 230, 30)">letter</text>
+<text transform="translate(366,562)" font-size="8" style="fill:rgb(71, 14, 97)">conversion</text>
+<text transform="translate(284,73)" font-size="8" style="fill:rgb(67, 61, 132)">failure</text>
+<text transform="translate(684,469)" font-size="8" style="fill:rgb(59, 81, 139)">global</text>
+<text transform="translate(568,706)" font-size="8" style="fill:rgb(43, 117, 142)">tracker</text>
+<text transform="translate(642,487)" font-size="8" style="fill:rgb(33, 166, 133)">trace</text>
+<text transform="translate(1,25)" font-size="8" style="fill:rgb(45, 178, 125)">plugins</text>
+<text transform="translate(630,256)" font-size="8" style="fill:rgb(72, 40, 120)">location</text>
+<text transform="translate(640,653)" font-size="8" style="fill:rgb(34, 167, 133)">support</text>
+<text transform="translate(502,494)" font-size="8" style="fill:rgb(142, 214, 69)">array</text>
+<text transform="translate(569,420)" font-size="8" style="fill:rgb(80, 196, 106)">maven</text>
+<text transform="translate(32,78)" font-size="8" style="fill:rgb(44, 114, 142)">monitoring</text>
+<text transform="translate(339,507) rotate(-90)" font-size="8" style="fill:rgb(176, 221, 47)">hierarchical</text>
+<text transform="translate(723,587)" font-size="8" style="fill:rgb(31, 153, 138)">last</text>
+<text transform="translate(614,75)" font-size="8" style="fill:rgb(71, 14, 97)">match</text>
+<text transform="translate(224,491) rotate(-90)" font-size="8" style="fill:rgb(71, 16, 99)">concrete</text>
+<text transform="translate(755,370)" font-size="8" style="fill:rgb(34, 141, 141)">predicate</text>
+<text transform="translate(9,82) rotate(-90)" font-size="8" style="fill:rgb(72, 27, 109)">relative</text>
+<text transform="translate(653,569) rotate(-90)" font-size="8" style="fill:rgb(74, 193, 109)">checker</text>
+<text transform="translate(235,204)" font-size="8" style="fill:rgb(35, 169, 131)">check</text>
+<text transform="translate(325,789)" font-size="8" style="fill:rgb(31, 159, 136)">getter</text>
+<text transform="translate(78,331)" font-size="8" style="fill:rgb(63, 71, 136)">instruction</text>
+<text transform="translate(428,168)" font-size="8" style="fill:rgb(194, 223, 35)">flow</text>
+<text transform="translate(505,274)" font-size="8" style="fill:rgb(72, 41, 121)">permits</text>
+<text transform="translate(490,367)" font-size="8" style="fill:rgb(56, 185, 119)">exclusion</text>
+<text transform="translate(553,756)" font-size="8" style="fill:rgb(94, 201, 98)">proceed</text>
+<text transform="translate(688,506)" font-size="8" style="fill:rgb(72, 32, 113)">future</text>
+<text transform="translate(701,214)" font-size="8" style="fill:rgb(59, 81, 139)">supplier</text>
+<text transform="translate(526,526)" font-size="8" style="fill:rgb(69, 55, 129)">latest</text>
+<text transform="translate(125,363)" font-size="8" style="fill:rgb(162, 218, 55)">started</text>
+<text transform="translate(796,781) rotate(-90)" font-size="8" style="fill:rgb(149, 216, 64)">json</text>
+<text transform="translate(319,420)" font-size="8" style="fill:rgb(67, 62, 133)">reference</text>
+<text transform="translate(519,317)" font-size="8" style="fill:rgb(197, 224, 33)">request</text>
+<text transform="translate(188,387)" font-size="8" style="fill:rgb(90, 200, 100)">override</text>
+<text transform="translate(299,193)" font-size="8" style="fill:rgb(56, 185, 119)">memory</text>
+<text transform="translate(430,731)" font-size="8" style="fill:rgb(44, 114, 142)">config</text>
+<text transform="translate(27,760)" font-size="8" style="fill:rgb(33, 165, 133)">attempt</text>
+<text transform="translate(719,196) rotate(-90)" font-size="8" style="fill:rgb(70, 192, 111)">completion</text>
+<text transform="translate(128,166)" font-size="8" style="fill:rgb(88, 199, 101)">remote</text>
+<text transform="translate(427,469)" font-size="8" style="fill:rgb(50, 182, 122)">grpc</text>
+<text transform="translate(57,652)" font-size="8" style="fill:rgb(248, 230, 33)">boot</text>
+<text transform="translate(501,479)" font-size="8" style="fill:rgb(216, 226, 25)">aware</text>
+<text transform="translate(321,686)" font-size="8" style="fill:rgb(162, 218, 55)">table</text>
+<text transform="translate(3,132)" font-size="8" style="fill:rgb(42, 119, 142)">closed</text>
+<text transform="translate(264,502) rotate(-90)" font-size="8" style="fill:rgb(40, 125, 142)">registration</text>
+<text transform="translate(583,653)" font-size="8" style="fill:rgb(58, 84, 140)">async</text>
+<text transform="translate(480,494) rotate(-90)" font-size="8" style="fill:rgb(33, 143, 141)">registered</text>
+<text transform="translate(769,633)" font-size="8" style="fill:rgb(51, 98, 141)">detect</text>
+<text transform="translate(506,718)" font-size="8" style="fill:rgb(234, 229, 26)">cover</text>
+<text transform="translate(130,98)" font-size="8" style="fill:rgb(48, 106, 142)">argument</text>
+<text transform="translate(341,385)" font-size="8" style="fill:rgb(69, 56, 130)">creator</text>
+<text transform="translate(498,774)" font-size="8" style="fill:rgb(197, 224, 33)">inject</text>
+<text transform="translate(428,400)" font-size="8" style="fill:rgb(160, 218, 57)">entities</text>
+<text transform="translate(289,496) rotate(-90)" font-size="8" style="fill:rgb(71, 45, 123)">satisfies</text>
+<text transform="translate(310,260) rotate(-90)" font-size="8" style="fill:rgb(96, 202, 96)">factories</text>
+<text transform="translate(90,451) rotate(-90)" font-size="8" style="fill:rgb(39, 173, 129)">qualified</text>
+<text transform="translate(185,7)" font-size="8" style="fill:rgb(72, 37, 118)">constructor</text>
+<text transform="translate(17,644)" font-size="8" style="fill:rgb(115, 208, 86)">worker</text>
+<text transform="translate(757,331) rotate(-90)" font-size="8" style="fill:rgb(216, 226, 25)">scheduled</text>
+<text transform="translate(10,533)" font-size="8" style="fill:rgb(41, 175, 127)">open</text>
+<text transform="translate(39,193)" font-size="8" style="fill:rgb(71, 47, 125)">persist</text>
+<text transform="translate(156,469)" font-size="8" style="fill:rgb(92, 200, 99)">names</text>
+<text transform="translate(769,621)" font-size="8" style="fill:rgb(38, 173, 129)">record</text>
+<text transform="translate(505,330) rotate(-90)" font-size="8" style="fill:rgb(99, 203, 95)">missing</text>
+<text transform="translate(14,320)" font-size="8" style="fill:rgb(49, 104, 142)">evolve</text>
+<text transform="translate(692,75) rotate(-90)" font-size="8" style="fill:rgb(72, 22, 104)">polymorphic</text>
+<text transform="translate(221,513)" font-size="8" style="fill:rgb(119, 209, 83)">file</text>
+<text transform="translate(291,349)" font-size="8" style="fill:rgb(61, 77, 138)">created</text>
+<text transform="translate(494,702) rotate(-90)" font-size="8" style="fill:rgb(71, 42, 122)">pooled</text>
+<text transform="translate(79,307)" font-size="8" style="fill:rgb(244, 230, 30)">changed</text>
+<text transform="translate(338,365)" font-size="8" style="fill:rgb(65, 66, 135)">matching</text>
+<text transform="translate(240,62) rotate(-90)" font-size="8" style="fill:rgb(67, 61, 132)">clock</text>
+<text transform="translate(434,122) rotate(-90)" font-size="8" style="fill:rgb(64, 69, 136)">packages</text>
+<text transform="translate(561,229)" font-size="8" style="fill:rgb(74, 193, 109)">init</text>
+<text transform="translate(231,431)" font-size="8" style="fill:rgb(35, 138, 141)">log</text>
+<text transform="translate(552,333)" font-size="8" style="fill:rgb(42, 118, 142)">loader</text>
+<text transform="translate(395,773)" font-size="8" style="fill:rgb(31, 152, 139)">ms</text>
+<text transform="translate(676,250) rotate(-90)" font-size="8" style="fill:rgb(34, 141, 141)">classpath</text>
+<text transform="translate(725,298) rotate(-90)" font-size="8" style="fill:rgb(32, 146, 140)">nullability</text>
+<text transform="translate(205,128)" font-size="8" style="fill:rgb(44, 114, 142)">variable</text>
+<text transform="translate(626,195) rotate(-90)" font-size="8" style="fill:rgb(70, 7, 90)">descriptor</text>
+<text transform="translate(8,700) rotate(-90)" font-size="8" style="fill:rgb(62, 73, 137)">vendor</text>
+<text transform="translate(407,502) rotate(-90)" font-size="8" style="fill:rgb(40, 125, 142)">subscribing</text>
+<text transform="translate(418,419)" font-size="8" style="fill:rgb(38, 130, 142)">messages</text>
+<text transform="translate(9,346) rotate(-90)" font-size="8" style="fill:rgb(112, 207, 87)">calculator</text>
+<text transform="translate(425,582) rotate(-90)" font-size="8" style="fill:rgb(115, 208, 86)">converting</text>
+<text transform="translate(626,497) rotate(-90)" font-size="8" style="fill:rgb(53, 94, 141)">parameters</text>
+<text transform="translate(286,716)" font-size="8" style="fill:rgb(55, 91, 141)">collect</text>
+<text transform="translate(507,435)" font-size="8" style="fill:rgb(253, 231, 37)">running</text>
+<text transform="translate(696,103)" font-size="8" style="fill:rgb(216, 226, 25)">mapper</text>
+<text transform="translate(720,791)" font-size="8" style="fill:rgb(58, 83, 139)">many</text>
+<text transform="translate(687,487)" font-size="8" style="fill:rgb(139, 214, 70)">peek</text>
+<text transform="translate(285,729)" font-size="8" style="fill:rgb(71, 13, 96)">chained</text>
+<text transform="translate(89,736) rotate(-90)" font-size="8" style="fill:rgb(71, 19, 101)">violation</text>
+<text transform="translate(520,287)" font-size="8" style="fill:rgb(221, 227, 24)">cause</text>
+<text transform="translate(188,505)" font-size="8" style="fill:rgb(231, 228, 25)">post</text>
+<text transform="translate(311,694) rotate(-90)" font-size="8" style="fill:rgb(70, 48, 126)">rollback</text>
+<text transform="translate(534,390)" font-size="8" style="fill:rgb(157, 217, 59)">disabled</text>
+<text transform="translate(297,326) rotate(-90)" font-size="8" style="fill:rgb(43, 117, 142)">jar</text>
+<text transform="translate(506,784)" font-size="8" style="fill:rgb(99, 203, 95)">pom</text>
+<text transform="translate(409,413) rotate(-90)" font-size="8" style="fill:rgb(43, 116, 142)">strategies</text>
+<text transform="translate(712,352)" font-size="8" style="fill:rgb(61, 78, 138)">io</text>
+<text transform="translate(624,419)" font-size="8" style="fill:rgb(62, 74, 137)">render</text>
+<text transform="translate(283,307)" font-size="8" style="fill:rgb(157, 217, 59)">exact</text>
+<text transform="translate(774,780) rotate(-90)" font-size="8" style="fill:rgb(38, 130, 142)">disable</text>
+<text transform="translate(614,570) rotate(-90)" font-size="8" style="fill:rgb(160, 218, 57)">balancing</text>
+<text transform="translate(117,412) rotate(-90)" font-size="8" style="fill:rgb(31, 162, 135)">topology</text>
+<text transform="translate(169,227)" font-size="8" style="fill:rgb(70, 10, 93)">dlq</text>
+<text transform="translate(604,698)" font-size="8" style="fill:rgb(184, 222, 41)">java</text>
+<text transform="translate(212,581)" font-size="8" style="fill:rgb(43, 117, 142)">core</text>
+<text transform="translate(379,773) rotate(-90)" font-size="8" style="fill:rgb(53, 95, 141)">reflection</text>
+<text transform="translate(767,199) rotate(-90)" font-size="8" style="fill:rgb(36, 134, 142)">appender</text>
+<text transform="translate(128,480) rotate(-90)" font-size="8" style="fill:rgb(69, 4, 87)">builders</text>
+<text transform="translate(117,505)" font-size="8" style="fill:rgb(200, 224, 32)">parse</text>
+<text transform="translate(704,574) rotate(-90)" font-size="8" style="fill:rgb(42, 120, 142)">delegating</text>
+<text transform="translate(768,430)" font-size="8" style="fill:rgb(70, 50, 126)">merged</text>
+<text transform="translate(565,440) rotate(-90)" font-size="8" style="fill:rgb(70, 7, 90)">delay</text>
+<text transform="translate(797,569) rotate(-90)" font-size="8" style="fill:rgb(43, 117, 142)">coordination</text>
+<text transform="translate(424,720)" font-size="8" style="fill:rgb(62, 74, 137)">updater</text>
+<text transform="translate(779,344)" font-size="8" style="fill:rgb(47, 180, 124)">stop</text>
+<text transform="translate(390,607) rotate(-90)" font-size="8" style="fill:rgb(78, 195, 107)">criterion</text>
+<text transform="translate(518,306)" font-size="8" style="fill:rgb(105, 205, 91)">queries</text>
+<text transform="translate(607,73) rotate(-90)" font-size="8" style="fill:rgb(36, 170, 131)">reschedule</text>
+<text transform="translate(479,71)" font-size="8" style="fill:rgb(66, 64, 134)">branch</text>
+<text transform="translate(265,263) rotate(-90)" font-size="8" style="fill:rgb(103, 204, 92)">collection</text>
+<text transform="translate(292,399)" font-size="8" style="fill:rgb(47, 180, 124)">accept</text>
+<text transform="translate(180,128) rotate(-90)" font-size="8" style="fill:rgb(72, 22, 104)">info</text>
+<text transform="translate(569,316) rotate(-90)" font-size="8" style="fill:rgb(236, 229, 27)">detected</text>
+<text transform="translate(438,750)" font-size="6" style="fill:rgb(112, 207, 87)">postgresql</text>
+<text transform="translate(318,589) rotate(-90)" font-size="6" style="fill:rgb(69, 5, 89)">await</text>
+<text transform="translate(389,272)" font-size="6" style="fill:rgb(68, 59, 132)">disconnect</text>
+<text transform="translate(492,659)" font-size="6" style="fill:rgb(49, 103, 142)">conflict</text>
+<text transform="translate(327,347)" font-size="6" style="fill:rgb(129, 211, 77)">machine</text>
+<text transform="translate(674,697)" font-size="6" style="fill:rgb(129, 211, 77)">usage</text>
+<text transform="translate(19,427) rotate(-90)" font-size="6" style="fill:rgb(33, 144, 141)">capabilities</text>
+<text transform="translate(405,656)" font-size="6" style="fill:rgb(160, 218, 57)">main</text>
+<text transform="translate(81,587)" font-size="6" style="fill:rgb(50, 182, 122)">jdk</text>
+<text transform="translate(309,109)" font-size="6" style="fill:rgb(34, 139, 141)">spec</text>
+<text transform="translate(458,688)" font-size="6" style="fill:rgb(71, 13, 96)">title</text>
+<text transform="translate(203,286)" font-size="6" style="fill:rgb(241, 229, 29)">interception</text>
+<text transform="translate(310,6)" font-size="6" style="fill:rgb(63, 188, 115)">intercepted</text>
+<text transform="translate(528,27)" font-size="6" style="fill:rgb(32, 164, 134)">owner</text>
+<text transform="translate(721,574)" font-size="6" style="fill:rgb(71, 42, 122)">capacity</text>
+<text transform="translate(281,771)" font-size="6" style="fill:rgb(72, 193, 110)">one</text>
+<text transform="translate(635,660)" font-size="6" style="fill:rgb(65, 66, 135)">compare</text>
+<text transform="translate(23,287)" font-size="6" style="fill:rgb(72, 38, 119)">ensure</text>
+<text transform="translate(227,39) rotate(-90)" font-size="6" style="fill:rgb(48, 106, 142)">super</text>
+<text transform="translate(466,499)" font-size="6" style="fill:rgb(223, 227, 24)">bean</text>
+<text transform="translate(771,610)" font-size="6" style="fill:rgb(63, 188, 115)">logging</text>
+<text transform="translate(51,658)" font-size="6" style="fill:rgb(181, 222, 43)">extract</text>
+<text transform="translate(177,700)" font-size="6" style="fill:rgb(41, 175, 127)">positive</text>
+<text transform="translate(248,167)" font-size="6" style="fill:rgb(40, 174, 128)">scan</text>
+<text transform="translate(244,347)" font-size="6" style="fill:rgb(234, 229, 26)">setter</text>
+<text transform="translate(651,499)" font-size="6" style="fill:rgb(173, 220, 48)">keep</text>
+<text transform="translate(61,764)" font-size="6" style="fill:rgb(72, 23, 105)">alive</text>
+<text transform="translate(508,373)" font-size="6" style="fill:rgb(50, 182, 122)">endpoint</text>
+<text transform="translate(289,97)" font-size="6" style="fill:rgb(80, 196, 106)">wrapped</text>
+<text transform="translate(81,7)" font-size="6" style="fill:rgb(152, 216, 62)">autodetected</text>
+<text transform="translate(505,552)" font-size="6" style="fill:rgb(63, 71, 136)">legacy</text>
+<text transform="translate(39,7)" font-size="6" style="fill:rgb(47, 108, 142)">fallback</text>
+<text transform="translate(184,651)" font-size="6" style="fill:rgb(71, 17, 100)">advance</text>
+<text transform="translate(224,628)" font-size="6" style="fill:rgb(47, 107, 142)">retrieve</text>
+<text transform="translate(599,384) rotate(-90)" font-size="6" style="fill:rgb(231, 228, 25)">advanced</text>
+<text transform="translate(325,607)" font-size="6" style="fill:rgb(72, 22, 104)">deserialize</text>
+<text transform="translate(237,97)" font-size="6" style="fill:rgb(32, 146, 140)">internal</text>
+<text transform="translate(170,98)" font-size="6" style="fill:rgb(72, 29, 111)">flatten</text>
+<text transform="translate(163,286)" font-size="6" style="fill:rgb(35, 137, 142)">emitter</text>
+<text transform="translate(183,683) rotate(-90)" font-size="6" style="fill:rgb(72, 32, 113)">user</text>
+<text transform="translate(305,700)" font-size="6" style="fill:rgb(64, 69, 136)">flux</text>
+<text transform="translate(23,637) rotate(-90)" font-size="6" style="fill:rgb(46, 110, 142)">executable</text>
+<text transform="translate(94,558) rotate(-90)" font-size="6" style="fill:rgb(117, 208, 84)">sealed</text>
+<text transform="translate(120,606)" font-size="6" style="fill:rgb(56, 185, 119)">route</text>
+<text transform="translate(361,220)" font-size="6" style="fill:rgb(72, 27, 109)">incompatibility</text>
+<text transform="translate(590,720)" font-size="6" style="fill:rgb(35, 169, 131)">found</text>
+<text transform="translate(347,585) rotate(-90)" font-size="6" style="fill:rgb(71, 47, 125)">raw</text>
+<text transform="translate(266,166)" font-size="6" style="fill:rgb(72, 40, 120)">primitive</text>
+<text transform="translate(763,393)" font-size="6" style="fill:rgb(33, 145, 140)">persister</text>
+<text transform="translate(354,30)" font-size="6" style="fill:rgb(46, 111, 142)">reporter</text>
+<text transform="translate(263,393)" font-size="6" style="fill:rgb(197, 224, 33)">wait</text>
+<text transform="translate(289,365)" font-size="6" style="fill:rgb(31, 151, 139)">inspector</text>
+<text transform="translate(138,589)" font-size="6" style="fill:rgb(38, 173, 129)">delayed</text>
+<text transform="translate(560,748)" font-size="6" style="fill:rgb(88, 199, 101)">cast</text>
+<text transform="translate(388,508)" font-size="6" style="fill:rgb(117, 208, 84)">calculate</text>
+<text transform="translate(504,242)" font-size="6" style="fill:rgb(69, 55, 129)">scheduling</text>
+<text transform="translate(439,330)" font-size="6" style="fill:rgb(72, 22, 104)">action</text>
+<text transform="translate(394,666) rotate(-90)" font-size="6" style="fill:rgb(216, 226, 25)">caching</text>
+<text transform="translate(126,756)" font-size="6" style="fill:rgb(31, 149, 139)">claimed</text>
+<text transform="translate(465,122)" font-size="6" style="fill:rgb(72, 193, 110)">deadline</text>
+<text transform="translate(304,143)" font-size="6" style="fill:rgb(71, 16, 99)">specific</text>
+<text transform="translate(676,437)" font-size="6" style="fill:rgb(41, 123, 142)">pending</text>
+<text transform="translate(307,436)" font-size="6" style="fill:rgb(82, 197, 105)">removed</text>
+<text transform="translate(331,562)" font-size="6" style="fill:rgb(57, 85, 140)">decorated</text>
+<text transform="translate(247,7)" font-size="6" style="fill:rgb(122, 209, 81)">initialized</text>
+<text transform="translate(6,193)" font-size="6" style="fill:rgb(173, 220, 48)">active</text>
+<text transform="translate(130,6)" font-size="6" style="fill:rgb(86, 198, 103)">immediately</text>
+<text transform="translate(213,590)" font-size="6" style="fill:rgb(60, 80, 139)">switch</text>
+<text transform="translate(390,750)" font-size="6" style="fill:rgb(34, 168, 132)">ordered</text>
+<text transform="translate(651,477) rotate(-90)" font-size="6" style="fill:rgb(78, 195, 107)">unique</text>
+<text transform="translate(415,606)" font-size="6" style="fill:rgb(30, 156, 137)">declaring</text>
+<text transform="translate(34,240)" font-size="6" style="fill:rgb(40, 124, 142)">combine</text>
+<text transform="translate(477,736)" font-size="6" style="fill:rgb(110, 206, 88)">final</text>
+<text transform="translate(518,733)" font-size="6" style="fill:rgb(189, 223, 38)">force</text>
+<text transform="translate(95,345)" font-size="6" style="fill:rgb(72, 193, 110)">root</text>
+<text transform="translate(686,458)" font-size="6" style="fill:rgb(35, 138, 141)">provide</text>
+<text transform="translate(499,204)" font-size="6" style="fill:rgb(35, 137, 142)">content</text>
+<text transform="translate(53,412) rotate(-90)" font-size="6" style="fill:rgb(253, 231, 37)">compatibility</text>
+<text transform="translate(230,486) rotate(-90)" font-size="6" style="fill:rgb(66, 63, 133)">propagator</text>
+<text transform="translate(32,98)" font-size="6" style="fill:rgb(176, 221, 47)">accessor</text>
+<text transform="translate(201,97)" font-size="6" style="fill:rgb(216, 226, 25)">evolving</text>
+<text transform="translate(73,275)" font-size="6" style="fill:rgb(94, 201, 98)">compose</text>
+<text transform="translate(8,764)" font-size="6" style="fill:rgb(64, 189, 114)">wrong</text>
+<text transform="translate(271,136) rotate(-90)" font-size="6" style="fill:rgb(63, 188, 115)">axonserver</text>
+<text transform="translate(233,70)" font-size="6" style="fill:rgb(43, 116, 142)">incoming</text>
+<text transform="translate(703,332)" font-size="6" style="fill:rgb(33, 144, 141)">heartbeat</text>
+<text transform="translate(669,203) rotate(-90)" font-size="6" style="fill:rgb(236, 229, 27)">eventsourcing</text>
+<text transform="translate(140,143)" font-size="6" style="fill:rgb(78, 195, 107)">environment</text>
+<text transform="translate(60,774)" font-size="6" style="fill:rgb(40, 125, 142)">recorded</text>
+<text transform="translate(324,796)" font-size="6" style="fill:rgb(34, 139, 141)">container</text>
+<text transform="translate(268,677)" font-size="6" style="fill:rgb(197, 224, 33)">tenant</text>
+<text transform="translate(167,748) rotate(-90)" font-size="6" style="fill:rgb(40, 125, 142)">configured</text>
+<text transform="translate(477,649) rotate(-90)" font-size="6" style="fill:rgb(74, 193, 109)">eventhandling</text>
+<text transform="translate(509,751)" font-size="6" style="fill:rgb(244, 230, 30)">ingested</text>
+<text transform="translate(168,244)" font-size="6" style="fill:rgb(94, 201, 98)">perform</text>
+<text transform="translate(786,35) rotate(-90)" font-size="6" style="fill:rgb(36, 135, 142)">ignore</text>
+<text transform="translate(579,660)" font-size="6" style="fill:rgb(60, 80, 139)">signature</text>
+<text transform="translate(225,677)" font-size="6" style="fill:rgb(33, 143, 141)">subscribers</text>
+<text transform="translate(63,350)" font-size="6" style="fill:rgb(31, 161, 136)">allow</text>
+<text transform="translate(667,54)" font-size="6" style="fill:rgb(51, 99, 141)">mask</text>
+<text transform="translate(617,389)" font-size="6" style="fill:rgb(117, 208, 84)">mappings</text>
+<text transform="translate(261,326) rotate(-90)" font-size="6" style="fill:rgb(32, 146, 140)">delete</text>
+<text transform="translate(148,777)" font-size="6" style="fill:rgb(39, 173, 129)">select</text>
+<text transform="translate(332,734)" font-size="6" style="fill:rgb(41, 122, 142)">required</text>
+<text transform="translate(165,535)" font-size="6" style="fill:rgb(44, 177, 126)">quietly</text>
+<text transform="translate(578,166)" font-size="6" style="fill:rgb(71, 45, 123)">track</text>
+<text transform="translate(113,298)" font-size="6" style="fill:rgb(70, 48, 126)">behavior</text>
+<text transform="translate(244,746)" font-size="6" style="fill:rgb(48, 106, 142)">validator</text>
+<text transform="translate(152,429)" font-size="6" style="fill:rgb(202, 225, 31)">without</text>
+<text transform="translate(634,327) rotate(-90)" font-size="6" style="fill:rgb(184, 222, 41)">prepare</text>
+<text transform="translate(97,48) rotate(-90)" font-size="6" style="fill:rgb(60, 80, 139)">safe</text>
+<text transform="translate(16,84) rotate(-90)" font-size="6" style="fill:rgb(32, 147, 140)">persistence</text>
+<text transform="translate(371,491) rotate(-90)" font-size="6" style="fill:rgb(70, 10, 93)">propagation</text>
+<text transform="translate(96,360)" font-size="6" style="fill:rgb(70, 7, 90)">enforce</text>
+<text transform="translate(14,544)" font-size="6" style="fill:rgb(45, 178, 125)">base</text>
+<text transform="translate(310,126)" font-size="6" style="fill:rgb(78, 195, 107)">true</text>
+<text transform="translate(568,72)" font-size="6" style="fill:rgb(33, 145, 140)">actual</text>
+<text transform="translate(797,147) rotate(-90)" font-size="6" style="fill:rgb(37, 132, 142)">materialization</text>
+<text transform="translate(662,327) rotate(-90)" font-size="6" style="fill:rgb(45, 112, 142)">assignable</text>
+<text transform="translate(95,86)" font-size="6" style="fill:rgb(124, 210, 80)">cancel</text>
+<text transform="translate(421,178)" font-size="6" style="fill:rgb(62, 73, 137)">require</text>
+<text transform="translate(362,705)" font-size="6" style="fill:rgb(30, 157, 137)">nr</text>
+<text transform="translate(460,507)" font-size="6" style="fill:rgb(64, 70, 136)">connect</text>
+<text transform="translate(379,629)" font-size="6" style="fill:rgb(59, 82, 139)">reconnect</text>
+<text transform="translate(513,509)" font-size="6" style="fill:rgb(70, 7, 90)">factor</text>
+<text transform="translate(573,458)" font-size="6" style="fill:rgb(52, 97, 141)">tagged</text>
+<text transform="translate(39,129)" font-size="6" style="fill:rgb(71, 42, 122)">upgrade</text>
+<text transform="translate(94,621)" font-size="6" style="fill:rgb(33, 142, 141)">step</text>
+<text transform="translate(61,510)" font-size="6" style="fill:rgb(47, 107, 142)">nothing</text>
+<text transform="translate(267,662) rotate(-90)" font-size="6" style="fill:rgb(70, 52, 128)">autoconfigure</text>
+<text transform="translate(11,165)" font-size="6" style="fill:rgb(59, 187, 117)">initialization</text>
+<text transform="translate(195,463) rotate(-90)" font-size="6" style="fill:rgb(48, 105, 142)">health</text>
+<text transform="translate(562,662) rotate(-90)" font-size="6" style="fill:rgb(68, 57, 131)">springcloud</text>
+<text transform="translate(757,76)" font-size="6" style="fill:rgb(49, 104, 142)">inmemory</text>
+<text transform="translate(774,200) rotate(-90)" font-size="6" style="fill:rgb(72, 26, 108)">completable</text>
+<text transform="translate(462,332)" font-size="6" style="fill:rgb(69, 53, 129)">publishing</text>
+<text transform="translate(31,385)" font-size="6" style="fill:rgb(202, 225, 31)">arg</text>
+<text transform="translate(241,779)" font-size="6" style="fill:rgb(48, 106, 142)">notify</text>
+<text transform="translate(360,243)" font-size="6" style="fill:rgb(68, 58, 131)">unable</text>
+<text transform="translate(377,524)" font-size="6" style="fill:rgb(43, 117, 142)">mode</text>
+<text transform="translate(339,399)" font-size="6" style="fill:rgb(45, 178, 125)">offset</text>
+<text transform="translate(581,92)" font-size="6" style="fill:rgb(71, 45, 123)">gate</text>
+<text transform="translate(185,496)" font-size="6" style="fill:rgb(200, 224, 32)">back</text>
+<text transform="translate(500,485)" font-size="6" style="fill:rgb(62, 76, 138)">met</text>
+<text transform="translate(204,366)" font-size="6" style="fill:rgb(32, 146, 140)">shared</text>
+<text transform="translate(536,553)" font-size="6" style="fill:rgb(223, 227, 24)">committed</text>
+<text transform="translate(218,187)" font-size="6" style="fill:rgb(50, 101, 142)">given</text>
+<text transform="translate(562,523)" font-size="6" style="fill:rgb(37, 172, 130)">declarative</text>
+<text transform="translate(223,252) rotate(-90)" font-size="6" style="fill:rgb(31, 152, 139)">propagating</text>
+<text transform="translate(488,27)" font-size="6" style="fill:rgb(72, 27, 109)">already</text>
+<text transform="translate(736,489)" font-size="6" style="fill:rgb(101, 203, 94)">reduce</text>
+<text transform="translate(785,786) rotate(-90)" font-size="6" style="fill:rgb(72, 22, 104)">cancelling</text>
+<text transform="translate(434,307)" font-size="6" style="fill:rgb(246, 230, 32)">safely</text>
+<text transform="translate(61,518)" font-size="6" style="fill:rgb(66, 63, 133)">history</text>
+<text transform="translate(374,402)" font-size="6" style="fill:rgb(115, 208, 86)">pre</text>
+<text transform="translate(52,248)" font-size="6" style="fill:rgb(117, 208, 84)">tx</text>
+<text transform="translate(17,522)" font-size="6" style="fill:rgb(99, 203, 95)">within</text>
+<text transform="translate(34,257)" font-size="6" style="fill:rgb(36, 170, 131)">operation</text>
+<text transform="translate(381,157)" font-size="6" style="fill:rgb(253, 231, 37)">strict</text>
+<text transform="translate(110,553)" font-size="6" style="fill:rgb(32, 146, 140)">sql</text>
+<text transform="translate(279,144)" font-size="6" style="fill:rgb(70, 51, 127)">direct</text>
+<text transform="translate(482,395)" font-size="6" style="fill:rgb(54, 92, 141)">replace</text>
+<text transform="translate(640,570) rotate(-90)" font-size="6" style="fill:rgb(69, 56, 130)">filesystem</text>
+<text transform="translate(337,125)" font-size="6" style="fill:rgb(30, 155, 138)">style</text>
+<text transform="translate(671,615)" font-size="6" style="fill:rgb(53, 183, 121)">latch</text>
+<text transform="translate(567,204) rotate(-90)" font-size="6" style="fill:rgb(53, 95, 141)">pessimistic</text>
+<text transform="translate(504,543)" font-size="6" style="fill:rgb(47, 107, 142)">waiting</text>
+<text transform="translate(586,351)" font-size="6" style="fill:rgb(70, 7, 90)">children</text>
+<text transform="translate(577,320) rotate(-90)" font-size="6" style="fill:rgb(72, 31, 112)">management</text>
+<text transform="translate(505,332)" font-size="6" style="fill:rgb(69, 55, 129)">submit</text>
+<text transform="translate(275,273)" font-size="6" style="fill:rgb(41, 123, 142)">customizer</text>
+<text transform="translate(796,720) rotate(-90)" font-size="6" style="fill:rgb(41, 123, 142)">notification</text>
+<text transform="translate(173,554)" font-size="6" style="fill:rgb(33, 142, 141)">cert</text>
+<text transform="translate(22,81) rotate(-90)" font-size="6" style="fill:rgb(71, 42, 122)">snapshotted</text>
+<text transform="translate(476,261) rotate(-90)" font-size="6" style="fill:rgb(152, 216, 62)">testcontainer</text>
+<text transform="translate(648,77) rotate(-90)" font-size="6" style="fill:rgb(72, 193, 110)">vulnerabilities</text>
+<text transform="translate(541,215)" font-size="6" style="fill:rgb(147, 215, 65)">os</text>
+<text transform="translate(661,723) rotate(-90)" font-size="6" style="fill:rgb(42, 119, 142)">vulnerability</text>
+<text transform="translate(194,312)" font-size="6" style="fill:rgb(31, 159, 136)">url</text>
+<text transform="translate(435,675) rotate(-90)" font-size="6" style="fill:rgb(48, 105, 142)">snapshotting</text>
+<text transform="translate(608,374)" font-size="6" style="fill:rgb(48, 105, 142)">expect</text>
+<text transform="translate(770,219)" font-size="6" style="fill:rgb(56, 89, 140)">satisfy</text>
+<text transform="translate(176,581)" font-size="6" style="fill:rgb(45, 113, 142)">docker</text>
+<text transform="translate(551,512)" font-size="6" style="fill:rgb(72, 37, 118)">system</text>
+<text transform="translate(738,88)" font-size="6" style="fill:rgb(31, 154, 138)">island</text>
+<text transform="translate(286,287)" font-size="6" style="fill:rgb(244, 230, 30)">continue</text>
+<text transform="translate(726,200) rotate(-90)" font-size="6" style="fill:rgb(63, 72, 137)">concat</text>
+<text transform="translate(420,325) rotate(-90)" font-size="6" style="fill:rgb(70, 52, 128)">delivered</text>
+<text transform="translate(537,676) rotate(-90)" font-size="6" style="fill:rgb(70, 51, 127)">replaying</text>
+<text transform="translate(183,741) rotate(-90)" font-size="6" style="fill:rgb(165, 219, 54)">caught</text>
+<text transform="translate(172,591)" font-size="6" style="fill:rgb(42, 120, 142)">expired</text>
+<text transform="translate(103,253) rotate(-90)" font-size="6" style="fill:rgb(241, 229, 29)">processed</text>
+<text transform="translate(168,133)" font-size="6" style="fill:rgb(58, 186, 118)">retries</text>
+<text transform="translate(733,436)" font-size="6" style="fill:rgb(194, 223, 35)">copy</text>
+<text transform="translate(390,785)" font-size="6" style="fill:rgb(37, 133, 142)">short</text>
+<text transform="translate(385,743) rotate(-90)" font-size="6" style="fill:rgb(197, 224, 33)">added</text>
+</svg>

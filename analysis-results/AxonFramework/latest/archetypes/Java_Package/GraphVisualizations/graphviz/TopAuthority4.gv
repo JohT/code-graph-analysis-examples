@@ -12,41 +12,8 @@ strict digraph TopAuthority4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 Java Package Authority\norg.axonframework.extension.metrics.micrometer\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
-	central [label="🏛️ authority #4\nmicrometer"];
-	"springboot_7021"  [label = "springboot\n(0.0%)"; penwidth = 5; ]; "springboot_7021" -> central [label=1; weight=1; penwidth=0.4];
-	"monitoring_18901"  [label = "monitoring\n(1.21%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "monitoring_18901" [label=19; weight=19; penwidth=0.7; color = 5];
-	"common_2057"  [shape = "circle"; height=2; label = "common\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_2057" [label=14; weight=14; penwidth=0.6; color = 5];
-	"reservoir_7022"  [label = "reservoir\n(0.28%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "reservoir_7022" [label=12; weight=12; penwidth=0.6; color = 5];
-	"core_18939"  [shape = "circle"; height=2; label = "core\n(54.52%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "core_18939" [label=11; weight=11; penwidth=0.6; color = 5];
-	"configuration_18903"  [label = "configuration\n(0.25%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "configuration_18903" [label=5; weight=5; penwidth=0.5; color = 5];
-	"configuration_2070"  [label = "configuration\n(10.92%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "configuration_2070" [label=4; weight=4; penwidth=0.5; color = 5];
-	"eventhandling_18911"  [label = "eventhandling\n(6.53%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventhandling_18911" [label=2; weight=2; penwidth=0.4; color = 5];
-	"commandhandling_18904"  [label = "commandhandling\n(4.23%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "commandhandling_18904" [label=0; weight=0; penwidth=0.4; color = 5];
-	"processing_18918"  [label = "processing\n(0.8%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "processing_18918" [label=0; weight=0; penwidth=0.4; color = 5];
-	"queryhandling_18933"  [label = "queryhandling\n(2.59%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "queryhandling_18933" [label=0; weight=0; penwidth=0.4; color = 5];
-	"queryhandling_18933" -> "core_18939" [label=130; weight=130; penwidth=0.3; color = 3]
-	"commandhandling_18904" -> "core_18939" [label=68; weight=68; penwidth=0.3; color = 3]
-	"eventhandling_18911" -> "core_18939" [label=59; weight=59; penwidth=0.3; color = 3]
-	"core_18939" -> "common_2057" [label=44; weight=44; penwidth=0.3; color = 3]
-	"configuration_2070" -> "common_2057" [label=42; weight=42; penwidth=0.3; color = 3]
-	"queryhandling_18933" -> "common_2057" [label=22; weight=22; penwidth=0.3; color = 3]
-	"configuration_18903" -> "configuration_2070" [label=18; weight=18; penwidth=0.3; color = 3]
-	"commandhandling_18904" -> "common_2057" [label=15; weight=15; penwidth=0.3; color = 3]
-	"configuration_18903" -> "common_2057" [label=15; weight=15; penwidth=0.3; color = 3]
-	"processing_18918" -> "core_18939" [label=14; weight=14; penwidth=0.3; color = 3]
-	"configuration_18903" -> "monitoring_18901" [label=13; weight=13; penwidth=0.3; color = 3]
-	"eventhandling_18911" -> "common_2057" [label=10; weight=10; penwidth=0.3; color = 3]
-	"processing_18918" -> "eventhandling_18911" [label=7; weight=7; penwidth=0.3; color = 3]
-	"configuration_18903" -> "queryhandling_18933" [label=4; weight=4; penwidth=0.3; color = 3]
-	"processing_18918" -> "common_2057" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_18903" -> "core_18939" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_18903" -> "eventhandling_18911" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_18903" -> "commandhandling_18904" [label=2; weight=2; penwidth=0.3; color = 3]
-	"monitoring_18901" -> "core_18939" [label=2; weight=2; penwidth=0.3; color = 3]
-	"core_18939" -> "configuration_2070" [label=1; weight=1; penwidth=0.3; color = 3]
-	"monitoring_18901" -> "common_2057" [label=1; weight=1; penwidth=0.3; color = 3]
-	"springboot_7021" -> "configuration_2070" [label=1; weight=1; penwidth=0.3; color = 3]
-	"core_18939" -> "eventhandling_18911" [label=0; weight=0; penwidth=0.3; color = 3]
-	"monitoring_18901" -> "commandhandling_18904" [label=0; weight=0; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 Java Package Authority\norg.axonframework.common.io\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
+	central [label="🏛️ authority #4\nio"];
+	"jpa_42640"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_42640" -> central [label=2; weight=2; penwidth=0.4];
+	"util_24967"  [label = "util\n(1.48%)"; penwidth = 2; ]; "util_24967" -> central [label=2; weight=2; penwidth=0.4];
 }

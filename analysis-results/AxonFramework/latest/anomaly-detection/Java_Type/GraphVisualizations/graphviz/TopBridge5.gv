@@ -12,26 +12,21 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 Java Type Bridge\norg.axonframework.modelling.entity.child.ChildEntityFieldDefinition\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nChildEntityFieldDefinition"];
-	"SingleEntityChildMetamodel_45162" [label = "SingleEntityChildMetamodel"; ]; "SingleEntityChildMetamodel_45162" -> central [label=6; weight=6; penwidth=0.5];
-	"ListEntityChildMetamodel_43368" [label = "ListEntityChildMetamodel"; ]; "ListEntityChildMetamodel_43368" -> central [label=5; weight=5; penwidth=0.5];
-	"ListEntityChildMetamodel$Builder_43364" [label = "ListEntityChildMetamodel$\nBuilder"; ]; "ListEntityChildMetamodel$Builder_43364" -> central [label=3; weight=3; penwidth=0.4];
-	"SingleEntityChildMetamodel$Builder_45161" [label = "SingleEntityChildMetamodel$\nBuilder"; ]; "SingleEntityChildMetamodel$Builder_45161" -> central [label=3; weight=3; penwidth=0.4];
-	"FieldChildEntityFieldDefinition_45166" [label = "FieldChildEntityFieldDefinition"; ]; "FieldChildEntityFieldDefinition_45166" -> central [label=1; weight=1; penwidth=0.4];
-	"GetterEvolverChildEntityFieldDefinition_45167" [label = "GetterEvolverChildEntityFieldDefinition"; ]; "GetterEvolverChildEntityFieldDefinition_45167" -> central [label=1; weight=1; penwidth=0.4];
-	"GetterSetterChildEntityFieldDefinition_45164" [label = "GetterSetterChildEntityFieldDefinition"; ]; "GetterSetterChildEntityFieldDefinition_45164" -> central [label=1; weight=1; penwidth=0.4];
-	"ListEntityChildModelDefinition_44063" [label = "ListEntityChildModelDefinition"; ]; "ListEntityChildModelDefinition_44063" -> central [label=1; weight=1; penwidth=0.4];
-	"SingleEntityChildModelDefinition_45179" [label = "SingleEntityChildModelDefinition"; ]; "SingleEntityChildModelDefinition_45179" -> central [label=1; weight=1; penwidth=0.4];
-	"FieldChildEntityFieldDefinition_45166" [label = "FieldChildEntityFieldDefinition"; color = 5; fillcolor = 1; ]; central -> "FieldChildEntityFieldDefinition_45166" [label=2; weight=2; penwidth=0.4; color = 5];
-	"GetterEvolverChildEntityFieldDefinition_45167" [label = "GetterEvolverChildEntityFieldDefinition"; color = 5; fillcolor = 1; ]; central -> "GetterEvolverChildEntityFieldDefinition_45167" [label=2; weight=2; penwidth=0.4; color = 5];
-	"GetterSetterChildEntityFieldDefinition_45164" [label = "GetterSetterChildEntityFieldDefinition"; color = 5; fillcolor = 1; ]; central -> "GetterSetterChildEntityFieldDefinition_45164" [label=2; weight=2; penwidth=0.4; color = 5];
-	"ListEntityChildModelDefinition_44063" -> "ListEntityChildMetamodel$Builder_43364" [label=7; weight=7; penwidth=0.3; color = 3]
-	"SingleEntityChildModelDefinition_45179" -> "SingleEntityChildMetamodel$Builder_45161" [label=7; weight=7; penwidth=0.3; color = 3]
-	"ListEntityChildMetamodel_43368" -> "ListEntityChildMetamodel$Builder_43364" [label=4; weight=4; penwidth=0.3; color = 3]
-	"SingleEntityChildMetamodel_45162" -> "SingleEntityChildMetamodel$Builder_45161" [label=4; weight=4; penwidth=0.3; color = 3]
-	"ListEntityChildMetamodel$Builder_43364" -> "ListEntityChildMetamodel_43368" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SingleEntityChildMetamodel$Builder_45161" -> "SingleEntityChildMetamodel_45162" [label=3; weight=3; penwidth=0.3; color = 3]
-	"ListEntityChildModelDefinition_44063" -> "ListEntityChildMetamodel_43368" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SingleEntityChildModelDefinition_45179" -> "SingleEntityChildMetamodel_45162" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 Java Type Bridge\norg.axonframework.messaging.eventstreaming.OrEventCriteriaBuilder\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nOrEventCriteriaBuilder"];
+	"EventCriteria_6618" [label = "EventCriteria"; ]; "EventCriteria_6618" -> central [label=3; weight=3; penwidth=0.4];
+	"EventCriteria_6618" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_6618" [label=6; weight=6; penwidth=0.5; color = 5];
+	"EventTypeRestrictableEventCriteria_6628" [label = "EventTypeRestrictableEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableEventCriteria_6628" [label=6; weight=6; penwidth=0.5; color = 5];
+	"EventTypeRestrictableOrEventCriteria_10414" [label = "EventTypeRestrictableOrEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableOrEventCriteria_10414" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Tag_10333" [label = "Tag"; color = 5; fillcolor = 1; ]; central -> "Tag_10333" [label=2; weight=2; penwidth=0.4; color = 5];
+	"TagFilteredEventCriteria_10296" [label = "TagFilteredEventCriteria"; color = 5; fillcolor = 1; ]; central -> "TagFilteredEventCriteria_10296" [label=2; weight=2; penwidth=0.4; color = 5];
+	"EventTypeRestrictableEventCriteria_6628" -> "EventCriteria_6618" [label=6; weight=6; penwidth=0.3; color = 3]
+	"EventCriteria_6618" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "EventCriteria_6618" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
+	"EventCriteria_6618" -> "EventTypeRestrictableEventCriteria_6628" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventTypeRestrictableOrEventCriteria_10414" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventTypeRestrictableOrEventCriteria_10414" -> "EventTypeRestrictableEventCriteria_6628" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventCriteria_6618" -> "TagFilteredEventCriteria_10296" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "EventTypeRestrictableEventCriteria_6628" [label=1; weight=1; penwidth=0.3; color = 3]
 }

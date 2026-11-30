@@ -14,140 +14,173 @@ strict digraph TopBottleneck1 {
 
 	graph   [label="Top Rank #1 Java Package Bottleneck\norg.axonframework.messaging.core.annotation\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #1\nannotation"];
-	"annotation_18912"  [label = "annotation\n(241.49)"; penwidth = 5; ]; "annotation_18912" -> central [label=51; weight=51; penwidth=1.3];
-	"annotation_18934"  [label = "annotation\n(148.23)"; penwidth = 2; ]; "annotation_18934" -> central [label=22; weight=22; penwidth=0.8];
-	"annotation_18943"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_18943" -> central [label=19; weight=19; penwidth=0.7];
-	"annotation_18905"  [label = "annotation\n(239.51)"; penwidth = 5; ]; "annotation_18905" -> central [label=13; weight=13; penwidth=0.6];
-	"annotation_44133"  [label = "annotation\n(26.33)"; penwidth = 2; ]; "annotation_44133" -> central [label=11; weight=11; penwidth=0.6];
-	"annotation_44131"  [label = "annotation\n(72.58)"; penwidth = 2; ]; "annotation_44131" -> central [label=11; weight=11; penwidth=0.6];
-	"annotation_18914"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_18914" -> central [label=10; weight=10; penwidth=0.6];
-	"reflection_13173"  [label = "reflection\n(9.0)"; penwidth = 2; ]; "reflection_13173" -> central [label=9; weight=9; penwidth=0.6];
-	"reflection_18955"  [label = "reflection\n(10.42)"; penwidth = 2; ]; "reflection_18955" -> central [label=5; weight=5; penwidth=0.5];
-	"timeout_18953"  [label = "timeout\n(0.0)"; penwidth = 2; ]; "timeout_18953" -> central [label=5; weight=5; penwidth=0.5];
-	"tracing_18956"  [label = "tracing\n(25.0)"; penwidth = 2; ]; "tracing_18956" -> central [label=5; weight=5; penwidth=0.5];
-	"configuration_18931"  [label = "configuration\n(104.5)"; penwidth = 2; ]; "configuration_18931" -> central [label=4; weight=4; penwidth=0.5];
-	"reflection_18941"  [label = "reflection\n(0.0)"; penwidth = 2; ]; "reflection_18941" -> central [label=3; weight=3; penwidth=0.5];
-	"configuration_18938"  [label = "configuration\n(27.32)"; penwidth = 2; ]; "configuration_18938" -> central [label=2; weight=2; penwidth=0.4];
-	"configuration_18910"  [label = "configuration\n(28.72)"; penwidth = 2; ]; "configuration_18910" -> central [label=2; weight=2; penwidth=0.4];
-	"configuration_18954"  [label = "configuration\n(71.5)"; penwidth = 2; ]; "configuration_18954" -> central [label=2; weight=2; penwidth=0.4];
-	"annotation_18949"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_18949" -> central [label=1; weight=1; penwidth=0.4];
-	"annotation_18921"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_18921" -> central [label=1; weight=1; penwidth=0.4];
-	"configuration_13182"  [label = "configuration\n(0.0)"; penwidth = 2; ]; "configuration_13182" -> central [label=1; weight=1; penwidth=0.4];
-	"core_18939"  [label = "core\n(1185.13)"; penwidth = 5; ]; "core_18939" -> central [label=1; weight=1; penwidth=0.4];
-	"queryhandling_18933"  [label = "queryhandling\n(101.57)"; penwidth = 2; ]; "queryhandling_18933" -> central [label=1; weight=1; penwidth=0.4];
-	"test_40469"  [label = "test\n(12.5)"; penwidth = 2; ]; "test_40469" -> central [label=1; weight=1; penwidth=0.4];
-	"core_18939"  [label = "core\n(1185.13)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "core_18939" [label=86; weight=86; penwidth=1.9; color = 5];
-	"common_2057"  [label = "common\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "common_2057" [label=20; weight=20; penwidth=0.7; color = 5];
-	"annotation_2059"  [label = "annotation\n(16.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_2059" [label=17; weight=17; penwidth=0.7; color = 5];
-	"unitofwork_18948"  [label = "unitofwork\n(392.33)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_18948" [label=14; weight=14; penwidth=0.6; color = 5];
-	"annotation_18943"  [label = "annotation\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_18943" [label=4; weight=4; penwidth=0.5; color = 5];
-	"annotation_18934"  [label = "annotation\n(148.23)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_18934" [label=1; weight=1; penwidth=0.4; color = 5];
-	"annotation_18905"  [label = "annotation\n(239.51)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "annotation_18905" [label=1; weight=1; penwidth=0.4; color = 5];
-	"annotation_18912"  [label = "annotation\n(241.49)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "annotation_18912" [label=1; weight=1; penwidth=0.4; color = 5];
-	"sequencing_18945"  [label = "sequencing\n(453.98)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "sequencing_18945" [label=1; weight=1; penwidth=0.4; color = 5];
-	"util_2061"  [label = "util\n(95.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "util_2061" [label=1; weight=1; penwidth=0.4; color = 5];
-	"queryhandling_18933" -> "core_18939" [label=130; weight=130; penwidth=0.3; color = 3]
-	"unitofwork_18948" -> "core_18939" [label=50; weight=50; penwidth=0.3; color = 3]
-	"core_18939" -> "common_2057" [label=44; weight=44; penwidth=0.3; color = 3]
-	"annotation_44133" -> "common_2057" [label=26; weight=26; penwidth=0.3; color = 3]
-	"annotation_44133" -> "core_18939" [label=25; weight=25; penwidth=0.3; color = 3]
-	"configuration_13182" -> "common_2057" [label=22; weight=22; penwidth=0.3; color = 3]
-	"queryhandling_18933" -> "common_2057" [label=22; weight=22; penwidth=0.3; color = 3]
-	"reflection_13173" -> "common_2057" [label=22; weight=22; penwidth=0.3; color = 3]
-	"annotation_18943" -> "core_18939" [label=17; weight=17; penwidth=0.3; color = 3]
-	"annotation_18912" -> "core_18939" [label=16; weight=16; penwidth=0.3; color = 3]
-	"reflection_13173" -> "core_18939" [label=16; weight=16; penwidth=0.3; color = 3]
-	"annotation_18934" -> "queryhandling_18933" [label=14; weight=14; penwidth=0.3; color = 3]
-	"annotation_18905" -> "common_2057" [label=14; weight=14; penwidth=0.3; color = 3]
-	"unitofwork_18948" -> "common_2057" [label=11; weight=11; penwidth=0.3; color = 3]
-	"annotation_18943" -> "common_2057" [label=10; weight=10; penwidth=0.3; color = 3]
-	"annotation_18943" -> "unitofwork_18948" [label=10; weight=10; penwidth=0.3; color = 3]
-	"annotation_44131" -> "core_18939" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_18938" -> "queryhandling_18933" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_18954" -> "queryhandling_18933" [label=10; weight=10; penwidth=0.3; color = 3]
-	"queryhandling_18933" -> "unitofwork_18948" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_18954" -> "core_18939" [label=9; weight=9; penwidth=0.3; color = 3]
-	"tracing_18956" -> "core_18939" [label=9; weight=9; penwidth=0.3; color = 3]
-	"annotation_18934" -> "core_18939" [label=8; weight=8; penwidth=0.3; color = 3]
-	"annotation_18905" -> "core_18939" [label=8; weight=8; penwidth=0.3; color = 3]
-	"annotation_44133" -> "annotation_2059" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_18931" -> "common_2057" [label=8; weight=8; penwidth=0.3; color = 3]
-	"sequencing_18945" -> "core_18939" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_18954" -> "configuration_18931" [label=7; weight=7; penwidth=0.3; color = 3]
-	"core_18939" -> "annotation_2059" [label=7; weight=7; penwidth=0.3; color = 3]
-	"timeout_18953" -> "core_18939" [label=7; weight=7; penwidth=0.3; color = 3]
-	"annotation_44133" -> "annotation_44131" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_18938" -> "core_18939" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_18910" -> "core_18939" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_18954" -> "unitofwork_18948" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_18931" -> "unitofwork_18948" [label=5; weight=5; penwidth=0.3; color = 3]
-	"core_18939" -> "unitofwork_18948" [label=5; weight=5; penwidth=0.3; color = 3]
-	"annotation_18912" -> "unitofwork_18948" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_18912" -> "common_2057" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_18912" -> "annotation_2059" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_18943" -> "annotation_2059" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_44131" -> "common_2057" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_2059" -> "common_2057" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_18931" -> "configuration_18954" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_18931" -> "core_18939" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_18931" -> "annotation_18912" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_18931" -> "annotation_2059" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_13182" -> "annotation_44133" [label=4; weight=4; penwidth=0.3; color = 3]
-	"reflection_13173" -> "annotation_2059" [label=4; weight=4; penwidth=0.3; color = 3]
-	"reflection_13173" -> "unitofwork_18948" [label=4; weight=4; penwidth=0.3; color = 3]
-	"sequencing_18945" -> "unitofwork_18948" [label=4; weight=4; penwidth=0.3; color = 3]
-	"test_40469" -> "common_2057" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_18912" -> "sequencing_18945" [label=3; weight=3; penwidth=0.3; color = 3]
-	"annotation_18934" -> "common_2057" [label=3; weight=3; penwidth=0.3; color = 3]
-	"annotation_18905" -> "annotation_2059" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_18954" -> "sequencing_18945" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_13182" -> "annotation_2059" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_13182" -> "core_18939" [label=3; weight=3; penwidth=0.3; color = 3]
-	"timeout_18953" -> "unitofwork_18948" [label=3; weight=3; penwidth=0.3; color = 3]
-	"tracing_18956" -> "common_2057" [label=3; weight=3; penwidth=0.3; color = 3]
-	"annotation_18912" -> "annotation_18943" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_44133" -> "unitofwork_18948" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_44131" -> "annotation_44133" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_18914" -> "core_18939" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_18914" -> "annotation_2059" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_18938" -> "annotation_18934" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_18910" -> "annotation_18905" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_18954" -> "reflection_18955" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_18954" -> "annotation_18905" [label=2; weight=2; penwidth=0.3; color = 3]
-	"sequencing_18945" -> "common_2057" [label=2; weight=2; penwidth=0.3; color = 3]
-	"timeout_18953" -> "common_2057" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_18912" -> "reflection_18955" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18934" -> "util_2061" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18934" -> "unitofwork_18948" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18934" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18905" -> "unitofwork_18948" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18905" -> "reflection_18955" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_44133" -> "annotation_18905" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_44131" -> "reflection_18955" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_44131" -> "unitofwork_18948" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18914" -> "unitofwork_18948" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18949" -> "unitofwork_18948" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18949" -> "common_2057" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18921" -> "unitofwork_18948" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18921" -> "core_18939" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_18938" -> "common_2057" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_18910" -> "common_2057" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_13182" -> "configuration_18954" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_13182" -> "annotation_44131" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_13182" -> "configuration_18931" [label=1; weight=1; penwidth=0.3; color = 3]
-	"queryhandling_18933" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
-	"reflection_18955" -> "common_2057" [label=1; weight=1; penwidth=0.3; color = 3]
-	"reflection_18941" -> "reflection_18955" [label=1; weight=1; penwidth=0.3; color = 3]
-	"sequencing_18945" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
-	"unitofwork_18948" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_18934" -> "annotation_18943" [label=0; weight=0; penwidth=0.3; color = 3]
-	"annotation_18905" -> "annotation_18943" [label=0; weight=0; penwidth=0.3; color = 3]
-	"annotation_44131" -> "annotation_18943" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_18954" -> "configuration_18938" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_18954" -> "configuration_18910" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_13182" -> "configuration_18938" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_13182" -> "configuration_18910" [label=0; weight=0; penwidth=0.3; color = 3]
-	"test_40469" -> "unitofwork_18948" [label=0; weight=0; penwidth=0.3; color = 3]
-	"timeout_18953" -> "queryhandling_18933" [label=0; weight=0; penwidth=0.3; color = 3]
-	"tracing_18956" -> "unitofwork_18948" [label=0; weight=0; penwidth=0.3; color = 3]
+	"annotation_32"  [label = "annotation\n(352.62)"; penwidth = 5; ]; "annotation_32" -> central [label=53; weight=53; penwidth=1.2];
+	"annotation_57"  [label = "annotation\n(165.0)"; penwidth = 2; ]; "annotation_57" -> central [label=21; weight=21; penwidth=0.7];
+	"annotation_67"  [label = "annotation\n(20.33)"; penwidth = 2; ]; "annotation_67" -> central [label=20; weight=20; penwidth=0.7];
+	"annotation_31649"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_31649" -> central [label=18; weight=18; penwidth=0.7];
+	"annotation_31647"  [label = "annotation\n(138.57)"; penwidth = 2; ]; "annotation_31647" -> central [label=17; weight=17; penwidth=0.6];
+	"reflection_79"  [label = "reflection\n(12.25)"; penwidth = 2; ]; "reflection_79" -> central [label=14; weight=14; penwidth=0.6];
+	"annotation_24"  [label = "annotation\n(239.52)"; penwidth = 5; ]; "annotation_24" -> central [label=13; weight=13; penwidth=0.6];
+	"reflection_65"  [label = "reflection\n(0.0)"; penwidth = 2; ]; "reflection_65" -> central [label=13; weight=13; penwidth=0.6];
+	"annotation_34"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_34" -> central [label=10; weight=10; penwidth=0.5];
+	"reflection_42627"  [label = "reflection\n(8.65)"; penwidth = 2; ]; "reflection_42627" -> central [label=10; weight=10; penwidth=0.5];
+	"annotation_81"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_81" -> central [label=8; weight=8; penwidth=0.5];
+	"timeout_77"  [label = "timeout\n(0.0)"; penwidth = 2; ]; "timeout_77" -> central [label=6; weight=6; penwidth=0.5];
+	"annotation_42635"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_42635" -> central [label=5; weight=5; penwidth=0.5];
+	"configuration_54"  [label = "configuration\n(272.33)"; penwidth = 5; ]; "configuration_54" -> central [label=2; weight=2; penwidth=0.4];
+	"configuration_42643"  [label = "configuration\n(0.0)"; penwidth = 2; ]; "configuration_42643" -> central [label=2; weight=2; penwidth=0.4];
+	"configuration_78"  [label = "configuration\n(142.5)"; penwidth = 2; ]; "configuration_78" -> central [label=2; weight=2; penwidth=0.4];
+	"annotation_50"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_50" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_73"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_73" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_42"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_42" -> central [label=1; weight=1; penwidth=0.4];
+	"configuration_30"  [label = "configuration\n(70.1)"; penwidth = 2; ]; "configuration_30" -> central [label=1; weight=1; penwidth=0.4];
+	"configuration_62"  [label = "configuration\n(21.4)"; penwidth = 2; ]; "configuration_62" -> central [label=1; weight=1; penwidth=0.4];
+	"core_63"  [label = "core\n(1348.68)"; penwidth = 5; ]; "core_63" -> central [label=1; weight=1; penwidth=0.4];
+	"queryhandling_56"  [label = "queryhandling\n(150.33)"; penwidth = 2; ]; "queryhandling_56" -> central [label=1; weight=1; penwidth=0.4];
+	"test_49315"  [label = "test\n(11.83)"; penwidth = 2; ]; "test_49315" -> central [label=1; weight=1; penwidth=0.4];
+	"core_63"  [label = "core\n(1348.68)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "core_63" [label=80; weight=80; penwidth=1.5; color = 5];
+	"common_24963"  [label = "common\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "common_24963" [label=19; weight=19; penwidth=0.7; color = 5];
+	"annotation_24965"  [label = "annotation\n(16.42)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_24965" [label=16; weight=16; penwidth=0.6; color = 5];
+	"unitofwork_72"  [label = "unitofwork\n(449.63)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_72" [label=8; weight=8; penwidth=0.5; color = 5];
+	"annotation_67"  [label = "annotation\n(20.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_67" [label=4; weight=4; penwidth=0.5; color = 5];
+	"annotation_57"  [label = "annotation\n(165.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_57" [label=1; weight=1; penwidth=0.4; color = 5];
+	"annotation_32"  [label = "annotation\n(352.62)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "annotation_32" [label=1; weight=1; penwidth=0.4; color = 5];
+	"annotation_24"  [label = "annotation\n(239.52)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "annotation_24" [label=1; weight=1; penwidth=0.4; color = 5];
+	"sequencing_69"  [label = "sequencing\n(553.23)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "sequencing_69" [label=1; weight=1; penwidth=0.4; color = 5];
+	"util_24967"  [label = "util\n(113.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "util_24967" [label=1; weight=1; penwidth=0.4; color = 5];
+	"commandhandling_23"  [label = "commandhandling\n(48.18)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "commandhandling_23" [label=0; weight=0; penwidth=0.4; color = 5];
+	"queryhandling_56" -> "core_63" [label=137; weight=137; penwidth=0.3; color = 3]
+	"commandhandling_23" -> "core_63" [label=72; weight=72; penwidth=0.3; color = 3]
+	"unitofwork_72" -> "core_63" [label=50; weight=50; penwidth=0.3; color = 3]
+	"core_63" -> "common_24963" [label=48; weight=48; penwidth=0.3; color = 3]
+	"queryhandling_56" -> "common_24963" [label=40; weight=40; penwidth=0.3; color = 3]
+	"annotation_31649" -> "core_63" [label=32; weight=32; penwidth=0.3; color = 3]
+	"annotation_31649" -> "common_24963" [label=31; weight=31; penwidth=0.3; color = 3]
+	"configuration_62" -> "queryhandling_56" [label=29; weight=29; penwidth=0.3; color = 3]
+	"reflection_42627" -> "common_24963" [label=24; weight=24; penwidth=0.3; color = 3]
+	"annotation_67" -> "core_63" [label=23; weight=23; penwidth=0.3; color = 3]
+	"configuration_42643" -> "common_24963" [label=22; weight=22; penwidth=0.3; color = 3]
+	"annotation_31647" -> "core_63" [label=18; weight=18; penwidth=0.3; color = 3]
+	"annotation_31647" -> "common_24963" [label=18; weight=18; penwidth=0.3; color = 3]
+	"timeout_77" -> "unitofwork_72" [label=18; weight=18; penwidth=0.3; color = 3]
+	"annotation_32" -> "core_63" [label=16; weight=16; penwidth=0.3; color = 3]
+	"reflection_42627" -> "core_63" [label=16; weight=16; penwidth=0.3; color = 3]
+	"annotation_67" -> "unitofwork_72" [label=15; weight=15; penwidth=0.3; color = 3]
+	"commandhandling_23" -> "common_24963" [label=15; weight=15; penwidth=0.3; color = 3]
+	"annotation_57" -> "queryhandling_56" [label=14; weight=14; penwidth=0.3; color = 3]
+	"annotation_24" -> "common_24963" [label=14; weight=14; penwidth=0.3; color = 3]
+	"annotation_31649" -> "commandhandling_23" [label=13; weight=13; penwidth=0.3; color = 3]
+	"configuration_30" -> "commandhandling_23" [label=12; weight=12; penwidth=0.3; color = 3]
+	"configuration_62" -> "core_63" [label=12; weight=12; penwidth=0.3; color = 3]
+	"unitofwork_72" -> "common_24963" [label=12; weight=12; penwidth=0.3; color = 3]
+	"annotation_67" -> "common_24963" [label=11; weight=11; penwidth=0.3; color = 3]
+	"annotation_24" -> "commandhandling_23" [label=11; weight=11; penwidth=0.3; color = 3]
+	"configuration_30" -> "core_63" [label=11; weight=11; penwidth=0.3; color = 3]
+	"queryhandling_56" -> "unitofwork_72" [label=11; weight=11; penwidth=0.3; color = 3]
+	"configuration_78" -> "commandhandling_23" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_78" -> "queryhandling_56" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_42643" -> "annotation_31649" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_42643" -> "core_63" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_78" -> "core_63" [label=9; weight=9; penwidth=0.3; color = 3]
+	"core_63" -> "annotation_24965" [label=9; weight=9; penwidth=0.3; color = 3]
+	"annotation_57" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_31649" -> "annotation_24965" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_24" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_54" -> "common_24963" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_54" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_78" -> "unitofwork_72" [label=8; weight=8; penwidth=0.3; color = 3]
+	"sequencing_69" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_78" -> "configuration_54" [label=7; weight=7; penwidth=0.3; color = 3]
+	"timeout_77" -> "configuration_54" [label=7; weight=7; penwidth=0.3; color = 3]
+	"annotation_31649" -> "annotation_67" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_54" -> "unitofwork_72" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_42643" -> "annotation_24965" [label=6; weight=6; penwidth=0.3; color = 3]
+	"core_63" -> "unitofwork_72" [label=5; weight=5; penwidth=0.3; color = 3]
+	"reflection_42627" -> "annotation_24965" [label=5; weight=5; penwidth=0.3; color = 3]
+	"timeout_77" -> "common_24963" [label=5; weight=5; penwidth=0.3; color = 3]
+	"annotation_32" -> "annotation_24965" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_32" -> "common_24963" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_32" -> "unitofwork_72" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_31649" -> "annotation_31647" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_24965" -> "common_24963" [label=4; weight=4; penwidth=0.3; color = 3]
+	"commandhandling_23" -> "unitofwork_72" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_54" -> "annotation_32" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_54" -> "annotation_24965" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_54" -> "configuration_78" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_42643" -> "annotation_31647" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_78" -> "configuration_62" [label=4; weight=4; penwidth=0.3; color = 3]
+	"reflection_42627" -> "unitofwork_72" [label=4; weight=4; penwidth=0.3; color = 3]
+	"sequencing_69" -> "unitofwork_72" [label=4; weight=4; penwidth=0.3; color = 3]
+	"test_49315" -> "common_24963" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_32" -> "sequencing_69" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_57" -> "common_24963" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_31649" -> "unitofwork_72" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_24" -> "annotation_24965" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_78" -> "sequencing_69" [label=3; weight=3; penwidth=0.3; color = 3]
+	"reflection_65" -> "reflection_79" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_32" -> "annotation_67" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_67" -> "annotation_24965" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_31649" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_34" -> "annotation_24965" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_34" -> "core_63" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_81" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_42643" -> "commandhandling_23" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_78" -> "reflection_79" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_78" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_30" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_62" -> "annotation_57" [label=2; weight=2; penwidth=0.3; color = 3]
+	"queryhandling_56" -> "annotation_24965" [label=2; weight=2; penwidth=0.3; color = 3]
+	"reflection_65" -> "annotation_24965" [label=2; weight=2; penwidth=0.3; color = 3]
+	"sequencing_69" -> "common_24963" [label=2; weight=2; penwidth=0.3; color = 3]
+	"timeout_77" -> "annotation_24965" [label=2; weight=2; penwidth=0.3; color = 3]
+	"timeout_77" -> "core_63" [label=2; weight=2; penwidth=0.3; color = 3]
+	"unitofwork_72" -> "annotation_24965" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_32" -> "reflection_79" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_57" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_57" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_57" -> "util_24967" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_31647" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_31647" -> "reflection_79" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_31647" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_24" -> "reflection_79" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_24" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_34" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_81" -> "core_63" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_81" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_81" -> "annotation_32" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_81" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_81" -> "common_24963" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_81" -> "annotation_57" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_42635" -> "annotation_32" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_42635" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_42635" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_73" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_73" -> "common_24963" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_42" -> "core_63" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_42" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"commandhandling_23" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_42643" -> "configuration_78" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_42643" -> "configuration_54" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_30" -> "common_24963" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_62" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_62" -> "common_24963" [label=1; weight=1; penwidth=0.3; color = 3]
+	"reflection_79" -> "common_24963" [label=1; weight=1; penwidth=0.3; color = 3]
+	"sequencing_69" -> "commandhandling_23" [label=1; weight=1; penwidth=0.3; color = 3]
+	"sequencing_69" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"timeout_77" -> "reflection_79" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_57" -> "annotation_67" [label=0; weight=0; penwidth=0.3; color = 3]
+	"annotation_31647" -> "annotation_67" [label=0; weight=0; penwidth=0.3; color = 3]
+	"annotation_31647" -> "annotation_32" [label=0; weight=0; penwidth=0.3; color = 3]
+	"annotation_24" -> "annotation_67" [label=0; weight=0; penwidth=0.3; color = 3]
+	"annotation_42635" -> "core_63" [label=0; weight=0; penwidth=0.3; color = 3]
+	"annotation_50" -> "unitofwork_72" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_42643" -> "configuration_62" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_42643" -> "unitofwork_72" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_42643" -> "configuration_30" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_78" -> "configuration_30" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_30" -> "unitofwork_72" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_62" -> "unitofwork_72" [label=0; weight=0; penwidth=0.3; color = 3]
+	"test_49315" -> "unitofwork_72" [label=0; weight=0; penwidth=0.3; color = 3]
+	"timeout_77" -> "queryhandling_56" [label=0; weight=0; penwidth=0.3; color = 3]
+	"timeout_77" -> "commandhandling_23" [label=0; weight=0; penwidth=0.3; color = 3]
 }

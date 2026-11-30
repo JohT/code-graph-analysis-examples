@@ -1,0 +1,3 @@
+"codeUnitName","shortCodeUnitName","projectName","betweenness","localClusteringCoefficient","degree","incomingDependencies","outgoingDependencies","Source Cypher File: domains/archetypes/queries/AnomalyDetectionFragileStructuralBridges.cypher"
+"org.axonframework.messaging.core","core","axon-messaging-5.4.2",1348.6761904761904,0.15221863062004115,18023,17579,444,""
+"org.axonframework.messaging.core.unitofwork","unitofwork","axon-messaging-5.4.2",449.6333333333333,0.13482501434308664,20878,20740,138,""

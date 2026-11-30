@@ -12,8 +12,63 @@ strict digraph TopAuthority2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Package Authority\norg.axonframework.common.io\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
-	central [label="🏛️ authority #2\nio"];
-	"jpa_13181"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_13181" -> central [label=2; weight=2; penwidth=0.4];
-	"util_2061"  [label = "util\n(1.81%)"; penwidth = 2; ]; "util_2061" -> central [label=2; weight=2; penwidth=0.4];
+	graph   [label="Top Rank #2 Java Package Authority\norg.axonframework.messaging.core.interception.annotation\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
+	central [label="🏛️ authority #2\nannotation"];
+	"annotation_31649"  [label = "annotation\n(0.05%)"; penwidth = 2; ]; "annotation_31649" -> central [label=6; weight=6; penwidth=0.5];
+	"annotation_64"  [label = "annotation\n(6.71%)"; penwidth = 2; ]; "annotation_64" -> central [label=4; weight=4; penwidth=0.5];
+	"annotation_32"  [label = "annotation\n(0.27%)"; penwidth = 2; ]; "annotation_32" -> central [label=2; weight=2; penwidth=0.4];
+	"annotation_59"  [label = "annotation\n(0.0%)"; penwidth = 5; ]; "annotation_59" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_26"  [label = "annotation\n(0.0%)"; penwidth = 5; ]; "annotation_26" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_36"  [label = "annotation\n(0.0%)"; penwidth = 5; ]; "annotation_36" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_24"  [label = "annotation\n(0.21%)"; penwidth = 2; ]; "annotation_24" -> central [label=0; weight=0; penwidth=0.4];
+	"annotation_57"  [label = "annotation\n(0.12%)"; penwidth = 2; ]; "annotation_57" -> central [label=0; weight=0; penwidth=0.4];
+	"annotation_31647"  [label = "annotation\n(0.17%)"; penwidth = 2; ]; "annotation_31647" -> central [label=0; weight=0; penwidth=0.4];
+	"core_63"  [shape = "circle"; height=2; label = "core\n(53.59%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "core_63" [label=23; weight=23; penwidth=0.7; color = 5];
+	"annotation_64"  [label = "annotation\n(6.71%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_64" [label=20; weight=20; penwidth=0.7; color = 5];
+	"unitofwork_72"  [label = "unitofwork\n(14.6%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "unitofwork_72" [label=15; weight=15; penwidth=0.6; color = 5];
+	"common_24963"  [shape = "circle"; height=2; label = "common\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_24963" [label=11; weight=11; penwidth=0.6; color = 5];
+	"annotation_24965"  [shape = "circle"; height=2; label = "annotation\n(25.58%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_24965" [label=2; weight=2; penwidth=0.4; color = 5];
+	"annotation_64" -> "core_63" [label=80; weight=80; penwidth=0.3; color = 3]
+	"annotation_32" -> "annotation_64" [label=53; weight=53; penwidth=0.3; color = 3]
+	"unitofwork_72" -> "core_63" [label=50; weight=50; penwidth=0.3; color = 3]
+	"core_63" -> "common_24963" [label=48; weight=48; penwidth=0.3; color = 3]
+	"annotation_31649" -> "core_63" [label=32; weight=32; penwidth=0.3; color = 3]
+	"annotation_31649" -> "common_24963" [label=31; weight=31; penwidth=0.3; color = 3]
+	"annotation_57" -> "annotation_64" [label=21; weight=21; penwidth=0.3; color = 3]
+	"annotation_64" -> "common_24963" [label=19; weight=19; penwidth=0.3; color = 3]
+	"annotation_31649" -> "annotation_64" [label=18; weight=18; penwidth=0.3; color = 3]
+	"annotation_31647" -> "core_63" [label=18; weight=18; penwidth=0.3; color = 3]
+	"annotation_31647" -> "common_24963" [label=18; weight=18; penwidth=0.3; color = 3]
+	"annotation_31647" -> "annotation_64" [label=17; weight=17; penwidth=0.3; color = 3]
+	"annotation_64" -> "annotation_24965" [label=16; weight=16; penwidth=0.3; color = 3]
+	"annotation_32" -> "core_63" [label=16; weight=16; penwidth=0.3; color = 3]
+	"annotation_24" -> "common_24963" [label=14; weight=14; penwidth=0.3; color = 3]
+	"annotation_24" -> "annotation_64" [label=13; weight=13; penwidth=0.3; color = 3]
+	"unitofwork_72" -> "common_24963" [label=12; weight=12; penwidth=0.3; color = 3]
+	"core_63" -> "annotation_24965" [label=9; weight=9; penwidth=0.3; color = 3]
+	"annotation_31649" -> "annotation_24965" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_64" -> "unitofwork_72" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_24" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_57" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
+	"core_63" -> "unitofwork_72" [label=5; weight=5; penwidth=0.3; color = 3]
+	"annotation_31649" -> "annotation_31647" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_32" -> "annotation_24965" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_32" -> "common_24963" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_32" -> "unitofwork_72" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_24965" -> "common_24963" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_31649" -> "unitofwork_72" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_24" -> "annotation_24965" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_57" -> "common_24963" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_31649" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
+	"unitofwork_72" -> "annotation_24965" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_64" -> "annotation_57" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_64" -> "annotation_32" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_64" -> "annotation_24" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_24" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_57" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_57" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_31647" -> "unitofwork_72" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_31647" -> "annotation_24965" [label=1; weight=1; penwidth=0.3; color = 3]
+	"core_63" -> "annotation_64" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_31647" -> "annotation_32" [label=0; weight=0; penwidth=0.3; color = 3]
 }

@@ -2,7 +2,7 @@
 title: "Node Embeddings Report"
 generated: "2026-11-30"
 model_version: "v6.0.0"
-dataset: "AxonFramework-5.1.2"
+dataset: "AxonFramework-5.4.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -38,16 +38,16 @@ Shows which embedding properties exist and on how many nodes per label.
 
 | nodeLabels | nodeCount | fastRandomProjectionCount | hashGNNCount | node2VecCount | fastRandomProjectionDimensions | hashGNNDimensions | node2VecDimensions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | 622 | 622 | 622 | 622 | 64 | 128 | 64 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | 178 | 178 | 178 | 178 | 64 | 128 | 64 |
-| ["Type","Java","Class","GenericDeclaration","InternalJavaType","ConnectedInternalJavaType"] | 129 | 129 | 129 | 129 | 64 | 128 | 64 |
-| ["Package","Java"] | 124 | 124 | 124 | 124 | 32 | 64 | 32 |
-| ["Type","Java","Interface","GenericDeclaration","InternalJavaType","ConnectedInternalJavaType"] | 86 | 86 | 86 | 86 | 64 | 128 | 64 |
-| ["Type","Java","Record","InternalJavaType","ConnectedInternalJavaType"] | 55 | 55 | 55 | 55 | 64 | 128 | 64 |
+| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | 698 | 698 | 698 | 698 | 64 | 128 | 64 |
+| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | 194 | 194 | 194 | 194 | 64 | 128 | 64 |
+| ["Type","Java","GenericDeclaration","Class","InternalJavaType","ConnectedInternalJavaType"] | 151 | 151 | 151 | 151 | 64 | 128 | 64 |
+| ["Package","Java"] | 142 | 142 | 142 | 142 | 32 | 64 | 32 |
+| ["Type","Java","Interface","GenericDeclaration","InternalJavaType","ConnectedInternalJavaType"] | 89 | 89 | 89 | 89 | 64 | 128 | 64 |
+| ["Type","Java","Record","InternalJavaType","ConnectedInternalJavaType"] | 67 | 67 | 67 | 67 | 64 | 128 | 64 |
+| ["Type","Java","Annotation","InternalJavaType","ConnectedInternalJavaType"] | 46 | 46 | 46 | 46 | 64 | 128 | 64 |
 | ["Type","Java","Class","Throwable","InternalJavaType","ConnectedInternalJavaType"] | 43 | 43 | 43 | 43 | 64 | 128 | 64 |
-| ["Type","Java","Annotation","InternalJavaType","ConnectedInternalJavaType"] | 42 | 42 | 42 | 42 | 64 | 128 | 64 |
-| ["Type","Java","Enum","InternalJavaType","ConnectedInternalJavaType"] | 16 | 16 | 16 | 16 | 64 | 128 | 64 |
-| ["Artifact","Jar","Archive","Zip","Java"] | 11 | 11 | 11 | 11 | 16 | 32 | 16 |
+| ["Type","Java","Enum","InternalJavaType","ConnectedInternalJavaType"] | 18 | 18 | 18 | 18 | 64 | 128 | 64 |
+| ["Artifact","Jar","Archive","Zip","Java"] | 10 | 10 | 10 | 10 | 16 | 32 | 16 |
 
 [Full data](./Package_Embeddings_Label_Random_Projection.csv)
 
@@ -60,16 +60,16 @@ Useful to verify that the embedding pipeline ran end-to-end and that the propert
 
 | nodeLabels | nodeName | embeddingDimensions | communityLeidenId | pageRankScore |
 | --- | --- | --- | --- | --- |
-| ["Type","Java","Class","GenericDeclaration","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference | 64 | 8 | 53.88884355019088 |
-| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference$1 | 64 | 8 | 23.050914895163437 |
-| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference$2 | 64 | 8 | 23.050914895163437 |
-| ["Type","Java","Class","GenericDeclaration","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.Context$ResourceKey | 64 | 3 | 22.415779759592745 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.Message | 64 | 1 | 18.587622448669737 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 64 | 3 | 16.884484613817282 |
-| ["Package","Java"] | org.axonframework.common | 32 | 2 | 11.605407781911774 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.infra.ComponentDescriptor | 64 | 13 | 11.165464275573267 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.infra.DescribableComponent | 64 | 13 | 11.04024416277604 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.conversion.Converter | 64 | 1 | 10.524578358009311 |
+| ["Type","Java","GenericDeclaration","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference | 64 | 1 | 42.645951507427554 |
+| ["Type","Java","GenericDeclaration","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.Context$ResourceKey | 64 | 0 | 25.74815057625063 |
+| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 64 | 0 | 20.428209100907388 |
+| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.Message | 64 | 1 | 18.373671370954632 |
+| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReflectionUtils$VarMap | 64 | 7 | 17.10054794453316 |
+| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference$2 | 64 | 1 | 15.685257547642681 |
+| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference$1 | 64 | 1 | 15.685257547642681 |
+| ["Package","Java"] | org.axonframework.common | 32 | 0 | 13.245774089219221 |
+| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.infra.ComponentDescriptor | 64 | 3 | 11.639743263954967 |
+| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.infra.DescribableComponent | 64 | 9 | 11.262717268419742 |
 
 ---
 

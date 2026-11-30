@@ -16,20 +16,20 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Analyzed Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- |
-| 1483 | 27 | 23 | 8 |
+| 1652 | 24 | 23 | 7 |
 
 ### 1.2 Overview of Analyzed Structures
 
 | Abstraction Level | Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- | --- |
-| Package,Java | 157 | 10 | 10 | 5 |
-| Artifact,Jar,Archive,Zip,Java | 11 | 7 | 3 | 1 |
-| Type,Java,Class | 758 | 6 | 4 | 1 |
-| Type,Java,Interface | 392 | 3 | 4 | 0 |
-| Type,Java,Record | 63 | 1 | 2 | 0 |
-| Type,Java,Annotation | 43 | 0 | 0 | 1 |
+| Package,Java | 172 | 10 | 10 | 5 |
+| Type,Java,Class | 857 | 8 | 3 | 1 |
+| Artifact,Jar,Archive,Zip,Java | 10 | 4 | 3 | 0 |
+| Type,Java,Interface | 430 | 2 | 5 | 0 |
+| Type,Java,Record | 75 | 0 | 2 | 0 |
+| Type,Java,Annotation | 47 | 0 | 0 | 1 |
 | Type,Java,Class,Throwable | 43 | 0 | 0 | 0 |
-| Type,Java,Enum | 16 | 0 | 0 | 0 |
+| Type,Java,Enum | 18 | 0 | 0 | 0 |
 
 ### 1.3 Overview Charts
 
@@ -53,19 +53,12 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 7 | 7 | /axon-common-5.1.2.jar, /axon-server-connector-5.1.2.jar, /axon-update-5.1.2.jar |
-| Bottleneck | 3 | 3 | /axon-conversion-5.1.2.jar, /axon-eventsourcing-5.1.2.jar, /axon-modelling-5.1.2.jar |
-| Hub | 1 | 1 | /axon-common-5.1.2.jar |
+| Authority | 4 | 4 | /axon-common-5.4.2.jar, /axon-update-5.4.2.jar, /axon-test-5.4.2.jar |
+| Bottleneck | 3 | 3 | /axon-conversion-5.4.2.jar, /axon-modelling-5.4.2.jar, /axon-eventsourcing-5.4.2.jar |
 
 #### Graph Visualizations
 
 #### Graph Visualizations
-
-##### TopHub Graph Visualizations
-
-![TopHub 1](./Java_Artifact/GraphVisualizations/TopHub1.svg)
-
----
 
 ##### TopBottleneck Graph Visualizations
 
@@ -87,8 +80,6 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 ![TopAuthority 4](./Java_Artifact/GraphVisualizations/TopAuthority4.svg)
 
-![TopAuthority 5](./Java_Artifact/GraphVisualizations/TopAuthority5.svg)
-
 --
 
 ### 2.2 Java Package
@@ -97,9 +88,9 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 10 | 10 | org.axonframework.common, org.axonframework.common.io, org.axonframework.common.function |
+| Authority | 10 | 10 | org.axonframework.common, org.axonframework.messaging.core.interception.annotation, org.axonframework.common.tx |
 | Bottleneck | 10 | 10 | org.axonframework.messaging.core.annotation, org.axonframework.messaging.core, org.axonframework.messaging.core.sequencing |
-| Hub | 5 | 5 | org.axonframework.common, org.axonframework.messaging.core, org.axonframework.common.infra |
+| Hub | 5 | 5 | org.axonframework.common.annotation, org.axonframework.common.infra, org.axonframework.messaging.core.unitofwork |
 
 #### Graph Visualizations
 
@@ -153,7 +144,7 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 10 | 10 | org.axonframework.common.TypeReference, org.axonframework.common.TypeReference$2, org.axonframework.common.TypeReference$1 |
+| Authority | 10 | 10 | org.axonframework.common.TypeReference, org.axonframework.common.TypeReflectionUtils$VarMap, org.axonframework.common.TypeReference$1 |
 | Bottleneck | 10 | 10 | org.axonframework.messaging.core.MessageStream, org.axonframework.messaging.core.Message, org.axonframework.messaging.core.unitofwork.ProcessingContext |
 | Hub | 2 | 2 | org.axonframework.common.AxonNonTransientException, org.axonframework.common.Priority |
 

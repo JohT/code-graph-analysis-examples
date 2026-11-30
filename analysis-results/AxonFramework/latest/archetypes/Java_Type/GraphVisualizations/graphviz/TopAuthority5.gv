@@ -12,93 +12,55 @@ strict digraph TopAuthority5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 Java Type Authority\norg.axonframework.common.infra.DescribableComponent\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
-	central [label="🏛️ authority #5\nDescribableComponent"];
-	"FilesystemStyleComponentDescriptor_3985"  [label = "FilesystemStyleComponentDescriptor\n(0.17%)"; penwidth = 2; ]; "FilesystemStyleComponentDescriptor_3985" -> central [label=12; weight=12; penwidth=0.6];
-	"JacksonComponentDescriptor_3986"  [label = "JacksonComponentDescriptor\n(0.0%)"; penwidth = 5; ]; "JacksonComponentDescriptor_3986" -> central [label=9; weight=9; penwidth=0.5];
-	"AnnotatedEntityIdResolver_43361"  [label = "AnnotatedEntityIdResolver\n(0.05%)"; penwidth = 2; ]; "AnnotatedEntityIdResolver_43361" -> central [label=1; weight=1; penwidth=0.4];
-	"AnnotatedEntityMetamodel_44009"  [label = "AnnotatedEntityMetamodel\n(1.02%)"; penwidth = 2; ]; "AnnotatedEntityMetamodel_44009" -> central [label=1; weight=1; penwidth=0.4];
-	"AnnotationBasedEventCriteriaResolver_14742"  [label = "AnnotationBasedEventCriteriaResolver\n(0.19%)"; penwidth = 2; ]; "AnnotationBasedEventCriteriaResolver_14742" -> central [label=1; weight=1; penwidth=0.4];
-	"AsyncRetryScheduler_35559"  [label = "AsyncRetryScheduler\n(0.03%)"; penwidth = 2; ]; "AsyncRetryScheduler_35559" -> central [label=1; weight=1; penwidth=0.4];
-	"AvroConverterStrategy_39437"  [label = "AvroConverterStrategy\n(0.14%)"; penwidth = 2; ]; "AvroConverterStrategy_39437" -> central [label=1; weight=1; penwidth=0.4];
-	"CommandBus_19801"  [label = "CommandBus\n(0.42%)"; penwidth = 2; ]; "CommandBus_19801" -> central [label=1; weight=1; penwidth=0.4];
-	"CommandDispatcher_19797"  [label = "CommandDispatcher\n(0.25%)"; penwidth = 2; ]; "CommandDispatcher_19797" -> central [label=1; weight=1; penwidth=0.4];
-	"CommandGateway_19807"  [label = "CommandGateway\n(0.23%)"; penwidth = 2; ]; "CommandGateway_19807" -> central [label=1; weight=1; penwidth=0.4];
-	"CommandHandlingComponent_19800"  [label = "CommandHandlingComponent\n(0.28%)"; penwidth = 2; ]; "CommandHandlingComponent_19800" -> central [label=1; weight=1; penwidth=0.4];
-	"Component_4108"  [label = "Component\n(0.84%)"; penwidth = 2; ]; "Component_4108" -> central [label=1; weight=1; penwidth=0.4];
-	"ComponentFactory_5144"  [label = "ComponentFactory\n(0.08%)"; penwidth = 2; ]; "ComponentFactory_5144" -> central [label=1; weight=1; penwidth=0.4];
-	"ComponentRegistry_4383"  [label = "ComponentRegistry\n(2.7%)"; penwidth = 2; ]; "ComponentRegistry_4383" -> central [label=1; weight=1; penwidth=0.4];
-	"Components_5143"  [label = "Components\n(0.04%)"; penwidth = 2; ]; "Components_5143" -> central [label=1; weight=1; penwidth=0.4];
-	"ConcreteEntityMetamodel_45029"  [label = "ConcreteEntityMetamodel\n(0.08%)"; penwidth = 2; ]; "ConcreteEntityMetamodel_45029" -> central [label=1; weight=1; penwidth=0.4];
-	"Configuration_4385"  [shape = "circle"; height=2; label = "Configuration\n(13.44%)"; penwidth = 2; ]; "Configuration_4385" -> central [label=1; weight=1; penwidth=0.4];
-	"ConfigurationExtension_4809"  [label = "ConfigurationExtension\n(0.6%)"; penwidth = 2; ]; "ConfigurationExtension_4809" -> central [label=1; weight=1; penwidth=0.4];
-	"ConfigurationExtensions_4687"  [label = "ConfigurationExtensions\n(0.14%)"; penwidth = 2; ]; "ConfigurationExtensions_4687" -> central [label=1; weight=1; penwidth=0.4];
-	"Converter_39461"  [shape = "circle"; height=2; label = "Converter\n(19.31%)"; penwidth = 2; ]; "Converter_39461" -> central [label=1; weight=1; penwidth=0.4];
-	"DispatchInterceptorRegistry_27160"  [label = "DispatchInterceptorRegistry\n(0.12%)"; penwidth = 2; ]; "DispatchInterceptorRegistry_27160" -> central [label=1; weight=1; penwidth=0.4];
-	"EntityCommandHandlingComponent_44011"  [label = "EntityCommandHandlingComponent\n(0.02%)"; penwidth = 2; ]; "EntityCommandHandlingComponent_44011" -> central [label=1; weight=1; penwidth=0.4];
-	"EntityLifecycleHandler_13230"  [label = "EntityLifecycleHandler\n(0.03%)"; penwidth = 2; ]; "EntityLifecycleHandler_13230" -> central [label=1; weight=1; penwidth=0.4];
-	"EntityMetamodel_43352"  [label = "EntityMetamodel\n(1.29%)"; penwidth = 2; ]; "EntityMetamodel_43352" -> central [label=1; weight=1; penwidth=0.4];
-	"EventAppender_20909"  [label = "EventAppender\n(0.26%)"; penwidth = 2; ]; "EventAppender_20909" -> central [label=1; weight=1; penwidth=0.4];
-	"EventGateway_22730"  [label = "EventGateway\n(0.02%)"; penwidth = 2; ]; "EventGateway_22730" -> central [label=1; weight=1; penwidth=0.4];
-	"EventHandlingComponent_20891"  [label = "EventHandlingComponent\n(0.96%)"; penwidth = 2; ]; "EventHandlingComponent_20891" -> central [label=1; weight=1; penwidth=0.4];
-	"EventProcessor_22733"  [label = "EventProcessor\n(0.2%)"; penwidth = 2; ]; "EventProcessor_22733" -> central [label=1; weight=1; penwidth=0.4];
-	"EventProcessorConfiguration_23812"  [label = "EventProcessorConfiguration\n(0.75%)"; penwidth = 2; ]; "EventProcessorConfiguration_23812" -> central [label=1; weight=1; penwidth=0.4];
-	"EventSink_22098"  [label = "EventSink\n(0.88%)"; penwidth = 2; ]; "EventSink_22098" -> central [label=1; weight=1; penwidth=0.4];
-	"EventStorageEngine_14508"  [label = "EventStorageEngine\n(0.13%)"; penwidth = 2; ]; "EventStorageEngine_14508" -> central [label=1; weight=1; penwidth=0.4];
-	"EventSubscribers_22016"  [label = "EventSubscribers\n(0.04%)"; penwidth = 2; ]; "EventSubscribers_22016" -> central [label=1; weight=1; penwidth=0.4];
-	"FieldChildEntityFieldDefinition_45166"  [label = "FieldChildEntityFieldDefinition\n(0.66%)"; penwidth = 5; ]; "FieldChildEntityFieldDefinition_45166" -> central [label=1; weight=1; penwidth=0.4];
-	"HandlerInterceptorRegistry_27863"  [label = "HandlerInterceptorRegistry\n(0.11%)"; penwidth = 2; ]; "HandlerInterceptorRegistry_27863" -> central [label=1; weight=1; penwidth=0.4];
-	"InitializingEntityEvolver_13239"  [label = "InitializingEntityEvolver\n(0.07%)"; penwidth = 2; ]; "InitializingEntityEvolver_13239" -> central [label=1; weight=1; penwidth=0.4];
-	"MessageMonitorRegistry_18882"  [label = "MessageMonitorRegistry\n(0.2%)"; penwidth = 2; ]; "MessageMonitorRegistry_18882" -> central [label=1; weight=1; penwidth=0.4];
-	"PolymorphicEntityMetamodel_43380"  [label = "PolymorphicEntityMetamodel\n(0.08%)"; penwidth = 2; ]; "PolymorphicEntityMetamodel_43380" -> central [label=1; weight=1; penwidth=0.4];
-	"ProcessorEventHandlingComponents_25060"  [label = "ProcessorEventHandlingComponents\n(0.07%)"; penwidth = 2; ]; "ProcessorEventHandlingComponents_25060" -> central [label=1; weight=1; penwidth=0.4];
-	"QueryBus_28329"  [label = "QueryBus\n(0.26%)"; penwidth = 2; ]; "QueryBus_28329" -> central [label=1; weight=1; penwidth=0.4];
-	"QueryGateway_29438"  [label = "QueryGateway\n(0.0%)"; penwidth = 5; ]; "QueryGateway_29438" -> central [label=1; weight=1; penwidth=0.4];
-	"ComponentDescriptor_3976"  [shape = "circle"; height=2; label = "ComponentDescriptor\n(20.5%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ComponentDescriptor_3976" [label=1; weight=1; penwidth=0.4; color = 5];
-	"PolymorphicEntityMetamodel_43380" -> "EntityMetamodel_43352" [label=33; weight=33; penwidth=0.3; color = 3]
-	"Components_5143" -> "Component_4108" [label=28; weight=28; penwidth=0.3; color = 3]
-	"ProcessorEventHandlingComponents_25060" -> "EventHandlingComponent_20891" [label=22; weight=22; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "EntityMetamodel_43352" [label=12; weight=12; penwidth=0.3; color = 3]
-	"EntityCommandHandlingComponent_44011" -> "EntityMetamodel_43352" [label=12; weight=12; penwidth=0.3; color = 3]
-	"EventProcessorConfiguration_23812" -> "ConfigurationExtensions_4687" [label=10; weight=10; penwidth=0.3; color = 3]
-	"ConfigurationExtensions_4687" -> "ConfigurationExtension_4809" [label=9; weight=9; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel_45029" -> "ComponentDescriptor_3976" [label=8; weight=8; penwidth=0.3; color = 3]
-	"FieldChildEntityFieldDefinition_45166" -> "ComponentDescriptor_3976" [label=6; weight=6; penwidth=0.3; color = 3]
-	"AnnotatedEntityIdResolver_43361" -> "ComponentDescriptor_3976" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AnnotationBasedEventCriteriaResolver_14742" -> "ComponentDescriptor_3976" [label=5; weight=5; penwidth=0.3; color = 3]
-	"EventProcessorConfiguration_23812" -> "Configuration_4385" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AnnotatedEntityIdResolver_43361" -> "AnnotatedEntityMetamodel_44009" [label=4; weight=4; penwidth=0.3; color = 3]
-	"DispatchInterceptorRegistry_27160" -> "Configuration_4385" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EntityCommandHandlingComponent_44011" -> "ComponentDescriptor_3976" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventAppender_20909" -> "EventSink_22098" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventProcessorConfiguration_23812" -> "ComponentDescriptor_3976" [label=4; weight=4; penwidth=0.3; color = 3]
-	"MessageMonitorRegistry_18882" -> "Configuration_4385" [label=4; weight=4; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel_43380" -> "ComponentDescriptor_3976" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "ComponentDescriptor_3976" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnnotationBasedEventCriteriaResolver_14742" -> "Configuration_4385" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AsyncRetryScheduler_35559" -> "ComponentDescriptor_3976" [label=3; weight=3; penwidth=0.3; color = 3]
-	"ConfigurationExtensions_4687" -> "ComponentDescriptor_3976" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventProcessorConfiguration_23812" -> "MessageMonitorRegistry_18882" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventProcessorConfiguration_23812" -> "HandlerInterceptorRegistry_27863" [label=3; weight=3; penwidth=0.3; color = 3]
-	"FilesystemStyleComponentDescriptor_3985" -> "Component_4108" [label=3; weight=3; penwidth=0.3; color = 3]
-	"HandlerInterceptorRegistry_27863" -> "Configuration_4385" [label=3; weight=3; penwidth=0.3; color = 3]
-	"InitializingEntityEvolver_13239" -> "ComponentDescriptor_3976" [label=3; weight=3; penwidth=0.3; color = 3]
-	"JacksonComponentDescriptor_3986" -> "Component_4108" [label=3; weight=3; penwidth=0.3; color = 3]
-	"CommandDispatcher_19797" -> "CommandGateway_19807" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Component_4108" -> "Configuration_4385" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Components_5143" -> "ComponentDescriptor_3976" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventProcessorConfiguration_23812" -> "EventProcessor_22733" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventProcessorConfiguration_23812" -> "ConfigurationExtension_4809" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventSubscribers_22016" -> "ComponentDescriptor_3976" [label=2; weight=2; penwidth=0.3; color = 3]
-	"FilesystemStyleComponentDescriptor_3985" -> "ComponentDescriptor_3976" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ProcessorEventHandlingComponents_25060" -> "ComponentDescriptor_3976" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "PolymorphicEntityMetamodel_43380" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ComponentFactory_5144" -> "Component_4108" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ComponentFactory_5144" -> "Configuration_4385" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ComponentRegistry_4383" -> "ComponentFactory_5144" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel_45029" -> "EntityMetamodel_43352" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EntityCommandHandlingComponent_44011" -> "CommandHandlingComponent_19800" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EntityMetamodel_43352" -> "PolymorphicEntityMetamodel_43380" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EntityMetamodel_43352" -> "ConcreteEntityMetamodel_45029" [label=1; weight=1; penwidth=0.3; color = 3]
-	"JacksonComponentDescriptor_3986" -> "ComponentDescriptor_3976" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 Java Type Authority\norg.axonframework.common.infra.ComponentDescriptor\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
+	central [label="🏛️ authority #5\nComponentDescriptor"];
+	"PooledStreamingEventProcessorConfiguration_6267"  [label = "PooledStreamingEventProcessorConfiguration\n(0.7%)"; penwidth = 2; ]; "PooledStreamingEventProcessorConfiguration_6267" -> central [label=20; weight=20; penwidth=0.7];
+	"SnapshottingEntityLifecycleHandler_44968"  [label = "SnapshottingEntityLifecycleHandler\n(0.01%)"; penwidth = 5; ]; "SnapshottingEntityLifecycleHandler_44968" -> central [label=10; weight=10; penwidth=0.5];
+	"ConcreteEntityMetamodel_34470"  [label = "ConcreteEntityMetamodel\n(0.13%)"; penwidth = 2; ]; "ConcreteEntityMetamodel_34470" -> central [label=9; weight=9; penwidth=0.5];
+	"PooledStreamingEventProcessor_6622"  [label = "PooledStreamingEventProcessor\n(0.02%)"; penwidth = 2; ]; "PooledStreamingEventProcessor_6622" -> central [label=8; weight=8; penwidth=0.5];
+	"DefaultComponentRegistry_27848"  [label = "DefaultComponentRegistry\n(0.27%)"; penwidth = 2; ]; "DefaultComponentRegistry_27848" -> central [label=7; weight=7; penwidth=0.5];
+	"FieldChildEntityFieldDefinition_34473"  [label = "FieldChildEntityFieldDefinition\n(0.9%)"; penwidth = 5; ]; "FieldChildEntityFieldDefinition_34473" -> central [label=6; weight=6; penwidth=0.5];
+	"SimpleEventHandlingComponent_2736"  [label = "SimpleEventHandlingComponent\n(0.05%)"; penwidth = 2; ]; "SimpleEventHandlingComponent_2736" -> central [label=6; weight=6; penwidth=0.5];
+	"SubscribingEventProcessor_9386"  [label = "SubscribingEventProcessor\n(0.08%)"; penwidth = 2; ]; "SubscribingEventProcessor_9386" -> central [label=6; weight=6; penwidth=0.5];
+	"AggregateBasedJpaEventStorageEngine_46036"  [label = "AggregateBasedJpaEventStorageEngine\n(0.26%)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_46036" -> central [label=5; weight=5; penwidth=0.5];
+	"AnnotatedCommandHandlingComponent_2057"  [label = "AnnotatedCommandHandlingComponent\n(0.02%)"; penwidth = 2; ]; "AnnotatedCommandHandlingComponent_2057" -> central [label=5; weight=5; penwidth=0.5];
+	"AnnotatedEntityIdResolver_33184"  [label = "AnnotatedEntityIdResolver\n(0.04%)"; penwidth = 2; ]; "AnnotatedEntityIdResolver_33184" -> central [label=5; weight=5; penwidth=0.5];
+	"AnnotatedEventHandlingComponent_3140"  [label = "AnnotatedEventHandlingComponent\n(0.08%)"; penwidth = 2; ]; "AnnotatedEventHandlingComponent_3140" -> central [label=5; weight=5; penwidth=0.5];
+	"AnnotatedQueryHandlingComponent_11513"  [label = "AnnotatedQueryHandlingComponent\n(0.02%)"; penwidth = 2; ]; "AnnotatedQueryHandlingComponent_11513" -> central [label=5; weight=5; penwidth=0.5];
+	"AnnotationBasedEventCriteriaResolver_44040"  [label = "AnnotationBasedEventCriteriaResolver\n(0.24%)"; penwidth = 2; ]; "AnnotationBasedEventCriteriaResolver_44040" -> central [label=5; weight=5; penwidth=0.5];
+	"DefaultCommandGateway_1855"  [label = "DefaultCommandGateway\n(0.0%)"; penwidth = 5; ]; "DefaultCommandGateway_1855" -> central [label=5; weight=5; penwidth=0.5];
+	"DefaultDispatchInterceptorRegistry_15777"  [label = "DefaultDispatchInterceptorRegistry\n(0.33%)"; penwidth = 2; ]; "DefaultDispatchInterceptorRegistry_15777" -> central [label=5; weight=5; penwidth=0.5];
+	"DefaultMessageMonitorRegistry_949"  [label = "DefaultMessageMonitorRegistry\n(0.34%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry_949" -> central [label=5; weight=5; penwidth=0.5];
+	"InterceptingQueryBus_11430"  [label = "InterceptingQueryBus\n(0.0%)"; penwidth = 5; ]; "InterceptingQueryBus_11430" -> central [label=5; weight=5; penwidth=0.5];
+	"PolymorphicEntityMetamodel_33261"  [label = "PolymorphicEntityMetamodel\n(0.11%)"; penwidth = 2; ]; "PolymorphicEntityMetamodel_33261" -> central [label=5; weight=5; penwidth=0.5];
+	"SimpleEntityLifecycleHandler_42702"  [label = "SimpleEntityLifecycleHandler\n(0.02%)"; penwidth = 2; ]; "SimpleEntityLifecycleHandler_42702" -> central [label=5; weight=5; penwidth=0.5];
+	"SimpleQueryUpdateEmitter_12420"  [label = "SimpleQueryUpdateEmitter\n(0.05%)"; penwidth = 2; ]; "SimpleQueryUpdateEmitter_12420" -> central [label=5; weight=5; penwidth=0.5];
+	"SimpleRepository_34793"  [label = "SimpleRepository\n(0.26%)"; penwidth = 2; ]; "SimpleRepository_34793" -> central [label=5; weight=5; penwidth=0.5];
+	"AbstractComponent_28381"  [label = "AbstractComponent\n(0.34%)"; penwidth = 2; ]; "AbstractComponent_28381" -> central [label=4; weight=4; penwidth=0.5];
+	"AggregateBasedAxonServerEventStorageEngine_39884"  [label = "AggregateBasedAxonServerEventStorageEngine\n(0.02%)"; penwidth = 2; ]; "AggregateBasedAxonServerEventStorageEngine_39884" -> central [label=4; weight=4; penwidth=0.5];
+	"AxonServerCommandBusConnector_40532"  [label = "AxonServerCommandBusConnector\n(0.26%)"; penwidth = 2; ]; "AxonServerCommandBusConnector_40532" -> central [label=4; weight=4; penwidth=0.5];
+	"AxonServerEventStorageEngine_39198"  [label = "AxonServerEventStorageEngine\n(0.12%)"; penwidth = 2; ]; "AxonServerEventStorageEngine_39198" -> central [label=4; weight=4; penwidth=0.5];
+	"AxonServerQueryBusConnector_37617"  [label = "AxonServerQueryBusConnector\n(0.37%)"; penwidth = 2; ]; "AxonServerQueryBusConnector_37617" -> central [label=4; weight=4; penwidth=0.5];
+	"DecoratedComponent_29369"  [label = "DecoratedComponent\n(0.04%)"; penwidth = 2; ]; "DecoratedComponent_29369" -> central [label=4; weight=4; penwidth=0.5];
+	"DefaultHandlerInterceptorRegistry_16487"  [label = "DefaultHandlerInterceptorRegistry\n(0.27%)"; penwidth = 2; ]; "DefaultHandlerInterceptorRegistry_16487" -> central [label=4; weight=4; penwidth=0.5];
+	"DefaultQueryGateway_12419"  [label = "DefaultQueryGateway\n(0.02%)"; penwidth = 2; ]; "DefaultQueryGateway_12419" -> central [label=4; weight=4; penwidth=0.5];
+	"EntityCommandHandlingComponent_33182"  [label = "EntityCommandHandlingComponent\n(0.02%)"; penwidth = 2; ]; "EntityCommandHandlingComponent_33182" -> central [label=4; weight=4; penwidth=0.5];
+	"EventProcessorConfiguration_6195"  [label = "EventProcessorConfiguration\n(1.02%)"; penwidth = 2; ]; "EventProcessorConfiguration_6195" -> central [label=4; weight=4; penwidth=0.5];
+	"EventSourcingRepository_42644"  [label = "EventSourcingRepository\n(0.01%)"; penwidth = 5; ]; "EventSourcingRepository_42644" -> central [label=4; weight=4; penwidth=0.5];
+	"InMemoryRepository_35684"  [label = "InMemoryRepository\n(0.0%)"; penwidth = 5; ]; "InMemoryRepository_35684" -> central [label=4; weight=4; penwidth=0.5];
+	"InterceptingCommandBus_1851"  [label = "InterceptingCommandBus\n(0.0%)"; penwidth = 5; ]; "InterceptingCommandBus_1851" -> central [label=4; weight=4; penwidth=0.5];
+	"InterceptingEventBus_10419"  [label = "InterceptingEventBus\n(0.05%)"; penwidth = 2; ]; "InterceptingEventBus_10419" -> central [label=4; weight=4; penwidth=0.5];
+	"InterceptingEventStore_46028"  [label = "InterceptingEventStore\n(0.06%)"; penwidth = 2; ]; "InterceptingEventStore_46028" -> central [label=4; weight=4; penwidth=0.5];
+	"MetadataEntityIdResolver_35414"  [label = "MetadataEntityIdResolver\n(0.0%)"; penwidth = 5; ]; "MetadataEntityIdResolver_35414" -> central [label=4; weight=4; penwidth=0.5];
+	"MicrometerSpanFactory_30868"  [label = "MicrometerSpanFactory\n(0.1%)"; penwidth = 2; ]; "MicrometerSpanFactory_30868" -> central [label=4; weight=4; penwidth=0.5];
+	"ProcessingContextEventAppender_4196"  [label = "ProcessingContextEventAppender\n(0.08%)"; penwidth = 2; ]; "ProcessingContextEventAppender_4196" -> central [label=4; weight=4; penwidth=0.5];
+	"PooledStreamingEventProcessor_6622" -> "PooledStreamingEventProcessorConfiguration_6267" [label=32; weight=32; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessorConfiguration_6267" -> "EventProcessorConfiguration_6195" [label=15; weight=15; penwidth=0.3; color = 3]
+	"AnnotatedEventHandlingComponent_3140" -> "SimpleEventHandlingComponent_2736" [label=14; weight=14; penwidth=0.3; color = 3]
+	"InMemoryRepository_35684" -> "SimpleRepository_34793" [label=9; weight=9; penwidth=0.3; color = 3]
+	"DecoratedComponent_29369" -> "AbstractComponent_28381" [label=4; weight=4; penwidth=0.3; color = 3]
+	"InterceptingEventStore_46028" -> "InterceptingEventBus_10419" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PolymorphicEntityMetamodel_33261" -> "ConcreteEntityMetamodel_34470" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventSourcingRepository_42644" -> "SimpleEntityLifecycleHandler_42702" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessorConfiguration_6267" -> "PooledStreamingEventProcessor_6622" [label=2; weight=2; penwidth=0.3; color = 3]
 }

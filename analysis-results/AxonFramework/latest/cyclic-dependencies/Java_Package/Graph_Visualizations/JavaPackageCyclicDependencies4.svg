@@ -26,7 +26,7 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="399.58,-50.11 401.94,-44.21 396.41,-47.35 399.58,-50.11"/>
 </g>
 <!-- CommandDispatcherParameterResolverFactory&#45;&gt;ParameterResolverFactory -->
-<g id="edge11" class="edge">
+<g id="edge14" class="edge">
 <title>CommandDispatcherParameterResolverFactory&#45;&gt;ParameterResolverFactory</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M265.65,-420.9C302.01,-325.48 312.01,-312.4 459.99,-155.43"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="461.3,-157.1 463.88,-151.3 458.24,-154.22 461.3,-157.1"/>
@@ -44,7 +44,7 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="323.59,-154.31 319.94,-149.1 319.55,-155.45 323.59,-154.31"/>
 </g>
 <!-- AnnotatedCommandHandlingComponent&#45;&gt;ParameterResolverFactory -->
-<g id="edge13" class="edge">
+<g id="edge12" class="edge">
 <title>AnnotatedCommandHandlingComponent&#45;&gt;ParameterResolverFactory</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M526.03,-382.19C551.62,-286.13 549.96,-273.61 493.06,-157.38"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="494.99,-156.55 490.47,-152.09 491.22,-158.4 494.99,-156.55"/>
@@ -68,13 +68,13 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="575.32,-147.77 580.11,-143.59 573.76,-143.87 575.32,-147.77"/>
 </g>
 <!-- CommandDispatcherParameterResolverFactory$1&#45;&gt;ParameterResolver -->
-<g id="edge12" class="edge">
+<g id="edge11" class="edge">
 <title>CommandDispatcherParameterResolverFactory$1&#45;&gt;ParameterResolver</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M304.18,-337.08C306.05,-160.34 309.03,-145.3 397.29,-48.42"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="398.83,-49.85 401.33,-44 395.73,-47.02 398.83,-49.85"/>
 </g>
 <!-- MethodCommandHandlerDefinition$MethodCommandHandlingMember&#45;&gt;WrappedMessageHandlingMember -->
-<g id="edge15" class="edge">
+<g id="edge13" class="edge">
 <title>MethodCommandHandlerDefinition$MethodCommandHandlingMember&#45;&gt;WrappedMessageHandlingMember</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M655.15,-299.75C633.17,-257.95 622.42,-247.83 553.66,-206.58"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="555.04,-204.96 548.81,-203.68 552.88,-208.57 555.04,-204.96"/>
@@ -104,7 +104,7 @@
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="432.11,-152.28 437.08,-148.32 430.73,-148.31 432.11,-152.28"/>
 </g>
 <!-- CommandHandlingMember&#45;&gt;MessageHandlingMember -->
-<g id="edge14" class="edge">
+<g id="edge15" class="edge">
 <title>CommandHandlingMember&#45;&gt;MessageHandlingMember</title>
 <path fill="none" stroke="#6699cc" stroke-width="0.5" d="M468.58,-432.36C360.22,-348.58 353.5,-333.94 319.35,-155.03"/>
 <polygon fill="#6699cc" stroke="#6699cc" stroke-width="0.5" points="321.46,-154.84 318.27,-149.34 317.33,-155.63 321.46,-154.84"/>

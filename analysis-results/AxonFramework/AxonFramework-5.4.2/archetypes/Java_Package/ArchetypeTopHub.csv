@@ -1,0 +1,6 @@
+"projectName","shortCodeUnitName","codeUnitName","localClusteringCoefficient","degree","incomingDependencies","outgoingDependencies","rank","Source Cypher File: domains/archetypes/labels/ArchetypeHub.cypher"
+"axon-common-5.4.2","annotation","org.axonframework.common.annotation",0.12409488139825219,7503,7498,5,1,""
+"axon-common-5.4.2","infra","org.axonframework.common.infra",0.12598870056497175,1785,1758,27,2,""
+"axon-messaging-5.4.2","unitofwork","org.axonframework.messaging.core.unitofwork",0.13482501434308664,20878,20740,138,3,""
+"axon-common-5.4.2","common","org.axonframework.common",0.14907407407407408,1113,1081,32,4,""
+"axon-messaging-5.4.2","core","org.axonframework.messaging.core",0.15221863062004115,18023,17579,444,5,""

@@ -12,33 +12,41 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 Java Type Bridge\norg.axonframework.test.util.RecordingMessageMonitor$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nRecordingMessageMonitor$1"];
-	"RecordingMessageMonitor_42641" [label = "RecordingMessageMonitor"; ]; "RecordingMessageMonitor_42641" -> central [label=3; weight=3; penwidth=0.4];
-	"RecordingMessageMonitor_42641" [label = "RecordingMessageMonitor"; color = 5; fillcolor = 1; ]; central -> "RecordingMessageMonitor_42641" [label=8; weight=8; penwidth=0.5; color = 5];
-	"MessageMonitorReport_41700" [label = "MessageMonitorReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport_41700" [label=6; weight=6; penwidth=0.5; color = 5];
-	"MessageMonitor$MonitorCallback_18878" [label = "MessageMonitor$\nMonitorCallback"; color = 5; fillcolor = 1; ]; central -> "MessageMonitor$MonitorCallback_18878" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Message_18540" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_18540" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report_41685" [label = "MessageMonitorReport$\nReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report_41685" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Failure_41688" [label = "MessageMonitorReport$\nReport$\nFailure"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Failure_41688" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Ignored_41687" [label = "MessageMonitorReport$\nReport$\nIgnored"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Ignored_41687" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Success_41686" [label = "MessageMonitorReport$\nReport$\nSuccess"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Success_41686" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport_41700" -> "MessageMonitorReport$Report_41685" [label=8; weight=8; penwidth=0.3; color = 3]
-	"MessageMonitorReport_41700" -> "MessageMonitorReport$Report$Failure_41688" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MessageMonitorReport_41700" -> "MessageMonitorReport$Report$Ignored_41687" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MessageMonitorReport_41700" -> "MessageMonitorReport$Report$Success_41686" [label=7; weight=7; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_42641" -> "Message_18540" [label=5; weight=5; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_42641" -> "MessageMonitorReport_41700" [label=5; weight=5; penwidth=0.3; color = 3]
-	"MessageMonitorReport_41700" -> "Message_18540" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_41688" -> "Message_18540" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_41687" -> "Message_18540" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_41686" -> "Message_18540" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_41688" -> "MessageMonitorReport$Report_41685" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_41687" -> "MessageMonitorReport$Report_41685" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_41686" -> "MessageMonitorReport$Report_41685" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_42641" -> "MessageMonitor$MonitorCallback_18878" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_41685" -> "Message_18540" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_41685" -> "MessageMonitorReport$Report$Success_41686" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_41685" -> "MessageMonitorReport$Report$Ignored_41687" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_41685" -> "MessageMonitorReport$Report$Failure_41688" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 Java Type Bridge\norg.axonframework.messaging.eventstreaming.OrEventCriteria\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nOrEventCriteria"];
+	"TagAndTypeFilteredEventCriteria_10295" [label = "TagAndTypeFilteredEventCriteria"; ]; "TagAndTypeFilteredEventCriteria_10295" -> central [label=5; weight=5; penwidth=0.5];
+	"TagFilteredEventCriteria_10296" [label = "TagFilteredEventCriteria"; ]; "TagFilteredEventCriteria_10296" -> central [label=5; weight=5; penwidth=0.5];
+	"EventCriteria_6618" [label = "EventCriteria"; ]; "EventCriteria_6618" -> central [label=4; weight=4; penwidth=0.5];
+	"EventTypeRestrictableOrEventCriteria_10414" [label = "EventTypeRestrictableOrEventCriteria"; ]; "EventTypeRestrictableOrEventCriteria_10414" -> central [label=2; weight=2; penwidth=0.4];
+	"EventCriteria_6618" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_6618" [label=12; weight=12; penwidth=0.6; color = 5];
+	"QualifiedName_1913" [label = "QualifiedName"; color = 5; fillcolor = 1; ]; central -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.4; color = 5];
+	"AnyEvent_10421" [label = "AnyEvent"; color = 5; fillcolor = 1; ]; central -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.4; color = 5];
+	"EventCriterion_10293" [label = "EventCriterion"; color = 5; fillcolor = 1; ]; central -> "EventCriterion_10293" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Tag_10333" [label = "Tag"; color = 5; fillcolor = 1; ]; central -> "Tag_10333" [label=1; weight=1; penwidth=0.4; color = 5];
+	"EventCriteria_6618" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_10295" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_10295" -> "QualifiedName_1913" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "EventCriteria_6618" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AnyEvent_10421" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventTypeRestrictableOrEventCriteria_10414" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_10295" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventCriteria_6618" -> "EventCriterion_10293" [label=3; weight=3; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "QualifiedName_1913" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AnyEvent_10421" -> "TagAndTypeFilteredEventCriteria_10295" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnyEvent_10421" -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.3; color = 3]
+	"EventCriteria_6618" -> "TagFilteredEventCriteria_10296" [label=2; weight=2; penwidth=0.3; color = 3]
+	"EventCriteria_6618" -> "AnyEvent_10421" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_10295" -> "EventCriterion_10293" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "EventCriterion_10293" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "TagAndTypeFilteredEventCriteria_10295" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnyEvent_10421" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnyEvent_10421" -> "EventCriterion_10293" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventCriteria_6618" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventCriterion_10293" -> "EventCriteria_6618" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventCriterion_10293" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventCriterion_10293" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventTypeRestrictableOrEventCriteria_10414" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_10295" -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10296" -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -12,122 +12,120 @@ strict digraph TopBottleneck4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 Java Type Bottleneck\norg.axonframework.messaging.core.QualifiedName\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
-	central [label="🔒 bottleneck #4\nQualifiedName"];
-	"MessageType_19165"  [label = "MessageType\n(4159.61)"; penwidth = 5; ]; "MessageType_19165" -> central [label=15; weight=15; penwidth=0.6];
-	"AnnotatedEntityMetamodel_44009"  [label = "AnnotatedEntityMetamodel\n(3527.97)"; penwidth = 5; ]; "AnnotatedEntityMetamodel_44009" -> central [label=11; weight=11; penwidth=0.6];
-	"ConcreteEntityMetamodel_45029"  [label = "ConcreteEntityMetamodel\n(392.86)"; penwidth = 2; ]; "ConcreteEntityMetamodel_45029" -> central [label=10; weight=10; penwidth=0.5];
-	"AxonServerSnapshotStore_8996"  [label = "AxonServerSnapshotStore\n(31.2)"; penwidth = 2; ]; "AxonServerSnapshotStore_8996" -> central [label=7; weight=7; penwidth=0.5];
-	"SimpleCommandHandlingComponent_19829"  [label = "SimpleCommandHandlingComponent\n(21.0)"; penwidth = 2; ]; "SimpleCommandHandlingComponent_19829" -> central [label=7; weight=7; penwidth=0.5];
-	"SimpleEventHandlingComponent_20875"  [label = "SimpleEventHandlingComponent\n(136.0)"; penwidth = 2; ]; "SimpleEventHandlingComponent_20875" -> central [label=7; weight=7; penwidth=0.5];
-	"SimpleQueryUpdateEmitter_29404"  [label = "SimpleQueryUpdateEmitter\n(65.5)"; penwidth = 2; ]; "SimpleQueryUpdateEmitter_29404" -> central [label=7; weight=7; penwidth=0.5];
-	"AnnotatedEventHandlingComponent_21050"  [label = "AnnotatedEventHandlingComponent\n(498.97)"; penwidth = 2; ]; "AnnotatedEventHandlingComponent_21050" -> central [label=6; weight=6; penwidth=0.5];
-	"PolymorphicEntityMetamodel_43380"  [label = "PolymorphicEntityMetamodel\n(1055.84)"; penwidth = 5; ]; "PolymorphicEntityMetamodel_43380" -> central [label=6; weight=6; penwidth=0.5];
-	"PolymorphicEntityMetamodel$Builder_45168"  [label = "PolymorphicEntityMetamodel$\nBuilder\n(0.0)"; penwidth = 2; ]; "PolymorphicEntityMetamodel$Builder_45168" -> central [label=6; weight=6; penwidth=0.5];
-	"SimpleQueryHandlingComponent_28335"  [label = "SimpleQueryHandlingComponent\n(16.0)"; penwidth = 2; ]; "SimpleQueryHandlingComponent_28335" -> central [label=6; weight=6; penwidth=0.5];
-	"ConcreteEntityMetamodel$Builder_45163"  [label = "ConcreteEntityMetamodel$\nBuilder\n(62.0)"; penwidth = 2; ]; "ConcreteEntityMetamodel$Builder_45163" -> central [label=5; weight=5; penwidth=0.5];
-	"RecordingCommandBus_40544"  [label = "RecordingCommandBus\n(126.0)"; penwidth = 2; ]; "RecordingCommandBus_40544" -> central [label=5; weight=5; penwidth=0.5];
-	"TagAndTypeFilteredEventCriteria_28343"  [label = "TagAndTypeFilteredEventCriteria\n(0.0)"; penwidth = 2; ]; "TagAndTypeFilteredEventCriteria_28343" -> central [label=5; weight=5; penwidth=0.5];
-	"AnnotatedCommandHandlingComponent_19953"  [label = "AnnotatedCommandHandlingComponent\n(298.92)"; penwidth = 2; ]; "AnnotatedCommandHandlingComponent_19953" -> central [label=4; weight=4; penwidth=0.5];
-	"AnnotatedQueryHandlingComponent_28389"  [label = "AnnotatedQueryHandlingComponent\n(318.75)"; penwidth = 2; ]; "AnnotatedQueryHandlingComponent_28389" -> central [label=4; weight=4; penwidth=0.5];
-	"AnnotationMessageTypeResolver_30475"  [label = "AnnotationMessageTypeResolver\n(272.5)"; penwidth = 2; ]; "AnnotationMessageTypeResolver_30475" -> central [label=4; weight=4; penwidth=0.5];
-	"AxonServerCommandBusConnector_12564"  [label = "AxonServerCommandBusConnector\n(109.0)"; penwidth = 2; ]; "AxonServerCommandBusConnector_12564" -> central [label=4; weight=4; penwidth=0.5];
-	"AxonServerQueryBusConnector_10516"  [label = "AxonServerQueryBusConnector\n(269.25)"; penwidth = 2; ]; "AxonServerQueryBusConnector_10516" -> central [label=4; weight=4; penwidth=0.5];
-	"InMemorySnapshotStore_14712"  [label = "InMemorySnapshotStore\n(0.0)"; penwidth = 2; ]; "InMemorySnapshotStore_14712" -> central [label=4; weight=4; penwidth=0.5];
-	"PolymorphicEntityMetamodelBuilder_44045"  [label = "PolymorphicEntityMetamodelBuilder\n(247.5)"; penwidth = 2; ]; "PolymorphicEntityMetamodelBuilder_44045" -> central [label=4; weight=4; penwidth=0.5];
-	"QueryUpdateEmitter_27869"  [label = "QueryUpdateEmitter\n(237.67)"; penwidth = 2; ]; "QueryUpdateEmitter_27869" -> central [label=4; weight=4; penwidth=0.5];
-	"SimpleCommandBus_20883"  [label = "SimpleCommandBus\n(25.95)"; penwidth = 2; ]; "SimpleCommandBus_20883" -> central [label=4; weight=4; penwidth=0.5];
-	"SimpleCommandHandlingModule_20890"  [label = "SimpleCommandHandlingModule\n(152.42)"; penwidth = 2; ]; "SimpleCommandHandlingModule_20890" -> central [label=4; weight=4; penwidth=0.5];
-	"SimpleQueryHandlingModule_30378"  [label = "SimpleQueryHandlingModule\n(154.42)"; penwidth = 2; ]; "SimpleQueryHandlingModule_30378" -> central [label=4; weight=4; penwidth=0.5];
-	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652"  [label = "AnnotationBasedEventSourcedEntityFactory$\nScannedEntityCreator\n(0.0)"; penwidth = 2; ]; "AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652" -> central [label=3; weight=3; penwidth=0.4];
-	"CommandHandlerRegistry_20006"  [label = "CommandHandlerRegistry\n(258.33)"; penwidth = 2; ]; "CommandHandlerRegistry_20006" -> central [label=3; weight=3; penwidth=0.4];
-	"EntityMetamodel_43352"  [label = "EntityMetamodel\n(1436.24)"; penwidth = 5; ]; "EntityMetamodel_43352" -> central [label=3; weight=3; penwidth=0.4];
-	"EventHandlerRegistry_20892"  [label = "EventHandlerRegistry\n(18.17)"; penwidth = 2; ]; "EventHandlerRegistry_20892" -> central [label=3; weight=3; penwidth=0.4];
-	"EventTypeRestrictableEventCriteria_25071"  [label = "EventTypeRestrictableEventCriteria\n(563.28)"; penwidth = 2; ]; "EventTypeRestrictableEventCriteria_25071" -> central [label=3; weight=3; penwidth=0.4];
-	"PooledStreamingEventProcessorConfiguration_24091"  [label = "PooledStreamingEventProcessorConfiguration\n(1170.67)"; penwidth = 5; ]; "PooledStreamingEventProcessorConfiguration_24091" -> central [label=3; weight=3; penwidth=0.4];
-	"ProcessorEventHandlingComponents_25060"  [label = "ProcessorEventHandlingComponents\n(206.0)"; penwidth = 2; ]; "ProcessorEventHandlingComponents_25060" -> central [label=3; weight=3; penwidth=0.4];
-	"QueryHandlerRegistry_27866"  [label = "QueryHandlerRegistry\n(109.17)"; penwidth = 2; ]; "QueryHandlerRegistry_27866" -> central [label=3; weight=3; penwidth=0.4];
-	"SimpleEntityEvolvingComponent_44006"  [label = "SimpleEntityEvolvingComponent\n(0.0)"; penwidth = 2; ]; "SimpleEntityEvolvingComponent_44006" -> central [label=3; weight=3; penwidth=0.4];
-	"SimpleQueryBus_29406"  [label = "SimpleQueryBus\n(59.65)"; penwidth = 2; ]; "SimpleQueryBus_29406" -> central [label=3; weight=3; penwidth=0.4];
-	"SourcingStrategy$Snapshot_14702"  [label = "SourcingStrategy$\nSnapshot\n(26.0)"; penwidth = 2; ]; "SourcingStrategy$Snapshot_14702" -> central [label=3; weight=3; penwidth=0.4];
-	"TagFilteredEventCriteria_28344"  [label = "TagFilteredEventCriteria\n(319.83)"; penwidth = 2; ]; "TagFilteredEventCriteria_28344" -> central [label=3; weight=3; penwidth=0.4];
-	"AggregateBasedJpaEventStorageEngine_16803"  [label = "AggregateBasedJpaEventStorageEngine\n(280.25)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_16803" -> central [label=2; weight=2; penwidth=0.4];
-	"AnnotationBasedEntityEvolvingComponent_44008"  [label = "AnnotationBasedEntityEvolvingComponent\n(414.04)"; penwidth = 2; ]; "AnnotationBasedEntityEvolvingComponent_44008" -> central [label=2; weight=2; penwidth=0.4];
-	"AnyEvent_28331"  [label = "AnyEvent\n(380.73)"; penwidth = 2; ]; "AnyEvent_28331" -> central [label=2; weight=2; penwidth=0.4];
-	"StringUtils_1930"  [label = "StringUtils\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StringUtils_1930" [label=4; weight=4; penwidth=0.5; color = 5];
-	"Assert_1934"  [label = "Assert\n(235.27)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Assert_1934" [label=2; weight=2; penwidth=0.4; color = 5];
-	"ReflectionUtils_1659"  [label = "ReflectionUtils\n(4488.47)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ReflectionUtils_1659" [label=1; weight=1; penwidth=0.4; color = 5];
-	"PolymorphicEntityMetamodel_43380" -> "EntityMetamodel_43352" [label=33; weight=33; penwidth=0.3; color = 3]
-	"AnnotatedEventHandlingComponent_21050" -> "SimpleEventHandlingComponent_20875" [label=14; weight=14; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel$Builder_45168" -> "EntityMetamodel_43352" [label=14; weight=14; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "EntityMetamodel_43352" [label=12; weight=12; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel_43380" -> "MessageType_19165" [label=7; weight=7; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel$Builder_45168" -> "PolymorphicEntityMetamodelBuilder_44045" [label=6; weight=6; penwidth=0.3; color = 3]
-	"AnnotatedCommandHandlingComponent_19953" -> "SimpleCommandHandlingComponent_19829" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AnnotatedQueryHandlingComponent_28389" -> "SimpleQueryHandlingComponent_28335" [label=5; weight=5; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel_45029" -> "MessageType_19165" [label=5; weight=5; penwidth=0.3; color = 3]
-	"SimpleCommandHandlingModule_20890" -> "SimpleCommandHandlingComponent_19829" [label=5; weight=5; penwidth=0.3; color = 3]
-	"SimpleQueryHandlingModule_30378" -> "SimpleQueryHandlingComponent_28335" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "ReflectionUtils_1659" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "PolymorphicEntityMetamodelBuilder_44045" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "AnnotationBasedEntityEvolvingComponent_44008" [label=4; weight=4; penwidth=0.3; color = 3]
-	"ReflectionUtils_1659" -> "Assert_1934" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "MessageType_19165" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnnotationMessageTypeResolver_30475" -> "MessageType_19165" [label=3; weight=3; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel_45029" -> "ConcreteEntityMetamodel$Builder_45163" [label=3; weight=3; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel_43380" -> "PolymorphicEntityMetamodel$Builder_45168" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SimpleCommandHandlingComponent_19829" -> "CommandHandlerRegistry_20006" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SimpleEventHandlingComponent_20875" -> "EventHandlerRegistry_20892" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SimpleQueryHandlingComponent_28335" -> "QueryHandlerRegistry_27866" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SimpleQueryUpdateEmitter_29404" -> "MessageType_19165" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine_16803" -> "MessageType_19165" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "Assert_1934" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotationBasedEntityEvolvingComponent_44008" -> "MessageType_19165" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652" -> "ReflectionUtils_1659" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnyEvent_28331" -> "TagAndTypeFilteredEventCriteria_28343" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel$Builder_45163" -> "EntityMetamodel_43352" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel$Builder_45163" -> "ConcreteEntityMetamodel_45029" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageType_19165" -> "Assert_1934" [label=2; weight=2; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel$Builder_45168" -> "PolymorphicEntityMetamodel_43380" [label=2; weight=2; penwidth=0.3; color = 3]
-	"QueryUpdateEmitter_27869" -> "SimpleQueryUpdateEmitter_29404" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RecordingCommandBus_40544" -> "MessageType_19165" [label=2; weight=2; penwidth=0.3; color = 3]
-	"SimpleEventHandlingComponent_20875" -> "MessageType_19165" [label=2; weight=2; penwidth=0.3; color = 3]
-	"SimpleQueryBus_29406" -> "MessageType_19165" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_28344" -> "TagAndTypeFilteredEventCriteria_28343" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotatedCommandHandlingComponent_19953" -> "StringUtils_1930" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedCommandHandlingComponent_19953" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_44009" -> "PolymorphicEntityMetamodel_43380" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedEventHandlingComponent_21050" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedEventHandlingComponent_21050" -> "StringUtils_1930" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedQueryHandlingComponent_28389" -> "StringUtils_1930" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedQueryHandlingComponent_28389" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotationMessageTypeResolver_30475" -> "StringUtils_1930" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnyEvent_28331" -> "EventTypeRestrictableEventCriteria_25071" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Assert_1934" -> "StringUtils_1930" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AxonServerCommandBusConnector_12564" -> "Assert_1934" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel_45029" -> "EntityMetamodel_43352" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EntityMetamodel_43352" -> "PolymorphicEntityMetamodel_43380" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EntityMetamodel_43352" -> "ConcreteEntityMetamodel_45029" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EntityMetamodel_43352" -> "PolymorphicEntityMetamodelBuilder_44045" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventTypeRestrictableEventCriteria_25071" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageType_19165" -> "StringUtils_1930" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel_43380" -> "PolymorphicEntityMetamodelBuilder_44045" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel$Builder_45168" -> "ConcreteEntityMetamodel_45029" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodelBuilder_44045" -> "EntityMetamodel_43352" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessorConfiguration_24091" -> "EventTypeRestrictableEventCriteria_25071" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ProcessorEventHandlingComponents_25060" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingCommandBus_40544" -> "CommandHandlerRegistry_20006" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleCommandBus_20883" -> "CommandHandlerRegistry_20006" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleCommandBus_20883" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleCommandHandlingComponent_19829" -> "Assert_1934" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleCommandHandlingComponent_19829" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleEntityEvolvingComponent_44006" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleEventHandlingComponent_20875" -> "Assert_1934" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleQueryBus_29406" -> "QueryHandlerRegistry_27866" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleQueryHandlingComponent_28335" -> "Assert_1934" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleQueryHandlingComponent_28335" -> "MessageType_19165" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SimpleQueryUpdateEmitter_29404" -> "QueryUpdateEmitter_27869" [label=1; weight=1; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_28343" -> "AnyEvent_28331" [label=1; weight=1; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_28344" -> "AnyEvent_28331" [label=1; weight=1; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_28344" -> "EventTypeRestrictableEventCriteria_25071" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 Java Type Bottleneck\norg.axonframework.messaging.core.MessageType\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
+	central [label="🔒 bottleneck #4\nMessageType"];
+	"QueryConverter_37611"  [label = "QueryConverter\n(304.17)"; penwidth = 2; ]; "QueryConverter_37611" -> central [label=15; weight=15; penwidth=0.6];
+	"CommandConverter_40534"  [label = "CommandConverter\n(143.5)"; penwidth = 2; ]; "CommandConverter_40534" -> central [label=10; weight=10; penwidth=0.5];
+	"GenericMessage_2343"  [label = "GenericMessage\n(1301.83)"; penwidth = 5; ]; "GenericMessage_2343" -> central [label=7; weight=7; penwidth=0.5];
+	"PolymorphicEntityMetamodel_33261"  [label = "PolymorphicEntityMetamodel\n(620.53)"; penwidth = 2; ]; "PolymorphicEntityMetamodel_33261" -> central [label=7; weight=7; penwidth=0.5];
+	"GenericResultMessage_2340"  [label = "GenericResultMessage\n(176.0)"; penwidth = 2; ]; "GenericResultMessage_2340" -> central [label=6; weight=6; penwidth=0.5];
+	"AnnotationMessageTypeResolver_14413"  [label = "AnnotationMessageTypeResolver\n(59.0)"; penwidth = 2; ]; "AnnotationMessageTypeResolver_14413" -> central [label=5; weight=5; penwidth=0.5];
+	"ConcreteEntityMetamodel_34470"  [label = "ConcreteEntityMetamodel\n(1193.67)"; penwidth = 5; ]; "ConcreteEntityMetamodel_34470" -> central [label=5; weight=5; penwidth=0.5];
+	"MessageTypeResolver_1909"  [label = "MessageTypeResolver\n(828.12)"; penwidth = 5; ]; "MessageTypeResolver_1909" -> central [label=5; weight=5; penwidth=0.5];
+	"AnnotationBasedEventSourcedEntityFactory_42728"  [label = "AnnotationBasedEventSourcedEntityFactory\n(172.17)"; penwidth = 2; ]; "AnnotationBasedEventSourcedEntityFactory_42728" -> central [label=4; weight=4; penwidth=0.5];
+	"EventTypeResolver_46183"  [label = "EventTypeResolver\n(110.5)"; penwidth = 2; ]; "EventTypeResolver_46183" -> central [label=4; weight=4; penwidth=0.5];
+	"GenericCommandResultMessage_1914"  [label = "GenericCommandResultMessage\n(812.23)"; penwidth = 5; ]; "GenericCommandResultMessage_1914" -> central [label=4; weight=4; penwidth=0.5];
+	"GenericQueryResponseMessage_11444"  [label = "GenericQueryResponseMessage\n(71.67)"; penwidth = 2; ]; "GenericQueryResponseMessage_11444" -> central [label=4; weight=4; penwidth=0.5];
+	"LoggingInterceptor_16453"  [label = "LoggingInterceptor\n(0.0)"; penwidth = 2; ]; "LoggingInterceptor_16453" -> central [label=4; weight=4; penwidth=0.5];
+	"NamespaceMessageTypeResolver_22007"  [label = "NamespaceMessageTypeResolver\n(13.0)"; penwidth = 2; ]; "NamespaceMessageTypeResolver_22007" -> central [label=4; weight=4; penwidth=0.5];
+	"AbstractMessage_17797"  [label = "AbstractMessage\n(0.0)"; penwidth = 2; ]; "AbstractMessage_17797" -> central [label=3; weight=3; penwidth=0.4];
+	"AggregateBasedAxonServerEventStorageEngine_39884"  [label = "AggregateBasedAxonServerEventStorageEngine\n(125.5)"; penwidth = 2; ]; "AggregateBasedAxonServerEventStorageEngine_39884" -> central [label=3; weight=3; penwidth=0.4];
+	"AggregatingResponseSender_37610"  [label = "AggregatingResponseSender\n(25.33)"; penwidth = 2; ]; "AggregatingResponseSender_37610" -> central [label=3; weight=3; penwidth=0.4];
+	"AnnotatedEntityMetamodel_33183"  [label = "AnnotatedEntityMetamodel\n(2699.25)"; penwidth = 5; ]; "AnnotatedEntityMetamodel_33183" -> central [label=3; weight=3; penwidth=0.4];
+	"AnnotatedEntityModelRoutingKeyMatcher_33179"  [label = "AnnotatedEntityModelRoutingKeyMatcher\n(100.07)"; penwidth = 2; ]; "AnnotatedEntityModelRoutingKeyMatcher_33179" -> central [label=3; weight=3; penwidth=0.4];
+	"ClassBasedMessageTypeResolver_14502"  [label = "ClassBasedMessageTypeResolver\n(52.33)"; penwidth = 2; ]; "ClassBasedMessageTypeResolver_14502" -> central [label=3; weight=3; penwidth=0.4];
+	"GenericCommandMessage_1941"  [label = "GenericCommandMessage\n(149.28)"; penwidth = 2; ]; "GenericCommandMessage_1941" -> central [label=3; weight=3; penwidth=0.4];
+	"GenericEventMessage_3570"  [label = "GenericEventMessage\n(562.33)"; penwidth = 2; ]; "GenericEventMessage_3570" -> central [label=3; weight=3; penwidth=0.4];
+	"GenericSubscriptionQueryUpdateMessage_12421"  [label = "GenericSubscriptionQueryUpdateMessage\n(91.0)"; penwidth = 2; ]; "GenericSubscriptionQueryUpdateMessage_12421" -> central [label=3; weight=3; penwidth=0.4];
+	"NamespaceMessageTypeResolver$Builder_22008"  [label = "NamespaceMessageTypeResolver$\nBuilder\n(1.0)"; penwidth = 2; ]; "NamespaceMessageTypeResolver$Builder_22008" -> central [label=3; weight=3; penwidth=0.4];
+	"SimpleCommandBus_1845"  [label = "SimpleCommandBus\n(46.5)"; penwidth = 2; ]; "SimpleCommandBus_1845" -> central [label=3; weight=3; penwidth=0.4];
+	"SimpleEventSourcedEntityModule_47655"  [label = "SimpleEventSourcedEntityModule\n(2059.5)"; penwidth = 5; ]; "SimpleEventSourcedEntityModule_47655" -> central [label=3; weight=3; penwidth=0.4];
+	"SimpleQueryUpdateEmitter_12420"  [label = "SimpleQueryUpdateEmitter\n(60.33)"; penwidth = 2; ]; "SimpleQueryUpdateEmitter_12420" -> central [label=3; weight=3; penwidth=0.4];
+	"TracingQueryBus_13580"  [label = "TracingQueryBus\n(5.7)"; penwidth = 2; ]; "TracingQueryBus_13580" -> central [label=3; weight=3; penwidth=0.4];
+	"AggregateBasedJpaEventStorageEngine_46036"  [label = "AggregateBasedJpaEventStorageEngine\n(450.0)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_46036" -> central [label=2; weight=2; penwidth=0.4];
+	"AnnotatedEntityIdResolver_33184"  [label = "AnnotatedEntityIdResolver\n(1.53)"; penwidth = 2; ]; "AnnotatedEntityIdResolver_33184" -> central [label=2; weight=2; penwidth=0.4];
+	"AnnotationBasedEntityEvolvingComponent_32480"  [label = "AnnotationBasedEntityEvolvingComponent\n(419.0)"; penwidth = 2; ]; "AnnotationBasedEntityEvolvingComponent_32480" -> central [label=2; weight=2; penwidth=0.4];
+	"AnnotationMessageTypeResolver$1_14412"  [label = "AnnotationMessageTypeResolver$\n1\n(1.33)"; penwidth = 2; ]; "AnnotationMessageTypeResolver$1_14412" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultWorkPackageEventFilter_8311"  [label = "DefaultWorkPackageEventFilter\n(41.7)"; penwidth = 2; ]; "DefaultWorkPackageEventFilter_8311" -> central [label=2; weight=2; penwidth=0.4];
+	"GenericReplayStatusChanged_3579"  [label = "GenericReplayStatusChanged\n(73.0)"; penwidth = 2; ]; "GenericReplayStatusChanged_3579" -> central [label=2; weight=2; penwidth=0.4];
+	"GenericResetContext_3581"  [label = "GenericResetContext\n(137.0)"; penwidth = 2; ]; "GenericResetContext_3581" -> central [label=2; weight=2; penwidth=0.4];
+	"InMemoryEventStorageEngine_45128"  [label = "InMemoryEventStorageEngine\n(339.27)"; penwidth = 2; ]; "InMemoryEventStorageEngine_45128" -> central [label=2; weight=2; penwidth=0.4];
+	"PooledStreamingEventProcessor_6622"  [label = "PooledStreamingEventProcessor\n(1424.09)"; penwidth = 5; ]; "PooledStreamingEventProcessor_6622" -> central [label=2; weight=2; penwidth=0.4];
+	"ProcessorEventHandlingComponents_8331"  [label = "ProcessorEventHandlingComponents\n(281.0)"; penwidth = 2; ]; "ProcessorEventHandlingComponents_8331" -> central [label=2; weight=2; penwidth=0.4];
+	"RecordingCommandBus_49186"  [label = "RecordingCommandBus\n(131.0)"; penwidth = 2; ]; "RecordingCommandBus_49186" -> central [label=2; weight=2; penwidth=0.4];
+	"SimpleEventHandlingComponent_2736"  [label = "SimpleEventHandlingComponent\n(149.83)"; penwidth = 2; ]; "SimpleEventHandlingComponent_2736" -> central [label=2; weight=2; penwidth=0.4];
+	"QualifiedName_1913"  [label = "QualifiedName\n(4548.16)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "QualifiedName_1913" [label=15; weight=15; penwidth=0.6; color = 5];
+	"SimpleVersionedType_15657"  [label = "SimpleVersionedType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "SimpleVersionedType_15657" [label=1; weight=1; penwidth=0.4; color = 5];
+	"VersionedType_15716"  [label = "VersionedType\n(3335.45)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "VersionedType_15716" [label=1; weight=1; penwidth=0.4; color = 5];
+	"AnnotatedEntityMetamodel_33183" -> "QualifiedName_1913" [label=15; weight=15; penwidth=0.3; color = 3]
+	"AnnotationBasedEntityEvolvingComponent_32480" -> "MessageTypeResolver_1909" [label=11; weight=11; penwidth=0.3; color = 3]
+	"ConcreteEntityMetamodel_34470" -> "QualifiedName_1913" [label=10; weight=10; penwidth=0.3; color = 3]
+	"SimpleQueryUpdateEmitter_12420" -> "QualifiedName_1913" [label=10; weight=10; penwidth=0.3; color = 3]
+	"AnnotationBasedEntityEvolvingComponent_32480" -> "QualifiedName_1913" [label=9; weight=9; penwidth=0.3; color = 3]
+	"GenericCommandMessage_1941" -> "GenericMessage_2343" [label=9; weight=9; penwidth=0.3; color = 3]
+	"GenericEventMessage_3570" -> "GenericMessage_2343" [label=9; weight=9; penwidth=0.3; color = 3]
+	"GenericQueryResponseMessage_11444" -> "GenericMessage_2343" [label=9; weight=9; penwidth=0.3; color = 3]
+	"GenericSubscriptionQueryUpdateMessage_12421" -> "GenericMessage_2343" [label=9; weight=9; penwidth=0.3; color = 3]
+	"SimpleVersionedType_15657" -> "QualifiedName_1913" [label=9; weight=9; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_6622" -> "ProcessorEventHandlingComponents_8331" [label=8; weight=8; penwidth=0.3; color = 3]
+	"QueryConverter_37611" -> "GenericMessage_2343" [label=8; weight=8; penwidth=0.3; color = 3]
+	"VersionedType_15716" -> "SimpleVersionedType_15657" [label=8; weight=8; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_33183" -> "MessageTypeResolver_1909" [label=7; weight=7; penwidth=0.3; color = 3]
+	"AnnotatedEntityModelRoutingKeyMatcher_33179" -> "AnnotatedEntityMetamodel_33183" [label=7; weight=7; penwidth=0.3; color = 3]
+	"SimpleEventHandlingComponent_2736" -> "QualifiedName_1913" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultWorkPackageEventFilter_8311" -> "ProcessorEventHandlingComponents_8331" [label=6; weight=6; penwidth=0.3; color = 3]
+	"GenericCommandResultMessage_1914" -> "GenericResultMessage_2340" [label=6; weight=6; penwidth=0.3; color = 3]
+	"PolymorphicEntityMetamodel_33261" -> "QualifiedName_1913" [label=6; weight=6; penwidth=0.3; color = 3]
+	"AggregateBasedAxonServerEventStorageEngine_39884" -> "EventTypeResolver_46183" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AggregatingResponseSender_37610" -> "QueryConverter_37611" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory_42728" -> "MessageTypeResolver_1909" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AnnotationMessageTypeResolver_14413" -> "MessageTypeResolver_1909" [label=5; weight=5; penwidth=0.3; color = 3]
+	"GenericCommandResultMessage_1914" -> "GenericMessage_2343" [label=5; weight=5; penwidth=0.3; color = 3]
+	"RecordingCommandBus_49186" -> "QualifiedName_1913" [label=5; weight=5; penwidth=0.3; color = 3]
+	"SimpleQueryUpdateEmitter_12420" -> "MessageTypeResolver_1909" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TracingQueryBus_13580" -> "QualifiedName_1913" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_46036" -> "GenericEventMessage_3570" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AnnotatedEntityIdResolver_33184" -> "AnnotatedEntityMetamodel_33183" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_33183" -> "GenericCommandResultMessage_1914" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AnnotationMessageTypeResolver$1_14412" -> "AnnotationMessageTypeResolver_14413" [label=4; weight=4; penwidth=0.3; color = 3]
+	"CommandConverter_40534" -> "GenericMessage_2343" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericQueryResponseMessage_11444" -> "GenericResultMessage_2340" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericReplayStatusChanged_3579" -> "GenericMessage_2343" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericResetContext_3581" -> "GenericMessage_2343" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericResultMessage_2340" -> "GenericMessage_2343" [label=4; weight=4; penwidth=0.3; color = 3]
+	"NamespaceMessageTypeResolver_22007" -> "NamespaceMessageTypeResolver$Builder_22008" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PolymorphicEntityMetamodel_33261" -> "ConcreteEntityMetamodel_34470" [label=4; weight=4; penwidth=0.3; color = 3]
+	"ProcessorEventHandlingComponents_8331" -> "QualifiedName_1913" [label=4; weight=4; penwidth=0.3; color = 3]
+	"ProcessorEventHandlingComponents_8331" -> "GenericReplayStatusChanged_3579" [label=4; weight=4; penwidth=0.3; color = 3]
+	"RecordingCommandBus_49186" -> "GenericCommandResultMessage_1914" [label=4; weight=4; penwidth=0.3; color = 3]
+	"SimpleCommandBus_1845" -> "QualifiedName_1913" [label=4; weight=4; penwidth=0.3; color = 3]
+	"SimpleQueryUpdateEmitter_12420" -> "GenericSubscriptionQueryUpdateMessage_12421" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AggregateBasedAxonServerEventStorageEngine_39884" -> "GenericEventMessage_3570" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AggregatingResponseSender_37610" -> "GenericQueryResponseMessage_11444" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AnnotationMessageTypeResolver_14413" -> "AnnotationMessageTypeResolver$1_14412" [label=3; weight=3; penwidth=0.3; color = 3]
+	"CommandConverter_40534" -> "GenericCommandResultMessage_1914" [label=3; weight=3; penwidth=0.3; color = 3]
+	"CommandConverter_40534" -> "GenericCommandMessage_1941" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericMessage_2343" -> "AbstractMessage_17797" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericSubscriptionQueryUpdateMessage_12421" -> "GenericResultMessage_2340" [label=3; weight=3; penwidth=0.3; color = 3]
+	"NamespaceMessageTypeResolver$Builder_22008" -> "MessageTypeResolver_1909" [label=3; weight=3; penwidth=0.3; color = 3]
+	"QueryConverter_37611" -> "GenericQueryResponseMessage_11444" [label=3; weight=3; penwidth=0.3; color = 3]
+	"QueryConverter_37611" -> "GenericSubscriptionQueryUpdateMessage_12421" [label=3; weight=3; penwidth=0.3; color = 3]
+	"SimpleEventSourcedEntityModule_47655" -> "MessageTypeResolver_1909" [label=3; weight=3; penwidth=0.3; color = 3]
+	"SimpleEventSourcedEntityModule_47655" -> "VersionedType_15716" [label=3; weight=3; penwidth=0.3; color = 3]
+	"VersionedType_15716" -> "QualifiedName_1913" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_46036" -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_46036" -> "EventTypeResolver_46183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AggregatingResponseSender_37610" -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_33183" -> "AnnotationBasedEntityEvolvingComponent_32480" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotationMessageTypeResolver_14413" -> "ClassBasedMessageTypeResolver_14502" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ConcreteEntityMetamodel_34470" -> "GenericCommandResultMessage_1914" [label=2; weight=2; penwidth=0.3; color = 3]
+	"NamespaceMessageTypeResolver$Builder_22008" -> "NamespaceMessageTypeResolver_22007" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_6622" -> "DefaultWorkPackageEventFilter_8311" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_6622" -> "GenericResetContext_3581" [label=2; weight=2; penwidth=0.3; color = 3]
+	"SimpleCommandBus_1845" -> "GenericCommandResultMessage_1914" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_33183" -> "PolymorphicEntityMetamodel_33261" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory_42728" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ClassBasedMessageTypeResolver_14502" -> "MessageTypeResolver_1909" [label=1; weight=1; penwidth=0.3; color = 3]
+	"NamespaceMessageTypeResolver_22007" -> "MessageTypeResolver_1909" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SimpleVersionedType_15657" -> "VersionedType_15716" [label=1; weight=1; penwidth=0.3; color = 3]
 }

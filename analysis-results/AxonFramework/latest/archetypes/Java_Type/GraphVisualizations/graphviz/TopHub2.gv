@@ -13,18 +13,19 @@ strict digraph TopHub2 {
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
 	graph   [label="Top Rank #2 Java Type Hub\norg.axonframework.common.Priority\n\nnodes: incoming dependencies (limited max. 40)\nnode value: local clustering coefficient\nthick outline: <10% percentile of local clustering coefficient\n\n"];
-	central [label="🎡 hub #2\nPriority\n(in-degree=13)"];
-	"AggregateTypeParameterResolverFactory_31237"  [label = "AggregateTypeParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "AggregateTypeParameterResolverFactory_31237" -> central [label=1; weight=1; penwidth=0.4];
-	"ConfigurationParameterResolverFactory_37315"  [label = "ConfigurationParameterResolverFactory\n(0.13)"; penwidth = 2; ]; "ConfigurationParameterResolverFactory_37315" -> central [label=1; weight=1; penwidth=0.4];
-	"DefaultParameterResolverFactory_32414"  [label = "DefaultParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "DefaultParameterResolverFactory_32414" -> central [label=1; weight=1; penwidth=0.4];
-	"FixtureResourceParameterResolverFactory_42644"  [label = "FixtureResourceParameterResolverFactory\n(0.33)"; penwidth = 2; ]; "FixtureResourceParameterResolverFactory_42644" -> central [label=1; weight=1; penwidth=0.4];
-	"HierarchicalParameterResolverFactory_31246"  [label = "HierarchicalParameterResolverFactory\n(0.33)"; penwidth = 2; ]; "HierarchicalParameterResolverFactory_31246" -> central [label=1; weight=1; penwidth=0.4];
-	"InterceptorChainParameterResolverFactory_31244"  [label = "InterceptorChainParameterResolverFactory\n(0.33)"; penwidth = 2; ]; "InterceptorChainParameterResolverFactory_31244" -> central [label=1; weight=1; penwidth=0.4];
-	"MessageIdentifierParameterResolverFactory_31248"  [label = "MessageIdentifierParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "MessageIdentifierParameterResolverFactory_31248" -> central [label=1; weight=1; penwidth=0.4];
-	"PriorityAnnotationComparator_2107"  [label = "PriorityAnnotationComparator\n(0.1)"; penwidth = 2; ]; "PriorityAnnotationComparator_2107" -> central [label=1; weight=1; penwidth=0.4];
-	"ProcessingContextParameterResolverFactory_35566"  [label = "ProcessingContextParameterResolverFactory\n(0.4)"; penwidth = 2; ]; "ProcessingContextParameterResolverFactory_35566" -> central [label=1; weight=1; penwidth=0.4];
-	"SequenceNumberParameterResolverFactory_20876"  [label = "SequenceNumberParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "SequenceNumberParameterResolverFactory_20876" -> central [label=1; weight=1; penwidth=0.4];
-	"SimpleResourceParameterResolverFactory_31241"  [label = "SimpleResourceParameterResolverFactory\n(0.33)"; penwidth = 2; ]; "SimpleResourceParameterResolverFactory_31241" -> central [label=1; weight=1; penwidth=0.4];
-	"SourceIdParameterResolverFactory_31245"  [label = "SourceIdParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "SourceIdParameterResolverFactory_31245" -> central [label=1; weight=1; penwidth=0.4];
-	"TimestampParameterResolverFactory_20880"  [label = "TimestampParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "TimestampParameterResolverFactory_20880" -> central [label=1; weight=1; penwidth=0.4];
+	central [label="🎡 hub #2\nPriority\n(in-degree=14)"];
+	"AggregateTypeParameterResolverFactory_14401"  [label = "AggregateTypeParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "AggregateTypeParameterResolverFactory_14401" -> central [label=1; weight=1; penwidth=0.4];
+	"ConfigurationParameterResolverFactory_21396"  [label = "ConfigurationParameterResolverFactory\n(0.14)"; penwidth = 2; ]; "ConfigurationParameterResolverFactory_21396" -> central [label=1; weight=1; penwidth=0.4];
+	"DefaultParameterResolverFactory_15666"  [label = "DefaultParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "DefaultParameterResolverFactory_15666" -> central [label=1; weight=1; penwidth=0.4];
+	"FixtureResourceParameterResolverFactory_50388"  [label = "FixtureResourceParameterResolverFactory\n(0.33)"; penwidth = 2; ]; "FixtureResourceParameterResolverFactory_50388" -> central [label=1; weight=1; penwidth=0.4];
+	"HierarchicalParameterResolverFactory_14411"  [label = "HierarchicalParameterResolverFactory\n(0.33)"; penwidth = 2; ]; "HierarchicalParameterResolverFactory_14411" -> central [label=1; weight=1; penwidth=0.4];
+	"InterceptorChainParameterResolverFactory_15772"  [label = "InterceptorChainParameterResolverFactory\n(0.36)"; penwidth = 2; ]; "InterceptorChainParameterResolverFactory_15772" -> central [label=1; weight=1; penwidth=0.4];
+	"MessageIdentifierParameterResolverFactory_14415"  [label = "MessageIdentifierParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "MessageIdentifierParameterResolverFactory_14415" -> central [label=1; weight=1; penwidth=0.4];
+	"PriorityAnnotationComparator_26182"  [label = "PriorityAnnotationComparator\n(0.07)"; penwidth = 5; ]; "PriorityAnnotationComparator_26182" -> central [label=1; weight=1; penwidth=0.4];
+	"ProcessingContextParameterResolverFactory_18872"  [label = "ProcessingContextParameterResolverFactory\n(0.4)"; penwidth = 2; ]; "ProcessingContextParameterResolverFactory_18872" -> central [label=1; weight=1; penwidth=0.4];
+	"SequenceNumberParameterResolverFactory_2737"  [label = "SequenceNumberParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "SequenceNumberParameterResolverFactory_2737" -> central [label=1; weight=1; penwidth=0.4];
+	"SimpleResourceParameterResolverFactory_14406"  [label = "SimpleResourceParameterResolverFactory\n(0.33)"; penwidth = 2; ]; "SimpleResourceParameterResolverFactory_14406" -> central [label=1; weight=1; penwidth=0.4];
+	"SourceIdParameterResolverFactory_15665"  [label = "SourceIdParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "SourceIdParameterResolverFactory_15665" -> central [label=1; weight=1; penwidth=0.4];
+	"TimestampParameterResolverFactory_2741"  [label = "TimestampParameterResolverFactory\n(0.2)"; penwidth = 2; ]; "TimestampParameterResolverFactory_2741" -> central [label=1; weight=1; penwidth=0.4];
+	"TracingHandlerEnhancerDefinition_22388"  [label = "TracingHandlerEnhancerDefinition\n(0.33)"; penwidth = 2; ]; "TracingHandlerEnhancerDefinition_22388" -> central [label=1; weight=1; penwidth=0.4];
 }
