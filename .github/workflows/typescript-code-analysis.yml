@@ -61,7 +61,7 @@ jobs:
   analyze-code-graph:
     name: Analyze Code Graph
     needs: [prepare-code-to-analyze]
-    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@f8a0ca3ed1170703a9c04c9981a08e3491358eb7 # v5.0.1
+    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@275ad0f8dd6a2f7b3f206cf700148309ccad83d6 # v6.0.0
     with:
       analysis-name: ${{ needs.prepare-code-to-analyze.outputs.analysis-name }}
       source-repository: https://github.com/remix-run/react-router.git
