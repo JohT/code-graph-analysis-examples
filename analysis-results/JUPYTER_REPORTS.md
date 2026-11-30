@@ -289,3 +289,16 @@ Report | Analysis | Description
 | [java_report.md](./react-router/react-router-7.18.5/java/java_report.md) | react-router-7.18.5 | ☕ Java Report |
 | [node_embeddings_report.md](./react-router/react-router-7.18.5/node-embeddings/node_embeddings_report.md) | react-router-7.18.5 | 🧬 Node Embeddings Report |
 | [overview_report.md](./react-router/react-router-7.18.5/overview/overview_report.md) | react-router-7.18.5 | Overview Report |
+| [GraphVisualizationsReferenceForSummary.md](./react-router/react-router-7.18.7/anomaly-detection/Typescript_Module/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | react-router-7.18.7 | Graph Visualizations |
+| [anomaly_detection_report.md](./react-router/react-router-7.18.7/anomaly-detection/anomaly_detection_report.md) | react-router-7.18.7 | 📊 Anomaly Detection Report |
+| [GraphVisualizationsReferenceForSummary.md](./react-router/react-router-7.18.7/archetypes/Typescript_Module/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | react-router-7.18.7 | Graph Visualizations |
+| [archetypes_report.md](./react-router/react-router-7.18.7/archetypes/archetypes_report.md) | react-router-7.18.7 | 📊 Archetypes Report |
+| [GraphVisualizationsReferenceForSummary.md](./react-router/react-router-7.18.7/cyclic-dependencies/Typescript_Module/Graph_Visualizations/GraphVisualizationsReferenceForSummary.md) | react-router-7.18.7 | Graph Visualizations |
+| [cyclic_dependencies_report.md](./react-router/react-router-7.18.7/cyclic-dependencies/cyclic_dependencies_report.md) | react-router-7.18.7 | ♻️ Cyclic Dependencies Report |
+| [external_dependencies_report.md](./react-router/react-router-7.18.7/external-dependencies/external_dependencies_report.md) | react-router-7.18.7 | 📦 External Dependencies Report |
+| [git_history_report.md](./react-router/react-router-7.18.7/git-history/git_history_report.md) | react-router-7.18.7 | 📜 Git History Report |
+| [graph_algorithms_report.md](./react-router/react-router-7.18.7/graph-algorithms/graph_algorithms_report.md) | react-router-7.18.7 | 📊 Graph Algorithms Report |
+| [internal_dependencies_report.md](./react-router/react-router-7.18.7/internal-dependencies/internal_dependencies_report.md) | react-router-7.18.7 | 🔗 Internal Dependencies Report |
+| [java_report.md](./react-router/react-router-7.18.7/java/java_report.md) | react-router-7.18.7 | ☕ Java Report |
+| [node_embeddings_report.md](./react-router/react-router-7.18.7/node-embeddings/node_embeddings_report.md) | react-router-7.18.7 | 🧬 Node Embeddings Report |
+| [overview_report.md](./react-router/react-router-7.18.7/overview/overview_report.md) | react-router-7.18.7 | Overview Report |
