@@ -15,21 +15,21 @@ strict digraph cycle {
         "MessageHandler";
         "MessageIdentifierParameterResolverFactory$MessageIdentifierParameterResolver";
         "DefaultParameterResolverFactory$MessageParameterResolver";
+        "ChainedMessageHandlerInterceptorMember";
         "AggregateTypeParameterResolverFactory$AggregateTypeParameterResolver";
         "MessageHandlingMember";
-        "ChainedMessageHandlerInterceptorMember";
         "DefaultParameterResolverFactory";
-        "InterceptorChainParameterResolverFactory";
         "Message_pkg" [label="Message"];
+        "InterceptorChainParameterResolverFactory";
         "SourceIdParameterResolverFactory$SourceIdParameterResolver";
-        "MultiHandlerDefinition";
         "AnnotatedHandlerInspector";
+        "MultiHandlerDefinition";
         "HandlerAttributes";
         "HandlerDefinition";
-        "MessageStreamResolverUtils";
         "PayloadParameterResolver";
-        "DefaultParameterResolverFactory$MetadataParameterResolver";
+        "MessageStreamResolverUtils";
         "AnnotatedHandlerAttributes";
+        "DefaultParameterResolverFactory$MetadataParameterResolver";
         "DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver";
         "AnnotationMessageTypeResolver";
     }
@@ -40,11 +40,11 @@ strict digraph cycle {
         fillcolor="peachpuff";
         "LegacyResources";
         "MessageHandlerInterceptorChain";
-        "Context$ResourceKey";
         "ClassBasedMessageTypeResolver";
-        "GenericMessage";
+        "Context$ResourceKey";
         "DelayedMessageStream";
         "MessageStream$Entry";
+        "GenericMessage";
         "Metadata";
         "QualifiedName";
         "MessageTypeResolver";
@@ -53,8 +53,8 @@ strict digraph cycle {
         "FluxUtils";
         "Message_dep" [label="Message"];
         "MonoUtils";
-        "MessageStream$Single";
         "MessageStream$Empty";
+        "MessageStream$Single";
         "MessageType";
     }
 
@@ -80,11 +80,11 @@ strict digraph cycle {
     "WrappedMessageHandlingMember" -> "MessageStream" [color="#6699CC"; penwidth="0.5"];
     "AnnotationMessageTypeResolver" -> "QualifiedName" [color="#6699CC"; penwidth="0.5"];
     "AnnotatedHandlerInspector" -> "Message_dep" [color="#6699CC"; penwidth="0.5"];
-    "DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver" -> "Message_dep" [color="#6699CC"; penwidth="0.5"];
     "MethodInvokingMessageHandlingMember" -> "MessageStream$Entry" [color="#6699CC"; penwidth="0.5"];
+    "DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver" -> "Message_dep" [color="#6699CC"; penwidth="0.5"];
     "DefaultParameterResolverFactory" -> "Metadata" [color="#6699CC"; penwidth="0.5"];
-    "MessageStreamResolverUtils" -> "MessageStream" [color="#6699CC"; penwidth="0.5"];
     "DefaultParameterResolverFactory" -> "Message_dep" [color="#6699CC"; penwidth="0.5"];
+    "MessageStreamResolverUtils" -> "MessageStream" [color="#6699CC"; penwidth="0.5"];
     "DefaultParameterResolverFactory$MetadataParameterResolver" -> "Metadata" [color="#6699CC"; penwidth="0.5"];
     "HandlerDefinition" -> "MessageStream" [color="#6699CC"; penwidth="0.5"];
     "AggregateTypeParameterResolverFactory$AggregateTypeParameterResolver" -> "LegacyResources" [color="#6699CC"; penwidth="0.5"];
@@ -92,8 +92,8 @@ strict digraph cycle {
     "MessageStreamResolverUtils" -> "MessageTypeResolver" [color="#6699CC"; penwidth="0.5"];
     "AnnotatedHandlerAttributes" -> "SimpleHandlerAttributes" [color="#6699CC"; penwidth="0.5"];
     "MethodInvokingMessageHandlingMember" -> "DelayedMessageStream" [color="#6699CC"; penwidth="0.5"];
-    "MessageStreamResolverUtils" -> "MonoUtils" [color="#6699CC"; penwidth="0.5"];
     "MessageHandlingMember" -> "MessageStream" [color="#6699CC"; penwidth="0.5"];
+    "MessageStreamResolverUtils" -> "MonoUtils" [color="#6699CC"; penwidth="0.5"];
     "AnnotationMessageTypeResolver" -> "ClassBasedMessageTypeResolver" [color="#6699CC"; penwidth="0.5"];
     "MethodInvokingMessageHandlingMember" -> "MessageStream$Empty" [color="#6699CC"; penwidth="0.5"];
     "AnnotatedMessageHandlingMemberDefinition" -> "MessageStream" [color="#6699CC"; penwidth="0.5"];

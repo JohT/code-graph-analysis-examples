@@ -12,14 +12,43 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Type Bridge\nio.axoniq.framework.axonserver.connector.util.GrpcMessageSizeInterceptor$1$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nGrpcMessageSizeInterceptor$1$1"];
-	"GrpcMessageSizeInterceptor$1_1465" [label = "GrpcMessageSizeInterceptor$\n1"; ]; "GrpcMessageSizeInterceptor$1_1465" -> central [label=3; weight=3; penwidth=0.4];
-	"GrpcMessageSizeInterceptor_1479" [label = "GrpcMessageSizeInterceptor"; ]; "GrpcMessageSizeInterceptor_1479" -> central [label=1; weight=1; penwidth=0.4];
-	"GrpcMessageSizeInterceptor$1_1465" [label = "GrpcMessageSizeInterceptor$\n1"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeInterceptor$1_1465" [label=10; weight=10; penwidth=0.5; color = 5];
-	"GrpcMessageSizeInterceptor_1479" [label = "GrpcMessageSizeInterceptor"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeInterceptor_1479" [label=6; weight=6; penwidth=0.5; color = 5];
-	"GrpcMessageSizeWarningThresholdReachedException_1496" [label = "GrpcMessageSizeWarningThresholdReachedException"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeWarningThresholdReachedException_1496" [label=2; weight=2; penwidth=0.4; color = 5];
-	"GrpcMessageSizeInterceptor$1_1465" -> "GrpcMessageSizeInterceptor_1479" [label=11; weight=11; penwidth=0.3; color = 3]
-	"GrpcMessageSizeInterceptor_1479" -> "GrpcMessageSizeInterceptor$1_1465" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GrpcMessageSizeInterceptor$1_1465" -> "GrpcMessageSizeWarningThresholdReachedException_1496" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Type Bridge\norg.axonframework.messaging.eventstreaming.AnyEvent\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nAnyEvent"];
+	"EventCriteria_23816" [label = "EventCriteria"; ]; "EventCriteria_23816" -> central [label=2; weight=2; penwidth=0.4];
+	"OrEventCriteria_28332" [label = "OrEventCriteria"; ]; "OrEventCriteria_28332" -> central [label=1; weight=1; penwidth=0.4];
+	"TagAndTypeFilteredEventCriteria_28343" [label = "TagAndTypeFilteredEventCriteria"; ]; "TagAndTypeFilteredEventCriteria_28343" -> central [label=1; weight=1; penwidth=0.4];
+	"TagFilteredEventCriteria_28344" [label = "TagFilteredEventCriteria"; ]; "TagFilteredEventCriteria_28344" -> central [label=1; weight=1; penwidth=0.4];
+	"EventCriteria_23816" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_23816" [label=4; weight=4; penwidth=0.5; color = 5];
+	"QualifiedName_19161" [label = "QualifiedName"; color = 5; fillcolor = 1; ]; central -> "QualifiedName_19161" [label=2; weight=2; penwidth=0.4; color = 5];
+	"TagAndTypeFilteredEventCriteria_28343" [label = "TagAndTypeFilteredEventCriteria"; color = 5; fillcolor = 1; ]; central -> "TagAndTypeFilteredEventCriteria_28343" [label=2; weight=2; penwidth=0.4; color = 5];
+	"EventCriterion_28324" [label = "EventCriterion"; color = 5; fillcolor = 1; ]; central -> "EventCriterion_28324" [label=1; weight=1; penwidth=0.4; color = 5];
+	"EventTypeRestrictableEventCriteria_25071" [label = "EventTypeRestrictableEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableEventCriteria_25071" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Tag_28342" [label = "Tag"; color = 5; fillcolor = 1; ]; central -> "Tag_28342" [label=1; weight=1; penwidth=0.4; color = 5];
+	"OrEventCriteria_28332" -> "EventCriteria_23816" [label=12; weight=12; penwidth=0.3; color = 3]
+	"EventTypeRestrictableEventCriteria_25071" -> "EventCriteria_23816" [label=6; weight=6; penwidth=0.3; color = 3]
+	"EventCriteria_23816" -> "Tag_28342" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_28343" -> "Tag_28342" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_28343" -> "QualifiedName_19161" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_28343" -> "OrEventCriteria_28332" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_28344" -> "Tag_28342" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_28344" -> "EventCriteria_23816" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_28344" -> "OrEventCriteria_28332" [label=5; weight=5; penwidth=0.3; color = 3]
+	"EventCriteria_23816" -> "EventTypeRestrictableEventCriteria_25071" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventCriteria_23816" -> "OrEventCriteria_28332" [label=4; weight=4; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_28343" -> "EventCriteria_23816" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventTypeRestrictableEventCriteria_25071" -> "QualifiedName_19161" [label=3; weight=3; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_28344" -> "QualifiedName_19161" [label=3; weight=3; penwidth=0.3; color = 3]
+	"EventCriteria_23816" -> "TagFilteredEventCriteria_28344" [label=2; weight=2; penwidth=0.3; color = 3]
+	"OrEventCriteria_28332" -> "QualifiedName_19161" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TagAndTypeFilteredEventCriteria_28343" -> "EventCriterion_28324" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_28344" -> "EventCriterion_28324" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_28344" -> "TagAndTypeFilteredEventCriteria_28343" [label=2; weight=2; penwidth=0.3; color = 3]
+	"EventCriteria_23816" -> "QualifiedName_19161" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventCriteria_23816" -> "EventCriterion_28324" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventCriterion_28324" -> "Tag_28342" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventCriterion_28324" -> "QualifiedName_19161" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventCriterion_28324" -> "EventCriteria_23816" [label=1; weight=1; penwidth=0.3; color = 3]
+	"OrEventCriteria_28332" -> "EventCriterion_28324" [label=1; weight=1; penwidth=0.3; color = 3]
+	"OrEventCriteria_28332" -> "Tag_28342" [label=1; weight=1; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_28344" -> "EventTypeRestrictableEventCriteria_25071" [label=1; weight=1; penwidth=0.3; color = 3]
 }

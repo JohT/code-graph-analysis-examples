@@ -14,98 +14,98 @@ strict digraph TopBottleneck5 {
 
 	graph   [label="Top Rank #5 Java Package Bottleneck\norg.axonframework.messaging.core.conversion\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #5\nconversion"];
-	"configuration_6912"  [label = "configuration\n(71.5)"; penwidth = 2; ]; "configuration_6912" -> central [label=4; weight=4; penwidth=0.5];
-	"conversion_6875"  [label = "conversion\n(50.32)"; penwidth = 2; ]; "conversion_6875" -> central [label=4; weight=4; penwidth=0.5];
-	"annotation_31589"  [label = "annotation\n(26.33)"; penwidth = 2; ]; "annotation_31589" -> central [label=3; weight=3; penwidth=0.5];
-	"configuration_1040"  [label = "configuration\n(41.58)"; penwidth = 2; ]; "configuration_1040" -> central [label=2; weight=2; penwidth=0.4];
-	"annotation_6863"  [label = "annotation\n(240.32)"; penwidth = 5; ]; "annotation_6863" -> central [label=1; weight=1; penwidth=0.4];
-	"annotation_6892"  [label = "annotation\n(147.57)"; penwidth = 2; ]; "annotation_6892" -> central [label=1; weight=1; penwidth=0.4];
-	"configuration_36236"  [label = "configuration\n(0.0)"; penwidth = 2; ]; "configuration_36236" -> central [label=1; weight=1; penwidth=0.4];
-	"fixture_27527"  [label = "fixture\n(45.5)"; penwidth = 2; ]; "fixture_27527" -> central [label=1; weight=1; penwidth=0.4];
-	"gateway_6865"  [label = "gateway\n(0.33)"; penwidth = 2; ]; "gateway_6865" -> central [label=1; weight=1; penwidth=0.4];
-	"gateway_6894"  [label = "gateway\n(0.0)"; penwidth = 2; ]; "gateway_6894" -> central [label=1; weight=1; penwidth=0.4];
-	"query_1035"  [label = "query\n(0.5)"; penwidth = 2; ]; "query_1035" -> central [label=1; weight=1; penwidth=0.4];
-	"queryhandling_6891"  [label = "queryhandling\n(102.12)"; penwidth = 2; ]; "queryhandling_6891" -> central [label=1; weight=1; penwidth=0.4];
-	"command_1041"  [label = "command\n(1.5)"; penwidth = 2; ]; "command_1041" -> central [label=0; weight=0; penwidth=0.4];
-	"configuration_6896"  [label = "configuration\n(28.48)"; penwidth = 2; ]; "configuration_6896" -> central [label=0; weight=0; penwidth=0.4];
-	"configuration_6868"  [label = "configuration\n(27.88)"; penwidth = 2; ]; "configuration_6868" -> central [label=0; weight=0; penwidth=0.4];
-	"sequencing_6903"  [label = "sequencing\n(454.62)"; penwidth = 5; ]; "sequencing_6903" -> central [label=0; weight=0; penwidth=0.4];
-	"core_6897"  [label = "core\n(1185.47)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "core_6897" [label=2; weight=2; penwidth=0.4; color = 5];
-	"annotation_41194"  [label = "annotation\n(16.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_41194" [label=1; weight=1; penwidth=0.4; color = 5];
-	"conversion_5227"  [label = "conversion\n(35.15)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_5227" [label=1; weight=1; penwidth=0.4; color = 5];
-	"infra_41201"  [label = "infra\n(39.46)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_41201" [label=0; weight=0; penwidth=0.4; color = 5];
-	"queryhandling_6891" -> "core_6897" [label=130; weight=130; penwidth=0.3; color = 3]
-	"query_1035" -> "core_6897" [label=38; weight=38; penwidth=0.3; color = 3]
-	"fixture_27527" -> "core_6897" [label=34; weight=34; penwidth=0.3; color = 3]
-	"annotation_31589" -> "core_6897" [label=25; weight=25; penwidth=0.3; color = 3]
-	"query_1035" -> "queryhandling_6891" [label=22; weight=22; penwidth=0.3; color = 3]
-	"gateway_6865" -> "core_6897" [label=20; weight=20; penwidth=0.3; color = 3]
-	"command_1041" -> "core_6897" [label=17; weight=17; penwidth=0.3; color = 3]
-	"annotation_6892" -> "queryhandling_6891" [label=14; weight=14; penwidth=0.3; color = 3]
-	"gateway_6894" -> "queryhandling_6891" [label=12; weight=12; penwidth=0.3; color = 3]
-	"configuration_6912" -> "queryhandling_6891" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_6896" -> "queryhandling_6891" [label=10; weight=10; penwidth=0.3; color = 3]
-	"queryhandling_6891" -> "conversion_5227" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_6912" -> "core_6897" [label=9; weight=9; penwidth=0.3; color = 3]
-	"core_6897" -> "conversion_5227" [label=9; weight=9; penwidth=0.3; color = 3]
-	"gateway_6894" -> "core_6897" [label=9; weight=9; penwidth=0.3; color = 3]
-	"annotation_31589" -> "annotation_41194" [label=8; weight=8; penwidth=0.3; color = 3]
-	"annotation_6863" -> "core_6897" [label=8; weight=8; penwidth=0.3; color = 3]
-	"annotation_6892" -> "core_6897" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_1040" -> "query_1035" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_1040" -> "command_1041" [label=8; weight=8; penwidth=0.3; color = 3]
-	"sequencing_6903" -> "core_6897" [label=8; weight=8; penwidth=0.3; color = 3]
-	"core_6897" -> "annotation_41194" [label=7; weight=7; penwidth=0.3; color = 3]
-	"configuration_6896" -> "core_6897" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_6868" -> "core_6897" [label=6; weight=6; penwidth=0.3; color = 3]
-	"fixture_27527" -> "annotation_41194" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_6912" -> "gateway_6865" [label=5; weight=5; penwidth=0.3; color = 3]
-	"configuration_6912" -> "conversion_6875" [label=5; weight=5; penwidth=0.3; color = 3]
-	"annotation_31589" -> "conversion_5227" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_6912" -> "conversion_5227" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_36236" -> "annotation_31589" [label=4; weight=4; penwidth=0.3; color = 3]
-	"query_1035" -> "annotation_41194" [label=4; weight=4; penwidth=0.3; color = 3]
-	"queryhandling_6891" -> "infra_41201" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_6863" -> "annotation_41194" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_6912" -> "sequencing_6903" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_36236" -> "annotation_41194" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_36236" -> "core_6897" [label=3; weight=3; penwidth=0.3; color = 3]
-	"gateway_6865" -> "infra_41201" [label=3; weight=3; penwidth=0.3; color = 3]
-	"annotation_31589" -> "infra_41201" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_6912" -> "annotation_6863" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_6912" -> "gateway_6894" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_6896" -> "annotation_6892" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_6868" -> "annotation_6863" [label=2; weight=2; penwidth=0.3; color = 3]
-	"fixture_27527" -> "infra_41201" [label=2; weight=2; penwidth=0.3; color = 3]
-	"gateway_6865" -> "conversion_5227" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_31589" -> "annotation_6863" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_31589" -> "conversion_6875" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_6863" -> "gateway_6865" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_6863" -> "infra_41201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_6892" -> "annotation_41194" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_6892" -> "infra_41201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_1041" -> "annotation_41194" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_1041" -> "infra_41201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_36236" -> "conversion_6875" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_36236" -> "configuration_6912" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_6875" -> "annotation_41194" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_5227" -> "annotation_41194" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_5227" -> "infra_41201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"gateway_6865" -> "annotation_41194" [label=1; weight=1; penwidth=0.3; color = 3]
-	"gateway_6894" -> "infra_41201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"query_1035" -> "conversion_5227" [label=1; weight=1; penwidth=0.3; color = 3]
-	"query_1035" -> "infra_41201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"queryhandling_6891" -> "annotation_41194" [label=1; weight=1; penwidth=0.3; color = 3]
-	"sequencing_6903" -> "annotation_41194" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_1041" -> "conversion_5227" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_6912" -> "configuration_6896" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_6912" -> "configuration_6868" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_1040" -> "conversion_5227" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_36236" -> "configuration_6896" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_36236" -> "conversion_5227" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_36236" -> "configuration_6868" [label=0; weight=0; penwidth=0.3; color = 3]
-	"conversion_6875" -> "infra_41201" [label=0; weight=0; penwidth=0.3; color = 3]
-	"conversion_6875" -> "conversion_5227" [label=0; weight=0; penwidth=0.3; color = 3]
-	"sequencing_6903" -> "conversion_5227" [label=0; weight=0; penwidth=0.3; color = 3]
-	"sequencing_6903" -> "conversion_6875" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_18954"  [label = "configuration\n(71.5)"; penwidth = 2; ]; "configuration_18954" -> central [label=4; weight=4; penwidth=0.5];
+	"conversion_18917"  [label = "conversion\n(60.63)"; penwidth = 2; ]; "conversion_18917" -> central [label=4; weight=4; penwidth=0.5];
+	"annotation_44133"  [label = "annotation\n(26.33)"; penwidth = 2; ]; "annotation_44133" -> central [label=3; weight=3; penwidth=0.5];
+	"configuration_8988"  [label = "configuration\n(41.0)"; penwidth = 2; ]; "configuration_8988" -> central [label=2; weight=2; penwidth=0.4];
+	"annotation_18905"  [label = "annotation\n(239.51)"; penwidth = 5; ]; "annotation_18905" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_18934"  [label = "annotation\n(148.23)"; penwidth = 2; ]; "annotation_18934" -> central [label=1; weight=1; penwidth=0.4];
+	"configuration_13182"  [label = "configuration\n(0.0)"; penwidth = 2; ]; "configuration_13182" -> central [label=1; weight=1; penwidth=0.4];
+	"fixture_40470"  [label = "fixture\n(45.5)"; penwidth = 2; ]; "fixture_40470" -> central [label=1; weight=1; penwidth=0.4];
+	"gateway_18907"  [label = "gateway\n(0.33)"; penwidth = 2; ]; "gateway_18907" -> central [label=1; weight=1; penwidth=0.4];
+	"gateway_18936"  [label = "gateway\n(0.0)"; penwidth = 2; ]; "gateway_18936" -> central [label=1; weight=1; penwidth=0.4];
+	"query_8983"  [label = "query\n(0.5)"; penwidth = 2; ]; "query_8983" -> central [label=1; weight=1; penwidth=0.4];
+	"queryhandling_18933"  [label = "queryhandling\n(101.57)"; penwidth = 2; ]; "queryhandling_18933" -> central [label=1; weight=1; penwidth=0.4];
+	"command_8989"  [label = "command\n(1.5)"; penwidth = 2; ]; "command_8989" -> central [label=0; weight=0; penwidth=0.4];
+	"configuration_18938"  [label = "configuration\n(27.32)"; penwidth = 2; ]; "configuration_18938" -> central [label=0; weight=0; penwidth=0.4];
+	"configuration_18910"  [label = "configuration\n(28.72)"; penwidth = 2; ]; "configuration_18910" -> central [label=0; weight=0; penwidth=0.4];
+	"sequencing_18945"  [label = "sequencing\n(453.98)"; penwidth = 5; ]; "sequencing_18945" -> central [label=0; weight=0; penwidth=0.4];
+	"core_18939"  [label = "core\n(1185.13)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "core_18939" [label=2; weight=2; penwidth=0.4; color = 5];
+	"annotation_2059"  [label = "annotation\n(16.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_2059" [label=1; weight=1; penwidth=0.4; color = 5];
+	"conversion_38849"  [label = "conversion\n(35.05)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_38849" [label=1; weight=1; penwidth=0.4; color = 5];
+	"infra_2066"  [label = "infra\n(39.34)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_2066" [label=0; weight=0; penwidth=0.4; color = 5];
+	"queryhandling_18933" -> "core_18939" [label=130; weight=130; penwidth=0.3; color = 3]
+	"query_8983" -> "core_18939" [label=38; weight=38; penwidth=0.3; color = 3]
+	"fixture_40470" -> "core_18939" [label=34; weight=34; penwidth=0.3; color = 3]
+	"annotation_44133" -> "core_18939" [label=25; weight=25; penwidth=0.3; color = 3]
+	"query_8983" -> "queryhandling_18933" [label=22; weight=22; penwidth=0.3; color = 3]
+	"gateway_18907" -> "core_18939" [label=20; weight=20; penwidth=0.3; color = 3]
+	"command_8989" -> "core_18939" [label=17; weight=17; penwidth=0.3; color = 3]
+	"annotation_18934" -> "queryhandling_18933" [label=14; weight=14; penwidth=0.3; color = 3]
+	"gateway_18936" -> "queryhandling_18933" [label=12; weight=12; penwidth=0.3; color = 3]
+	"configuration_18954" -> "queryhandling_18933" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_18938" -> "queryhandling_18933" [label=10; weight=10; penwidth=0.3; color = 3]
+	"queryhandling_18933" -> "conversion_38849" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_18954" -> "core_18939" [label=9; weight=9; penwidth=0.3; color = 3]
+	"core_18939" -> "conversion_38849" [label=9; weight=9; penwidth=0.3; color = 3]
+	"gateway_18936" -> "core_18939" [label=9; weight=9; penwidth=0.3; color = 3]
+	"annotation_44133" -> "annotation_2059" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_18905" -> "core_18939" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_18934" -> "core_18939" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_8988" -> "query_8983" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_8988" -> "command_8989" [label=8; weight=8; penwidth=0.3; color = 3]
+	"sequencing_18945" -> "core_18939" [label=8; weight=8; penwidth=0.3; color = 3]
+	"core_18939" -> "annotation_2059" [label=7; weight=7; penwidth=0.3; color = 3]
+	"configuration_18938" -> "core_18939" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_18910" -> "core_18939" [label=6; weight=6; penwidth=0.3; color = 3]
+	"fixture_40470" -> "annotation_2059" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_18954" -> "conversion_18917" [label=5; weight=5; penwidth=0.3; color = 3]
+	"configuration_18954" -> "gateway_18907" [label=5; weight=5; penwidth=0.3; color = 3]
+	"annotation_44133" -> "conversion_38849" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_18954" -> "conversion_38849" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_13182" -> "annotation_44133" [label=4; weight=4; penwidth=0.3; color = 3]
+	"query_8983" -> "annotation_2059" [label=4; weight=4; penwidth=0.3; color = 3]
+	"queryhandling_18933" -> "infra_2066" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_18905" -> "annotation_2059" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_18954" -> "sequencing_18945" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_13182" -> "annotation_2059" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_13182" -> "core_18939" [label=3; weight=3; penwidth=0.3; color = 3]
+	"gateway_18907" -> "infra_2066" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_44133" -> "infra_2066" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_18954" -> "gateway_18936" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_18954" -> "annotation_18905" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_18938" -> "annotation_18934" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_18910" -> "annotation_18905" [label=2; weight=2; penwidth=0.3; color = 3]
+	"fixture_40470" -> "infra_2066" [label=2; weight=2; penwidth=0.3; color = 3]
+	"gateway_18907" -> "conversion_38849" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_44133" -> "conversion_18917" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_44133" -> "annotation_18905" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_18905" -> "gateway_18907" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_18905" -> "infra_2066" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_18934" -> "infra_2066" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_18934" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_8989" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_8989" -> "infra_2066" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_13182" -> "configuration_18954" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_13182" -> "conversion_18917" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_18917" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_38849" -> "infra_2066" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_38849" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
+	"gateway_18907" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
+	"gateway_18936" -> "infra_2066" [label=1; weight=1; penwidth=0.3; color = 3]
+	"query_8983" -> "conversion_38849" [label=1; weight=1; penwidth=0.3; color = 3]
+	"query_8983" -> "infra_2066" [label=1; weight=1; penwidth=0.3; color = 3]
+	"queryhandling_18933" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
+	"sequencing_18945" -> "annotation_2059" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_8989" -> "conversion_38849" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_18954" -> "configuration_18938" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_18954" -> "configuration_18910" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_8988" -> "conversion_38849" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_13182" -> "conversion_38849" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_13182" -> "configuration_18938" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_13182" -> "configuration_18910" [label=0; weight=0; penwidth=0.3; color = 3]
+	"conversion_18917" -> "infra_2066" [label=0; weight=0; penwidth=0.3; color = 3]
+	"conversion_18917" -> "conversion_38849" [label=0; weight=0; penwidth=0.3; color = 3]
+	"sequencing_18945" -> "conversion_38849" [label=0; weight=0; penwidth=0.3; color = 3]
+	"sequencing_18945" -> "conversion_18917" [label=0; weight=0; penwidth=0.3; color = 3]
 }

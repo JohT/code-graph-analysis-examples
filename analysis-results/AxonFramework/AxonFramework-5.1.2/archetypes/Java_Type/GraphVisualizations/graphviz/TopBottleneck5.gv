@@ -14,75 +14,75 @@ strict digraph TopBottleneck5 {
 
 	graph   [label="Top Rank #5 Java Type Bottleneck\norg.axonframework.common.ReflectionUtils\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #5\nReflectionUtils"];
-	"ProvidedAxonTestFixtureUtils_29365"  [label = "ProvidedAxonTestFixtureUtils\n(10.0)"; penwidth = 2; ]; "ProvidedAxonTestFixtureUtils_29365" -> central [label=7; weight=7; penwidth=0.5];
-	"AnnotationBasedEventCriteriaResolver$WrappedEventCriteriaBuilderMethod_37823"  [label = "AnnotationBasedEventCriteriaResolver$\nWrappedEventCriteriaBuilderMethod\n(0.0)"; penwidth = 2; ]; "AnnotationBasedEventCriteriaResolver$WrappedEventCriteriaBuilderMethod_37823" -> central [label=6; weight=6; penwidth=0.5];
-	"FieldChildEntityFieldDefinition_33240"  [label = "FieldChildEntityFieldDefinition\n(39.0)"; penwidth = 2; ]; "FieldChildEntityFieldDefinition_33240" -> central [label=6; weight=6; penwidth=0.5];
-	"AnnotationRoutingStrategy_8305"  [label = "AnnotationRoutingStrategy\n(72.0)"; penwidth = 2; ]; "AnnotationRoutingStrategy_8305" -> central [label=5; weight=5; penwidth=0.5];
-	"AnnotatedEntityMetamodel_32495"  [label = "AnnotatedEntityMetamodel\n(3527.97)"; penwidth = 5; ]; "AnnotatedEntityMetamodel_32495" -> central [label=4; weight=4; penwidth=0.5];
-	"AnnotationBasedTagResolver_38814"  [label = "AnnotationBasedTagResolver\n(11.5)"; penwidth = 2; ]; "AnnotationBasedTagResolver_38814" -> central [label=4; weight=4; penwidth=0.5];
-	"AnnotationBasedEntityIdResolver_32493"  [label = "AnnotationBasedEntityIdResolver\n(36.0)"; penwidth = 2; ]; "AnnotationBasedEntityIdResolver_32493" -> central [label=3; weight=3; penwidth=0.4];
-	"AbstractEntityChildModelDefinition_31839"  [label = "AbstractEntityChildModelDefinition\n(138.0)"; penwidth = 2; ]; "AbstractEntityChildModelDefinition_31839" -> central [label=2; weight=2; penwidth=0.4];
-	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_36727"  [label = "AnnotationBasedEventSourcedEntityFactory$\nScannedEntityCreator\n(0.0)"; penwidth = 2; ]; "AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_36727" -> central [label=2; weight=2; penwidth=0.4];
-	"ConstructorUtils_43341"  [label = "ConstructorUtils\n(15.17)"; penwidth = 2; ]; "ConstructorUtils_43341" -> central [label=2; weight=2; penwidth=0.4];
-	"ListEntityChildModelDefinition_31603"  [label = "ListEntityChildModelDefinition\n(0.0)"; penwidth = 2; ]; "ListEntityChildModelDefinition_31603" -> central [label=2; weight=2; penwidth=0.4];
-	"MethodQueryHandlerDefinition$MethodQueryHandlingMember_16793"  [label = "MethodQueryHandlerDefinition$\nMethodQueryHandlingMember\n(39.0)"; penwidth = 2; ]; "MethodQueryHandlerDefinition$MethodQueryHandlingMember_16793" -> central [label=2; weight=2; penwidth=0.4];
-	"AbstractAnnotatedParameterResolverFactory_10348"  [label = "AbstractAnnotatedParameterResolverFactory\n(65.0)"; penwidth = 2; ]; "AbstractAnnotatedParameterResolverFactory_10348" -> central [label=1; weight=1; penwidth=0.4];
-	"AnnotatedEventSourcedEntityModule_40111"  [label = "AnnotatedEventSourcedEntityModule\n(1325.39)"; penwidth = 5; ]; "AnnotatedEventSourcedEntityModule_40111" -> central [label=1; weight=1; penwidth=0.4];
-	"AnnotationBasedEventCriteriaResolver_37833"  [label = "AnnotationBasedEventCriteriaResolver\n(380.67)"; penwidth = 2; ]; "AnnotationBasedEventCriteriaResolver_37833" -> central [label=1; weight=1; penwidth=0.4];
-	"AnnotationBasedEventSourcedEntityFactory_36316"  [label = "AnnotationBasedEventSourcedEntityFactory\n(166.17)"; penwidth = 2; ]; "AnnotationBasedEventSourcedEntityFactory_36316" -> central [label=1; weight=1; penwidth=0.4];
-	"AnnotationRoutingStrategy$RoutingKeyResolver_8425"  [label = "AnnotationRoutingStrategy$\nRoutingKeyResolver\n(0.0)"; penwidth = 2; ]; "AnnotationRoutingStrategy$RoutingKeyResolver_8425" -> central [label=1; weight=1; penwidth=0.4];
-	"AnnotationUtils_41212"  [label = "AnnotationUtils\n(390.33)"; penwidth = 2; ]; "AnnotationUtils_41212" -> central [label=1; weight=1; penwidth=0.4];
-	"DeepEqualsMatcher_29767"  [label = "DeepEqualsMatcher\n(56.17)"; penwidth = 2; ]; "DeepEqualsMatcher_29767" -> central [label=1; weight=1; penwidth=0.4];
-	"HandlerTypeResolver_20622"  [label = "HandlerTypeResolver\n(0.0)"; penwidth = 2; ]; "HandlerTypeResolver_20622" -> central [label=1; weight=1; penwidth=0.4];
-	"IdentifierValidator_43632"  [label = "IdentifierValidator\n(0.0)"; penwidth = 2; ]; "IdentifierValidator_43632" -> central [label=1; weight=1; penwidth=0.4];
-	"MethodAccessedProperty_43082"  [label = "MethodAccessedProperty\n(36.0)"; penwidth = 2; ]; "MethodAccessedProperty_43082" -> central [label=1; weight=1; penwidth=0.4];
-	"MethodInvokingMessageHandlingMember_18728"  [label = "MethodInvokingMessageHandlingMember\n(8.0)"; penwidth = 2; ]; "MethodInvokingMessageHandlingMember_18728" -> central [label=1; weight=1; penwidth=0.4];
-	"NonTransientFieldsFilter_29375"  [label = "NonTransientFieldsFilter\n(0.0)"; penwidth = 2; ]; "NonTransientFieldsFilter_29375" -> central [label=1; weight=1; penwidth=0.4];
-	"QualifiedName_7886"  [label = "QualifiedName\n(4625.82)"; penwidth = 5; ]; "QualifiedName_7886" -> central [label=1; weight=1; penwidth=0.4];
-	"RoutingKeyCommandTargetResolverDefinition_31851"  [label = "RoutingKeyCommandTargetResolverDefinition\n(217.61)"; penwidth = 2; ]; "RoutingKeyCommandTargetResolverDefinition_31851" -> central [label=1; weight=1; penwidth=0.4];
-	"RoutingKeyEventTargetMatcherDefinition_31604"  [label = "RoutingKeyEventTargetMatcherDefinition\n(217.94)"; penwidth = 2; ]; "RoutingKeyEventTargetMatcherDefinition_31604" -> central [label=1; weight=1; penwidth=0.4];
-	"SingleEntityChildModelDefinition_33598"  [label = "SingleEntityChildModelDefinition\n(0.0)"; penwidth = 2; ]; "SingleEntityChildModelDefinition_33598" -> central [label=1; weight=1; penwidth=0.4];
-	"Assert_41210"  [label = "Assert\n(235.27)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Assert_41210" [label=4; weight=4; penwidth=0.5; color = 5];
-	"AxonConfigurationException_42018"  [label = "AxonConfigurationException\n(1125.42)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "AxonConfigurationException_42018" [label=2; weight=2; penwidth=0.4; color = 5];
-	"ObjectUtils_42918"  [label = "ObjectUtils\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ObjectUtils_42918" [label=1; weight=1; penwidth=0.4; color = 5];
-	"TypeReflectionUtils_42903"  [label = "TypeReflectionUtils\n(2054.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReflectionUtils_42903" [label=1; weight=1; penwidth=0.4; color = 5];
-	"AnnotationBasedEventSourcedEntityFactory_36316" -> "AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_36727" [label=19; weight=19; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory_36316" -> "AxonConfigurationException_42018" [label=16; weight=16; penwidth=0.3; color = 3]
-	"AnnotationRoutingStrategy_8305" -> "AnnotationRoutingStrategy$RoutingKeyResolver_8425" [label=15; weight=15; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_32495" -> "QualifiedName_7886" [label=11; weight=11; penwidth=0.3; color = 3]
-	"AnnotationBasedEventCriteriaResolver_37833" -> "AnnotationBasedEventCriteriaResolver$WrappedEventCriteriaBuilderMethod_37823" [label=11; weight=11; penwidth=0.3; color = 3]
-	"AnnotatedEventSourcedEntityModule_40111" -> "AxonConfigurationException_42018" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AnnotatedEventSourcedEntityModule_40111" -> "AnnotatedEntityMetamodel_32495" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory_36316" -> "AnnotationUtils_41212" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotationRoutingStrategy_8305" -> "AxonConfigurationException_42018" [label=4; weight=4; penwidth=0.3; color = 3]
-	"ProvidedAxonTestFixtureUtils_29365" -> "AnnotationUtils_41212" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AnnotatedEventSourcedEntityModule_40111" -> "AnnotationUtils_41212" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnnotatedEventSourcedEntityModule_40111" -> "ConstructorUtils_43341" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnnotationBasedEventCriteriaResolver$WrappedEventCriteriaBuilderMethod_37823" -> "AnnotationBasedEventCriteriaResolver_37833" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_36727" -> "QualifiedName_7886" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_36727" -> "AnnotationBasedEventSourcedEntityFactory_36316" [label=3; weight=3; penwidth=0.3; color = 3]
-	"ListEntityChildModelDefinition_31603" -> "AxonConfigurationException_42018" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AbstractAnnotatedParameterResolverFactory_10348" -> "Assert_41210" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AbstractEntityChildModelDefinition_31839" -> "ConstructorUtils_43341" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_32495" -> "AnnotationUtils_41212" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_32495" -> "AxonConfigurationException_42018" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_32495" -> "Assert_41210" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_36727" -> "AxonConfigurationException_42018" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotationRoutingStrategy$RoutingKeyResolver_8425" -> "AnnotationRoutingStrategy_8305" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotationUtils_41212" -> "AxonConfigurationException_42018" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ListEntityChildModelDefinition_31603" -> "AbstractEntityChildModelDefinition_31839" [label=2; weight=2; penwidth=0.3; color = 3]
-	"QualifiedName_7886" -> "Assert_41210" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RoutingKeyCommandTargetResolverDefinition_31851" -> "AxonConfigurationException_42018" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RoutingKeyEventTargetMatcherDefinition_31604" -> "AxonConfigurationException_42018" [label=2; weight=2; penwidth=0.3; color = 3]
-	"SingleEntityChildModelDefinition_33598" -> "AbstractEntityChildModelDefinition_31839" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AbstractAnnotatedParameterResolverFactory_10348" -> "AnnotationUtils_41212" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AbstractEntityChildModelDefinition_31839" -> "AnnotationUtils_41212" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedEventSourcedEntityModule_40111" -> "Assert_41210" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotationBasedEventCriteriaResolver_37833" -> "AnnotationUtils_41212" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory_36316" -> "QualifiedName_7886" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory_36316" -> "ObjectUtils_42918" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotationRoutingStrategy_8305" -> "AnnotationUtils_41212" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HandlerTypeResolver_20622" -> "AnnotationUtils_41212" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RoutingKeyCommandTargetResolverDefinition_31851" -> "AnnotatedEntityMetamodel_32495" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RoutingKeyEventTargetMatcherDefinition_31604" -> "AnnotatedEntityMetamodel_32495" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ProvidedAxonTestFixtureUtils_41698"  [label = "ProvidedAxonTestFixtureUtils\n(10.0)"; penwidth = 2; ]; "ProvidedAxonTestFixtureUtils_41698" -> central [label=7; weight=7; penwidth=0.5];
+	"AnnotationBasedEventCriteriaResolver$WrappedEventCriteriaBuilderMethod_14711"  [label = "AnnotationBasedEventCriteriaResolver$\nWrappedEventCriteriaBuilderMethod\n(0.0)"; penwidth = 2; ]; "AnnotationBasedEventCriteriaResolver$WrappedEventCriteriaBuilderMethod_14711" -> central [label=6; weight=6; penwidth=0.5];
+	"FieldChildEntityFieldDefinition_45166"  [label = "FieldChildEntityFieldDefinition\n(39.0)"; penwidth = 2; ]; "FieldChildEntityFieldDefinition_45166" -> central [label=6; weight=6; penwidth=0.5];
+	"AnnotationRoutingStrategy_19828"  [label = "AnnotationRoutingStrategy\n(72.0)"; penwidth = 2; ]; "AnnotationRoutingStrategy_19828" -> central [label=5; weight=5; penwidth=0.5];
+	"AnnotatedEntityMetamodel_44009"  [label = "AnnotatedEntityMetamodel\n(3527.97)"; penwidth = 5; ]; "AnnotatedEntityMetamodel_44009" -> central [label=4; weight=4; penwidth=0.5];
+	"AnnotationBasedTagResolver_15737"  [label = "AnnotationBasedTagResolver\n(11.5)"; penwidth = 2; ]; "AnnotationBasedTagResolver_15737" -> central [label=4; weight=4; penwidth=0.5];
+	"AnnotationBasedEntityIdResolver_44007"  [label = "AnnotationBasedEntityIdResolver\n(36.0)"; penwidth = 2; ]; "AnnotationBasedEntityIdResolver_44007" -> central [label=3; weight=3; penwidth=0.4];
+	"AbstractEntityChildModelDefinition_43363"  [label = "AbstractEntityChildModelDefinition\n(138.0)"; penwidth = 2; ]; "AbstractEntityChildModelDefinition_43363" -> central [label=2; weight=2; penwidth=0.4];
+	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652"  [label = "AnnotationBasedEventSourcedEntityFactory$\nScannedEntityCreator\n(0.0)"; penwidth = 2; ]; "AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652" -> central [label=2; weight=2; penwidth=0.4];
+	"ConstructorUtils_3612"  [label = "ConstructorUtils\n(15.17)"; penwidth = 2; ]; "ConstructorUtils_3612" -> central [label=2; weight=2; penwidth=0.4];
+	"ListEntityChildModelDefinition_44063"  [label = "ListEntityChildModelDefinition\n(0.0)"; penwidth = 2; ]; "ListEntityChildModelDefinition_44063" -> central [label=2; weight=2; penwidth=0.4];
+	"MethodQueryHandlerDefinition$MethodQueryHandlingMember_28390"  [label = "MethodQueryHandlerDefinition$\nMethodQueryHandlingMember\n(39.0)"; penwidth = 2; ]; "MethodQueryHandlerDefinition$MethodQueryHandlingMember_28390" -> central [label=2; weight=2; penwidth=0.4];
+	"AbstractAnnotatedParameterResolverFactory_20906"  [label = "AbstractAnnotatedParameterResolverFactory\n(65.0)"; penwidth = 2; ]; "AbstractAnnotatedParameterResolverFactory_20906" -> central [label=1; weight=1; penwidth=0.4];
+	"AnnotatedEventSourcedEntityModule_17237"  [label = "AnnotatedEventSourcedEntityModule\n(1325.39)"; penwidth = 5; ]; "AnnotatedEventSourcedEntityModule_17237" -> central [label=1; weight=1; penwidth=0.4];
+	"AnnotationBasedEventCriteriaResolver_14742"  [label = "AnnotationBasedEventCriteriaResolver\n(380.67)"; penwidth = 2; ]; "AnnotationBasedEventCriteriaResolver_14742" -> central [label=1; weight=1; penwidth=0.4];
+	"AnnotationBasedEventSourcedEntityFactory_13262"  [label = "AnnotationBasedEventSourcedEntityFactory\n(166.17)"; penwidth = 2; ]; "AnnotationBasedEventSourcedEntityFactory_13262" -> central [label=1; weight=1; penwidth=0.4];
+	"AnnotationRoutingStrategy$RoutingKeyResolver_19997"  [label = "AnnotationRoutingStrategy$\nRoutingKeyResolver\n(0.0)"; penwidth = 2; ]; "AnnotationRoutingStrategy$RoutingKeyResolver_19997" -> central [label=1; weight=1; penwidth=0.4];
+	"AnnotationUtils_1936"  [label = "AnnotationUtils\n(390.33)"; penwidth = 2; ]; "AnnotationUtils_1936" -> central [label=1; weight=1; penwidth=0.4];
+	"DeepEqualsMatcher_42695"  [label = "DeepEqualsMatcher\n(56.17)"; penwidth = 2; ]; "DeepEqualsMatcher_42695" -> central [label=1; weight=1; penwidth=0.4];
+	"HandlerTypeResolver_32416"  [label = "HandlerTypeResolver\n(0.0)"; penwidth = 2; ]; "HandlerTypeResolver_32416" -> central [label=1; weight=1; penwidth=0.4];
+	"IdentifierValidator_3982"  [label = "IdentifierValidator\n(0.0)"; penwidth = 2; ]; "IdentifierValidator_3982" -> central [label=1; weight=1; penwidth=0.4];
+	"MethodAccessedProperty_3152"  [label = "MethodAccessedProperty\n(36.0)"; penwidth = 2; ]; "MethodAccessedProperty_3152" -> central [label=1; weight=1; penwidth=0.4];
+	"MethodInvokingMessageHandlingMember_30468"  [label = "MethodInvokingMessageHandlingMember\n(8.0)"; penwidth = 2; ]; "MethodInvokingMessageHandlingMember_30468" -> central [label=1; weight=1; penwidth=0.4];
+	"NonTransientFieldsFilter_42646"  [label = "NonTransientFieldsFilter\n(0.0)"; penwidth = 2; ]; "NonTransientFieldsFilter_42646" -> central [label=1; weight=1; penwidth=0.4];
+	"QualifiedName_19161"  [label = "QualifiedName\n(4625.82)"; penwidth = 5; ]; "QualifiedName_19161" -> central [label=1; weight=1; penwidth=0.4];
+	"RoutingKeyCommandTargetResolverDefinition_43375"  [label = "RoutingKeyCommandTargetResolverDefinition\n(217.61)"; penwidth = 2; ]; "RoutingKeyCommandTargetResolverDefinition_43375" -> central [label=1; weight=1; penwidth=0.4];
+	"RoutingKeyEventTargetMatcherDefinition_44064"  [label = "RoutingKeyEventTargetMatcherDefinition\n(217.94)"; penwidth = 2; ]; "RoutingKeyEventTargetMatcherDefinition_44064" -> central [label=1; weight=1; penwidth=0.4];
+	"SingleEntityChildModelDefinition_45179"  [label = "SingleEntityChildModelDefinition\n(0.0)"; penwidth = 2; ]; "SingleEntityChildModelDefinition_45179" -> central [label=1; weight=1; penwidth=0.4];
+	"Assert_1934"  [label = "Assert\n(235.27)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Assert_1934" [label=4; weight=4; penwidth=0.5; color = 5];
+	"AxonConfigurationException_2091"  [label = "AxonConfigurationException\n(1125.42)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "AxonConfigurationException_2091" [label=2; weight=2; penwidth=0.4; color = 5];
+	"ObjectUtils_2415"  [label = "ObjectUtils\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ObjectUtils_2415" [label=1; weight=1; penwidth=0.4; color = 5];
+	"TypeReflectionUtils_2400"  [label = "TypeReflectionUtils\n(2054.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReflectionUtils_2400" [label=1; weight=1; penwidth=0.4; color = 5];
+	"AnnotationBasedEventSourcedEntityFactory_13262" -> "AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652" [label=19; weight=19; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory_13262" -> "AxonConfigurationException_2091" [label=16; weight=16; penwidth=0.3; color = 3]
+	"AnnotationRoutingStrategy_19828" -> "AnnotationRoutingStrategy$RoutingKeyResolver_19997" [label=15; weight=15; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_44009" -> "QualifiedName_19161" [label=11; weight=11; penwidth=0.3; color = 3]
+	"AnnotationBasedEventCriteriaResolver_14742" -> "AnnotationBasedEventCriteriaResolver$WrappedEventCriteriaBuilderMethod_14711" [label=11; weight=11; penwidth=0.3; color = 3]
+	"AnnotatedEventSourcedEntityModule_17237" -> "AxonConfigurationException_2091" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AnnotatedEventSourcedEntityModule_17237" -> "AnnotatedEntityMetamodel_44009" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory_13262" -> "AnnotationUtils_1936" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AnnotationRoutingStrategy_19828" -> "AxonConfigurationException_2091" [label=4; weight=4; penwidth=0.3; color = 3]
+	"ProvidedAxonTestFixtureUtils_41698" -> "AnnotationUtils_1936" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AnnotatedEventSourcedEntityModule_17237" -> "AnnotationUtils_1936" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AnnotatedEventSourcedEntityModule_17237" -> "ConstructorUtils_3612" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AnnotationBasedEventCriteriaResolver$WrappedEventCriteriaBuilderMethod_14711" -> "AnnotationBasedEventCriteriaResolver_14742" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652" -> "QualifiedName_19161" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652" -> "AnnotationBasedEventSourcedEntityFactory_13262" [label=3; weight=3; penwidth=0.3; color = 3]
+	"ListEntityChildModelDefinition_44063" -> "AxonConfigurationException_2091" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AbstractAnnotatedParameterResolverFactory_20906" -> "Assert_1934" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AbstractEntityChildModelDefinition_43363" -> "ConstructorUtils_3612" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_44009" -> "AxonConfigurationException_2091" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_44009" -> "Assert_1934" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_44009" -> "AnnotationUtils_1936" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_13652" -> "AxonConfigurationException_2091" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotationRoutingStrategy$RoutingKeyResolver_19997" -> "AnnotationRoutingStrategy_19828" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotationUtils_1936" -> "AxonConfigurationException_2091" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ListEntityChildModelDefinition_44063" -> "AbstractEntityChildModelDefinition_43363" [label=2; weight=2; penwidth=0.3; color = 3]
+	"QualifiedName_19161" -> "Assert_1934" [label=2; weight=2; penwidth=0.3; color = 3]
+	"RoutingKeyCommandTargetResolverDefinition_43375" -> "AxonConfigurationException_2091" [label=2; weight=2; penwidth=0.3; color = 3]
+	"RoutingKeyEventTargetMatcherDefinition_44064" -> "AxonConfigurationException_2091" [label=2; weight=2; penwidth=0.3; color = 3]
+	"SingleEntityChildModelDefinition_45179" -> "AbstractEntityChildModelDefinition_43363" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AbstractAnnotatedParameterResolverFactory_20906" -> "AnnotationUtils_1936" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AbstractEntityChildModelDefinition_43363" -> "AnnotationUtils_1936" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotatedEventSourcedEntityModule_17237" -> "Assert_1934" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotationBasedEventCriteriaResolver_14742" -> "AnnotationUtils_1936" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory_13262" -> "QualifiedName_19161" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory_13262" -> "ObjectUtils_2415" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotationRoutingStrategy_19828" -> "AnnotationUtils_1936" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HandlerTypeResolver_32416" -> "AnnotationUtils_1936" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RoutingKeyCommandTargetResolverDefinition_43375" -> "AnnotatedEntityMetamodel_44009" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RoutingKeyEventTargetMatcherDefinition_44064" -> "AnnotatedEntityMetamodel_44009" [label=1; weight=1; penwidth=0.3; color = 3]
 }
