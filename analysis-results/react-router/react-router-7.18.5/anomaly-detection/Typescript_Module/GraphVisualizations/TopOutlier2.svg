@@ -9,13 +9,13 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.82 461.26)">
 <title>TopOutlier2</title>
 <polygon fill="white" stroke="none" points="-65.82,7.2 -65.82,-461.26 1022.82,-461.26 1022.82,7.2 -65.82,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="478.5" y="-437.46" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #2 Typescript Module Outlier</text>
-<text xml:space="preserve" text-anchor="middle" x="478.5" y="-420.66" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;dev/vite/dev.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="478.5" y="-387.86" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="478.5" y="-371.06" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="478.5" y="-354.26" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: cluster probability</text>
-<text xml:space="preserve" text-anchor="middle" x="478.5" y="-337.46" font-family="Helvetica,Arial,sans-serif" font-size="14.00">large circle: &lt; 25% percentile of cluster probability</text>
-<text xml:space="preserve" text-anchor="middle" x="478.5" y="-320.66" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &gt; 80% percentile of distance to cluster center</text>
+<text xml:space="preserve" text-anchor="middle" x="478.5" y="-437.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #2 Typescript Module Outlier</text>
+<text xml:space="preserve" text-anchor="middle" x="478.5" y="-420.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;dev/vite/dev.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="478.5" y="-387.86" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="478.5" y="-371.06" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="478.5" y="-354.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: cluster probability</text>
+<text xml:space="preserve" text-anchor="middle" x="478.5" y="-337.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">large circle: &lt; 25% percentile of cluster probability</text>
+<text xml:space="preserve" text-anchor="middle" x="478.5" y="-320.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &gt; 80% percentile of distance to cluster center</text>
 <!-- central&#45;&gt;profiler_97197 -->
 <g id="edge2" class="edge">
 <title>central&#45;&gt;profiler_97197</title>

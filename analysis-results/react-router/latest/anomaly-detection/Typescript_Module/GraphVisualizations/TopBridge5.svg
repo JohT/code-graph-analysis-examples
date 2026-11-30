@@ -9,10 +9,10 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.36 339.51)">
 <title>TopBridge5</title>
 <polygon fill="white" stroke="none" points="-65.36,7.2 -65.36,-339.51 1054.36,-339.51 1054.36,7.2 -65.36,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="494.5" y="-315.71" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #5 Typescript Module Bridge</text>
-<text xml:space="preserve" text-anchor="middle" x="494.5" y="-298.91" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;cloudflare/worker.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="494.5" y="-266.11" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="494.5" y="-249.31" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="494.5" y="-315.71" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #5 Typescript Module Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="494.5" y="-298.91" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;cloudflare/worker.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="494.5" y="-266.11" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="494.5" y="-249.31" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
 <!-- central&#45;&gt;react&#45;router&#45;cloudflare_3941 -->
 <g id="edge1" class="edge">
 <title>central&#45;&gt;react&#45;router&#45;cloudflare_3941</title>

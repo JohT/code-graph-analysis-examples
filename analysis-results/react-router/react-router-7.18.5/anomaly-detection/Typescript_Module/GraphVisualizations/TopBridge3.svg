@@ -9,10 +9,10 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.38 342.3)">
 <title>TopBridge3</title>
 <polygon fill="white" stroke="none" points="-65.38,7.2 -65.38,-342.3 1047.38,-342.3 1047.38,7.2 -65.38,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="491" y="-318.5" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #3 Typescript Module Bridge</text>
-<text xml:space="preserve" text-anchor="middle" x="491" y="-301.7" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router/lib/types/register.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="491" y="-268.9" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="491" y="-252.1" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="491" y="-318.5" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #3 Typescript Module Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="491" y="-301.7" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router/lib/types/register.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="491" y="-268.9" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="491" y="-252.1" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
 <!-- react&#45;router_90922&#45;&gt;central -->
 <g id="edge1" class="edge">
 <title>react&#45;router_90922&#45;&gt;central</title>

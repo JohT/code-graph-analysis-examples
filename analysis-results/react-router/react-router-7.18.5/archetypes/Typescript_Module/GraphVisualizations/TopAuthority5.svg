@@ -9,13 +9,13 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.51 390.55)">
 <title>TopAuthority5</title>
 <polygon fill="white" stroke="none" points="-65.51,7.2 -65.51,-390.55 1126.51,-390.55 1126.51,7.2 -65.51,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="530.5" y="-366.75" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #5 Typescript Module Authority</text>
-<text xml:space="preserve" text-anchor="middle" x="530.5" y="-349.95" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;dev/config/is&#45;react&#45;router&#45;repo.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="530.5" y="-317.15" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="530.5" y="-300.35" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="530.5" y="-283.55" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: Page Rank (normalized)</text>
-<text xml:space="preserve" text-anchor="middle" x="530.5" y="-266.75" font-family="Helvetica,Arial,sans-serif" font-size="14.00">large circle: &gt; 80% percentile of Page Rank</text>
-<text xml:space="preserve" text-anchor="middle" x="530.5" y="-249.95" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &gt; 80% percentile of Page Rank to Article Rank Difference</text>
+<text xml:space="preserve" text-anchor="middle" x="530.5" y="-366.75" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #5 Typescript Module Authority</text>
+<text xml:space="preserve" text-anchor="middle" x="530.5" y="-349.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;dev/config/is&#45;react&#45;router&#45;repo.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="530.5" y="-317.15" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="530.5" y="-300.35" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="530.5" y="-283.55" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: Page Rank (normalized)</text>
+<text xml:space="preserve" text-anchor="middle" x="530.5" y="-266.75" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">large circle: &gt; 80% percentile of Page Rank</text>
+<text xml:space="preserve" text-anchor="middle" x="530.5" y="-249.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &gt; 80% percentile of Page Rank to Article Rank Difference</text>
 <!-- vite_97206&#45;&gt;central -->
 <g id="edge1" class="edge">
 <title>vite_97206&#45;&gt;central</title>

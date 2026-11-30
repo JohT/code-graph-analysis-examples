@@ -9,10 +9,10 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.71 341.95)">
 <title>TopBridge1</title>
 <polygon fill="white" stroke="none" points="-65.71,7.2 -65.71,-341.95 1030.71,-341.95 1030.71,7.2 -65.71,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="482.5" y="-318.15" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #1 Typescript Module Bridge</text>
-<text xml:space="preserve" text-anchor="middle" x="482.5" y="-301.35" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;express/index.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="482.5" y="-268.55" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="482.5" y="-251.75" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="482.5" y="-318.15" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #1 Typescript Module Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="482.5" y="-301.35" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;express/index.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="482.5" y="-268.55" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="482.5" y="-251.75" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
 <!-- central&#45;&gt;server_8037 -->
 <g id="edge2" class="edge">
 <title>central&#45;&gt;server_8037</title>

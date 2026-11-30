@@ -9,10 +9,10 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.65 343.16)">
 <title>TopBridge4</title>
 <polygon fill="white" stroke="none" points="-65.65,7.2 -65.65,-343.16 1013.65,-343.16 1013.65,7.2 -65.65,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="474" y="-319.36" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #4 Typescript Module Bridge</text>
-<text xml:space="preserve" text-anchor="middle" x="474" y="-302.56" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;dev/config.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="474" y="-269.76" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="474" y="-252.96" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="474" y="-319.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #4 Typescript Module Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="474" y="-302.56" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;dev/config.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="474" y="-269.76" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="474" y="-252.96" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
 <!-- central&#45;&gt;config_97172 -->
 <g id="edge3" class="edge">
 <title>central&#45;&gt;config_97172</title>

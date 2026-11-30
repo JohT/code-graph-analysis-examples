@@ -18,8 +18,8 @@ strict digraph TopBottleneck3 {
 	"react-router_90922"  [label = "react-router\n(1281.5)"; penwidth = 5; ]; "react-router_90922" -> central [label=1; weight=1; penwidth=0.4];
 	"react-router_90921"  [label = "react-router\n(398.5)"; penwidth = 2; ]; "react-router_90921" -> central [label=1; weight=1; penwidth=0.4];
 	"browser_90952"  [label = "browser\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "browser_90952" [label=1; weight=1; penwidth=0.4; color = 5];
-	"react-router_90922"  [label = "react-router\n(1281.5)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90922" [label=1; weight=1; penwidth=0.4; color = 5];
 	"react-router_90921"  [label = "react-router\n(398.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "react-router_90921" [label=1; weight=1; penwidth=0.4; color = 5];
+	"react-router_90922"  [label = "react-router\n(1281.5)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90922" [label=1; weight=1; penwidth=0.4; color = 5];
 	"server_90951"  [label = "server\n(118.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server_90951" [label=1; weight=1; penwidth=0.4; color = 5];
 	"server_90951" -> "react-router_90922" [label=561; weight=561; penwidth=0.3; color = 3]
 	"server_90951" -> "react-router_90921" [label=60; weight=60; penwidth=0.3; color = 3]

@@ -12,12 +12,12 @@
 <g id="clust1" class="cluster">
 <title>cluster_package</title>
 <polygon fill="lightblue" stroke="black" points="108.75,-475.43 108.75,-777.91 601.91,-777.91 601.91,-475.43 108.75,-475.43"/>
-<text xml:space="preserve" text-anchor="middle" x="355.33" y="-761.31" font-family="Helvetica,Arial,sans-serif" font-size="14.00">./index&#45;react&#45;server.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="355.33" y="-761.31" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">./index&#45;react&#45;server.ts</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_dependent</title>
 <polygon fill="peachpuff" stroke="black" points="0,0 0,-464.59 709.3,-464.59 709.3,0 0,0"/>
-<text xml:space="preserve" text-anchor="middle" x="354.65" y="-447.99" font-family="Helvetica,Arial,sans-serif" font-size="14.00">./lib/router/utils.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-447.99" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">./lib/router/utils.ts</text>
 </g>
 <!-- RSCRouteMatch&#45;&gt;Params -->
 <g id="edge19" class="edge">
@@ -281,289 +281,289 @@
 <g id="node1" class="node">
 <title>RSCRouteMatch</title>
 <ellipse fill="white" stroke="black" cx="423.55" cy="-726.35" rx="49.98" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="423.55" y="-723.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RSCRouteMatch</text>
+<text xml:space="preserve" text-anchor="middle" x="423.55" y="-723.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RSCRouteMatch</text>
 </g>
 <!-- replace_pkg -->
 <g id="node2" class="node">
 <title>replace_pkg</title>
 <ellipse fill="white" stroke="black" cx="386.3" cy="-673.74" rx="27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="386.3" y="-670.44" font-family="Helvetica,Arial,sans-serif" font-size="11.00">replace</text>
+<text xml:space="preserve" text-anchor="middle" x="386.3" y="-670.44" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">replace</text>
 </g>
 <!-- MiddlewareFunction_pkg -->
 <g id="node3" class="node">
 <title>MiddlewareFunction_pkg</title>
 <ellipse fill="white" stroke="black" cx="533.32" cy="-619.48" rx="60.36" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="533.32" y="-616.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">MiddlewareFunction</text>
+<text xml:space="preserve" text-anchor="middle" x="533.32" y="-616.18" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">MiddlewareFunction</text>
 </g>
 <!-- redirect_pkg -->
 <g id="node4" class="node">
 <title>redirect_pkg</title>
 <ellipse fill="white" stroke="black" cx="566.91" cy="-552.61" rx="27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="566.91" y="-549.31" font-family="Helvetica,Arial,sans-serif" font-size="11.00">redirect</text>
+<text xml:space="preserve" text-anchor="middle" x="566.91" y="-549.31" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">redirect</text>
 </g>
 <!-- RouterContext_pkg -->
 <g id="node5" class="node">
 <title>RouterContext_pkg</title>
 <ellipse fill="white" stroke="black" cx="331.57" cy="-617.33" rx="43.67" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="331.57" y="-614.03" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RouterContext</text>
+<text xml:space="preserve" text-anchor="middle" x="331.57" y="-614.03" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RouterContext</text>
 </g>
 <!-- createStaticHandler -->
 <g id="node6" class="node">
 <title>createStaticHandler</title>
 <ellipse fill="white" stroke="black" cx="465.77" cy="-553.49" rx="57" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="465.77" y="-550.19" font-family="Helvetica,Arial,sans-serif" font-size="11.00">createStaticHandler</text>
+<text xml:space="preserve" text-anchor="middle" x="465.77" y="-550.19" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">createStaticHandler</text>
 </g>
 <!-- MiddlewareNextFunction_pkg -->
 <g id="node7" class="node">
 <title>MiddlewareNextFunction_pkg</title>
 <ellipse fill="white" stroke="black" cx="472.62" cy="-501.43" rx="73.33" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="472.62" y="-498.13" font-family="Helvetica,Arial,sans-serif" font-size="11.00">MiddlewareNextFunction</text>
+<text xml:space="preserve" text-anchor="middle" x="472.62" y="-498.13" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">MiddlewareNextFunction</text>
 </g>
 <!-- matchRSCServerRequest -->
 <g id="node8" class="node">
 <title>matchRSCServerRequest</title>
 <ellipse fill="white" stroke="black" cx="325.71" cy="-562.7" rx="72.22" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="325.71" y="-559.4" font-family="Helvetica,Arial,sans-serif" font-size="11.00">matchRSCServerRequest</text>
+<text xml:space="preserve" text-anchor="middle" x="325.71" y="-559.4" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">matchRSCServerRequest</text>
 </g>
 <!-- RouterContextProvider_pkg -->
 <g id="node9" class="node">
 <title>RouterContextProvider_pkg</title>
 <ellipse fill="white" stroke="black" cx="183.41" cy="-607.85" rx="66.66" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="183.41" y="-604.55" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RouterContextProvider</text>
+<text xml:space="preserve" text-anchor="middle" x="183.41" y="-604.55" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RouterContextProvider</text>
 </g>
 <!-- Await -->
 <g id="node10" class="node">
 <title>Await</title>
 <ellipse fill="white" stroke="black" cx="425.28" cy="-610.83" rx="27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="425.28" y="-607.53" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Await</text>
+<text xml:space="preserve" text-anchor="middle" x="425.28" y="-607.53" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">Await</text>
 </g>
 <!-- data -->
 <g id="node11" class="node">
 <title>data</title>
 <ellipse fill="white" stroke="black" cx="313.33" cy="-727.11" rx="27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="313.33" y="-723.81" font-family="Helvetica,Arial,sans-serif" font-size="11.00">data</text>
+<text xml:space="preserve" text-anchor="middle" x="313.33" y="-723.81" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">data</text>
 </g>
 <!-- matchRoutes_pkg -->
 <g id="node12" class="node">
 <title>matchRoutes_pkg</title>
 <ellipse fill="white" stroke="black" cx="468.13" cy="-665.84" rx="39.22" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="468.13" y="-662.54" font-family="Helvetica,Arial,sans-serif" font-size="11.00">matchRoutes</text>
+<text xml:space="preserve" text-anchor="middle" x="468.13" y="-662.54" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">matchRoutes</text>
 </g>
 <!-- createContext_pkg -->
 <g id="node13" class="node">
 <title>createContext_pkg</title>
 <ellipse fill="white" stroke="black" cx="342.58" cy="-507.92" rx="41.43" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="342.58" y="-504.62" font-family="Helvetica,Arial,sans-serif" font-size="11.00">createContext</text>
+<text xml:space="preserve" text-anchor="middle" x="342.58" y="-504.62" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">createContext</text>
 </g>
 <!-- redirectDocument_pkg -->
 <g id="node14" class="node">
 <title>redirectDocument_pkg</title>
 <ellipse fill="white" stroke="black" cx="190.66" cy="-533.51" rx="52.56" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="190.66" y="-530.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00">redirectDocument</text>
+<text xml:space="preserve" text-anchor="middle" x="190.66" y="-530.21" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">redirectDocument</text>
 </g>
 <!-- RSCRouteManifest -->
 <g id="node15" class="node">
 <title>RSCRouteManifest</title>
 <ellipse fill="white" stroke="black" cx="244.27" cy="-670.29" rx="56.66" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="244.27" y="-666.99" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RSCRouteManifest</text>
+<text xml:space="preserve" text-anchor="middle" x="244.27" y="-666.99" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RSCRouteManifest</text>
 </g>
 <!-- flattenAndRankRoutes -->
 <g id="node16" class="node">
 <title>flattenAndRankRoutes</title>
 <ellipse fill="white" stroke="black" cx="253.1" cy="-64.94" rx="65.55" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="253.1" y="-61.64" font-family="Helvetica,Arial,sans-serif" font-size="11.00">flattenAndRankRoutes</text>
+<text xml:space="preserve" text-anchor="middle" x="253.1" y="-61.64" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">flattenAndRankRoutes</text>
 </g>
 <!-- RedirectResult -->
 <g id="node17" class="node">
 <title>RedirectResult</title>
 <ellipse fill="white" stroke="black" cx="551.33" cy="-373.35" rx="44.04" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="551.33" y="-370.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RedirectResult</text>
+<text xml:space="preserve" text-anchor="middle" x="551.33" y="-370.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RedirectResult</text>
 </g>
 <!-- stripBasename -->
 <g id="node18" class="node">
 <title>stripBasename</title>
 <ellipse fill="white" stroke="black" cx="51.78" cy="-306.14" rx="43.67" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="51.78" y="-302.84" font-family="Helvetica,Arial,sans-serif" font-size="11.00">stripBasename</text>
+<text xml:space="preserve" text-anchor="middle" x="51.78" y="-302.84" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">stripBasename</text>
 </g>
 <!-- replace_dep -->
 <g id="node19" class="node">
 <title>replace_dep</title>
 <ellipse fill="white" stroke="black" cx="280.01" cy="-229.02" rx="27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="280.01" y="-225.72" font-family="Helvetica,Arial,sans-serif" font-size="11.00">replace</text>
+<text xml:space="preserve" text-anchor="middle" x="280.01" y="-225.72" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">replace</text>
 </g>
 <!-- MiddlewareFunction_dep -->
 <g id="node20" class="node">
 <title>MiddlewareFunction_dep</title>
 <ellipse fill="white" stroke="black" cx="638.76" cy="-139.98" rx="60.36" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="638.76" y="-136.68" font-family="Helvetica,Arial,sans-serif" font-size="11.00">MiddlewareFunction</text>
+<text xml:space="preserve" text-anchor="middle" x="638.76" y="-136.68" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">MiddlewareFunction</text>
 </g>
 <!-- RouteBranch -->
 <g id="node21" class="node">
 <title>RouteBranch</title>
 <ellipse fill="white" stroke="black" cx="186.82" cy="-135.64" rx="39.59" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="186.82" y="-132.34" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RouteBranch</text>
+<text xml:space="preserve" text-anchor="middle" x="186.82" y="-132.34" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RouteBranch</text>
 </g>
 <!-- convertRoutesToDataRoutes -->
 <g id="node22" class="node">
 <title>convertRoutesToDataRoutes</title>
 <ellipse fill="white" stroke="black" cx="414.24" cy="-348.12" rx="81.49" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="414.24" y="-344.82" font-family="Helvetica,Arial,sans-serif" font-size="11.00">convertRoutesToDataRoutes</text>
+<text xml:space="preserve" text-anchor="middle" x="414.24" y="-344.82" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">convertRoutesToDataRoutes</text>
 </g>
 <!-- getRoutePattern -->
 <g id="node23" class="node">
 <title>getRoutePattern</title>
 <ellipse fill="white" stroke="black" cx="513.74" cy="-133.23" rx="47.38" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="513.74" y="-129.93" font-family="Helvetica,Arial,sans-serif" font-size="11.00">getRoutePattern</text>
+<text xml:space="preserve" text-anchor="middle" x="513.74" y="-129.93" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">getRoutePattern</text>
 </g>
 <!-- ErrorResponseImpl -->
 <g id="node24" class="node">
 <title>ErrorResponseImpl</title>
 <ellipse fill="white" stroke="black" cx="301.87" cy="-110.21" rx="56.65" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="301.87" y="-106.91" font-family="Helvetica,Arial,sans-serif" font-size="11.00">ErrorResponseImpl</text>
+<text xml:space="preserve" text-anchor="middle" x="301.87" y="-106.91" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">ErrorResponseImpl</text>
 </g>
 <!-- RedirectFunction -->
 <g id="node25" class="node">
 <title>RedirectFunction</title>
 <ellipse fill="white" stroke="black" cx="527.66" cy="-189.87" rx="50.71" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="527.66" y="-186.57" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RedirectFunction</text>
+<text xml:space="preserve" text-anchor="middle" x="527.66" y="-186.57" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RedirectFunction</text>
 </g>
 <!-- ErrorResult -->
 <g id="node26" class="node">
 <title>ErrorResult</title>
 <ellipse fill="white" stroke="black" cx="192.6" cy="-191.6" rx="35.51" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="192.6" y="-188.3" font-family="Helvetica,Arial,sans-serif" font-size="11.00">ErrorResult</text>
+<text xml:space="preserve" text-anchor="middle" x="192.6" y="-188.3" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">ErrorResult</text>
 </g>
 <!-- TrackedPromise -->
 <g id="node27" class="node">
 <title>TrackedPromise</title>
 <ellipse fill="white" stroke="black" cx="641.47" cy="-192.55" rx="48.11" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="641.47" y="-189.25" font-family="Helvetica,Arial,sans-serif" font-size="11.00">TrackedPromise</text>
+<text xml:space="preserve" text-anchor="middle" x="641.47" y="-189.25" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">TrackedPromise</text>
 </g>
 <!-- RouterContext_dep -->
 <g id="node28" class="node">
 <title>RouterContext_dep</title>
 <ellipse fill="white" stroke="black" cx="271.44" cy="-289.71" rx="43.67" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="271.44" y="-286.41" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RouterContext</text>
+<text xml:space="preserve" text-anchor="middle" x="271.44" y="-286.41" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RouterContext</text>
 </g>
 <!-- redirect_dep -->
 <g id="node29" class="node">
 <title>redirect_dep</title>
 <ellipse fill="white" stroke="black" cx="192.75" cy="-258.3" rx="27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="192.75" y="-255" font-family="Helvetica,Arial,sans-serif" font-size="11.00">redirect</text>
+<text xml:space="preserve" text-anchor="middle" x="192.75" y="-255" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">redirect</text>
 </g>
 <!-- isRouteErrorResponse -->
 <g id="node30" class="node">
 <title>isRouteErrorResponse</title>
 <ellipse fill="white" stroke="black" cx="395.11" cy="-204.16" rx="64.44" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="395.11" y="-200.86" font-family="Helvetica,Arial,sans-serif" font-size="11.00">isRouteErrorResponse</text>
+<text xml:space="preserve" text-anchor="middle" x="395.11" y="-200.86" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">isRouteErrorResponse</text>
 </g>
 <!-- matchRoutesImpl -->
 <g id="node31" class="node">
 <title>matchRoutesImpl</title>
 <ellipse fill="white" stroke="black" cx="122.4" cy="-90.52" rx="51.83" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="122.4" y="-87.22" font-family="Helvetica,Arial,sans-serif" font-size="11.00">matchRoutesImpl</text>
+<text xml:space="preserve" text-anchor="middle" x="122.4" y="-87.22" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">matchRoutesImpl</text>
 </g>
 <!-- DataWithResponseInit -->
 <g id="node32" class="node">
 <title>DataWithResponseInit</title>
 <ellipse fill="white" stroke="black" cx="636.13" cy="-258.64" rx="65.17" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="636.13" y="-255.34" font-family="Helvetica,Arial,sans-serif" font-size="11.00">DataWithResponseInit</text>
+<text xml:space="preserve" text-anchor="middle" x="636.13" y="-255.34" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">DataWithResponseInit</text>
 </g>
 <!-- convertRouteMatchToUiMatch -->
 <g id="node33" class="node">
 <title>convertRouteMatchToUiMatch</title>
 <ellipse fill="white" stroke="black" cx="418.47" cy="-26" rx="88.53" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="418.47" y="-22.7" font-family="Helvetica,Arial,sans-serif" font-size="11.00">convertRouteMatchToUiMatch</text>
+<text xml:space="preserve" text-anchor="middle" x="418.47" y="-22.7" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">convertRouteMatchToUiMatch</text>
 </g>
 <!-- MiddlewareNextFunction_dep -->
 <g id="node34" class="node">
 <title>MiddlewareNextFunction_dep</title>
 <ellipse fill="white" stroke="black" cx="406.08" cy="-407.37" rx="73.33" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="406.08" y="-404.07" font-family="Helvetica,Arial,sans-serif" font-size="11.00">MiddlewareNextFunction</text>
+<text xml:space="preserve" text-anchor="middle" x="406.08" y="-404.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">MiddlewareNextFunction</text>
 </g>
 <!-- SuccessResult -->
 <g id="node35" class="node">
 <title>SuccessResult</title>
 <ellipse fill="white" stroke="black" cx="279.25" cy="-355.5" rx="42.56" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="279.25" y="-352.2" font-family="Helvetica,Arial,sans-serif" font-size="11.00">SuccessResult</text>
+<text xml:space="preserve" text-anchor="middle" x="279.25" y="-352.2" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">SuccessResult</text>
 </g>
 <!-- DataStrategyMatch -->
 <g id="node36" class="node">
 <title>DataStrategyMatch</title>
 <ellipse fill="white" stroke="black" cx="155.37" cy="-351.41" rx="56.27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="155.37" y="-348.11" font-family="Helvetica,Arial,sans-serif" font-size="11.00">DataStrategyMatch</text>
+<text xml:space="preserve" text-anchor="middle" x="155.37" y="-348.11" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">DataStrategyMatch</text>
 </g>
 <!-- ShouldRevalidateFunction -->
 <g id="node37" class="node">
 <title>ShouldRevalidateFunction</title>
 <ellipse fill="white" stroke="black" cx="484.69" cy="-250.88" rx="75.56" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="484.69" y="-247.58" font-family="Helvetica,Arial,sans-serif" font-size="11.00">ShouldRevalidateFunction</text>
+<text xml:space="preserve" text-anchor="middle" x="484.69" y="-247.58" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">ShouldRevalidateFunction</text>
 </g>
 <!-- ResultType -->
 <g id="node38" class="node">
 <title>ResultType</title>
 <ellipse fill="white" stroke="black" cx="107.04" cy="-252.64" rx="35.14" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="107.04" y="-249.34" font-family="Helvetica,Arial,sans-serif" font-size="11.00">ResultType</text>
+<text xml:space="preserve" text-anchor="middle" x="107.04" y="-249.34" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">ResultType</text>
 </g>
 <!-- RouterContextProvider_dep -->
 <g id="node39" class="node">
 <title>RouterContextProvider_dep</title>
 <ellipse fill="white" stroke="black" cx="74.66" cy="-197.87" rx="66.66" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="74.66" y="-194.57" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RouterContextProvider</text>
+<text xml:space="preserve" text-anchor="middle" x="74.66" y="-194.57" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RouterContextProvider</text>
 </g>
 <!-- matchRoutes_dep -->
 <g id="node40" class="node">
 <title>matchRoutes_dep</title>
 <ellipse fill="white" stroke="black" cx="277.1" cy="-180.27" rx="39.22" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="277.1" y="-176.97" font-family="Helvetica,Arial,sans-serif" font-size="11.00">matchRoutes</text>
+<text xml:space="preserve" text-anchor="middle" x="277.1" y="-176.97" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">matchRoutes</text>
 </g>
 <!-- RouteMatch -->
 <g id="node41" class="node">
 <title>RouteMatch</title>
 <ellipse fill="white" stroke="black" cx="512.98" cy="-300.91" rx="37.37" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="512.98" y="-297.61" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RouteMatch</text>
+<text xml:space="preserve" text-anchor="middle" x="512.98" y="-297.61" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RouteMatch</text>
 </g>
 <!-- BaseRouteObject -->
 <g id="node42" class="node">
 <title>BaseRouteObject</title>
 <ellipse fill="white" stroke="black" cx="616.31" cy="-306.93" rx="51.08" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="616.31" y="-303.63" font-family="Helvetica,Arial,sans-serif" font-size="11.00">BaseRouteObject</text>
+<text xml:space="preserve" text-anchor="middle" x="616.31" y="-303.63" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">BaseRouteObject</text>
 </g>
 <!-- redirectDocument_dep -->
 <g id="node43" class="node">
 <title>redirectDocument_dep</title>
 <ellipse fill="white" stroke="black" cx="226.13" cy="-413.79" rx="52.56" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="226.13" y="-410.49" font-family="Helvetica,Arial,sans-serif" font-size="11.00">redirectDocument</text>
+<text xml:space="preserve" text-anchor="middle" x="226.13" y="-410.49" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">redirectDocument</text>
 </g>
 <!-- createContext_dep -->
 <g id="node44" class="node">
 <title>createContext_dep</title>
 <ellipse fill="white" stroke="black" cx="410.28" cy="-153.24" rx="41.43" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="410.28" y="-149.94" font-family="Helvetica,Arial,sans-serif" font-size="11.00">createContext</text>
+<text xml:space="preserve" text-anchor="middle" x="410.28" y="-149.94" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">createContext</text>
 </g>
 <!-- Params -->
 <g id="node45" class="node">
 <title>Params</title>
 <ellipse fill="white" stroke="black" cx="358.72" cy="-267.15" rx="27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="358.72" y="-263.85" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Params</text>
+<text xml:space="preserve" text-anchor="middle" x="358.72" y="-263.85" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">Params</text>
 </g>
 <!-- DataStrategyResult -->
 <g id="node46" class="node">
 <title>DataStrategyResult</title>
 <ellipse fill="white" stroke="black" cx="69.83" cy="-150.05" rx="56.27" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="69.83" y="-146.75" font-family="Helvetica,Arial,sans-serif" font-size="11.00">DataStrategyResult</text>
+<text xml:space="preserve" text-anchor="middle" x="69.83" y="-146.75" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">DataStrategyResult</text>
 </g>
 <!-- MaybePromise -->
 <g id="node47" class="node">
 <title>MaybePromise</title>
 <ellipse fill="white" stroke="black" cx="411.77" cy="-77.13" rx="44.79" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="411.77" y="-73.83" font-family="Helvetica,Arial,sans-serif" font-size="11.00">MaybePromise</text>
+<text xml:space="preserve" text-anchor="middle" x="411.77" y="-73.83" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">MaybePromise</text>
 </g>
 <!-- RouteObject -->
 <g id="node48" class="node">
 <title>RouteObject</title>
 <ellipse fill="white" stroke="black" cx="510.72" cy="-84.82" rx="38.11" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="510.72" y="-81.52" font-family="Helvetica,Arial,sans-serif" font-size="11.00">RouteObject</text>
+<text xml:space="preserve" text-anchor="middle" x="510.72" y="-81.52" font-family="Helvetica,Arial,sans&#45;serif" font-size="11.00">RouteObject</text>
 </g>
 </g>
 </svg>

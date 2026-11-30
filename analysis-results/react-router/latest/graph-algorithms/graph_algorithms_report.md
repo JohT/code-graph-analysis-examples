@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
 generated: "2026-11-30"
-model_version: "v5.0.1"
+model_version: "v6.0.0"
 dataset: "react-router-7.18.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---

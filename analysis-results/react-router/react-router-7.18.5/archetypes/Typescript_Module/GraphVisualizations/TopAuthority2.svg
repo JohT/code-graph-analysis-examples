@@ -9,13 +9,13 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.38 472.88)">
 <title>TopAuthority2</title>
 <polygon fill="white" stroke="none" points="-65.38,7.2 -65.38,-472.88 1012.38,-472.88 1012.38,7.2 -65.38,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="473.5" y="-449.08" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #2 Typescript Module Authority</text>
-<text xml:space="preserve" text-anchor="middle" x="473.5" y="-432.28" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;dev/routes.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="473.5" y="-399.48" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="473.5" y="-382.68" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="473.5" y="-365.88" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: Page Rank (normalized)</text>
-<text xml:space="preserve" text-anchor="middle" x="473.5" y="-349.08" font-family="Helvetica,Arial,sans-serif" font-size="14.00">large circle: &gt; 80% percentile of Page Rank</text>
-<text xml:space="preserve" text-anchor="middle" x="473.5" y="-332.28" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &gt; 80% percentile of Page Rank to Article Rank Difference</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-449.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #2 Typescript Module Authority</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-432.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.5/source/react&#45;router&#45;7.18.5/packages/react&#45;router&#45;dev/routes.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-399.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-382.68" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-365.88" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: Page Rank (normalized)</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-349.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">large circle: &gt; 80% percentile of Page Rank</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-332.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &gt; 80% percentile of Page Rank to Article Rank Difference</text>
 <!-- central&#45;&gt;routes_97176 -->
 <g id="edge3" class="edge">
 <title>central&#45;&gt;routes_97176</title>
