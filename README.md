@@ -1,12 +1,12 @@
 # Code Graph Analysis Pipeline Examples
 
-This repository provides examples of how to analyze TypeScript code and Java artifacts using a fully automated GitHub Actions workflow pipeline with the [code-graph-analysis-pipeline](https://github.com/JohT/code-graph-analysis-pipeline).
+This repository provides examples of how to analyze code across multiple languages using a fully automated GitHub Actions workflow pipeline with the [code-graph-analysis-pipeline](https://github.com/JohT/code-graph-analysis-pipeline).
 
 The process involves three steps:
 
-1. **Extract**: Upload TypeScript source code and/or Java artifacts, optionally including their Git history, using [actions/upload-artifact](https://github.com/actions/upload-artifact).
+1. **Extract**: Prepare your code as either TypeScript/JavaScript source, Java artifacts, or a [SCIP](https://github.com/scip-code/scip) index (for Python and other languages), then upload it using [actions/upload-artifact](https://github.com/actions/upload-artifact). Optionally include Git history.
 
-1. **Analyze**: Use the shared workflow [JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml](https://github.com/JohT/code-graph-analysis-pipeline/blob/main/.github/workflows/public-analyze-code-graph.yml) to analyze the code and artifacts, then upload the results.
+1. **Analyze**: Use the shared workflow [JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml](https://github.com/JohT/code-graph-analysis-pipeline/blob/main/.github/workflows/public-analyze-code-graph.yml) to analyze the uploaded sources, then upload the results.
 
 1. **Use**: Download the analysis results with [actions/download-artifact](https://github.com/actions/download-artifact) and consume them as needed.
 
@@ -16,6 +16,7 @@ The process involves three steps:
 - [Table of Contents](#table-of-contents)
 - [:rocket: TypeScript Code Pipeline](#rocket-typescript-code-pipeline)
 - [:coffee: Java Artifacts Pipeline](#coffee-java-artifacts-pipeline)
+- [:globe_with_meridians: SCIP Index Pipeline Python & Beyond](#globe_with_meridians-scip-index-pipeline-python--beyond)
 - [:bookmark_tabs: CSV Report Reference](#bookmark_tabs-csv-report-reference)
 - [:notebook: Jupyter Notebook Report Reference](#notebook-jupyter-notebook-report-reference)
 - [:framed_picture: Image Reference](#framed_picture-image-reference)
@@ -76,6 +77,34 @@ To include Git history in the analysis, checkout the corresponding source reposi
 The first job, [prepare-code-to-analyze](https://github.com/JohT/code-graph-analysis-examples/blob/23143b34d8fc6e0ab7d80102d8de0b6e6a4ec98e/.github/workflows/java-code-analysis.yml#L40), in the workflow [java-code-analysis.yml](https://github.com/JohT/code-graph-analysis-examples/blob/23143b34d8fc6e0ab7d80102d8de0b6e6a4ec98e/.github/workflows/java-code-analysis.yml), shows how to prepare the Java artifacts and Git history for analysis.
 
 The second and third jobs are the same as in the TypeScript example.
+
+## :globe_with_meridians: SCIP Index Pipeline (Python & Beyond)
+
+[SCIP](https://github.com/scip-code/scip) (Semantic Code Intelligence Protocol) is a language-neutral intermediate representation that enables analysis of any language with a SCIP indexer. This example uses Python with [scip-python](https://github.com/sourcegraph/scip-python) and the [psf/requests](https://github.com/psf/requests) library.
+
+**Key difference**: A **SCIP index must be generated before uploading**, because the analysis engine imports the protocol-neutral index rather than parsing language-specific source code directly.
+
+The workflow [python-code-analysis.yml](.github/workflows/python-code-analysis.yml) has three jobs:
+
+1. **`generate-scip-index`**: 
+   - Clones the repository and installs dependencies (so external package symbols are resolved).
+   - Generates a binary SCIP index with the language-specific indexer (e.g., `scip-python`).
+   - Converts the binary to JSON and uploads it.
+
+   Example:
+
+   ```yaml
+   - run: npx --yes "@sourcegraph/scip-python@0.6.8" index . --project-name=requests --output index.scip
+   ```
+
+2. **`analyze-code-graph`**: 
+   - Calls the shared analysis workflow with the SCIP index artifact.
+   - Passes `analysis-arguments: "--skip-jqassistant"` to bypass Java/TypeScript parsing.
+   - Optionally includes Git history via `source-repository-history-only: 'true'`.
+
+3. **`commit-analysis-results`**: Commits the results to `analysis-results/`.
+
+**Future languages**: Any language with a SCIP indexer (Go, Rust, etc.) follows the same pattern—generate the index, upload it, and analysis proceeds identically to Python.
 
 ## :bookmark_tabs: CSV Report Reference
 

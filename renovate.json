@@ -77,6 +77,46 @@
         "JAVA_VERSION:\\s+?(?<currentValue>.*?)\\s+"
       ],
       "extractVersionTemplate": "^(?<version>\\d+).*$"
+    },
+    {
+      "description": "Update PYTHON_VERSION environment variable in GitHub Actions (Python Analysis Example)",
+      "customType": "regex",
+      "datasourceTemplate": "python-version",
+      "depNameTemplate": "python",
+      "fileMatch": [
+        "(^|/)(workflow-templates|\\.(?:github|gitea|forgejo)/(?:workflows|actions))/.+\\.ya?ml$",
+        "(^|/)action\\.ya?ml$"
+      ],
+      "matchStrings": [
+        "PYTHON_VERSION:\\s+?(?<currentValue>.*?)\\s+"
+      ],
+      "extractVersionTemplate": "^(?<version>\\d+\\.\\d+).*$"
+    },    {
+      "description": "Update REQUESTS_VERSION environment variable in GitHub Actions (Python Analysis Example)",
+      "customType": "regex",
+      "fileMatch": [
+        "(^|/)(workflow-templates|\\.(?:github|gitea|forgejo)/(?:workflows|actions))/.+\\.ya?ml$",
+        "(^|/)action\\.ya?ml$"
+      ],
+      "matchStrings": [
+        "REQUESTS_VERSION:\\s+?(?<currentValue>.*?)\\s+"
+      ],
+      "depNameTemplate": "psf/requests",
+      "datasourceTemplate": "github-releases",
+      "extractVersionTemplate": "^v?(?<version>.*?)$"
+    },
+    {
+      "description": "Update SCIP_VERSION environment variable in GitHub Actions",
+      "customType": "regex",
+      "fileMatch": [
+        "(^|/)(workflow-templates|\\.(?:github|gitea|forgejo)/(?:workflows|actions))/.+\\.ya?ml$",
+        "(^|/)action\\.ya?ml$"
+      ],
+      "matchStrings": [
+        "SCIP_VERSION:\\s+?(?<currentValue>.*?)\\s+"
+      ],
+      "depNameTemplate": "scip-code/scip",
+      "datasourceTemplate": "github-releases"
     }
   ]
 }

@@ -1,0 +1,148 @@
+name: requests Code Graph Analysis (Python via SCIP)
+
+on:
+  push:
+    branches:
+      - main
+    # Ignore changes in documentation, general configuration and analysis-results for push events
+    paths-ignore: 
+      - 'analysis-results/**'
+      - 'documentation/**'
+      - '**/*.md'
+      - '**/*.txt'
+      - '**/*.css'
+      - '**/*.html'
+      - '**/*.js'
+      - '**/*.zip'
+      - '.gitignore'
+      - '.gitattributes'
+      - 'renovate.json'
+      - '**.code-workspace'
+      - '.github/workflows/**'
+      - '!.github/workflows/python-code-analysis.yml'
+  pull_request:
+    branches:
+      - main
+    # Ignore changes in documentation, general configuration and analysis-results for pull request events
+    paths-ignore:
+      - 'analysis-results/**'
+      - 'documentation/**'
+      - '**/*.md'
+      - '**/*.txt'
+      - '**/*.css'
+      - '**/*.html'
+      - '**/*.js'
+      - '.gitignore'
+      - '.gitattributes'
+      - 'renovate.json'
+      - '**.code-workspace'
+      - '.github/workflows/**'
+      - '!.github/workflows/python-code-analysis.yml'
+
+jobs:
+  generate-scip-index:
+    name: Generate SCIP Index
+    runs-on: ubuntu-latest
+    outputs:
+      project-name: ${{ env.PROJECT_NAME }}
+      project-version: ${{ env.REQUESTS_VERSION }}
+      analysis-name: ${{ steps.set-analysis-name.outputs.analysis-name }}
+      indices-upload-name: ${{ steps.set-indices-upload-name.outputs.indices-upload-name }}
+
+    env:
+      PROJECT_NAME: requests
+      # Version variable name matches renovate.json configuration entry
+      REQUESTS_VERSION: 2.34.2
+      SCIP_VERSION: 0.10.0
+      PYTHON_VERSION: 3.12
+
+    steps:
+      - name: (Generate SCIP Index) Set output variable 'analysis-name'
+        id: set-analysis-name
+        run: echo "analysis-name=${{ env.PROJECT_NAME }}-${{ env.REQUESTS_VERSION }}" >> "$GITHUB_OUTPUT"
+
+      - name: (Generate SCIP Index) Set source path variable
+        run: echo "SOURCE_PATH=${{ env.PROJECT_NAME }}-${{ env.REQUESTS_VERSION }}" >> "$GITHUB_ENV"
+
+      - name: (Generate SCIP Index) Clone psf/requests at version ${{ env.REQUESTS_VERSION }}
+        # Shallow clone is sufficient for SCIP indexing (git history is handled separately by the pipeline)
+        run: git clone --depth=1 --branch v${{ env.REQUESTS_VERSION }} https://github.com/psf/requests.git ${{ env.SOURCE_PATH }}
+
+      - name: (Generate SCIP Index) Set up Python ${{ env.PYTHON_VERSION }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: (Generate SCIP Index) Install requests and its dependencies
+        # scip-python uses pip to resolve external package symbols (urllib3, certifi, etc.)
+        working-directory: ${{ env.SOURCE_PATH }}
+        run: pip install .
+
+      - name: (Generate SCIP Index) Set up Node.js for scip-python
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+
+      - name: (Generate SCIP Index) Generate SCIP index with scip-python
+        # npx version is tracked by the existing renovate.json npx customManager
+        working-directory: ${{ env.SOURCE_PATH }}
+        run: npx --yes "@sourcegraph/scip-python@0.6.8" index . --project-name=requests --output index.scip
+
+      - name: (Generate SCIP Index) Install scip CLI ${{ env.SCIP_VERSION }}
+        # Downloads the scip CLI binary from GitHub releases and places it in the working directory.
+        # The scip CLI converts binary SCIP indices to JSON format required by the analysis pipeline.
+        run: |
+          ARCH=$(uname -m)
+          [ "$ARCH" = "x86_64" ] && ARCH="amd64"
+          [ "$ARCH" = "aarch64" ] && ARCH="arm64"
+          curl --silent --location \
+            "https://github.com/scip-code/scip/releases/download/v${{ env.SCIP_VERSION }}/scip-linux-${ARCH}.tar.gz" \
+            | tar xz scip
+          chmod +x ./scip
+
+      - name: (Generate SCIP Index) Convert SCIP index to JSON format
+        run: ./scip print --json ${{ env.SOURCE_PATH }}/index.scip > ${{ env.SOURCE_PATH }}/index.scip.json
+
+      - name: (Generate SCIP Index) Generate artifact upload ID
+        run: echo "ARTIFACT_UPLOAD_ID=$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom 2>/dev/null | head -c 10)" >> $GITHUB_ENV
+
+      - name: (Generate SCIP Index) Set output variable 'indices-upload-name'
+        id: set-indices-upload-name
+        run: echo "indices-upload-name=${{ steps.set-analysis-name.outputs.analysis-name }}-scip-indices-${{ env.ARTIFACT_UPLOAD_ID }}" >> "$GITHUB_OUTPUT"
+
+      - name: (Generate SCIP Index) Upload SCIP JSON index as artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.set-indices-upload-name.outputs.indices-upload-name }}
+          path: ${{ env.SOURCE_PATH }}/index.scip.json
+
+  analyze-code-graph:
+    name: Analyze Code Graph
+    needs: [generate-scip-index]
+    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.0
+    with:
+      analysis-name: ${{ needs.generate-scip-index.outputs.analysis-name }}
+      indices-upload-name: ${{ needs.generate-scip-index.outputs.indices-upload-name }}
+      source-repository: https://github.com/psf/requests.git
+      source-repository-branch: v${{ needs.generate-scip-index.outputs.project-version }}
+      source-repository-history-only: 'true'
+      # Skip jQAssistant since there are no Java or TypeScript artifacts to scan.
+      # The SCIP index (from indices-upload-name) and git history are the sole data sources.
+      analysis-arguments: "--skip-jqassistant"
+      run-all-domains: true
+      ref: v6.0.0
+
+  commit-analysis-results:
+    name: Commit Analysis Results
+    needs: [generate-scip-index, analyze-code-graph]
+    uses: ./.github/workflows/internal-commit-results.yml
+    with:
+      commit-author-name: "${{ github.event.repository.name }} Continuous Integration"
+      commit-author-email: "7671054+JohT@users.noreply.github.com"
+      commit-message: "Automated code structure analysis results (CI)"
+      commit-directory: "analysis-results/${{ needs.generate-scip-index.outputs.project-name }}/${{ needs.generate-scip-index.outputs.analysis-name }}"
+      second-commit-directory: "analysis-results/${{ needs.generate-scip-index.outputs.project-name }}/latest"
+      uploaded-artifact-name: ${{ needs.analyze-code-graph.outputs.uploaded-analysis-results }}
+    secrets:
+      repository-commit-token: ${{ secrets.WORKFLOW_GIT_ACCESS_TOKEN }}

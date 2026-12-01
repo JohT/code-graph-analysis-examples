@@ -18,8 +18,8 @@ on:
       - '.gitattributes'
       - 'renovate.json'
       - '**.code-workspace'
-      - '.github/workflows/typescript-code-analysis.yml'
-      - '.github/workflows/*documentation.yml'
+      - '.github/workflows/**'
+      - '!.github/workflows/java-code-analysis.yml'
   pull_request:
     branches:
       - main
