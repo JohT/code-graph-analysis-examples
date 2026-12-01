@@ -9,12 +9,12 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(57.6 1133.13)">
 <title>TopBottleneck2</title>
 <polygon fill="white" stroke="none" points="-57.6,7.2 -57.6,-1133.13 1180.81,-1133.13 1180.81,7.2 -57.6,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1109.33" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #2 Typescript Module Bottleneck</text>
-<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1092.53" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.7/source/react&#45;router&#45;7.18.7/packages/react&#45;router/lib/server&#45;runtime/server.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1059.73" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1042.93" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1026.13" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: Betweenness centrality</text>
-<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1009.33" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &gt; 90% percentile of Betweenness centrality</text>
+<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1109.33" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #2 Typescript Module Bottleneck</text>
+<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1092.53" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.7/source/react&#45;router&#45;7.18.7/packages/react&#45;router/lib/server&#45;runtime/server.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1059.73" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1042.93" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1026.13" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: Betweenness centrality</text>
+<text xml:space="preserve" text-anchor="middle" x="561.6" y="-1009.33" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &gt; 90% percentile of Betweenness centrality</text>
 <!-- central&#45;&gt;react&#45;router_90947 -->
 <g id="edge2" class="edge">
 <title>central&#45;&gt;react&#45;router_90947</title>
@@ -177,7 +177,7 @@
 <text xml:space="preserve" text-anchor="middle" x="654.54" y="-453.41" font-family="Times,serif" font-size="4.00">1</text>
 </g>
 <!-- react&#45;router_90947&#45;&gt;build_90980 -->
-<g id="edge95" class="edge">
+<g id="edge94" class="edge">
 <title>react&#45;router_90947&#45;&gt;build_90980</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M645.62,-418.43C595.15,-415.96 516.76,-412.1 465.3,-409.58"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="465.54,-408.19 461.47,-409.39 465.4,-410.98 465.54,-408.19"/>
@@ -212,7 +212,7 @@
 <text xml:space="preserve" text-anchor="middle" x="766.48" y="-321.12" font-family="Times,serif" font-size="4.00">30</text>
 </g>
 <!-- react&#45;router_90947&#45;&gt;entry_90960 -->
-<g id="edge105" class="edge">
+<g id="edge104" class="edge">
 <title>react&#45;router_90947&#45;&gt;entry_90960</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M646.39,-414.61C609.6,-412.66 560.02,-416.54 528.51,-445.12 499.94,-471.04 480.83,-511.34 469.85,-540.54"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="468.65,-539.74 468.57,-543.98 471.27,-540.71 468.65,-539.74"/>
@@ -233,7 +233,7 @@
 <text xml:space="preserve" text-anchor="middle" x="490.6" y="-321.07" font-family="Times,serif" font-size="4.00">2</text>
 </g>
 <!-- react&#45;router_90947&#45;&gt;data_90984 -->
-<g id="edge104" class="edge">
+<g id="edge105" class="edge">
 <title>react&#45;router_90947&#45;&gt;data_90984</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M731.05,-397.48C742.44,-390.19 755.04,-382.12 766.56,-374.74"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="767.1,-376.06 769.72,-372.72 765.59,-373.7 767.1,-376.06"/>
@@ -247,7 +247,7 @@
 <text xml:space="preserve" text-anchor="middle" x="488.77" y="-368.87" font-family="Times,serif" font-size="4.00">10</text>
 </g>
 <!-- react&#45;router_90947&#45;&gt;instrumentation_90968 -->
-<g id="edge94" class="edge">
+<g id="edge95" class="edge">
 <title>react&#45;router_90947&#45;&gt;instrumentation_90968</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M685.59,-386.66C668.86,-322.95 633.04,-186.54 615.76,-120.75"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="617.13,-120.47 614.76,-116.95 614.43,-121.18 617.13,-120.47"/>
@@ -275,14 +275,14 @@
 <text xml:space="preserve" text-anchor="middle" x="433.94" y="-493.31" font-family="Times,serif" font-size="4.00">10</text>
 </g>
 <!-- build_90980&#45;&gt;instrumentation_90968 -->
-<g id="edge84" class="edge">
+<g id="edge83" class="edge">
 <title>build_90980&#45;&gt;instrumentation_90968</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M445.25,-382.34C472.05,-360.44 510.45,-326.64 538.34,-291.97 578.97,-241.47 595.51,-165.87 602.03,-121.01"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="603.39,-121.37 602.56,-117.21 600.62,-120.98 603.39,-121.37"/>
 <text xml:space="preserve" text-anchor="middle" x="553.89" y="-269.21" font-family="Times,serif" font-size="4.00">5</text>
 </g>
 <!-- build_90980&#45;&gt;routes_90992 -->
-<g id="edge83" class="edge">
+<g id="edge84" class="edge">
 <title>build_90980&#45;&gt;routes_90992</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M429.23,-438.25C448.34,-473.58 483.72,-530.79 528.51,-566.2 584.9,-610.8 670.86,-617.4 725.49,-616.36"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="725.27,-617.77 729.24,-616.28 725.21,-614.97 725.27,-617.77"/>
@@ -394,7 +394,7 @@
 <text xml:space="preserve" text-anchor="middle" x="900.2" y="-542.62" font-family="Times,serif" font-size="4.00">1</text>
 </g>
 <!-- entry_90960&#45;&gt;react&#45;router_90947 -->
-<g id="edge64" class="edge">
+<g id="edge65" class="edge">
 <title>entry_90960&#45;&gt;react&#45;router_90947</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M468.42,-544.4C479.14,-514.99 498.65,-472.2 528.51,-445.12 558.78,-417.66 605.75,-413 642.02,-414.41"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="641.87,-415.8 645.93,-414.59 642,-413 641.87,-415.8"/>
@@ -408,7 +408,7 @@
 <text xml:space="preserve" text-anchor="middle" x="535.7" y="-379.4" font-family="Times,serif" font-size="4.00">5</text>
 </g>
 <!-- entry_90960&#45;&gt;utils_90973 -->
-<g id="edge65" class="edge">
+<g id="edge64" class="edge">
 <title>entry_90960&#45;&gt;utils_90973</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M473.8,-545.46C487.48,-518.45 508.3,-478.64 528.51,-445.12 547.49,-413.64 571.14,-379.08 588.43,-354.55"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="589.51,-355.45 590.68,-351.38 587.22,-353.84 589.51,-355.45"/>
@@ -770,7 +770,7 @@
 <title>react&#45;router_90947</title>
 <ellipse fill="#f7fcfd" stroke="#66c2a4" stroke-width="5" cx="694.57" cy="-420.84" rx="46.8" ry="32.4"/>
 <text xml:space="preserve" text-anchor="middle" x="694.57" y="-424.44" font-family="Times,serif" font-size="12.00">react&#45;router</text>
-<text xml:space="preserve" text-anchor="middle" x="694.57" y="-410.04" font-family="Times,serif" font-size="12.00">(1327.0)</text>
+<text xml:space="preserve" text-anchor="middle" x="694.57" y="-410.04" font-family="Times,serif" font-size="12.00">(1326.83)</text>
 </g>
 <!-- build_90980 -->
 <g id="node3" class="node">
@@ -854,7 +854,7 @@
 <title>urls_90997</title>
 <ellipse fill="#f7fcfd" stroke="#66c2a4" stroke-width="2" cx="289.5" cy="-561.53" rx="46.8" ry="32.4"/>
 <text xml:space="preserve" text-anchor="middle" x="289.5" y="-565.13" font-family="Times,serif" font-size="12.00">urls</text>
-<text xml:space="preserve" text-anchor="middle" x="289.5" y="-550.73" font-family="Times,serif" font-size="12.00">(78.5)</text>
+<text xml:space="preserve" text-anchor="middle" x="289.5" y="-550.73" font-family="Times,serif" font-size="12.00">(78.67)</text>
 </g>
 <!-- serverHandoff_90994 -->
 <g id="node15" class="node">
@@ -868,7 +868,7 @@
 <title>data_90984</title>
 <ellipse fill="#f7fcfd" stroke="#66c2a4" stroke-width="2" cx="805.04" cy="-350.11" rx="46.8" ry="32.4"/>
 <text xml:space="preserve" text-anchor="middle" x="805.04" y="-353.71" font-family="Times,serif" font-size="12.00">data</text>
-<text xml:space="preserve" text-anchor="middle" x="805.04" y="-339.31" font-family="Times,serif" font-size="12.00">(6.5)</text>
+<text xml:space="preserve" text-anchor="middle" x="805.04" y="-339.31" font-family="Times,serif" font-size="12.00">(6.33)</text>
 </g>
 <!-- history_90966 -->
 <g id="node17" class="node">

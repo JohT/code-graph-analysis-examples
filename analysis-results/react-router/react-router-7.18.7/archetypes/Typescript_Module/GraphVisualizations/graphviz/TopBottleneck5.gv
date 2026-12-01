@@ -16,8 +16,8 @@ strict digraph TopBottleneck5 {
 	central [label="🔒 bottleneck #5\nroute-data"];
 	"routeModules_90965"  [label = "routeModules\n(321.5)"; penwidth = 2; ]; "routeModules_90965" -> central [label=3; weight=3; penwidth=0.4];
 	"route-module_91009"  [label = "route-module\n(39.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "route-module_91009" [label=3; weight=3; penwidth=0.4; color = 5];
-	"data_90984"  [label = "data\n(6.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "data_90984" [label=1; weight=1; penwidth=0.4; color = 5];
-	"react-router_90947"  [label = "react-router\n(1327.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90947" [label=1; weight=1; penwidth=0.4; color = 5];
+	"data_90984"  [label = "data\n(6.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "data_90984" [label=1; weight=1; penwidth=0.4; color = 5];
+	"react-router_90947"  [label = "react-router\n(1326.83)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90947" [label=1; weight=1; penwidth=0.4; color = 5];
 	"data_90984" -> "react-router_90947" [label=150; weight=150; penwidth=0.3; color = 3]
 	"routeModules_90965" -> "react-router_90947" [label=47; weight=47; penwidth=0.3; color = 3]
 	"react-router_90947" -> "routeModules_90965" [label=3; weight=3; penwidth=0.3; color = 3]

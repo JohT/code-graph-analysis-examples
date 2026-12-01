@@ -1,6 +1,6 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-11-30"
+generated: "2026-12-01"
 model_version: "v6.0.0"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -65,7 +65,7 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["TS","Local","Module"] | ./index.ts | 1327 |
+| ["TS","Local","Module"] | ./index.ts | 1326.8333333333333 |
 | ["TS","Local","Module"] | ./lib/server-runtime/server.ts | 551 |
 | ["TS","Local","Module"] | ./dom-export.ts | 423 |
 | ["TS","Local","Module"] | ./index-react-server.ts | 384.5 |
@@ -104,15 +104,15 @@ Components with more than one member = circular dependencies.
 | componentId | componentSize |
 | --- | --- |
 | 17 | 37 |
-| 0 | 2 |
-| 85 | 2 |
-| 13 | 2 |
+| 0 | 3 |
+| 3 | 2 |
+| 5 | 2 |
+| 4 | 2 |
 | 16 | 2 |
-| 39 | 2 |
 | 37 | 2 |
-| 62 | 2 |
-| 6 | 1 |
-| 11 | 1 |
+| 1 | 2 |
+| 85 | 2 |
+| 2 | 2 |
 
 ### 3.3 Weakly Connected Components (WCC)
 

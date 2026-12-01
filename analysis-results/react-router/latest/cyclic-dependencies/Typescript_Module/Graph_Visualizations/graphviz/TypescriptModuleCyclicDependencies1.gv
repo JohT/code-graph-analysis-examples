@@ -1,37 +1,52 @@
 strict digraph cycle {
     graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
-    graph [fontname = "Helvetica,Arial,sans-serif"; labelloc = "t";];
-    node [fontname = "Helvetica,Arial,sans-serif"; style = "filled"; fillcolor = "white";];
-    node [fontsize = 11; margin = "0.05,0.05";];
-    edge [fontsize = 9; arrowsize = "0.6";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
 
     subgraph cluster_package {
-        label="./lib/router/router.ts";
-        style="filled";
-        fillcolor="lightblue";
-        "RouterInit";
-        "createStaticHandler";
-        "createRouter";
-        "Router";
+        label = "./lib/router/router.ts";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"RouterInit" [label="RouterInit"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createStaticHandler" [label="createStaticHandler"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createRouter" [label="createRouter"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"Router" [label="Router"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
     }
 
     subgraph cluster_dependent {
-        label="./lib/router/instrumentation.ts";
-        style="filled";
-        fillcolor="peachpuff";
-        "ClientInstrumentation";
-        "InstrumentRouterFunction";
-        "InstrumentRouteFunction";
-        "getRouteInstrumentationUpdates";
-        "instrumentClientSideRouter";
+        label = "./lib/router/instrumentation.ts";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"ClientInstrumentation" [label="ClientInstrumentation"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"InstrumentRouterFunction" [label="InstrumentRouterFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"InstrumentRouteFunction" [label="InstrumentRouteFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"getRouteInstrumentationUpdates" [label="getRouteInstrumentationUpdates"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"instrumentClientSideRouter" [label="instrumentClientSideRouter"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
-    "createRouter" -> "getRouteInstrumentationUpdates" [color="#6699CC"; penwidth="0.5"];
-    "RouterInit" -> "ClientInstrumentation" [color="#6699CC"; penwidth="0.5"];
-    "createRouter" -> "instrumentClientSideRouter" [color="#6699CC"; penwidth="0.5"];
-    "createRouter" -> "InstrumentRouterFunction" [color="#6699CC"; penwidth="0.5"];
-    "createRouter" -> "InstrumentRouteFunction" [color="#6699CC"; penwidth="0.5"];
-    "createStaticHandler" -> "getRouteInstrumentationUpdates" [color="#6699CC"; penwidth="0.5"];
-    "createStaticHandler" -> "InstrumentRouteFunction" [color="#6699CC"; penwidth="0.5"];
-    "instrumentClientSideRouter" -> "Router" [color="red"; penwidth="2.5"; style="dashed";];
+"createRouter" -> "getRouteInstrumentationUpdates" [color="#90CAF9"; penwidth="0.7"];
+"RouterInit" -> "ClientInstrumentation" [color="#90CAF9"; penwidth="0.7"];
+"createRouter" -> "instrumentClientSideRouter" [color="#90CAF9"; penwidth="0.7"];
+"createRouter" -> "InstrumentRouterFunction" [color="#90CAF9"; penwidth="0.7"];
+"createRouter" -> "InstrumentRouteFunction" [color="#90CAF9"; penwidth="0.7"];
+"createStaticHandler" -> "getRouteInstrumentationUpdates" [color="#90CAF9"; penwidth="0.7"];
+"createStaticHandler" -> "InstrumentRouteFunction" [color="#90CAF9"; penwidth="0.7"];
+"instrumentClientSideRouter" -> "Router" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }

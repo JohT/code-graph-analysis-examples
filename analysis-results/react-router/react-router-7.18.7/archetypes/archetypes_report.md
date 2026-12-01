@@ -16,13 +16,13 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Analyzed Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- |
-| 203 | 10 | 10 | 4 |
+| 203 | 10 | 10 | 0 |
 
 ### 1.2 Overview of Analyzed Structures
 
 | Abstraction Level | Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- | --- |
-| TS,Local,Module | 159 | 10 | 10 | 4 |
+| TS,Local,Module | 159 | 10 | 10 | 0 |
 | Package,Json,NPM | 33 | 0 | 0 | 0 |
 | Package,Json,NPM,NpmNonDevPackage | 7 | 0 | 0 | 0 |
 | Package,Json,NPM,NpmDevPackage | 2 | 0 | 0 | 0 |
@@ -50,9 +50,8 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 10 | 10 | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/config/routes.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/routes.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/rsc/server.rsc.ts |
+| Authority | 10 | 10 | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/config/routes.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/routes.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/config/config.ts |
 | Bottleneck | 10 | 10 | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/index.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/server-runtime/server.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/dom-export.ts |
-| Hub | 4 | 4 | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-serve/cli.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-architect/server.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-express/server.ts |
 
 #### Graph Visualizations
 

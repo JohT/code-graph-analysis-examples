@@ -14,8 +14,8 @@ strict digraph TopBottleneck2 {
 
 	graph   [label="Top Rank #2 Typescript Module Bottleneck\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/server-runtime/server.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #2\nserver"];
-	"react-router_90947"  [label = "react-router\n(1327.0)"; penwidth = 5; ]; "react-router_90947" -> central [label=1; weight=1; penwidth=0.4];
-	"react-router_90947"  [label = "react-router\n(1327.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90947" [label=1197; weight=1197; penwidth=1.2; color = 5];
+	"react-router_90947"  [label = "react-router\n(1326.83)"; penwidth = 5; ]; "react-router_90947" -> central [label=1; weight=1; penwidth=0.4];
+	"react-router_90947"  [label = "react-router\n(1326.83)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90947" [label=1197; weight=1197; penwidth=1.2; color = 5];
 	"build_90980"  [label = "build\n(31.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "build_90980" [label=567; weight=567; penwidth=0.8; color = 5];
 	"router_90971"  [label = "router\n(95.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "router_90971" [label=315; weight=315; penwidth=0.6; color = 5];
 	"mode_90990"  [label = "mode\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "mode_90990" [label=264; weight=264; penwidth=0.6; color = 5];
@@ -27,9 +27,9 @@ strict digraph TopBottleneck2 {
 	"errors_90987"  [label = "errors\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "errors_90987" [label=30; weight=30; penwidth=0.4; color = 5];
 	"dev_90985"  [label = "dev\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dev_90985" [label=24; weight=24; penwidth=0.4; color = 5];
 	"fog-of-war_90961"  [label = "fog-of-war\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "fog-of-war_90961" [label=24; weight=24; penwidth=0.4; color = 5];
-	"urls_90997"  [label = "urls\n(78.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "urls_90997" [label=18; weight=18; penwidth=0.4; color = 5];
+	"urls_90997"  [label = "urls\n(78.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "urls_90997" [label=18; weight=18; penwidth=0.4; color = 5];
 	"serverHandoff_90994"  [label = "serverHandoff\n(38.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "serverHandoff_90994" [label=12; weight=12; penwidth=0.4; color = 5];
-	"data_90984"  [label = "data\n(6.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "data_90984" [label=9; weight=9; penwidth=0.4; color = 5];
+	"data_90984"  [label = "data\n(6.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "data_90984" [label=9; weight=9; penwidth=0.4; color = 5];
 	"history_90966"  [label = "history\n(29.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "history_90966" [label=9; weight=9; penwidth=0.4; color = 5];
 	"instrumentation_90968"  [label = "instrumentation\n(139.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "instrumentation_90968" [label=7; weight=7; penwidth=0.4; color = 5];
 	"actions_90950"  [label = "actions\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "actions_90950" [label=6; weight=6; penwidth=0.4; color = 5];
@@ -77,8 +77,8 @@ strict digraph TopBottleneck2 {
 	"routes_90992" -> "utils_90973" [label=21; weight=21; penwidth=0.3; color = 3]
 	"react-router_90946" -> "react-router_90947" [label=18; weight=18; penwidth=0.3; color = 3]
 	"single-fetch_90996" -> "errors_90987" [label=18; weight=18; penwidth=0.3; color = 3]
-	"entry_90960" -> "react-router_90947" [label=16; weight=16; penwidth=0.3; color = 3]
 	"entry_90960" -> "utils_90973" [label=16; weight=16; penwidth=0.3; color = 3]
+	"entry_90960" -> "react-router_90947" [label=16; weight=16; penwidth=0.3; color = 3]
 	"data_90984" -> "router_90971" [label=12; weight=12; penwidth=0.3; color = 3]
 	"routes_90992" -> "data_90984" [label=12; weight=12; penwidth=0.3; color = 3]
 	"single-fetch_90996" -> "headers_90988" [label=12; weight=12; penwidth=0.3; color = 3]
@@ -96,8 +96,8 @@ strict digraph TopBottleneck2 {
 	"react-router_90946" -> "utils_90973" [label=6; weight=6; penwidth=0.3; color = 3]
 	"routes_90992" -> "dev_90985" [label=6; weight=6; penwidth=0.3; color = 3]
 	"single-fetch_90996" -> "actions_90950" [label=6; weight=6; penwidth=0.3; color = 3]
-	"build_90980" -> "routes_90992" [label=5; weight=5; penwidth=0.3; color = 3]
 	"build_90980" -> "instrumentation_90968" [label=5; weight=5; penwidth=0.3; color = 3]
+	"build_90980" -> "routes_90992" [label=5; weight=5; penwidth=0.3; color = 3]
 	"entry_90960" -> "router_90971" [label=5; weight=5; penwidth=0.3; color = 3]
 	"entry_90986" -> "react-router_90947" [label=3; weight=3; penwidth=0.3; color = 3]
 	"single-fetch_90996" -> "data_90984" [label=3; weight=3; penwidth=0.3; color = 3]
@@ -107,8 +107,8 @@ strict digraph TopBottleneck2 {
 	"instrumentation_90968" -> "data_90984" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_90947" -> "dev_90985" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_90947" -> "mode_90990" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_90947" -> "instrumentation_90968" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_90947" -> "build_90980" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_90947" -> "instrumentation_90968" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_90946" -> "router_90971" [label=1; weight=1; penwidth=0.3; color = 3]
 	"routeMatching_90991" -> "routes_90992" [label=1; weight=1; penwidth=0.3; color = 3]
 	"routes_90992" -> "entry_90960" [label=1; weight=1; penwidth=0.3; color = 3]
@@ -117,7 +117,7 @@ strict digraph TopBottleneck2 {
 	"urls_90997" -> "react-router_90947" [label=1; weight=1; penwidth=0.3; color = 3]
 	"urls_90997" -> "history_90966" [label=1; weight=1; penwidth=0.3; color = 3]
 	"urls_90997" -> "entry_90960" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_90947" -> "data_90984" [label=0; weight=0; penwidth=0.3; color = 3]
 	"react-router_90947" -> "entry_90960" [label=0; weight=0; penwidth=0.3; color = 3]
+	"react-router_90947" -> "data_90984" [label=0; weight=0; penwidth=0.3; color = 3]
 	"react-router_90947" -> "future_91002" [label=0; weight=0; penwidth=0.3; color = 3]
 }

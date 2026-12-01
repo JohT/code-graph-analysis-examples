@@ -1,6 +1,6 @@
 ---
 title: "Anomaly Detection Report"
-generated: "2026-11-30"
+generated: "2026-12-01"
 model_version: "v6.0.0"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -28,13 +28,13 @@ The goal is to detect potential **software quality, design, and architecture iss
 
 | Analyzed Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- |
-| 203 | 7 | 7 | 4 |
+| 203 | 7 | 7 | 6 |
 
 ### 1.2 Overview of Analyzed Structures
 
 | Abstraction Level | Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- | --- |
-| TS,Local,Module | 159 | 7 | 7 | 4 |
+| TS,Local,Module | 159 | 7 | 7 | 6 |
 | Package,Json,NPM | 33 | 0 | 0 | 0 |
 | Package,Json,NPM,NpmNonDevPackage | 7 | 0 | 0 | 0 |
 | Package,Json,NPM,NpmDevPackage | 2 | 0 | 0 | 0 |
@@ -66,7 +66,7 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 | Anomalies | Bridges | Outliers | CodeUnits | Dependencies | GraphDensity |
 | --- | --- | --- | --- | --- | --- |
-| 7 | 7 | 4 | 133 | 724 | 0.041239 |
+| 7 | 7 | 6 | 133 | 724 | 0.041239 |
 
 ##### Top global contributing features (via SHAP)
 
@@ -89,7 +89,7 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 | Archetype | Count | Max. Score | Model Status | Examples |
 | --- | --- | --- | --- | --- |
 | Bridge | 7 | 0.0669 | Anomalous | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/index.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/index-react-server.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/config/routes.ts |
-| Outlier | 4 | -0.056 | Typical | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/vite/profiler.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/cli/run.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/vite/dev.ts |
+| Outlier | 6 | -0.056 | Typical | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/vite/profiler.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/vite/rsc/virtual-route-modules.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/cli/run.ts |
 
 #### Top anomalies with their local contributing features (via SHAP)
 

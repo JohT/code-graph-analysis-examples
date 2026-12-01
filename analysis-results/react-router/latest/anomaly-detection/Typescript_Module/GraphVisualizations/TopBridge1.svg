@@ -9,10 +9,10 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.76 341.95)">
 <title>TopBridge1</title>
 <polygon fill="white" stroke="none" points="-65.76,7.2 -65.76,-341.95 1033.76,-341.95 1033.76,7.2 -65.76,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="484" y="-318.15" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #1 Typescript Module Bridge</text>
-<text xml:space="preserve" text-anchor="middle" x="484" y="-301.35" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.7/source/react&#45;router&#45;7.18.7/packages/react&#45;router&#45;express/server.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="484" y="-268.55" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="484" y="-251.75" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="484" y="-318.15" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #1 Typescript Module Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="484" y="-301.35" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.7/source/react&#45;router&#45;7.18.7/packages/react&#45;router&#45;express/server.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="484" y="-268.55" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="484" y="-251.75" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
 <!-- central&#45;&gt;react&#45;router&#45;express_8047 -->
 <g id="edge1" class="edge">
 <title>central&#45;&gt;react&#45;router&#45;express_8047</title>

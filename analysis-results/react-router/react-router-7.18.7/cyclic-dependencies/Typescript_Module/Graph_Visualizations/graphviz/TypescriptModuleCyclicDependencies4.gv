@@ -1,34 +1,49 @@
 strict digraph cycle {
     graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
-    graph [fontname = "Helvetica,Arial,sans-serif"; labelloc = "t";];
-    node [fontname = "Helvetica,Arial,sans-serif"; style = "filled"; fillcolor = "white";];
-    node [fontsize = 11; margin = "0.05,0.05";];
-    edge [fontsize = 9; arrowsize = "0.6";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
 
     subgraph cluster_package {
-        label="./lib/server-runtime/data.ts";
-        style="filled";
-        fillcolor="lightblue";
-        "callRouteHandler";
-        "AppLoadContext";
+        label = "./lib/server-runtime/data.ts";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"callRouteHandler" [label="callRouteHandler"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"AppLoadContext" [label="AppLoadContext"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
     }
 
     subgraph cluster_dependent {
-        label="./index.ts";
-        style="filled";
-        fillcolor="peachpuff";
-        "ActionFunction";
-        "DataWithResponseInit";
-        "LoaderFunctionArgs";
-        "ActionFunctionArgs";
-        "RequestHandler";
-        "LoaderFunction";
+        label = "./index.ts";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"ActionFunction" [label="ActionFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"DataWithResponseInit" [label="DataWithResponseInit"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"LoaderFunctionArgs" [label="LoaderFunctionArgs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"ActionFunctionArgs" [label="ActionFunctionArgs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"RequestHandler" [label="RequestHandler"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"LoaderFunction" [label="LoaderFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
-    "callRouteHandler" -> "LoaderFunction" [color="#6699CC"; penwidth="0.5"];
-    "callRouteHandler" -> "ActionFunction" [color="#6699CC"; penwidth="0.5"];
-    "callRouteHandler" -> "DataWithResponseInit" [color="#6699CC"; penwidth="0.5"];
-    "callRouteHandler" -> "LoaderFunctionArgs" [color="#6699CC"; penwidth="0.5"];
-    "callRouteHandler" -> "ActionFunctionArgs" [color="#6699CC"; penwidth="0.5"];
-    "RequestHandler" -> "AppLoadContext" [color="red"; penwidth="2.5"; style="dashed";];
+"callRouteHandler" -> "LoaderFunction" [color="#90CAF9"; penwidth="0.7"];
+"callRouteHandler" -> "ActionFunction" [color="#90CAF9"; penwidth="0.7"];
+"callRouteHandler" -> "DataWithResponseInit" [color="#90CAF9"; penwidth="0.7"];
+"callRouteHandler" -> "LoaderFunctionArgs" [color="#90CAF9"; penwidth="0.7"];
+"callRouteHandler" -> "ActionFunctionArgs" [color="#90CAF9"; penwidth="0.7"];
+"RequestHandler" -> "AppLoadContext" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }

@@ -1,6 +1,6 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-11-30"
+generated: "2026-12-01"
 model_version: "v6.0.0"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -25,11 +25,15 @@ Analyzes internal dependencies: packages, artifacts, modules, NPM packages withi
 1. [Executive Overview](#1-executive-overview)
 1. [Java Internal Structure](#2-java-internal-structure)
 1. [TypeScript Internal Structure](#3-typescript-internal-structure)
+1. [SCIP Semantic Index Structure](#34-scip-semantic-index-structure)
 1. [Path Finding](#4-path-finding)
+1. [SCIP Semantic Index Path Finding](#44-scip-semantic-index-path-finding)
 1. [Topological Sort](#5-topological-sort)
 1. [Graph Visualizations](#6-graph-visualizations)
+1. [SCIP Semantic Index Graphs](#64-scip-semantic-index-graphs)
 1. [Glossary and Column Definitions](#7-glossary-and-column-definitions)
 1. [Object Oriented Design Metrics](#8-object-oriented-design-metrics)
+1. [SCIP Semantic Index OO Design Metrics](#84-scip-semantic-index-oo-design-metrics)
 1. [Visibility Metrics](#9-visibility-metrics)
 1. [Code Vocabulary](#10-code-vocabulary)
 
@@ -78,9 +82,9 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 | directoryDistance | numberOfDependencies | percentageOfDependencies | numberOfDependencyUsers | numberOfDependencyProviders | examples |
 | --- | --- | --- | --- | --- | --- |
 | 0 | 158 | 42.02 | 72 | 90 | ["./worker.ts uses ./index.ts","./index.ts uses ./worker.ts","./index.ts uses ./copy-template.ts","./index.ts uses ./loading-indicator.ts"] |
-| 3 | 46 | 12.23 | 23 | 35 | ["./index.ts uses ./sessions/workersKVStorage.ts","./index.ts uses ./sessions/fileStorage.ts","./lib/context.ts uses ./index.ts","./lib/errors.ts uses ./index.ts"] |
-| 4 | 122 | 32.45 | 44 | 41 | ["./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/types/route-module-annotations.ts uses ./index-react-server.ts"] |
-| 5 | 48 | 12.77 | 23 | 17 | ["./lib/server-runtime/sessions/memoryStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts","./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index.ts"] |
+| 3 | 46 | 12.23 | 23 | 35 | ["./index.ts uses ./sessions/workersKVStorage.ts","./index.ts uses ./sessions/fileStorage.ts","./lib/errors.ts uses ./index.ts","./lib/context.ts uses ./index.ts"] |
+| 4 | 122 | 32.45 | 44 | 41 | ["./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/server-runtime/errors.ts uses ./index-react-server.ts"] |
+| 5 | 48 | 12.77 | 23 | 17 | ["./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/memoryStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index.ts"] |
 | 6 | 2 | 0.53 | 2 | 2 | ["./vendor/turbo-stream-v2/unflatten.ts uses ./lib/router/utils.ts","./lib/server-runtime/single-fetch.ts uses ./vendor/turbo-stream-v2/turbo-stream.ts"] |
 
 [Full data](./Distance_distribution_between_dependent_files.csv)
@@ -95,16 +99,16 @@ Modules by element count and dependency connectivity. Reveals central and comple
 
 | rootProjectName | moduleName | numberOfElements | numberOfGitCommits | incomingDependencies | outgoingDependencies |
 | --- | --- | --- | --- | --- | --- |
-| react-router-7.18.7 | react-router-cloudflare | 6 | 0 | 5 | 0 |
-| react-router-7.18.7 | worker | 5 | 0 | 5 | 18 |
-| react-router-7.18.7 | workersKVStorage | 1 | 0 | 1 | 5 |
-| react-router-7.18.7 | copy-template | 2 | 0 | 2 | 33 |
-| react-router-7.18.7 | create-react-router | 2 | 0 | 0 | 28 |
-| react-router-7.18.7 | loading-indicator | 1 | 0 | 1 | 12 |
-| react-router-7.18.7 | prompt | 1 | 0 | 1 | 2 |
-| react-router-7.18.7 | prompts-confirm | 3 | 0 | 1 | 5 |
-| react-router-7.18.7 | prompts-multi-select | 2 | 0 | 1 | 5 |
-| react-router-7.18.7 | prompts-prompt-base | 2 | 0 | 8 | 14 |
+| react-router-7.18.7 | react-router-cloudflare | 6 | 6 | 5 | 0 |
+| react-router-7.18.7 | worker | 5 | 20 | 5 | 18 |
+| react-router-7.18.7 | workersKVStorage | 1 | 11 | 1 | 5 |
+| react-router-7.18.7 | copy-template | 2 | 10 | 2 | 33 |
+| react-router-7.18.7 | create-react-router | 2 | 17 | 0 | 28 |
+| react-router-7.18.7 | loading-indicator | 1 | 7 | 1 | 12 |
+| react-router-7.18.7 | prompt | 1 | 10 | 1 | 2 |
+| react-router-7.18.7 | prompts-confirm | 3 | 7 | 1 | 5 |
+| react-router-7.18.7 | prompts-multi-select | 2 | 7 | 1 | 5 |
+| react-router-7.18.7 | prompts-prompt-base | 2 | 10 | 8 | 14 |
 
 [Full data](./Typescript_Module/List_all_Typescript_modules.csv)
 
@@ -145,6 +149,30 @@ Low `usedElementsPercent` = public API wider than needed. Candidates for narrowe
 | internal | react-router | 2 | 170 | 0.011764705882352941 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/router/links.ts\".LinkDescriptor","\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/lib/dom/ssr/routeModules.ts\".MetaDescriptor"] | ["LinkDescriptor","MetaDescriptor"] |
 
 [Full data](./Typescript_Module/ModuleElementsUsageTypescript.csv)
+
+---
+
+## 3.4 SCIP Semantic Index Structure
+
+SCIP (Semantic Code Intelligence Protocol) indexes represent language-agnostic dependency graphs for TypeScript, Go, Rust, and other supported languages. Modules map to source directories; artifacts to package identifiers.
+
+### 3.4.1 SCIP Module Listing
+
+Modules by type count and dependency connectivity. High incoming = widely imported; high outgoing = broad consumer.
+
+
+
+### 3.4.2 SCIP Artifact Listing
+
+Artifacts (package + version) by dependency count. `isExternal = true` = no internal source types.
+
+
+
+### 3.4.3 SCIP Internal Types
+
+SCIP internal types are numerous and fine-grained — a live table would be impractical. Topological sort results (build order and level) are available in the CSV files below. Type-level visualization is intentionally omitted; use the module-level graphs for structural overview.
+
+
 
 ---
 
@@ -211,8 +239,8 @@ Graph diameter = longest shortest path among module pairs. Higher = deeper trans
 | 5 | 141 | 39 | 23 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/actions.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/errors.ts"] |
 | 4 | 200 | 46 | 70 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./dom-export.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./index-react-server-client.ts"] |
 | 3 | 613 | 53 | 84 | ["./vendor/turbo-stream-v2/unflatten.ts ->./dom-export.ts","./vendor/turbo-stream-v2/unflatten.ts ->./index-react-server-client.ts"] |
-| 2 | 1000 | 65 | 101 | ["./server.ts ->./sessions/arcTableSessionStorage.ts","./worker.ts ->./sessions/workersKVStorage.ts"] |
-| 1 | 362 | 90 | 121 | ["./worker.ts ->./index.ts","./server.ts ->./binaryTypes.ts"] |
+| 2 | 1000 | 65 | 101 | ["./server.ts ->./sessions/arcTableSessionStorage.ts","./lib/types/route-data.ts ->./dom-export.ts"] |
+| 1 | 362 | 90 | 121 | ["./lib/types/route-module-annotations.ts ->./index-react-server.ts","./lib/types/route-data.ts ->./index.ts"] |
 
 [Full data per project](./Typescript_Module/Module_all_pairs_shortest_paths_distribution_per_project.csv)
 
@@ -255,6 +283,48 @@ Deepest sequential TypeScript import chain.
 
 ---
 
+## 4.4 SCIP Semantic Index Path Finding
+
+SCIP graphs may contain cycles; path finding runs on the SCC condensed DAG. Each SCC component represents either a single module or a cycle. Longest paths operate on the component graph.
+
+### 4.4.1 SCIP Module Path Finding
+
+#### 4.4.1.1 All Pairs Shortest Path
+
+Graph diameter over SCIP modules. Higher = deeper transitive dependency chains.
+
+
+
+
+
+#### 4.4.1.2 SCC Longest Path
+
+Longest path through the condensed module DAG. Pre-computed from CSV — SCC projection is ephemeral.
+
+
+
+
+
+### 4.4.2 SCIP Artifact Path Finding
+
+#### 4.4.2.1 All Pairs Shortest Path
+
+Artifact-level graph diameter.
+
+
+
+
+
+#### 4.4.2.2 SCC Longest Path
+
+Longest path through the condensed artifact DAG.
+
+
+
+
+
+---
+
 ## 5. Topological Sort
 
 Assigns **build level** to each node: Level 0 (no dependencies) → Level N (depends on level N−1).
@@ -268,7 +338,7 @@ Max build level per abstraction. Higher = deeper sequential chain.
 | abstractionLevel | nodeCount | maxBuildLevel |
 | --- | --- | --- |
 | Java Package | 7 | 4 |
-| TypeScript Module | 36 | 5 |
+| TypeScript Module | 133 | 10 |
 
 Full topological sort results (node-level build order and level assignments) are in the abstraction-level CSV files under each subdirectory of `reports/internal-dependencies/`.
 
@@ -310,6 +380,19 @@ Build levels and longest paths for NPM packages (prod + dev dependencies).
 
 
 ![NPM Non-Dev Package Longest Paths (with contributors)](./NPM_NonDevPackage/Graph_Visualizations/NpmNonDevPackageLongestPaths.svg)
+
+
+---
+
+## 6.4 SCIP Semantic Index Graphs
+
+SCC-based build level graphs and longest path visualizations for SCIP modules and artifacts.
+Types are excluded: at the type granularity the graph becomes too large and detailed to be useful — use the module-level graphs for structural overview. Topological sort CSV data for types is available in the CSV report directories.
+
+### 6.4.1 SCIP Module Graphs
+
+**Build levels**: SCC component hierarchy. **Longest paths**: Isolated chain + contributor view (cycle nodes condensed).
+
 
 
 ---
@@ -371,6 +454,20 @@ Measures conformance to Stable Abstractions Principle(Robert C. Martin): stable 
 
 
 ![TypeScript Module Outgoing Dependencies](./Typescript_Module/Typescript_Module_OutgoingDependencies_Bar.svg)
+
+
+---
+
+## 8.4 SCIP Semantic Index OO Design Metrics
+
+Same principle as Java/TypeScript. Abstractness = abstract types / total types per module. Instability = outgoing / (incoming + outgoing) module dependencies. Visibility metrics are omitted for SCIP (not applicable).
+
+### 8.4.1 SCIP Semantic Index Modules
+
+
+
+
+
 
 
 ---

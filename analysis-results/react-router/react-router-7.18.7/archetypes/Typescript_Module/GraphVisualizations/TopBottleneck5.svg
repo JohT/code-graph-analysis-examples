@@ -9,12 +9,12 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.76 376.73)">
 <title>TopBottleneck5</title>
 <polygon fill="white" stroke="none" points="-65.76,7.2 -65.76,-376.73 1061.76,-376.73 1061.76,7.2 -65.76,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="498" y="-352.93" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #5 Typescript Module Bottleneck</text>
-<text xml:space="preserve" text-anchor="middle" x="498" y="-336.13" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.7/source/react&#45;router&#45;7.18.7/packages/react&#45;router/lib/types/route&#45;data.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="498" y="-303.33" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="498" y="-286.53" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="498" y="-269.73" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">node value: Betweenness centrality</text>
-<text xml:space="preserve" text-anchor="middle" x="498" y="-252.93" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">thick outline: &gt; 90% percentile of Betweenness centrality</text>
+<text xml:space="preserve" text-anchor="middle" x="498" y="-352.93" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #5 Typescript Module Bottleneck</text>
+<text xml:space="preserve" text-anchor="middle" x="498" y="-336.13" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.7/source/react&#45;router&#45;7.18.7/packages/react&#45;router/lib/types/route&#45;data.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="498" y="-303.33" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="498" y="-286.53" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="498" y="-269.73" font-family="Helvetica,Arial,sans-serif" font-size="14.00">node value: Betweenness centrality</text>
+<text xml:space="preserve" text-anchor="middle" x="498" y="-252.93" font-family="Helvetica,Arial,sans-serif" font-size="14.00">thick outline: &gt; 90% percentile of Betweenness centrality</text>
 <!-- central&#45;&gt;route&#45;module_91009 -->
 <g id="edge2" class="edge">
 <title>central&#45;&gt;route&#45;module_91009</title>
@@ -98,14 +98,14 @@
 <title>data_90984</title>
 <ellipse fill="#f7fcfd" stroke="#66c2a4" stroke-width="2" cx="362.84" cy="-191.39" rx="46.8" ry="32.4"/>
 <text xml:space="preserve" text-anchor="middle" x="362.84" y="-194.99" font-family="Times,serif" font-size="12.00">data</text>
-<text xml:space="preserve" text-anchor="middle" x="362.84" y="-180.59" font-family="Times,serif" font-size="12.00">(6.5)</text>
+<text xml:space="preserve" text-anchor="middle" x="362.84" y="-180.59" font-family="Times,serif" font-size="12.00">(6.33)</text>
 </g>
 <!-- react&#45;router_90947 -->
 <g id="node5" class="node">
 <title>react&#45;router_90947</title>
 <ellipse fill="#f7fcfd" stroke="#66c2a4" stroke-width="5" cx="365.77" cy="-117.79" rx="46.8" ry="32.4"/>
 <text xml:space="preserve" text-anchor="middle" x="365.77" y="-121.39" font-family="Times,serif" font-size="12.00">react&#45;router</text>
-<text xml:space="preserve" text-anchor="middle" x="365.77" y="-106.99" font-family="Times,serif" font-size="12.00">(1327.0)</text>
+<text xml:space="preserve" text-anchor="middle" x="365.77" y="-106.99" font-family="Times,serif" font-size="12.00">(1326.83)</text>
 </g>
 </g>
 </svg>

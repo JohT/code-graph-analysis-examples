@@ -1,6 +1,6 @@
 ---
 title: "Git History Report"
-generated: "2026-11-30"
+generated: "2026-12-01"
 model_version: "v6.0.0"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -43,16 +43,16 @@ Commit frequency and author count per directory. High values = active, potential
 
 | directoryPath | directoryName | directoryParentPath | directoryParentName | mainAuthor | secondAuthor | thirdAuthor | authorCount | fileCount | commitCount | lastCreationDate | lastModificationDate | lastCommitDate | daysSinceLastCommit | daysSinceLastCreation | daysSinceLastModification | maxCommitSha | maxFileRelativePath | directoryPathLength | combinedDirectoriesCount |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| react-router-7.18.7 | react-router-7.18.7 |  |  | Matt Brophy | github-actions[bot] | Remix Run Bot | 604 | 1197 | 4948 | 2026-11-24 | 2026-11-24 | 2026-11-24 | 6 | 6 | 6 | fff84b5f20f35c347c9d6313dfc603db0eac6e19 | react-router-7.18.7/typedoc.mjs | 1 | 1 |
-| react-router-7.18.7/.agents/skills | .agents/skills | react-router-7.18.7 | react-router-7.18.7 | Matt Brophy | Brooks Lybrand | null | 2 | 7 | 12 | 2026-06-16 | 2026-06-16 | 2026-06-16 | 167 | 166 | 166 | fadd6c490cc84abc560a2413ee6fa0f2617d098d | react-router-7.18.7/.agents/skills/react-router/references/rsc.md | 3 | 2 |
-| react-router-7.18.7/.agents/skills/fix-bug | fix-bug | react-router-7.18.7/.agents/skills | skills | Matt Brophy | Brooks Lybrand | null | 2 | 1 | 8 | 2026-03-18 | 2026-06-04 | 2026-06-04 | 179 | 257 | 179 | d6f3a05d4124ae9c1f2f74c599f80d091268ce0c | react-router-7.18.7/.agents/skills/fix-bug/SKILL.md | 4 | 1 |
-| react-router-7.18.7/.agents/skills/implement-rfc | implement-rfc | react-router-7.18.7/.agents/skills | skills | Matt Brophy | null | null | 1 | 1 | 4 | 2026-05-07 | 2026-06-04 | 2026-06-04 | 179 | 207 | 179 | fadd6c490cc84abc560a2413ee6fa0f2617d098d | react-router-7.18.7/.agents/skills/implement-rfc/SKILL.md | 4 | 1 |
-| react-router-7.18.7/.agents/skills/react-router | react-router | react-router-7.18.7/.agents/skills | skills | Brooks Lybrand | null | null | 1 | 5 | 1 | 2026-06-16 | 2026-06-16 | 2026-06-16 | 167 | 166 | 166 | 8f364c820ef698952e4bed876d6c93c895357692 | react-router-7.18.7/.agents/skills/react-router/references/rsc.md | 4 | 1 |
-| react-router-7.18.7/.agents/skills/react-router/references | references | react-router-7.18.7/.agents/skills/react-router | react-router | Brooks Lybrand | null | null | 1 | 4 | 1 | 2026-06-16 | 2026-06-16 | 2026-06-16 | 167 | 166 | 166 | 8f364c820ef698952e4bed876d6c93c895357692 | react-router-7.18.7/.agents/skills/react-router/references/rsc.md | 5 | 1 |
-| react-router-7.18.7/.github | .github | react-router-7.18.7 | react-router-7.18.7 | Matt Brophy | Michael Jackson | Michaël De Boey | 22 | 19 | 222 | 2026-05-26 | 2026-11-20 | 2026-11-20 | 10 | 188 | 10 | ff67b74a33c9f13fac28afc4923d0bf5628998ec | react-router-7.18.7/.github/workflows/test.yml | 2 | 1 |
-| react-router-7.18.7/.github/ISSUE_TEMPLATE | ISSUE_TEMPLATE | react-router-7.18.7/.github | .github | Matt Brophy | Pedro Cattori | Tim Dorr | 13 | 3 | 51 | 2023-01-11 | 2026-06-04 | 2026-06-04 | 179 | 1419 | 179 | ff67b74a33c9f13fac28afc4923d0bf5628998ec | react-router-7.18.7/.github/ISSUE_TEMPLATE/documentation_isse.yml | 3 | 1 |
-| react-router-7.18.7/.github/workflows | workflows | react-router-7.18.7/.github | .github | Matt Brophy | dependabot[bot] | Michael Jackson | 16 | 14 | 183 | 2026-05-26 | 2026-11-20 | 2026-11-20 | 10 | 188 | 10 | ff4c0712f7b24d38f51f7b967d7c31aeac531bed | react-router-7.18.7/.github/workflows/test.yml | 3 | 1 |
-| react-router-7.18.7/decisions | decisions | react-router-7.18.7 | react-router-7.18.7 | Matt Brophy | Pedro Cattori | Michael Jackson | 10 | 20 | 69 | 2026-02-19 | 2026-06-04 | 2026-06-04 | 179 | 284 | 179 | ff67b74a33c9f13fac28afc4923d0bf5628998ec | react-router-7.18.7/decisions/template.md | 2 | 1 |
+| react-router-7.18.7 | react-router-7.18.7 |  |  | Matt Brophy | github-actions[bot] | Remix Run Bot | 604 | 1197 | 4948 | 2026-11-24 | 2026-11-24 | 2026-11-24 | 7 | 6 | 6 | fff84b5f20f35c347c9d6313dfc603db0eac6e19 | react-router-7.18.7/typedoc.mjs | 1 | 1 |
+| react-router-7.18.7/.agents/skills | .agents/skills | react-router-7.18.7 | react-router-7.18.7 | Matt Brophy | Brooks Lybrand | null | 2 | 7 | 12 | 2026-06-16 | 2026-06-16 | 2026-06-16 | 168 | 167 | 167 | fadd6c490cc84abc560a2413ee6fa0f2617d098d | react-router-7.18.7/.agents/skills/react-router/references/rsc.md | 3 | 2 |
+| react-router-7.18.7/.agents/skills/fix-bug | fix-bug | react-router-7.18.7/.agents/skills | skills | Matt Brophy | Brooks Lybrand | null | 2 | 1 | 8 | 2026-03-18 | 2026-06-04 | 2026-06-04 | 180 | 257 | 179 | d6f3a05d4124ae9c1f2f74c599f80d091268ce0c | react-router-7.18.7/.agents/skills/fix-bug/SKILL.md | 4 | 1 |
+| react-router-7.18.7/.agents/skills/implement-rfc | implement-rfc | react-router-7.18.7/.agents/skills | skills | Matt Brophy | null | null | 1 | 1 | 4 | 2026-05-07 | 2026-06-04 | 2026-06-04 | 180 | 207 | 179 | fadd6c490cc84abc560a2413ee6fa0f2617d098d | react-router-7.18.7/.agents/skills/implement-rfc/SKILL.md | 4 | 1 |
+| react-router-7.18.7/.agents/skills/react-router | react-router | react-router-7.18.7/.agents/skills | skills | Brooks Lybrand | null | null | 1 | 5 | 1 | 2026-06-16 | 2026-06-16 | 2026-06-16 | 168 | 167 | 167 | 8f364c820ef698952e4bed876d6c93c895357692 | react-router-7.18.7/.agents/skills/react-router/references/rsc.md | 4 | 1 |
+| react-router-7.18.7/.agents/skills/react-router/references | references | react-router-7.18.7/.agents/skills/react-router | react-router | Brooks Lybrand | null | null | 1 | 4 | 1 | 2026-06-16 | 2026-06-16 | 2026-06-16 | 168 | 167 | 167 | 8f364c820ef698952e4bed876d6c93c895357692 | react-router-7.18.7/.agents/skills/react-router/references/rsc.md | 5 | 1 |
+| react-router-7.18.7/.github | .github | react-router-7.18.7 | react-router-7.18.7 | Matt Brophy | Michael Jackson | Michaël De Boey | 22 | 19 | 222 | 2026-05-26 | 2026-11-20 | 2026-11-20 | 11 | 188 | 10 | ff67b74a33c9f13fac28afc4923d0bf5628998ec | react-router-7.18.7/.github/workflows/test.yml | 2 | 1 |
+| react-router-7.18.7/.github/ISSUE_TEMPLATE | ISSUE_TEMPLATE | react-router-7.18.7/.github | .github | Matt Brophy | Pedro Cattori | Tim Dorr | 13 | 3 | 51 | 2023-01-11 | 2026-06-04 | 2026-06-04 | 180 | 1419 | 179 | ff67b74a33c9f13fac28afc4923d0bf5628998ec | react-router-7.18.7/.github/ISSUE_TEMPLATE/documentation_isse.yml | 3 | 1 |
+| react-router-7.18.7/.github/workflows | workflows | react-router-7.18.7/.github | .github | Matt Brophy | dependabot[bot] | Michael Jackson | 16 | 14 | 183 | 2026-05-26 | 2026-11-20 | 2026-11-20 | 11 | 188 | 10 | ff4c0712f7b24d38f51f7b967d7c31aeac531bed | react-router-7.18.7/.github/workflows/test.yml | 3 | 1 |
+| react-router-7.18.7/decisions | decisions | react-router-7.18.7 | react-router-7.18.7 | Matt Brophy | Pedro Cattori | Michael Jackson | 10 | 20 | 69 | 2026-02-19 | 2026-06-04 | 2026-06-04 | 180 | 284 | 179 | ff67b74a33c9f13fac28afc4923d0bf5628998ec | react-router-7.18.7/decisions/template.md | 2 | 1 |
 
 [Full data](./List_git_file_directories_with_commit_statistics.csv)
 
@@ -70,16 +70,16 @@ Files committed together = logical coupling signal. May belong to the same conce
 
 | firstFile | secondFile | commitCount |
 | --- | --- | --- |
-| react-router-7.18.7/packages/react-router-dom/package.json | react-router-7.18.7/packages/react-router/package.json | 353 |
-| react-router-7.18.7/packages/react-router/CHANGELOG.md | react-router-7.18.7/packages/react-router/package.json | 184 |
-| react-router-7.18.7/packages/react-router-dom/package.json | react-router-7.18.7/packages/react-router/CHANGELOG.md | 182 |
-| react-router-7.18.7/packages/react-router-dev/CHANGELOG.md | react-router-7.18.7/packages/react-router-node/CHANGELOG.md | 91 |
-| react-router-7.18.7/packages/react-router/lib/components.tsx | react-router-7.18.7/packages/react-router/lib/hooks.tsx | 91 |
-| react-router-7.18.7/contributors.yml | react-router-7.18.7/packages/react-router-dom/package.json | 91 |
-| react-router-7.18.7/contributors.yml | react-router-7.18.7/packages/react-router/package.json | 91 |
-| react-router-7.18.7/packages/react-router-node/CHANGELOG.md | react-router-7.18.7/packages/react-router-serve/CHANGELOG.md | 91 |
-| react-router-7.18.7/packages/react-router-dev/CHANGELOG.md | react-router-7.18.7/packages/react-router-serve/CHANGELOG.md | 89 |
-| react-router-7.18.7/packages/react-router-express/CHANGELOG.md | react-router-7.18.7/packages/react-router-node/CHANGELOG.md | 85 |
+| react-router-7.18.7/.agents/skills/fix-bug/SKILL.md | react-router-7.18.7/AGENTS.md | 3 |
+| react-router-7.18.7/packages/react-router/__tests__/server-runtime/actions-test.ts | react-router-7.18.7/packages/react-router/lib/actions.ts | 3 |
+| react-router-7.18.7/AGENTS.md | react-router-7.18.7/docs/community/contributing.md | 3 |
+| react-router-7.18.7/docs/start/declarative/routing.md | react-router-7.18.7/docs/start/declarative/navigating.md | 3 |
+| react-router-7.18.7/playground/rsc-vite/src/entry.rsc.tsx | react-router-7.18.7/playground/rsc-vite/src/entry.browser.tsx | 3 |
+| react-router-7.18.7/packages/react-router/__tests__/Routes-location-test.tsx | react-router-7.18.7/packages/react-router/__tests__/route-matching-test.tsx | 4 |
+| react-router-7.18.7/docs/api/utils/RouterContextProvider.md | react-router-7.18.7/docs/api/utils/createContext.md | 4 |
+| react-router-7.18.7/integration/helpers/rsc-vite/src/entry.browser.tsx | react-router-7.18.7/playground/rsc-vite/src/entry.browser.tsx | 4 |
+| react-router-7.18.7/.agents/skills/fix-bug/SKILL.md | react-router-7.18.7/docs/community/contributing.md | 3 |
+| react-router-7.18.7/packages/react-router/__tests__/Router-test.tsx | react-router-7.18.7/packages/react-router/__tests__/descendant-routes-warning-test.tsx | 3 |
 
 ### 3.2 Co-Changed File Pairs (All in One Commit)
 
@@ -104,16 +104,16 @@ Shows all files that were changed together with another particular file.
 
 | filePath | commitCount | coChangeRate | maxLift | avgLift |
 | --- | --- | --- | --- | --- |
-| react-router-7.18.7/packages/react-router-dom/package.json | 355 | 0.0005824207374594972 | 2.314933954933955 | 1.4904799572127838 |
-| react-router-7.18.7/contributors.yml | 303 | 0.00030551161095364993 | 1.6961414790996783 | 0.5593449074143064 |
-| react-router-7.18.7/packages/react-router/CHANGELOG.md | 185 | 0.0015970441733785686 | 1.4835874508005658 | 1.3851834876558922 |
-| react-router-7.18.7/packages/react-router/lib/components.tsx | 166 | 0.0008273854619402687 | 6.381048387096773 | 2.873060237085037 |
-| react-router-7.18.7/packages/react-router/lib/hooks.tsx | 163 | 0.000969909018963804 | 6.150823827629911 | 2.269773138736993 |
-| react-router-7.18.7/packages/react-router/lib/router/router.ts | 133 | 0.0010850057105563713 | 6.971365638766519 | 2.5151286368425234 |
-| react-router-7.18.7/packages/react-router/index.ts | 126 | 0.0011008597190186621 | 9.254385964912283 | 2.130127234510712 |
-| react-router-7.18.7/packages/react-router-dev/CHANGELOG.md | 98 | 0.0005027652086475615 | 3.401537698412698 | 2.1284768269582552 |
-| react-router-7.18.7/packages/react-router-dev/package.json | 96 | 0.0005645730416372619 | 1.7920407668041738 | 1.2769747612254465 |
-| react-router-7.18.7/packages/react-router-node/CHANGELOG.md | 93 | 0.0009905419222903885 | 3.521310152582159 | 1.9828562434412764 |
+| react-router-7.18.7/packages/react-router-architect/CHANGELOG.md | 458 | 0.1009700176366843 | 2.5418083900226756 | 1.1153832920031839 |
+| react-router-7.18.7/packages/react-router-dom/package.json | 440 | 0.04656084656084656 | 1.3968298368298369 | 0.3729376381160267 |
+| react-router-7.18.7/packages/react-router-dev/CHANGELOG.md | 415 | 0.10082604470359573 | 2.7287060657596367 | 1.0571947405908915 |
+| react-router-7.18.7/packages/react-router/lib/router/router.ts | 413 | 0.034327986036073475 | 5.975456261799873 | 2.511089827344564 |
+| react-router-7.18.7/packages/react-router-cloudflare/CHANGELOG.md | 393 | 0.0974702380952381 | 2.2554074446680077 | 1.0497684592392094 |
+| react-router-7.18.7/packages/react-router/lib/dom/lib.tsx | 312 | 0.05782060785767235 | 9.552313883299798 | 2.5458297684428373 |
+| react-router-7.18.7/packages/react-router/lib/components.tsx | 303 | 0.0407258064516129 | 3.828629032258065 | 1.6954512698906612 |
+| react-router-7.18.7/packages/react-router-express/CHANGELOG.md | 301 | 0.09807754969045292 | 2.639075567502987 | 1.0479362280471638 |
+| react-router-7.18.7/packages/create-react-router/package.json | 286 | 0.06163793103448276 | 0.9051724137931034 | 0.7027544583340375 |
+| react-router-7.18.7/packages/react-router-architect/package.json | 283 | 0.0625829279080053 | 1.1175058258597557 | 0.705896855150409 |
 
 [Full data](./List_git_files_that_were_changed_together_with_another_file.csv)
 
@@ -173,16 +173,16 @@ Commit overlap counts and dependency info between file pairs.
 
 | firstFileName | secondFileName | filePairLineBreak | filePairWithRelativePathLineBreak | filePair | filePairWithRelativePath | firstFileExtension | secondFileExtension | fileExtensionPair | updateCommitCount | updateCommitMinConfidence | updateCommitSupport | updateCommitLift | updateCommitJaccardSimilarity |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| integration/CHANGELOG.md | packages/create-react-router/CHANGELOG.md | CHANGELOG<br>CHANGELOG | integration/CHANGELOG.md<br>packages/create-react-router/CHANGELOG.md | CHANGELOG↔CHANGELOG | integration/CHANGELOG.md↔packages/create-react-router/CHANGELOG.md | md | md | md↔md | 4 | 0.041237113402061855 | 0.001263823064770932 | 0.6185567010309279 | 0.013157894736842105 |
-| packages/react-router-express/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/react-router-express/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/react-router-express/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 1.8907563025210083 | 0.07159904534606205 |
-| packages/react-router-dev/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/react-router-dev/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/react-router-dev/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 1.4423076923076923 | 0.060851926977687626 |
-| packages/react-router-node/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/react-router-node/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/react-router-node/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 1.859504132231405 | 0.07092198581560284 |
-| packages/react-router-architect/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/react-router-architect/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/react-router-architect/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 1.8907563025210083 | 0.07159904534606205 |
-| packages/react-router-cloudflare/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/react-router-cloudflare/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/react-router-cloudflare/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 1.875 | 0.07125890736342043 |
-| packages/react-router/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/react-router/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/react-router/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 0.6293706293706294 | 0.033482142857142856 |
-| packages/react-router-dom/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/react-router-dom/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/react-router-dom/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 0.6666666666666666 | 0.035046728971962614 |
-| packages/create-react-router/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/create-react-router/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/create-react-router/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 1.9396551724137931 | 0.07263922518159806 |
-| packages/react-router-serve/package.json | packages/create-react-router/CHANGELOG.md | package<br>CHANGELOG | packages/react-router-serve/package.json<br>packages/create-react-router/CHANGELOG.md | package↔CHANGELOG | packages/react-router-serve/package.json↔packages/create-react-router/CHANGELOG.md | json | md | json↔md | 30 | 0.14218009478672985 | 0.009478672985781991 | 1.89873417721519 | 0.07177033492822966 |
+| .agents/skills/fix-bug/SKILL.md | AGENTS.md | SKILL<br>AGENTS | .agents/skills/fix-bug/SKILL.md<br>AGENTS.md | SKILL↔AGENTS | .agents/skills/fix-bug/SKILL.md↔AGENTS.md | md | md | md↔md | 3 | 0.75 | 0.0009478672985781991 | 474.75 | 0.5 |
+| packages/react-router/__tests__/server-runtime/actions-test.ts | packages/react-router/lib/actions.ts | actions-test<br>actions | packages/react-router/__tests__/server-runtime/actions-test.ts<br>packages/react-router/lib/actions.ts | actions-test↔actions | packages/react-router/__tests__/server-runtime/actions-test.ts↔packages/react-router/lib/actions.ts | ts | ts | ts↔ts | 3 | 0.5 | 0.0009478672985781991 | 175.83333333333334 | 0.25 |
+| AGENTS.md | docs/community/contributing.md | AGENTS<br>contributing | AGENTS.md<br>docs/community/contributing.md | AGENTS↔contributing | AGENTS.md↔docs/community/contributing.md | md | md | md↔md | 3 | 0.75 | 0.0009478672985781991 | 131.875 | 0.15789473684210525 |
+| docs/start/declarative/routing.md | docs/start/declarative/navigating.md | routing<br>navigating | docs/start/declarative/routing.md<br>docs/start/declarative/navigating.md | routing↔navigating | docs/start/declarative/routing.md↔docs/start/declarative/navigating.md | md | md | md↔md | 3 | 0.42857142857142855 | 0.0009478672985781991 | 123.31168831168829 | 0.2 |
+| playground/rsc-vite/src/entry.rsc.tsx | playground/rsc-vite/src/entry.browser.tsx | entry.rsc<br>entry.browser | playground/rsc-vite/src/entry.rsc.tsx<br>playground/rsc-vite/src/entry.browser.tsx | entry.rsc↔entry.browser | playground/rsc-vite/src/entry.rsc.tsx↔playground/rsc-vite/src/entry.browser.tsx | tsx | tsx | tsx↔tsx | 3 | 0.375 | 0.0009478672985781991 | 118.6875 | 0.2 |
+| docs/api/utils/RouterContextProvider.md | docs/api/utils/createContext.md | RouterContextProvider<br>createContext | docs/api/utils/RouterContextProvider.md<br>docs/api/utils/createContext.md | RouterContextProvider↔createContext | docs/api/utils/RouterContextProvider.md↔docs/api/utils/createContext.md | md | md | md↔md | 4 | 0.4444444444444444 | 0.001263823064770932 | 117.22222222222223 | 0.23529411764705882 |
+| packages/react-router/__tests__/Routes-location-test.tsx | packages/react-router/__tests__/route-matching-test.tsx | Routes-location-test<br>route-matching-test | packages/react-router/__tests__/Routes-location-test.tsx<br>packages/react-router/__tests__/route-matching-test.tsx | Routes-location-test↔route-matching-test | packages/react-router/__tests__/Routes-location-test.tsx↔packages/react-router/__tests__/route-matching-test.tsx | tsx | tsx | tsx↔tsx | 4 | 0.4444444444444444 | 0.001263823064770932 | 117.22222222222223 | 0.23529411764705882 |
+| integration/helpers/rsc-vite/src/entry.browser.tsx | playground/rsc-vite/src/entry.browser.tsx | entry.browser<br>entry.browser | integration/helpers/rsc-vite/src/entry.browser.tsx<br>playground/rsc-vite/src/entry.browser.tsx | entry.browser↔entry.browser | integration/helpers/rsc-vite/src/entry.browser.tsx↔playground/rsc-vite/src/entry.browser.tsx | tsx | tsx | tsx↔tsx | 4 | 0.5 | 0.001263823064770932 | 113.0357142857143 | 0.2222222222222222 |
+| packages/react-router/__tests__/Router-test.tsx | packages/react-router/__tests__/descendant-routes-warning-test.tsx | Router-test<br>descendant-routes-warning-test | packages/react-router/__tests__/Router-test.tsx<br>packages/react-router/__tests__/descendant-routes-warning-test.tsx | Router-test↔descendant-routes-warning-test | packages/react-router/__tests__/Router-test.tsx↔packages/react-router/__tests__/descendant-routes-warning-test.tsx | tsx | tsx | tsx↔tsx | 3 | 0.3333333333333333 | 0.0009478672985781991 | 105.5 | 0.1875 |
+| .agents/skills/fix-bug/SKILL.md | docs/community/contributing.md | SKILL<br>contributing | .agents/skills/fix-bug/SKILL.md<br>docs/community/contributing.md | SKILL↔contributing | .agents/skills/fix-bug/SKILL.md↔docs/community/contributing.md | md | md | md↔md | 3 | 0.6 | 0.0009478672985781991 | 105.5 | 0.15 |
 
 [Full data](./List_pairwise_changed_files.csv)
 
@@ -193,15 +193,15 @@ File pairs that co-change more often than random chance (lift > 1).
 | fileExtensionPair | firstFileNameShort | secondFileNameShort | updateCommitCount | updateCommitMinConfidence | updateCommitLift | updateCommitJaccardSimilarity | updateCommitSupport | firstFileName | secondFileName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ts↔ts | actions-test | actions | 3 | 0.5 | 175.83333333333334 | 0.25 | 0.0009478672985781991 | packages/react-router/__tests__/server-runtime/actions-test.ts | packages/react-router/lib/actions.ts |
-| ts↔ts | vite-dev-custom-entry-test | vite-absolute-base-test | 3 | 1 | 158.25 | 0.15 | 0.0009478672985781991 | integration/vite-dev-custom-entry-test.ts | integration/vite-absolute-base-test.ts |
-| ts↔ts | vite-loader-context-test | vite-node-env-test | 4 | 0.8 | 148.94117647058826 | 0.2222222222222222 | 0.001263823064770932 | integration/vite-loader-context-test.ts | integration/vite-node-env-test.ts |
-| ts↔ts | sessions-test | sessions | 3 | 0.375 | 118.6875 | 0.2 | 0.0009478672985781991 | packages/react-router/__tests__/server-runtime/sessions-test.ts | packages/react-router/lib/server-runtime/sessions.ts |
-| ts↔ts | remove-exports-test | remove-exports | 4 | 0.36363636363636365 | 104.62809917355372 | 0.2222222222222222 | 0.001263823064770932 | packages/react-router-dev/vite/remove-exports-test.ts | packages/react-router-dev/vite/remove-exports.ts |
-| ts↔ts | vite-dotenv-test | vite-node-env-test | 4 | 0.8 | 93.77777777777779 | 0.14285714285714285 | 0.001263823064770932 | integration/vite-dotenv-test.ts | integration/vite-node-env-test.ts |
-| ts↔ts | fileStorage | sessions-test | 3 | 0.3 | 86.31818181818181 | 0.16666666666666666 | 0.0009478672985781991 | packages/react-router-node/sessions/fileStorage.ts | packages/react-router-node/__tests__/sessions-test.ts |
 | ts↔ts | routes | routes | 3 | 0.75 | 81.85344827586206 | 0.1 | 0.0009478672985781991 | packages/react-router-dev/config/routes.ts | packages/react-router-dev/routes.ts |
-| ts↔ts | vite-server-bundles-test | vite-node-env-test | 5 | 1 | 75.35714285714286 | 0.11904761904761904 | 0.001579778830963665 | integration/vite-server-bundles-test.ts | integration/vite-node-env-test.ts |
-| ts↔ts | vite-dot-server-test | vite-node-env-test | 5 | 1 | 73.60465116279069 | 0.11627906976744186 | 0.001579778830963665 | integration/vite-dot-server-test.ts | integration/vite-node-env-test.ts |
+| ts↔ts | remove-exports-test | remove-exports | 3 | 0.2727272727272727 | 78.47107438016529 | 0.15789473684210525 | 0.0009478672985781991 | packages/react-router-dev/vite/remove-exports-test.ts | packages/react-router-dev/vite/remove-exports.ts |
+| ts↔ts | href-test | href | 3 | 0.2727272727272727 | 50.77540106951872 | 0.12 | 0.0009478672985781991 | packages/react-router/__tests__/href-test.ts | packages/react-router/lib/href.ts |
+| ts↔ts | vite.config | vite.config | 4 | 0.3333333333333333 | 47.95454545454545 | 0.13333333333333333 | 0.001263823064770932 | integration/helpers/rsc-vite-framework/vite.config.ts | playground/rsc-vite-framework/vite.config.ts |
+| ts↔ts | turbo-stream-test | unflatten | 3 | 0.3 | 47.475 | 0.1111111111111111 | 0.0009478672985781991 | packages/react-router/__tests__/vendor/turbo-stream-test.ts | packages/react-router/vendor/turbo-stream-v2/unflatten.ts |
+| ts↔ts | vite-server-bundles-test | vite-node-env-test | 3 | 0.6 | 45.21428571428572 | 0.06818181818181818 | 0.0009478672985781991 | integration/vite-server-bundles-test.ts | integration/vite-node-env-test.ts |
+| ts↔ts | vite-dot-server-test | vite-node-env-test | 3 | 0.6 | 44.16279069767442 | 0.06666666666666667 | 0.0009478672985781991 | integration/vite-dot-server-test.ts | integration/vite-node-env-test.ts |
+| ts↔ts | vite-manifests-test | vite-dev-custom-entry-test | 4 | 0.26666666666666666 | 42.199999999999996 | 0.12903225806451613 | 0.001263823064770932 | integration/vite-manifests-test.ts | integration/vite-dev-custom-entry-test.ts |
+| ts↔ts | turbo-stream-test | flatten | 4 | 0.26666666666666666 | 42.199999999999996 | 0.12903225806451613 | 0.001263823064770932 | packages/react-router/__tests__/vendor/turbo-stream-test.ts | packages/react-router/vendor/turbo-stream-v2/flatten.ts |
 
 [Full data](./List_pairwise_changed_files_top_lift.csv)
 
@@ -211,16 +211,16 @@ Files that are co-changed and also have a structural dependency relationship bet
 
 | dependencyWeight | fileDistance | commitCount | updateCommitMinConfidence | updateCommitSupport | updateCommitLift | updateCommitJaccardSimilarity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | 4 | 4 | 0.16 | 0.001263823064770932 | 2.2210526315789476 | 0.01606425702811245 |
+| 11 | 4 | 3 | 0.12 | 0.0009478672985781991 | 1.6657894736842107 | 0.012 |
 | 22 | 5 | 3 | 0.07317073170731707 | 0.0009478672985781991 | 1.0157252888318358 | 0.011278195488721804 |
-| 22 | 5 | 9 | 0.140625 | 0.002843601895734597 | 1.9520970394736847 | 0.03180212014134275 |
-| 28 | 0 | 4 | 0.17391304347826086 | 0.001263823064770932 | 12.800808897876644 | 0.06451612903225806 |
-| 28 | 0 | 4 | 0.36363636363636365 | 0.001263823064770932 | 18.867362146050674 | 0.058823529411764705 |
-| 28 | 0 | 6 | 0.24 | 0.0018957345971563982 | 2.9215384615384616 | 0.021505376344086023 |
-| 33 | 4 | 9 | 0.06923076923076923 | 0.002843601895734597 | 0.9610323886639677 | 0.025787965616045846 |
+| 22 | 5 | 6 | 0.09375 | 0.0018957345971563982 | 1.3013980263157898 | 0.02097902097902098 |
+| 28 | 0 | 3 | 0.13043478260869565 | 0.0009478672985781991 | 9.600606673407484 | 0.047619047619047616 |
+| 28 | 0 | 3 | 0.2727272727272727 | 0.0009478672985781991 | 14.150521609538005 | 0.043478260869565216 |
+| 28 | 0 | 4 | 0.16 | 0.001263823064770932 | 1.9476923076923076 | 0.014234875444839857 |
+| 33 | 4 | 5 | 0.038461538461538464 | 0.001579778830963665 | 0.5339068825910931 | 0.014164305949008499 |
 | 56 | 3 | 3 | 0.75 | 0.0009478672985781991 | 81.85344827586206 | 0.1 |
+| 56 | 4 | 3 | 0.07692307692307693 | 0.0009478672985781991 | 5.072115384615383 | 0.03571428571428571 |
 | 56 | 4 | 3 | 0.23076923076923078 | 0.0009478672985781991 | 7.231530845392231 | 0.02702702702702703 |
-| 56 | 4 | 4 | 0.10256410256410256 | 0.001263823064770932 | 6.762820512820512 | 0.04819277108433735 |
 
 [Full data](./List_pairwise_changed_files_with_dependencies.csv)
 
@@ -238,16 +238,16 @@ Per-author file commit stats. Useful for knowledge boundaries and bus-factor ris
 
 | filePath | author | commitCount | commitHashes | lastCommitDate | lastCreationDate | lastModificationDate | daysSinceLastCommit | daysSinceLastCreation | daysSinceLastModification | maxCommitSha |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| react-router-7.18.7/.agents/skills/fix-bug/SKILL.md | Matt Brophy | 7 | ["06c1149bc0b4f50db0cc6fc10471b4ad963b8969","2469dd6621fbcaec689571c3f003af5711bc54de","a842fca719e81505f454a8e6a8c728cdaed22067","1497c6ba52e55158e4f12b54617b1255935c75d5","46321cf2767cb820c1be8bbea3bafbc32c6c4ffd","963affeb924f2256bd20c0c5c87e4c4b4fcbd188","d6f3a05d4124ae9c1f2f74c599f80d091268ce0c"] | 2026-06-04 | 2026-03-18 | 2026-06-04 | 179 | 257 | 179 | d6f3a05d4124ae9c1f2f74c599f80d091268ce0c |
-| react-router-7.18.7/.agents/skills/fix-bug/SKILL.md | Brooks Lybrand | 1 | ["4f8fff6cdb31c549fd011ac516fad5ad2e641b5f"] | 2026-05-29 | 2026-03-18 | 2026-06-04 | 185 | 257 | 179 | 4f8fff6cdb31c549fd011ac516fad5ad2e641b5f |
-| react-router-7.18.7/.agents/skills/implement-rfc/SKILL.md | Matt Brophy | 4 | ["a6ab746a43675332ec3c190b1390724bf5c833db","522bc1b8cd0d7b3565bf9193789f2b7d5503856b","fadd6c490cc84abc560a2413ee6fa0f2617d098d","d6f3a05d4124ae9c1f2f74c599f80d091268ce0c"] | 2026-06-04 | 2026-05-07 | 2026-06-04 | 179 | 207 | 179 | fadd6c490cc84abc560a2413ee6fa0f2617d098d |
-| react-router-7.18.7/.agents/skills/react-router/SKILL.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 167 | 166 | 166 | 8f364c820ef698952e4bed876d6c93c895357692 |
-| react-router-7.18.7/.agents/skills/react-router/references/data-mode.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 167 | 166 | 166 | 8f364c820ef698952e4bed876d6c93c895357692 |
-| react-router-7.18.7/.agents/skills/react-router/references/declarative-mode.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 167 | 166 | 166 | 8f364c820ef698952e4bed876d6c93c895357692 |
-| react-router-7.18.7/.agents/skills/react-router/references/framework-mode.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 167 | 166 | 166 | 8f364c820ef698952e4bed876d6c93c895357692 |
-| react-router-7.18.7/.agents/skills/react-router/references/rsc.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 167 | 166 | 166 | 8f364c820ef698952e4bed876d6c93c895357692 |
-| react-router-7.18.7/.browserslistrc | Michael Jackson | 3 | ["82c500c4a1a5d53a608faee25f8322c661b242a1","b3f728487ae6fe7d5ef4ddc759fb2a4ca0df712e","f6df0697e1b2064a2b3a12e8b39577326fdd945b"] | 2021-09-09 | 2018-10-30 | 2021-09-09 | 1908 | 2952 | 1907 | f6df0697e1b2064a2b3a12e8b39577326fdd945b |
-| react-router-7.18.7/.browserslistrc | Matt Brophy | 1 | ["4fa24c1b12c7c2ff8f32bb611b8b5b3ac4678c61"] | 2024-03-27 | 2018-10-30 | 2021-09-09 | 978 | 2952 | 1907 | 4fa24c1b12c7c2ff8f32bb611b8b5b3ac4678c61 |
+| react-router-7.18.7/.agents/skills/fix-bug/SKILL.md | Matt Brophy | 7 | ["2469dd6621fbcaec689571c3f003af5711bc54de","06c1149bc0b4f50db0cc6fc10471b4ad963b8969","a842fca719e81505f454a8e6a8c728cdaed22067","46321cf2767cb820c1be8bbea3bafbc32c6c4ffd","1497c6ba52e55158e4f12b54617b1255935c75d5","963affeb924f2256bd20c0c5c87e4c4b4fcbd188","d6f3a05d4124ae9c1f2f74c599f80d091268ce0c"] | 2026-06-04 | 2026-03-18 | 2026-06-04 | 180 | 257 | 179 | d6f3a05d4124ae9c1f2f74c599f80d091268ce0c |
+| react-router-7.18.7/.agents/skills/fix-bug/SKILL.md | Brooks Lybrand | 1 | ["4f8fff6cdb31c549fd011ac516fad5ad2e641b5f"] | 2026-05-29 | 2026-03-18 | 2026-06-04 | 186 | 257 | 179 | 4f8fff6cdb31c549fd011ac516fad5ad2e641b5f |
+| react-router-7.18.7/.agents/skills/implement-rfc/SKILL.md | Matt Brophy | 4 | ["fadd6c490cc84abc560a2413ee6fa0f2617d098d","522bc1b8cd0d7b3565bf9193789f2b7d5503856b","a6ab746a43675332ec3c190b1390724bf5c833db","d6f3a05d4124ae9c1f2f74c599f80d091268ce0c"] | 2026-06-04 | 2026-05-07 | 2026-06-04 | 180 | 207 | 179 | fadd6c490cc84abc560a2413ee6fa0f2617d098d |
+| react-router-7.18.7/.agents/skills/react-router/SKILL.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 168 | 167 | 167 | 8f364c820ef698952e4bed876d6c93c895357692 |
+| react-router-7.18.7/.agents/skills/react-router/references/data-mode.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 168 | 167 | 167 | 8f364c820ef698952e4bed876d6c93c895357692 |
+| react-router-7.18.7/.agents/skills/react-router/references/declarative-mode.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 168 | 167 | 167 | 8f364c820ef698952e4bed876d6c93c895357692 |
+| react-router-7.18.7/.agents/skills/react-router/references/framework-mode.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 168 | 167 | 167 | 8f364c820ef698952e4bed876d6c93c895357692 |
+| react-router-7.18.7/.agents/skills/react-router/references/rsc.md | Brooks Lybrand | 1 | ["8f364c820ef698952e4bed876d6c93c895357692"] | 2026-06-16 | 2026-06-16 | 2026-06-16 | 168 | 167 | 167 | 8f364c820ef698952e4bed876d6c93c895357692 |
+| react-router-7.18.7/.browserslistrc | Michael Jackson | 3 | ["82c500c4a1a5d53a608faee25f8322c661b242a1","b3f728487ae6fe7d5ef4ddc759fb2a4ca0df712e","f6df0697e1b2064a2b3a12e8b39577326fdd945b"] | 2021-09-09 | 2018-10-30 | 2021-09-09 | 1909 | 2953 | 1908 | f6df0697e1b2064a2b3a12e8b39577326fdd945b |
+| react-router-7.18.7/.browserslistrc | Matt Brophy | 1 | ["4fa24c1b12c7c2ff8f32bb611b8b5b3ac4678c61"] | 2024-03-27 | 2018-10-30 | 2021-09-09 | 979 | 2953 | 1908 | 4fa24c1b12c7c2ff8f32bb611b8b5b3ac4678c61 |
 
 [Full data](./List_git_files_with_commit_statistics_by_author.csv)
 

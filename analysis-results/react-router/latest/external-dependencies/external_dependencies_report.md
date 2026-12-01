@@ -1,6 +1,6 @@
 ---
 title: "External Dependencies Report"
-generated: "2026-11-30"
+generated: "2026-12-01"
 model_version: "v6.0.0"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -21,7 +21,8 @@ Analyzes which external packages, modules, and namespaces the codebase depends o
 1. [Java External Dependencies](#2-java-external-dependencies)
 1. [TypeScript External Dependencies](#3-typescript-external-dependencies)
 1. [Package Management](#4-package-management)
-1. [Glossary](#5-glossary)
+1. [SCIP External Dependencies](#5-scip-external-dependencies)
+1. [Glossary](#6-glossary)
 
 ---
 
@@ -33,7 +34,7 @@ External Java packages by internal caller type count. High `numberOfExternalCall
 
 
 
-### 2.2 Most Used External Packages — Second-Level Grouping
+### 2.2 Most Used External Packages - Second-Level Grouping
 
 Second-level package names (e.g. `javax.xml` from `javax.xml.stream`) reveal **framework-level** coupling that is hidden when viewing full package names.
 
@@ -72,7 +73,7 @@ External npm modules ranked by how many internal TypeScript elements import them
 
 | externalModuleName | numberOfExternalCallerModules | numberOfExternalCallerElements | numberOfExternalDeclarationCalls | numberOfExternalDeclarationCallsWeighted | allModules | allInternalElements | exampleStories |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| node | 22 | 30 | 263 | 422 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <UserConfig.root> from external module <node>","<reactRouterVitePlugin> of module <vite> imports <UserConfig.server> from external module <node>","<reactRouterVitePlugin> of module <vite> imports <PreviewServer> from external module <node>","<reactRouterVitePlugin> of module <vite> imports <ViteDevServer.transformRequest> from external module <node>"] |
+| node | 22 | 30 | 263 | 422 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <Logger.error> from external module <node>","<reactRouterVitePlugin> of module <vite> imports <UserConfig.logLevel> from external module <node>","<reactRouterVitePlugin> of module <vite> imports <ModuleNode.url> from external module <node>","<reactRouterVitePlugin> of module <vite> imports <ViteDevServer.transformRequest> from external module <node>"] |
 | @types/process | 19 | 21 | 48 | 139 | 141 | 652 | ["<Context> of module <create-react-router> imports <global.NodeJS.ReadStream> from external module <process>","<Context> of module <create-react-router> imports <global.NodeJS.WriteStream> from external module <process>","<renderLoadingIndicator> of module <loading-indicator> imports <global.NodeJS.ReadStream> from external module <process>","<renderLoadingIndicator> of module <loading-indicator> imports <global.NodeJS.WriteStream> from external module <process>"] |
 | dist | 17 | 27 | 104 | 296 | 141 | 652 | ["<Cookie> of module <react-router> imports <SerializeOptions> from external module <dist>","<Cookie> of module <react-router> imports <ParseOptions> from external module <dist>","<Cookie> of module <cookies> imports <SerializeOptions> from external module <dist>","<Cookie> of module <cookies> imports <ParseOptions> from external module <dist>"] |
 | @types/path | 14 | 20 | 55 | 122 | 141 | 652 | ["<stripDirectoryFromPath> of module <utils> imports <path.PlatformPath.sep> from external module <path>","<getDirectoryFilesRecursive> of module <utils> imports <path.PlatformPath.sep> from external module <path>","<createFileSessionStorage> of module <react-router-node> imports <path.PlatformPath.dirname> from external module <path>","<createFileSessionStorage> of module <fileStorage> imports <path.PlatformPath.dirname> from external module <path>"] |
@@ -83,37 +84,37 @@ External npm modules ranked by how many internal TypeScript elements import them
 | @types/module | 7 | 8 | 9 | 11 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <global.NodeJS.Require.resolve> from external module <module>","<reactRouterVitePlugin> of module <plugin> imports <global.NodeJS.Require.resolve> from external module <module>","<generateEntry> of module <commands> imports <global.NodeJS.Require.resolve> from external module <module>","<run> of module <run> imports <global.NodeJS.Require.main> from external module <module>"] |
 | http | 7 | 6 | 16 | 22 | 141 | 652 | ["<createRequestListener> of module <server> imports <RequestListener> from external module <http>","<createRequestListener> of module <react-router-node> imports <RequestListener> from external module <http>","<createRemixHeaders> of module <server> imports <IncomingHttpHeaders> from external module <http>","<reactRouterVitePlugin> of module <vite> imports <ServerResponse.setHeader> from external module <http>"] |
 | node:path | 7 | 11 | 11 | 28 | 141 | 652 | ["<stripDirectoryFromPath> of module <utils> imports <node:path> from external module <node:path>","<getDirectoryFilesRecursive> of module <utils> imports <node:path> from external module <node:path>","<pathContains> of module <utils> imports <node:path> from external module <node:path>","<stop> of module <profiler> imports <node:path> from external module <node:path>"] |
-| @types/babel__generator | 6 | 8 | 13 | 15 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <GeneratorResult> from external module <babel__generator>","<reactRouterVitePlugin> of module <vite> imports <GeneratorResult.code> from external module <babel__generator>","<reactRouterVitePlugin> of module <plugin> imports <GeneratorResult> from external module <babel__generator>","<reactRouterVitePlugin> of module <plugin> imports <GeneratorResult.code> from external module <babel__generator>"] |
+| @types/babel__generator | 6 | 8 | 13 | 15 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <GeneratorResult.code> from external module <babel__generator>","<reactRouterVitePlugin> of module <vite> imports <GeneratorResult> from external module <babel__generator>","<reactRouterVitePlugin> of module <plugin> imports <GeneratorResult.code> from external module <babel__generator>","<reactRouterVitePlugin> of module <plugin> imports <GeneratorResult> from external module <babel__generator>"] |
 | @types/buffer | 6 | 4 | 12 | 13 | 141 | 652 | ["<createFileSessionStorage> of module <react-router-node> imports <global.Buffer.toString> from external module <buffer>","<createFileSessionStorage> of module <react-router-node> imports <global.BufferConstructor.from> from external module <buffer>","<createFileSessionStorage> of module <fileStorage> imports <global.Buffer.toString> from external module <buffer>","<createFileSessionStorage> of module <fileStorage> imports <global.BufferConstructor.from> from external module <buffer>"] |
-| fs | 6 | 6 | 17 | 27 | 141 | 652 | ["<fileExists> of module <utils> imports <Stats.isFile> from external module <fs>","<directoryExists> of module <utils> imports <Stats.isDirectory> from external module <fs>","<reactRouterVitePlugin> of module <vite> imports <Dirent.parentPath> from external module <fs>","<reactRouterVitePlugin> of module <vite> imports <Dirent.name> from external module <fs>"] |
-| readline | 6 | 6 | 10 | 98 | 141 | 652 | ["<ConfirmPrompt> of module <prompts-confirm> imports <Key> from external module <readline>","<MultiSelectPrompt> of module <prompts-multi-select> imports <Key> from external module <readline>","<Prompt> of module <prompts-prompt-base> imports <Key> from external module <readline>","<Prompt> of module <prompts-prompt-base> imports <Interface.close> from external module <readline>"] |
-| sisteransi | 6 | 6 | 27 | 270 | 141 | 652 | ["<ConfirmPrompt> of module <prompts-confirm> imports <erase.line> from external module <sisteransi>","<ConfirmPrompt> of module <prompts-confirm> imports <cursor.hide> from external module <sisteransi>","<ConfirmPrompt> of module <prompts-confirm> imports <cursor.to> from external module <sisteransi>","<ConfirmPrompt> of module <prompts-confirm> imports <erase> from external module <sisteransi>"] |
-| @babel/lib | 5 | 7 | 65 | 143 | 141 | 652 | ["<transpile> of module <useJavascript> imports <lib> from external module <lib>","<transpile> of module <useJavascript> imports <lib> from external module <lib>","<removeExports> of module <remove-exports> imports <FunctionDeclaration.id> from external module <lib>","<removeExports> of module <remove-exports> imports <VariableDeclaration.declarations> from external module <lib>"] |
+| fs | 6 | 6 | 17 | 27 | 141 | 652 | ["<fileExists> of module <utils> imports <Stats.isFile> from external module <fs>","<directoryExists> of module <utils> imports <Stats.isDirectory> from external module <fs>","<reactRouterVitePlugin> of module <vite> imports <Dirent.parentPath> from external module <fs>","<reactRouterVitePlugin> of module <vite> imports <Dirent.path> from external module <fs>"] |
+| readline | 6 | 6 | 10 | 98 | 141 | 652 | ["<ConfirmPrompt> of module <prompts-confirm> imports <Key> from external module <readline>","<MultiSelectPrompt> of module <prompts-multi-select> imports <Key> from external module <readline>","<Prompt> of module <prompts-prompt-base> imports <Interface.close> from external module <readline>","<Prompt> of module <prompts-prompt-base> imports <Key> from external module <readline>"] |
+| sisteransi | 6 | 6 | 27 | 270 | 141 | 652 | ["<ConfirmPrompt> of module <prompts-confirm> imports <cursor.to> from external module <sisteransi>","<ConfirmPrompt> of module <prompts-confirm> imports <erase> from external module <sisteransi>","<ConfirmPrompt> of module <prompts-confirm> imports <erase.line> from external module <sisteransi>","<ConfirmPrompt> of module <prompts-confirm> imports <cursor.hide> from external module <sisteransi>"] |
+| @babel/lib | 5 | 7 | 65 | 143 | 141 | 652 | ["<transpile> of module <useJavascript> imports <lib> from external module <lib>","<transpile> of module <useJavascript> imports <lib> from external module <lib>","<removeExports> of module <remove-exports> imports <Expression.type> from external module <lib>","<removeExports> of module <remove-exports> imports <Identifier.name> from external module <lib>"] |
 | @types/pick | 5 | 5 | 9 | 9 | 141 | 652 | ["<route> of module <routes> imports <pick> from external module <pick>","<route> of module <routes> imports <pick> from external module <pick>","<layout> of module <routes> imports <pick> from external module <pick>","<layout> of module <routes> imports <pick> from external module <pick>"] |
 | lexer | 4 | 3 | 6 | 6 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <init> from external module <lexer>","<reactRouterVitePlugin> of module <plugin> imports <init> from external module <lexer>","<reactRouterRSCVitePlugin> of module <plugin> imports <init> from external module <lexer>","<reactRouterRSCVitePlugin> of module <vite> imports <init> from external module <lexer>"] |
 | @cloudflare/workers-types | 3 | 5 | 52 | 68 | 141 | 652 | ["<GetLoadContextFunction> of module <react-router-cloudflare> imports <CfProperties> from external module <workers-types>","<GetLoadContextFunction> of module <react-router-cloudflare> imports <EventContext> from external module <workers-types>","<GetLoadContextFunction> of module <react-router-cloudflare> imports <CacheStorage> from external module <workers-types>","<GetLoadContextFunction> of module <react-router-cloudflare> imports <Request> from external module <workers-types>"] |
-| @types/babel__core | 3 | 2 | 8 | 9 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <BabelFileResult.code> from external module <babel__core>","<reactRouterVitePlugin> of module <vite> imports <transformAsync> from external module <babel__core>","<reactRouterVitePlugin> of module <vite> imports <BabelFileResult.map> from external module <babel__core>","<reactRouterVitePlugin> of module <plugin> imports <BabelFileResult.code> from external module <babel__core>"] |
-| @types/babel__traverse | 3 | 3 | 17 | 49 | 141 | 652 | ["<removeExports> of module <remove-exports> imports <NodePath.node> from external module <babel__traverse>","<removeExports> of module <remove-exports> imports <NodePath.remove> from external module <babel__traverse>","<removeExports> of module <remove-exports> imports <NodePath.parentPath> from external module <babel__traverse>","<removeExports> of module <remove-exports> imports <NodePath.isProgram> from external module <babel__traverse>"] |
+| @types/babel__core | 3 | 2 | 8 | 9 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <transformAsync> from external module <babel__core>","<reactRouterVitePlugin> of module <vite> imports <BabelFileResult.map> from external module <babel__core>","<reactRouterVitePlugin> of module <vite> imports <BabelFileResult.code> from external module <babel__core>","<reactRouterVitePlugin> of module <plugin> imports <transformAsync> from external module <babel__core>"] |
+| @types/babel__traverse | 3 | 3 | 17 | 49 | 141 | 652 | ["<removeExports> of module <remove-exports> imports <NodePath.isProgram> from external module <babel__traverse>","<removeExports> of module <remove-exports> imports <NodePath.node> from external module <babel__traverse>","<removeExports> of module <remove-exports> imports <NodePath.parentPath> from external module <babel__traverse>","<removeExports> of module <remove-exports> imports <NodePath.remove> from external module <babel__traverse>"] |
 | node:process | 3 | 7 | 7 | 128 | 141 | 652 | ["<Context> of module <create-react-router> imports <node:process> from external module <node:process>","<PromptOptions> of module <prompts-prompt-base> imports <node:process> from external module <node:process>","<Prompt> of module <prompts-prompt-base> imports <node:process> from external module <node:process>","<stderr> of module <utils> imports <node:process> from external module <node:process>"] |
 | node:url | 3 | 2 | 4 | 6 | 141 | 652 | ["<copyTemplate> of module <copy-template> imports <.fileURLToPath> from external module <node:url>","<copyTemplate> of module <copy-template> imports <node:url> from external module <node:url>","<reactRouterVitePlugin> of module <vite> imports <.pathToFileURL> from external module <node:url>","<reactRouterVitePlugin> of module <plugin> imports <.pathToFileURL> from external module <node:url>"] |
 | @architect/functions | 2 | 1 | 4 | 4 | 141 | 652 | ["<createArcTableSessionStorage> of module <react-router-architect> imports <tables> from external module <functions>","<createArcTableSessionStorage> of module <react-router-architect> imports <functions> from external module <functions>","<createArcTableSessionStorage> of module <arcTableSessionStorage> imports <tables> from external module <functions>","<createArcTableSessionStorage> of module <arcTableSessionStorage> imports <functions> from external module <functions>"] |
 | @architect/tables | 2 | 1 | 6 | 10 | 141 | 652 | ["<createArcTableSessionStorage> of module <react-router-architect> imports <ArcTable.put> from external module <tables>","<createArcTableSessionStorage> of module <react-router-architect> imports <ArcTable.get> from external module <tables>","<createArcTableSessionStorage> of module <react-router-architect> imports <ArcTable.delete> from external module <tables>","<createArcTableSessionStorage> of module <arcTableSessionStorage> imports <ArcTable.put> from external module <tables>"] |
 | @babel/babel-parser | 2 | 2 | 3 | 5 | 141 | 652 | ["<removeExports> of module <remove-exports> imports <ParseResult> from external module <babel-parser>","<decorateComponentExportsWithProps> of module <with-props> imports <ParseResult> from external module <babel-parser>","<decorateComponentExportsWithProps> of module <with-props> imports <ParseResult.program> from external module <babel-parser>"] |
 | @mjackson/node-fetch-server | 2 | 2 | 4 | 20 | 141 | 652 | ["<RequestListenerOptions> of module <react-router-node> imports <ClientAddress> from external module <node-fetch-server>","<RequestListenerOptions> of module <server> imports <ClientAddress> from external module <node-fetch-server>","<createRequestListener> of module <server> imports <createRequestListener> from external module <node-fetch-server>","<createRequestListener> of module <react-router-node> imports <createRequestListener> from external module <node-fetch-server>"] |
-| @types/api-gateway-proxy | 2 | 5 | 24 | 34 | 141 | 652 | ["<RequestHandler> of module <react-router-architect> imports <APIGatewayProxyResultV2> from external module <api-gateway-proxy>","<RequestHandler> of module <react-router-architect> imports <APIGatewayProxyEventV2> from external module <api-gateway-proxy>","<RequestHandler> of module <react-router-architect> imports <APIGatewayEventRequestContextV2> from external module <api-gateway-proxy>","<RequestHandler> of module <server> imports <APIGatewayProxyResultV2> from external module <api-gateway-proxy>"] |
-| @types/express | 2 | 4 | 26 | 30 | 141 | 652 | ["<RequestHandler> of module <react-router-express> imports <e.Response> from external module <express>","<RequestHandler> of module <react-router-express> imports <e.NextFunction> from external module <express>","<RequestHandler> of module <react-router-express> imports <e.Request> from external module <express>","<RequestHandler> of module <server> imports <e.Response> from external module <express>"] |
+| @types/api-gateway-proxy | 2 | 5 | 24 | 34 | 141 | 652 | ["<RequestHandler> of module <react-router-architect> imports <APIGatewayProxyResultV2> from external module <api-gateway-proxy>","<RequestHandler> of module <react-router-architect> imports <APIGatewayEventRequestContextV2> from external module <api-gateway-proxy>","<RequestHandler> of module <react-router-architect> imports <APIGatewayProxyEventV2> from external module <api-gateway-proxy>","<RequestHandler> of module <server> imports <APIGatewayProxyResultV2> from external module <api-gateway-proxy>"] |
+| @types/express | 2 | 4 | 26 | 30 | 141 | 652 | ["<RequestHandler> of module <react-router-express> imports <e.Response> from external module <express>","<RequestHandler> of module <react-router-express> imports <e.Request> from external module <express>","<RequestHandler> of module <react-router-express> imports <e.NextFunction> from external module <express>","<RequestHandler> of module <server> imports <e.Response> from external module <express>"] |
 | @types/express-serve-static-core | 2 | 3 | 6 | 6 | 141 | 652 | ["<RequestHandler> of module <react-router-express> imports <ParamsDictionary> from external module <express-serve-static-core>","<RequestHandler> of module <server> imports <ParamsDictionary> from external module <express-serve-static-core>","<GetLoadContextFunction> of module <server> imports <ParamsDictionary> from external module <express-serve-static-core>","<GetLoadContextFunction> of module <react-router-express> imports <ParamsDictionary> from external module <express-serve-static-core>"] |
 | @types/handler | 2 | 1 | 4 | 4 | 141 | 652 | ["<RequestHandler> of module <react-router-architect> imports <Callback> from external module <handler>","<RequestHandler> of module <react-router-architect> imports <Context> from external module <handler>","<RequestHandler> of module <server> imports <Callback> from external module <handler>","<RequestHandler> of module <server> imports <Context> from external module <handler>"] |
 | @types/jsesc | 2 | 1 | 2 | 4 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <jsesc> from external module <jsesc>","<reactRouterVitePlugin> of module <plugin> imports <jsesc> from external module <jsesc>"] |
 | @types/qs | 2 | 3 | 5 | 5 | 141 | 652 | ["<RequestHandler> of module <react-router-express> imports <QueryString.ParsedQs> from external module <qs>","<RequestHandler> of module <server> imports <QueryString.ParsedQs> from external module <qs>","<GetLoadContextFunction> of module <server> imports <QueryString.ParsedQs> from external module <qs>","<GetLoadContextFunction> of module <react-router-express> imports <QueryString.ParsedQs> from external module <qs>"] |
-| @types/stream | 2 | 3 | 14 | 16 | 141 | 652 | ["<createReadableStreamFromReadable> of module <react-router-node> imports <Stream.Readable> from external module <stream>","<createReadableStreamFromReadable> of module <stream> imports <Stream.Readable> from external module <stream>","<writeReadableStreamToWritable> of module <stream> imports <Stream.Writable.end> from external module <stream>","<writeReadableStreamToWritable> of module <stream> imports <Stream.Writable> from external module <stream>"] |
+| @types/stream | 2 | 3 | 14 | 16 | 141 | 652 | ["<createReadableStreamFromReadable> of module <react-router-node> imports <Stream.Readable> from external module <stream>","<createReadableStreamFromReadable> of module <stream> imports <Stream.Readable> from external module <stream>","<writeReadableStreamToWritable> of module <stream> imports <Stream.Writable.write> from external module <stream>","<writeReadableStreamToWritable> of module <stream> imports <Stream.Writable.end> from external module <stream>"] |
 | async_hooks | 2 | 4 | 8 | 8 | 141 | 652 | ["<redirect> of module <react-router> imports <AsyncLocalStorage.getStore> from external module <async_hooks>","<redirect> of module <server> imports <AsyncLocalStorage.getStore> from external module <async_hooks>","<redirectDocument> of module <react-router> imports <AsyncLocalStorage.getStore> from external module <async_hooks>","<redirectDocument> of module <server> imports <AsyncLocalStorage.getStore> from external module <async_hooks>"] |
 | cli | 2 | 1 | 2 | 4 | 141 | 652 | ["<cloudflareDevProxyVitePlugin> of module <cloudflare> imports <GetPlatformProxyOptions> from external module <cli>","<cloudflareDevProxyVitePlugin> of module <cloudflare-dev-proxy> imports <GetPlatformProxyOptions> from external module <cli>"] |
 | crypto | 2 | 1 | 4 | 4 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <Hash.update> from external module <crypto>","<reactRouterVitePlugin> of module <vite> imports <Hash.digest> from external module <crypto>","<reactRouterVitePlugin> of module <plugin> imports <Hash.update> from external module <crypto>","<reactRouterVitePlugin> of module <plugin> imports <Hash.digest> from external module <crypto>"] |
-| esm | 2 | 2 | 6 | 7 | 141 | 652 | ["<createConfigLoader> of module <config> imports <FSWatcher.on> from external module <esm>","<createConfigLoader> of module <config> imports <esm> from external module <esm>","<createConfigLoader> of module <config> imports <FSWatcher.add> from external module <esm>","<createConfigLoader> of module <config> imports <FSWatcher.unwatch> from external module <esm>"] |
+| esm | 2 | 2 | 6 | 7 | 141 | 652 | ["<createConfigLoader> of module <config> imports <FSWatcher.unwatch> from external module <esm>","<createConfigLoader> of module <config> imports <FSWatcher.add> from external module <esm>","<createConfigLoader> of module <config> imports <_default.watch> from external module <esm>","<createConfigLoader> of module <config> imports <esm> from external module <esm>"] |
 | module-runner | 2 | 1 | 2 | 2 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <ModuleRunner.import> from external module <module-runner>","<reactRouterVitePlugin> of module <plugin> imports <ModuleRunner.import> from external module <module-runner>"] |
 | node:crypto | 2 | 1 | 2 | 2 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <createHash> from external module <node:crypto>","<reactRouterVitePlugin> of module <plugin> imports <createHash> from external module <node:crypto>"] |
-| rollup | 2 | 1 | 6 | 10 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <ResolvedId.id> from external module <rollup>","<reactRouterVitePlugin> of module <vite> imports <PluginContext.environment> from external module <rollup>","<reactRouterVitePlugin> of module <vite> imports <PluginContext.resolve> from external module <rollup>","<reactRouterVitePlugin> of module <plugin> imports <ResolvedId.id> from external module <rollup>"] |
+| rollup | 2 | 1 | 6 | 10 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <PluginContext.resolve> from external module <rollup>","<reactRouterVitePlugin> of module <vite> imports <PluginContext.environment> from external module <rollup>","<reactRouterVitePlugin> of module <vite> imports <ResolvedId.id> from external module <rollup>","<reactRouterVitePlugin> of module <plugin> imports <PluginContext.resolve> from external module <rollup>"] |
 | url | 2 | 1 | 2 | 4 | 141 | 652 | ["<reactRouterVitePlugin> of module <vite> imports <URL.href> from external module <url>","<reactRouterVitePlugin> of module <plugin> imports <URL.href> from external module <url>"] |
 | @types/APIGatewayProxyEventHeaders."content-type | 1 | 1 | 1 | 1 | 141 | 652 | ["<createReactRouterRequest> of module <server> imports <APIGatewayProxyEventHeaders.\"content-type\"> from external module <APIGatewayProxyEventHeaders.\"content-type>"] |
 | @types/APIGatewayProxyEventHeaders."x-forwarded-host | 1 | 1 | 1 | 1 | 141 | 652 | ["<createReactRouterRequest> of module <server> imports <APIGatewayProxyEventHeaders.\"x-forwarded-host\"> from external module <APIGatewayProxyEventHeaders.\"x-forwarded-host>"] |
@@ -122,16 +123,16 @@ External npm modules ranked by how many internal TypeScript elements import them
 | @types/kebabCase | 1 | 1 | 1 | 1 | 141 | 652 | ["<getEnvironmentOptionsResolvers> of module <plugin> imports <kebabCase> from external module <kebabCase>"] |
 | @types/semver | 1 | 1 | 2 | 2 | 141 | 652 | ["<run> of module <run> imports <semver> from external module <semver>","<run> of module <run> imports <major> from external module <semver>"] |
 | @types/timers | 1 | 1 | 1 | 12 | 141 | 652 | ["<SelectPrompt> of module <prompts-select> imports <global.NodeJS.Timeout> from external module <timers>"] |
-| arg | 1 | 1 | 2 | 3 | 141 | 652 | ["<run> of module <run> imports <arg.Result._> from external module <arg>","<run> of module <run> imports <arg> from external module <arg>"] |
+| arg | 1 | 1 | 2 | 3 | 141 | 652 | ["<run> of module <run> imports <arg> from external module <arg>","<run> of module <run> imports <arg.Result._> from external module <arg>"] |
 | arg.Result."--no-typescript | 1 | 1 | 1 | 1 | 141 | 652 | ["<run> of module <run> imports <arg.Result.\"--no-typescript\"> from external module <arg.Result.\"--no-typescript>"] |
 | exit-hook | 1 | 1 | 1 | 1 | 141 | 652 | ["<dev> of module <commands> imports <exit-hook> from external module <exit-hook>"] |
-| inspector | 1 | 3 | 4 | 6 | 141 | 652 | ["<stop> of module <profiler> imports <Session.post> from external module <inspector>","<getSession> of module <profiler> imports <Session> from external module <inspector>","<start> of module <profiler> imports <Session.connect> from external module <inspector>","<start> of module <profiler> imports <Session.post> from external module <inspector>"] |
+| inspector | 1 | 3 | 4 | 6 | 141 | 652 | ["<stop> of module <profiler> imports <Session.post> from external module <inspector>","<getSession> of module <profiler> imports <Session> from external module <inspector>","<start> of module <profiler> imports <Session.post> from external module <inspector>","<start> of module <profiler> imports <Session.connect> from external module <inspector>"] |
 | node:child_process | 1 | 1 | 1 | 1 | 141 | 652 | ["<resolveEntryFiles> of module <config> imports <execSync> from external module <node:child_process>"] |
 | node:inspector | 1 | 1 | 1 | 1 | 141 | 652 | ["<start> of module <profiler> imports <.Session> from external module <node:inspector>"] |
-| node:readline | 1 | 1 | 3 | 48 | 141 | 652 | ["<Prompt> of module <prompts-prompt-base> imports <.emitKeypressEvents> from external module <node:readline>","<Prompt> of module <prompts-prompt-base> imports <node:readline> from external module <node:readline>","<Prompt> of module <prompts-prompt-base> imports <.createInterface> from external module <node:readline>"] |
+| node:readline | 1 | 1 | 3 | 48 | 141 | 652 | ["<Prompt> of module <prompts-prompt-base> imports <.createInterface> from external module <node:readline>","<Prompt> of module <prompts-prompt-base> imports <.emitKeypressEvents> from external module <node:readline>","<Prompt> of module <prompts-prompt-base> imports <node:readline> from external module <node:readline>"] |
 | p-map | 1 | 1 | 1 | 1 | 141 | 652 | ["<prerender> of module <prerender> imports <p-map> from external module <p-map>"] |
 | prettier | 1 | 1 | 2 | 2 | 141 | 652 | ["<transpile> of module <useJavascript> imports <prettier> from external module <prettier>","<transpile> of module <useJavascript> imports <format> from external module <prettier>"] |
-| server | 1 | 2 | 4 | 4 | 141 | 652 | ["<createContext> of module <vite-node> imports <ViteNodeServer.getSourceMap> from external module <server>","<createContext> of module <vite-node> imports <ViteNodeServer.resolveId> from external module <server>","<createContext> of module <vite-node> imports <ViteNodeServer.fetchModule> from external module <server>","<Context> of module <vite-node> imports <ViteNodeServer> from external module <server>"] |
+| server | 1 | 2 | 4 | 4 | 141 | 652 | ["<createContext> of module <vite-node> imports <ViteNodeServer.resolveId> from external module <server>","<createContext> of module <vite-node> imports <ViteNodeServer.getSourceMap> from external module <server>","<createContext> of module <vite-node> imports <ViteNodeServer.fetchModule> from external module <server>","<Context> of module <vite-node> imports <ViteNodeServer> from external module <server>"] |
 | types | 1 | 1 | 1 | 2 | 141 | 652 | ["<color> of module <utils> imports <Formatter> from external module <types>"] |
 
 ### 3.2 Most Used External Namespaces
@@ -140,9 +141,9 @@ Groups by namespace to reveal declaration-level coupling within npm packages.
 
 | externalNamespaceName | numberOfExternalCallerModules | numberOfExternalCallerElements | numberOfExternalDeclarationCalls | numberOfExternalDeclarationCallsWeighted | allModules | allInternalElements | exampleStories |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| no namespace | 53 | 97 | 595 | 1607 | 141 | 652 | ["<copyTemplate> of module <copy-template> imports <.fileURLToPath> from external namespace <>","<copyTemplate> of module <copy-template> imports <node:url> from external namespace <>","<Context> of module <create-react-router> imports <node:process> from external namespace <>","<ConfirmPrompt> of module <prompts-confirm> imports <Key> from external namespace <>"] |
+| no namespace | 53 | 97 | 595 | 1607 | 141 | 652 | ["<copyTemplate> of module <copy-template> imports <.fileURLToPath> from external namespace <>","<copyTemplate> of module <copy-template> imports <node:url> from external namespace <>","<Context> of module <create-react-router> imports <node:process> from external namespace <>","<ConfirmPrompt> of module <prompts-confirm> imports <cursor.to> from external namespace <>"] |
 | @types | 51 | 94 | 351 | 778 | 141 | 652 | ["<Context> of module <create-react-router> imports <global.NodeJS.ReadStream> from external namespace <@types>","<Context> of module <create-react-router> imports <global.NodeJS.WriteStream> from external namespace <@types>","<renderLoadingIndicator> of module <loading-indicator> imports <global.NodeJS.ReadStream> from external namespace <@types>","<renderLoadingIndicator> of module <loading-indicator> imports <global.NodeJS.WriteStream> from external namespace <@types>"] |
-| @babel | 5 | 7 | 68 | 148 | 141 | 652 | ["<transpile> of module <useJavascript> imports <lib> from external namespace <@babel>","<transpile> of module <useJavascript> imports <lib> from external namespace <@babel>","<removeExports> of module <remove-exports> imports <FunctionDeclaration.id> from external namespace <@babel>","<removeExports> of module <remove-exports> imports <VariableDeclaration.declarations> from external namespace <@babel>"] |
+| @babel | 5 | 7 | 68 | 148 | 141 | 652 | ["<transpile> of module <useJavascript> imports <lib> from external namespace <@babel>","<transpile> of module <useJavascript> imports <lib> from external namespace <@babel>","<removeExports> of module <remove-exports> imports <Expression.type> from external namespace <@babel>","<removeExports> of module <remove-exports> imports <Identifier.name> from external namespace <@babel>"] |
 | @cloudflare | 3 | 5 | 52 | 68 | 141 | 652 | ["<GetLoadContextFunction> of module <react-router-cloudflare> imports <CfProperties> from external namespace <@cloudflare>","<GetLoadContextFunction> of module <react-router-cloudflare> imports <EventContext> from external namespace <@cloudflare>","<GetLoadContextFunction> of module <react-router-cloudflare> imports <CacheStorage> from external namespace <@cloudflare>","<GetLoadContextFunction> of module <react-router-cloudflare> imports <Request> from external namespace <@cloudflare>"] |
 | @architect | 2 | 1 | 10 | 14 | 141 | 652 | ["<createArcTableSessionStorage> of module <react-router-architect> imports <ArcTable.put> from external namespace <@architect>","<createArcTableSessionStorage> of module <react-router-architect> imports <ArcTable.get> from external namespace <@architect>","<createArcTableSessionStorage> of module <react-router-architect> imports <tables> from external namespace <@architect>","<createArcTableSessionStorage> of module <react-router-architect> imports <ArcTable.delete> from external namespace <@architect>"] |
 | @mjackson | 2 | 2 | 4 | 20 | 141 | 652 | ["<RequestListenerOptions> of module <react-router-node> imports <ClientAddress> from external namespace <@mjackson>","<RequestListenerOptions> of module <server> imports <ClientAddress> from external namespace <@mjackson>","<createRequestListener> of module <server> imports <createRequestListener> from external namespace <@mjackson>","<createRequestListener> of module <react-router-node> imports <createRequestListener> from external namespace <@mjackson>"] |
@@ -221,21 +222,21 @@ Which internal TypeScript modules depend on the most external modules?
 
 | internalModuleName | externalModuleName | numberOfExternalDeclarationCaller | numberOfExternalDeclarationCalls | numberOfAllElementsInInternalModule | numberOfAllExternalDeclarationsUsedInInternalModule | numberOfAllExternalModulesUsedInInternalModule | externalDeclarationRate | externalDeclarationNames |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| remove-exports | @babel/lib | 16 | 56 | 1 | 23 | 4 | 2300 | ["FunctionDeclaration.id","VariableDeclaration.declarations","ExportSpecifier.exported","ExpressionStatement.expression","MemberExpression.object","ExportDefaultDeclaration.declaration","AssignmentExpression.left","ExportNamedDeclaration.declaration","VariableDeclarator.id","Expression.type","LVal.type","ClassDeclaration.id","Identifier.name","ExportSpecifier.local","ExportDeclaration.type","ExportNamedDeclaration.specifiers"] |
-| remove-exports | @types/babel__traverse | 4 | 24 | 1 | 23 | 4 | 2300 | ["NodePath.node","NodePath.remove","NodePath.parentPath","NodePath.isProgram"] |
+| remove-exports | @babel/lib | 16 | 56 | 1 | 23 | 4 | 2300 | ["Expression.type","Identifier.name","ClassDeclaration.id","ExportDeclaration.type","VariableDeclarator.id","FunctionDeclaration.id","MemberExpression.object","VariableDeclaration.declarations","ExpressionStatement.expression","ExportNamedDeclaration.specifiers","LVal.type","AssignmentExpression.left","ExportDefaultDeclaration.declaration","ExportSpecifier.local","ExportNamedDeclaration.declaration","ExportSpecifier.exported"] |
+| remove-exports | @types/babel__traverse | 4 | 24 | 1 | 23 | 4 | 2300 | ["NodePath.isProgram","NodePath.node","NodePath.parentPath","NodePath.remove"] |
 | remove-exports | dist | 2 | 2 | 1 | 23 | 4 | 2300 | ["deadCodeElimination","findReferencedIdentifiers"] |
 | remove-exports | @babel/babel-parser | 1 | 2 | 1 | 23 | 4 | 2300 | ["ParseResult"] |
-| vite | node | 84 | 148 | 6 | 129 | 25 | 2150 | ["UserConfig.root","UserConfig.server","PreviewServer","ViteDevServer.transformRequest","RunnableDevEnvironment.runner","ModuleNode.url","EnvironmentOptions","ConfigEnv.command","Plugin.name","ResolvedConfig.command","ManifestChunk.file","Logger.info","ViteDevServer.middlewares","ViteBuilder.environments","DevEnvironment.moduleGraph","ManifestChunk.assets","normalizePath","ResolvedConfig.build","loadConfigFromFile","ManifestChunk.css","Connect.Server.use","Environment.config","ViteDevServer.pluginContainer","ResolvedConfig","PreviewServer.middlewares","ViteDevServer.ssrFixStacktrace","Connect.IncomingMessage.url","createLogger","defaultClientConditions","ViteDevServer.ssrLoadModule","DevEnvironment.reloadModule","EnvironmentOptions.optimizeDeps","UserConfig.logLevel","HotBroadcaster.send","ConfigEnv.mode","Logger.error","Logger.warn","Plugin","ModuleNode.file","ViteDevServer.environments","ResolvedConfig.configFile","ResolvedConfig.server","ResolvedBuildOptions.assetsDir","ResolvedServerOptions.watch","EnvironmentOptions.resolve","UserConfig.environments","HotUpdatePluginContext.environment","DevEnvironment.name","UserConfig.build","ViteDevServer","ConfigEnv.isSsrBuild","UserConfig.base","ViteDevServer.hot","ResolvedConfig.logger","ViteDevServer.config","ResolvedConfig.mode","ResolvedConfig.root","PluginContainer.buildStart","ResolvedServerOptions.middlewareMode","createServer","Environment.name","ViteBuilder.build","UserConfig.plugins","isRunnableDevEnvironment","ResolvedEnvironmentOptions.build","ResolvedConfig.base","PluginOption","transformWithEsbuild","ResolvedConfig.environments","ResolvedBuildEnvironmentOptions.outDir","version","node","ESBuildOptions"] |
-| vite | @types/process | 7 | 15 | 6 | 129 | 25 | 2150 | ["global.NodeJS.ProcessEnv.IS_RR_BUILD_REQUEST","global.NodeJS.ProcessEnv.REACT_ROUTER_ROOT","global.NodeJS.Process.exit","global.NodeJS.Process.env","global.NodeJS.Process.cwd"] |
-| vite | dist | 7 | 23 | 6 | 129 | 25 | 2150 | ["relative","path.normalize","resolve","path.join","dist","path.extname","join"] |
-| vite | promises | 7 | 14 | 6 | 129 | 25 | 2150 | ["rm","readdir","mkdir","cp","readFile","rename"] |
-| vite | @types/path | 6 | 25 | 6 | 129 | 25 | 2150 | ["path.PlatformPath.posix","path.PlatformPath.join","path.PlatformPath.resolve","path.PlatformPath.dirname","path.PlatformPath.basename","path.PlatformPath.relative"] |
-| vite | fs | 5 | 10 | 6 | 129 | 25 | 2150 | ["Dirent.parentPath","Dirent.name","Dirent.isFile","Dirent.path","existsSync"] |
+| vite | node | 84 | 148 | 6 | 129 | 25 | 2150 | ["Logger.error","UserConfig.logLevel","ModuleNode.url","ViteDevServer.transformRequest","ResolvedConfig","defaultClientConditions","ViteDevServer.ssrLoadModule","PreviewServer.middlewares","ViteDevServer.ssrFixStacktrace","ResolvedConfig.mode","ResolvedConfig.build","ResolvedServerOptions.middlewareMode","isRunnableDevEnvironment","DevEnvironment.reloadModule","ResolvedBuildOptions.assetsDir","UserConfig.plugins","ConfigEnv.isSsrBuild","ViteDevServer.config","UserConfig.environments","Connect.IncomingMessage.url","ViteBuilder.environments","ViteDevServer.hot","ResolvedConfig.root","UserConfig.build","ViteDevServer.middlewares","Connect.Server.use","EnvironmentOptions.resolve","ConfigEnv.mode","ResolvedConfig.logger","ViteBuilder.build","Logger.warn","HotBroadcaster.send","loadConfigFromFile","createLogger","HotUpdatePluginContext.environment","UserConfig.root","UserConfig.base","Plugin","ResolvedConfig.configFile","ManifestChunk.assets","DevEnvironment.name","normalizePath","PluginContainer.buildStart","ModuleNode.file","Plugin.name","ResolvedConfig.command","DevEnvironment.moduleGraph","ManifestChunk.file","Environment.name","ManifestChunk.css","PreviewServer","ResolvedConfig.server","UserConfig.server","ViteDevServer","Environment.config","EnvironmentOptions.optimizeDeps","Logger.info","ConfigEnv.command","ResolvedServerOptions.watch","EnvironmentOptions","ViteDevServer.environments","ViteDevServer.pluginContainer","createServer","RunnableDevEnvironment.runner","ResolvedBuildEnvironmentOptions.outDir","PluginOption","ResolvedConfig.environments","ResolvedConfig.base","ResolvedEnvironmentOptions.build","transformWithEsbuild","version","node","ESBuildOptions"] |
+| vite | @types/process | 7 | 15 | 6 | 129 | 25 | 2150 | ["global.NodeJS.Process.exit","global.NodeJS.Process.env","global.NodeJS.Process.cwd","global.NodeJS.ProcessEnv.REACT_ROUTER_ROOT","global.NodeJS.ProcessEnv.IS_RR_BUILD_REQUEST"] |
+| vite | dist | 7 | 23 | 6 | 129 | 25 | 2150 | ["dist","relative","path.normalize","join","resolve","path.extname","path.join"] |
+| vite | promises | 7 | 14 | 6 | 129 | 25 | 2150 | ["cp","readdir","rename","readFile","rm","mkdir"] |
+| vite | @types/path | 6 | 25 | 6 | 129 | 25 | 2150 | ["path.PlatformPath.dirname","path.PlatformPath.basename","path.PlatformPath.resolve","path.PlatformPath.relative","path.PlatformPath.join","path.PlatformPath.posix"] |
+| vite | fs | 5 | 10 | 6 | 129 | 25 | 2150 | ["Dirent.parentPath","Dirent.path","Dirent.name","Dirent.isFile","existsSync"] |
 | vite | http | 5 | 8 | 6 | 129 | 25 | 2150 | ["ServerResponse.setHeader","ServerResponse.end","ServerResponse.statusCode"] |
-| vite | @types/babel__core | 3 | 3 | 6 | 129 | 25 | 2150 | ["BabelFileResult.code","transformAsync","BabelFileResult.map"] |
-| vite | node:fs | 3 | 8 | 6 | 129 | 25 | 2150 | ["existsSync","rmSync","readdirSync"] |
-| vite | rollup | 3 | 5 | 6 | 129 | 25 | 2150 | ["ResolvedId.id","PluginContext.environment","PluginContext.resolve"] |
-| vite | @types/babel__generator | 2 | 2 | 6 | 129 | 25 | 2150 | ["GeneratorResult","GeneratorResult.code"] |
+| vite | @types/babel__core | 3 | 3 | 6 | 129 | 25 | 2150 | ["transformAsync","BabelFileResult.map","BabelFileResult.code"] |
+| vite | node:fs | 3 | 8 | 6 | 129 | 25 | 2150 | ["rmSync","readdirSync","existsSync"] |
+| vite | rollup | 3 | 5 | 6 | 129 | 25 | 2150 | ["PluginContext.resolve","PluginContext.environment","ResolvedId.id"] |
+| vite | @types/babel__generator | 2 | 2 | 6 | 129 | 25 | 2150 | ["GeneratorResult.code","GeneratorResult"] |
 | vite | crypto | 2 | 2 | 6 | 129 | 25 | 2150 | ["Hash.update","Hash.digest"] |
 | vite | lexer | 2 | 2 | 6 | 129 | 25 | 2150 | ["init"] |
 | vite | picocolors | 2 | 14 | 6 | 129 | 25 | 2150 | ["picocolors"] |
@@ -247,34 +248,34 @@ Which internal TypeScript modules depend on the most external modules?
 | vite | node:crypto | 1 | 1 | 6 | 129 | 25 | 2150 | ["createHash"] |
 | vite | node:url | 1 | 2 | 6 | 129 | 25 | 2150 | [".pathToFileURL"] |
 | vite | url | 1 | 2 | 6 | 129 | 25 | 2150 | ["URL.href"] |
-| with-props | @types/babel__traverse | 11 | 23 | 1 | 21 | 4 | 2100 | ["NodePath.isExpression","NodePath.replaceWith","NodePath.node","NodePath.isFunctionDeclaration","NodePath.scope","Scope.generateUidIdentifier","NodePath.get","NodePath.isExportDefaultDeclaration","NodePath.isExportNamedDeclaration","NodePath.isIdentifier","NodePath.isVariableDeclaration"] |
-| with-props | @babel/lib | 8 | 11 | 1 | 21 | 4 | 2100 | ["callExpression","stringLiteral","variableDeclarator","importDeclaration","Program.body","identifier","variableDeclaration","importSpecifier"] |
+| with-props | @types/babel__traverse | 11 | 23 | 1 | 21 | 4 | 2100 | ["NodePath.replaceWith","NodePath.isExportDefaultDeclaration","NodePath.node","NodePath.isIdentifier","NodePath.isExportNamedDeclaration","NodePath.isExpression","NodePath.scope","NodePath.isFunctionDeclaration","Scope.generateUidIdentifier","NodePath.get","NodePath.isVariableDeclaration"] |
+| with-props | @babel/lib | 8 | 11 | 1 | 21 | 4 | 2100 | ["identifier","Program.body","importDeclaration","callExpression","importSpecifier","variableDeclarator","stringLiteral","variableDeclaration"] |
 | with-props | @babel/babel-parser | 2 | 3 | 1 | 21 | 4 | 2100 | ["ParseResult","ParseResult.program"] |
-| cloudflare | node | 13 | 18 | 1 | 15 | 4 | 1500 | ["ConfigEnv.mode","Plugin.name","Plugin","ResolvedServerOptions.middlewareMode","ViteDevServer.ssrLoadModule","ResolvedConfig.plugins","UserConfig.root","ViteDevServer.middlewares","Connect.Server.use","ViteDevServer.config","ResolvedConfig.server","EnvironmentResolveOptions.externalConditions","EnvironmentOptions.resolve"] |
+| cloudflare | node | 13 | 18 | 1 | 15 | 4 | 1500 | ["UserConfig.root","Plugin.name","ViteDevServer.middlewares","ResolvedConfig.plugins","ResolvedConfig.server","ViteDevServer.config","ResolvedServerOptions.middlewareMode","EnvironmentOptions.resolve","ConfigEnv.mode","ViteDevServer.ssrLoadModule","EnvironmentResolveOptions.externalConditions","Plugin","Connect.Server.use"] |
 | cloudflare | @types/process | 1 | 1 | 1 | 15 | 4 | 1500 | ["global.NodeJS.Process.cwd"] |
 | cloudflare | cli | 1 | 2 | 1 | 15 | 4 | 1500 | ["GetPlatformProxyOptions"] |
-| cloudflare-dev-proxy | node | 13 | 18 | 1 | 15 | 4 | 1500 | ["ConfigEnv.mode","Plugin.name","Plugin","ResolvedServerOptions.middlewareMode","ViteDevServer.ssrLoadModule","ResolvedConfig.plugins","UserConfig.root","ViteDevServer.middlewares","Connect.Server.use","ViteDevServer.config","ResolvedConfig.server","EnvironmentResolveOptions.externalConditions","EnvironmentOptions.resolve"] |
+| cloudflare-dev-proxy | node | 13 | 18 | 1 | 15 | 4 | 1500 | ["UserConfig.root","Plugin.name","ViteDevServer.middlewares","ResolvedConfig.plugins","ResolvedConfig.server","ViteDevServer.config","ResolvedServerOptions.middlewareMode","EnvironmentOptions.resolve","ConfigEnv.mode","ViteDevServer.ssrLoadModule","EnvironmentResolveOptions.externalConditions","Plugin","Connect.Server.use"] |
 | cloudflare-dev-proxy | @types/process | 1 | 1 | 1 | 15 | 4 | 1500 | ["global.NodeJS.Process.cwd"] |
 | cloudflare-dev-proxy | cli | 1 | 2 | 1 | 15 | 4 | 1500 | ["GetPlatformProxyOptions"] |
-| warn-on-client-source-maps | node | 11 | 12 | 1 | 12 | 2 | 1200 | ["ResolvedBuildEnvironmentOptions.sourcemap","ConfigEnv.command","ResolvedBuildOptions.ssr","ResolvedConfig.mode","Plugin","ResolvedConfig.environments","ResolvedBuildOptions.sourcemap","ResolvedConfig.build","ResolvedEnvironmentOptions.build","Logger.warn","ResolvedConfig.logger"] |
+| warn-on-client-source-maps | node | 11 | 12 | 1 | 12 | 2 | 1200 | ["ResolvedBuildEnvironmentOptions.sourcemap","ResolvedBuildOptions.ssr","Logger.warn","ResolvedConfig.logger","ResolvedEnvironmentOptions.build","Plugin","ConfigEnv.command","ResolvedConfig.build","ResolvedConfig.environments","ResolvedConfig.mode","ResolvedBuildOptions.sourcemap"] |
 | warn-on-client-source-maps | picocolors | 1 | 2 | 1 | 12 | 2 | 1200 | ["picocolors"] |
-| run | @types/process | 2 | 4 | 1 | 8 | 5 | 800 | ["global.NodeJS.Process.versions","global.NodeJS.ProcessVersions.node"] |
+| run | @types/process | 2 | 4 | 1 | 8 | 5 | 800 | ["global.NodeJS.ProcessVersions.node","global.NodeJS.Process.versions"] |
 | run | @types/semver | 2 | 2 | 1 | 8 | 5 | 800 | ["semver","major"] |
-| run | arg | 2 | 3 | 1 | 8 | 5 | 800 | ["arg.Result._","arg"] |
+| run | arg | 2 | 3 | 1 | 8 | 5 | 800 | ["arg","arg.Result._"] |
 | run | @types/module | 1 | 1 | 1 | 8 | 5 | 800 | ["global.NodeJS.Require.main"] |
 | run | arg.Result."--no-typescript | 1 | 1 | 1 | 8 | 5 | 800 | ["arg.Result.\"--no-typescript\""] |
-| plugin | node | 96 | 165 | 18 | 135 | 26 | 750 | ["ResolvedConfig","UserConfig","ViteDevServer","ModuleNode","UserConfig.build","defaultServerConditions","UserConfig.environments","UserConfig.root","UserConfig.server","PreviewServer","ViteDevServer.transformRequest","RunnableDevEnvironment.runner","ModuleNode.url","EnvironmentOptions","ConfigEnv.command","Plugin.name","ResolvedConfig.command","ManifestChunk.file","Logger.info","ViteDevServer.middlewares","ViteBuilder.environments","DevEnvironment.moduleGraph","ManifestChunk.assets","normalizePath","ResolvedConfig.build","loadConfigFromFile","ManifestChunk.css","Connect.Server.use","Environment.config","ViteDevServer.pluginContainer","PreviewServer.middlewares","ViteDevServer.ssrFixStacktrace","Connect.IncomingMessage.url","createLogger","defaultClientConditions","ViteDevServer.ssrLoadModule","DevEnvironment.reloadModule","EnvironmentOptions.optimizeDeps","UserConfig.logLevel","HotBroadcaster.send","ConfigEnv.mode","Logger.error","Logger.warn","Plugin","ModuleNode.file","ViteDevServer.environments","ResolvedConfig.configFile","ResolvedConfig.server","ResolvedBuildOptions.assetsDir","ResolvedServerOptions.watch","EnvironmentOptions.resolve","HotUpdatePluginContext.environment","DevEnvironment.name","ConfigEnv.isSsrBuild","UserConfig.base","ViteDevServer.hot","ResolvedConfig.logger","ViteDevServer.config","ResolvedConfig.mode","ResolvedConfig.root","PluginContainer.buildStart","ResolvedServerOptions.middlewareMode","createServer","Environment.name","ViteBuilder.build","UserConfig.plugins","isRunnableDevEnvironment","ResolvedBuildOptions.emptyOutDir","resolveConfig","ResolvedBuildOptions.manifest","ResolvedEnvironmentOptions.build","ResolvedConfig.base","PluginOption","transformWithEsbuild","ResolvedConfig.environments","ResolvedBuildEnvironmentOptions.outDir"] |
-| plugin | @types/path | 17 | 41 | 18 | 135 | 26 | 750 | ["path.PlatformPath.join","path.PlatformPath.dirname","path.PlatformPath.resolve","path.PlatformPath.posix","path.PlatformPath.relative","path.PlatformPath.basename","path.PlatformPath.isAbsolute"] |
-| plugin | promises | 10 | 18 | 18 | 135 | 26 | 750 | ["readdir","rm","mkdir","cp","readFile","rename"] |
-| plugin | @types/process | 7 | 15 | 18 | 135 | 26 | 750 | ["global.NodeJS.ProcessEnv.IS_RR_BUILD_REQUEST","global.NodeJS.ProcessEnv.REACT_ROUTER_ROOT","global.NodeJS.Process.exit","global.NodeJS.Process.env","global.NodeJS.Process.cwd"] |
-| plugin | dist | 7 | 23 | 18 | 135 | 26 | 750 | ["relative","path.normalize","resolve","path.join","dist","path.extname","join"] |
-| plugin | fs | 5 | 10 | 18 | 135 | 26 | 750 | ["Dirent.parentPath","Dirent.name","Dirent.isFile","Dirent.path","existsSync"] |
+| plugin | node | 96 | 165 | 18 | 135 | 26 | 750 | ["UserConfig","ResolvedConfig","ViteDevServer","ModuleNode","UserConfig.environments","defaultServerConditions","UserConfig.build","Logger.error","UserConfig.logLevel","ModuleNode.url","ViteDevServer.transformRequest","defaultClientConditions","ViteDevServer.ssrLoadModule","PreviewServer.middlewares","ViteDevServer.ssrFixStacktrace","ResolvedConfig.mode","ResolvedConfig.build","ResolvedServerOptions.middlewareMode","isRunnableDevEnvironment","DevEnvironment.reloadModule","ResolvedBuildOptions.assetsDir","UserConfig.plugins","ConfigEnv.isSsrBuild","ViteDevServer.config","Connect.IncomingMessage.url","ViteBuilder.environments","ViteDevServer.hot","ResolvedConfig.root","ViteDevServer.middlewares","Connect.Server.use","EnvironmentOptions.resolve","ConfigEnv.mode","ResolvedConfig.logger","ViteBuilder.build","Logger.warn","HotBroadcaster.send","loadConfigFromFile","createLogger","HotUpdatePluginContext.environment","UserConfig.root","UserConfig.base","Plugin","ResolvedConfig.configFile","ManifestChunk.assets","DevEnvironment.name","normalizePath","PluginContainer.buildStart","ModuleNode.file","Plugin.name","ResolvedConfig.command","DevEnvironment.moduleGraph","ManifestChunk.file","Environment.name","ManifestChunk.css","PreviewServer","ResolvedConfig.server","UserConfig.server","Environment.config","EnvironmentOptions.optimizeDeps","Logger.info","ConfigEnv.command","ResolvedServerOptions.watch","EnvironmentOptions","ViteDevServer.environments","ViteDevServer.pluginContainer","createServer","RunnableDevEnvironment.runner","ResolvedBuildOptions.emptyOutDir","resolveConfig","ResolvedBuildOptions.manifest","ResolvedBuildEnvironmentOptions.outDir","PluginOption","ResolvedConfig.environments","ResolvedConfig.base","ResolvedEnvironmentOptions.build","transformWithEsbuild"] |
+| plugin | @types/path | 17 | 41 | 18 | 135 | 26 | 750 | ["path.PlatformPath.resolve","path.PlatformPath.join","path.PlatformPath.dirname","path.PlatformPath.posix","path.PlatformPath.relative","path.PlatformPath.basename","path.PlatformPath.isAbsolute"] |
+| plugin | promises | 10 | 18 | 18 | 135 | 26 | 750 | ["rm","readdir","cp","rename","readFile","mkdir"] |
+| plugin | @types/process | 7 | 15 | 18 | 135 | 26 | 750 | ["global.NodeJS.Process.exit","global.NodeJS.Process.env","global.NodeJS.Process.cwd","global.NodeJS.ProcessEnv.REACT_ROUTER_ROOT","global.NodeJS.ProcessEnv.IS_RR_BUILD_REQUEST"] |
+| plugin | dist | 7 | 23 | 18 | 135 | 26 | 750 | ["dist","relative","path.normalize","join","resolve","path.extname","path.join"] |
+| plugin | fs | 5 | 10 | 18 | 135 | 26 | 750 | ["Dirent.parentPath","Dirent.path","Dirent.name","Dirent.isFile","existsSync"] |
 | plugin | http | 5 | 8 | 18 | 135 | 26 | 750 | ["ServerResponse.setHeader","ServerResponse.end","ServerResponse.statusCode"] |
 | plugin | node:fs | 5 | 10 | 18 | 135 | 26 | 750 | ["readFileSync","existsSync","rmSync","readdirSync"] |
-| plugin | @types/babel__core | 3 | 3 | 18 | 135 | 26 | 750 | ["BabelFileResult.code","transformAsync","BabelFileResult.map"] |
+| plugin | @types/babel__core | 3 | 3 | 18 | 135 | 26 | 750 | ["transformAsync","BabelFileResult.map","BabelFileResult.code"] |
 | plugin | picocolors | 3 | 15 | 18 | 135 | 26 | 750 | ["picocolors"] |
-| plugin | rollup | 3 | 5 | 18 | 135 | 26 | 750 | ["ResolvedId.id","PluginContext.environment","PluginContext.resolve"] |
-| plugin | @types/babel__generator | 2 | 2 | 18 | 135 | 26 | 750 | ["GeneratorResult","GeneratorResult.code"] |
+| plugin | rollup | 3 | 5 | 18 | 135 | 26 | 750 | ["PluginContext.resolve","PluginContext.environment","ResolvedId.id"] |
+| plugin | @types/babel__generator | 2 | 2 | 18 | 135 | 26 | 750 | ["GeneratorResult.code","GeneratorResult"] |
 | plugin | @types/module | 2 | 3 | 18 | 135 | 26 | 750 | ["global.NodeJS.Require.resolve"] |
 | plugin | crypto | 2 | 2 | 18 | 135 | 26 | 750 | ["Hash.update","Hash.digest"] |
 | plugin | lexer | 2 | 2 | 18 | 135 | 26 | 750 | ["init"] |
@@ -286,67 +287,67 @@ Which internal TypeScript modules depend on the most external modules?
 | plugin | node:crypto | 1 | 1 | 18 | 135 | 26 | 750 | ["createHash"] |
 | plugin | node:url | 1 | 2 | 18 | 135 | 26 | 750 | [".pathToFileURL"] |
 | plugin | url | 1 | 2 | 18 | 135 | 26 | 750 | ["URL.href"] |
-| prompts-prompt-base | @types/process | 4 | 48 | 2 | 14 | 6 | 700 | ["global.NodeJS.ReadStream","global.NodeJS.WriteStream","global.NodeJS.Process.stdin","global.NodeJS.Process.stdout"] |
-| prompts-prompt-base | node:readline | 3 | 48 | 2 | 14 | 6 | 700 | [".emitKeypressEvents","node:readline",".createInterface"] |
-| prompts-prompt-base | sisteransi | 3 | 36 | 2 | 14 | 6 | 700 | ["cursor","cursor.show","beep"] |
+| prompts-prompt-base | @types/process | 4 | 48 | 2 | 14 | 6 | 700 | ["global.NodeJS.ReadStream","global.NodeJS.WriteStream","global.NodeJS.Process.stdout","global.NodeJS.Process.stdin"] |
+| prompts-prompt-base | node:readline | 3 | 48 | 2 | 14 | 6 | 700 | [".createInterface",".emitKeypressEvents","node:readline"] |
+| prompts-prompt-base | sisteransi | 3 | 36 | 2 | 14 | 6 | 700 | ["beep","cursor","cursor.show"] |
 | prompts-prompt-base | node:process | 2 | 72 | 2 | 14 | 6 | 700 | ["node:process"] |
-| prompts-prompt-base | readline | 2 | 24 | 2 | 14 | 6 | 700 | ["Key","Interface.close"] |
+| prompts-prompt-base | readline | 2 | 24 | 2 | 14 | 6 | 700 | ["Interface.close","Key"] |
 | prompts-prompt-base | @types/events | 1 | 1 | 2 | 14 | 6 | 700 | ["EventEmitter"] |
-| vite-node | node | 8 | 9 | 2 | 13 | 4 | 650 | ["ViteDevServer.config","ResolvedConfig.root","PluginContainer.buildStart","createServer","ViteDevServer.pluginContainer","ResolvedConfig.base","Logger","ViteDevServer"] |
-| vite-node | server | 4 | 4 | 2 | 13 | 4 | 650 | ["ViteNodeServer.getSourceMap","ViteNodeServer.resolveId","ViteNodeServer.fetchModule","ViteNodeServer"] |
+| vite-node | node | 8 | 9 | 2 | 13 | 4 | 650 | ["Logger","createServer","ResolvedConfig.base","PluginContainer.buildStart","ViteDevServer.config","ViteDevServer.pluginContainer","ResolvedConfig.root","ViteDevServer"] |
+| vite-node | server | 4 | 4 | 2 | 13 | 4 | 650 | ["ViteNodeServer.resolveId","ViteNodeServer.getSourceMap","ViteNodeServer.fetchModule","ViteNodeServer"] |
 | vite-node | dist | 1 | 1 | 2 | 13 | 4 | 650 | ["ViteNodeRunner"] |
 | useJavascript | @babel/lib | 2 | 2 | 1 | 6 | 5 | 600 | ["lib"] |
 | useJavascript | @types/babel__core | 2 | 3 | 1 | 6 | 5 | 600 | ["transformSync","BabelFileResult.code"] |
 | useJavascript | prettier | 2 | 2 | 1 | 6 | 5 | 600 | ["prettier","format"] |
 | arcTableSessionStorage | @architect/tables | 3 | 5 | 1 | 5 | 2 | 500 | ["ArcTable.put","ArcTable.get","ArcTable.delete"] |
 | arcTableSessionStorage | @architect/functions | 2 | 2 | 1 | 5 | 2 | 500 | ["tables","functions"] |
-| is-react-router-repo | dist | 4 | 6 | 1 | 5 | 2 | 500 | ["path.dirname","path.resolve","path.basename","dist"] |
+| is-react-router-repo | dist | 4 | 6 | 1 | 5 | 2 | 500 | ["path.dirname","dist","path.basename","path.resolve"] |
 | is-react-router-repo | @types/module | 1 | 1 | 1 | 5 | 2 | 500 | ["global.NodeJS.Require.resolve"] |
-| react-router-fs-routes | @types/path | 2 | 2 | 1 | 5 | 3 | 500 | ["path.PlatformPath.resolve","path.PlatformPath.relative"] |
+| react-router-fs-routes | @types/path | 2 | 2 | 1 | 5 | 3 | 500 | ["path.PlatformPath.relative","path.PlatformPath.resolve"] |
 | react-router-fs-routes | node:fs | 2 | 2 | 1 | 5 | 3 | 500 | [".existsSync","node:fs"] |
 | react-router-fs-routes | node:path | 1 | 2 | 1 | 5 | 3 | 500 | ["node:path"] |
-| resolve-file-url | @types/path | 4 | 6 | 1 | 5 | 2 | 500 | ["path.PlatformPath.join","path.PlatformPath.posix","path.PlatformPath.relative","path.PlatformPath.isAbsolute"] |
+| resolve-file-url | @types/path | 4 | 6 | 1 | 5 | 2 | 500 | ["path.PlatformPath.posix","path.PlatformPath.isAbsolute","path.PlatformPath.relative","path.PlatformPath.join"] |
 | resolve-file-url | node | 1 | 3 | 1 | 5 | 2 | 500 | ["normalizePath"] |
-| fileStorage | promises | 4 | 7 | 2 | 9 | 5 | 450 | [".readFile",".mkdir",".writeFile",".unlink"] |
+| fileStorage | promises | 4 | 7 | 2 | 9 | 5 | 450 | [".writeFile",".mkdir",".readFile",".unlink"] |
 | fileStorage | @types/buffer | 2 | 2 | 2 | 9 | 5 | 450 | ["global.Buffer.toString","global.BufferConstructor.from"] |
 | fileStorage | @types/path | 2 | 3 | 2 | 9 | 5 | 450 | ["path.PlatformPath.join","path.PlatformPath.dirname"] |
 | fileStorage | node:fs | 1 | 7 | 2 | 9 | 5 | 450 | ["promises"] |
-| load-dotenv | node | 3 | 3 | 1 | 4 | 2 | 400 | ["UserConfig.envDir","loadEnv","UserConfig"] |
+| load-dotenv | node | 3 | 3 | 1 | 4 | 2 | 400 | ["UserConfig","loadEnv","UserConfig.envDir"] |
 | load-dotenv | @types/process | 1 | 1 | 1 | 4 | 2 | 400 | ["global.NodeJS.Process.env"] |
-| prompts-text | sisteransi | 7 | 84 | 2 | 8 | 2 | 400 | ["cursor.restore","cursor.down","cursor.to","cursor.save","erase.line","cursor.move","erase"] |
+| prompts-text | sisteransi | 7 | 84 | 2 | 8 | 2 | 400 | ["erase","cursor.down","cursor.restore","cursor.move","cursor.save","cursor.to","erase.line"] |
 | prompts-text | readline | 1 | 12 | 2 | 8 | 2 | 400 | ["Key"] |
 | workersKVStorage | @cloudflare/workers-types | 4 | 6 | 1 | 4 | 1 | 400 | ["KVNamespace.delete","KVNamespace.put","Crypto.getRandomValues","KVNamespace.get"] |
 | react-router-cloudflare | @cloudflare/workers-types | 26 | 34 | 6 | 22 | 2 | 366.6666666666667 | ["CfProperties","EventContext","CacheStorage","Request","IncomingRequestCfProperties","Response","EventContext.env","Request.url","Response.status","Request.headers","Headers.delete","EventContext.request","Request.clone","Console.error","Response.body","KVNamespace.delete","KVNamespace.put","Crypto.getRandomValues","KVNamespace.get","Request.cf","EventContext.waitUntil","EventContext.passThroughOnException"] |
 | worker | @cloudflare/workers-types | 22 | 28 | 5 | 18 | 2 | 360 | ["Response","EventContext","CfProperties","CacheStorage","Request","IncomingRequestCfProperties","EventContext.env","Request.url","Response.status","Request.headers","Headers.delete","EventContext.request","Request.clone","Console.error","Response.body","Request.cf","EventContext.waitUntil","EventContext.passThroughOnException"] |
-| has-rsc-plugin | node | 3 | 3 | 1 | 3 | 2 | 300 | ["resolveConfig","ResolvedConfig.plugins","Plugin.name"] |
+| has-rsc-plugin | node | 3 | 3 | 1 | 3 | 2 | 300 | ["Plugin.name","ResolvedConfig.plugins","resolveConfig"] |
 | optimize-deps-entries | node | 2 | 2 | 1 | 3 | 2 | 300 | ["normalizePath","version"] |
 | optimize-deps-entries | dist | 1 | 1 | 1 | 3 | 2 | 300 | ["escapePath"] |
 | profiler | inspector | 4 | 6 | 3 | 9 | 6 | 300 | ["Session.post","Session","Session.connect"] |
-| profiler | node:fs | 2 | 2 | 3 | 9 | 6 | 300 | [".writeFileSync","node:fs"] |
+| profiler | node:fs | 2 | 2 | 3 | 9 | 6 | 300 | ["node:fs",".writeFileSync"] |
 | profiler | @types/path | 1 | 1 | 3 | 9 | 6 | 300 | ["path.PlatformPath.resolve"] |
 | profiler | node:inspector | 1 | 1 | 3 | 9 | 6 | 300 | [".Session"] |
 | profiler | node:path | 1 | 1 | 3 | 9 | 6 | 300 | ["node:path"] |
 | profiler | picocolors | 1 | 3 | 3 | 9 | 6 | 300 | ["picocolors"] |
 | resolve-relative-route-file-path | dist | 2 | 2 | 1 | 3 | 2 | 300 | ["path.resolve","dist"] |
 | resolve-relative-route-file-path | node | 1 | 1 | 1 | 3 | 2 | 300 | ["normalizePath"] |
-| styles | @babel/lib | 6 | 8 | 4 | 12 | 5 | 300 | ["VariableDeclaration.declarations","VariableDeclarator.init","VariableDeclarator.id","LVal.type","Identifier.name","StringLiteral.value"] |
+| styles | @babel/lib | 6 | 8 | 4 | 12 | 5 | 300 | ["StringLiteral.value","Identifier.name","LVal.type","VariableDeclarator.id","VariableDeclarator.init","VariableDeclaration.declarations"] |
 | styles | @types/babel__traverse | 2 | 2 | 4 | 12 | 5 | 300 | ["NodePath.node","NodePath.stop"] |
-| styles | @types/path | 2 | 3 | 4 | 12 | 5 | 300 | ["path.PlatformPath.relative","path.PlatformPath.resolve"] |
+| styles | @types/path | 2 | 3 | 4 | 12 | 5 | 300 | ["path.PlatformPath.resolve","path.PlatformPath.relative"] |
 | styles | @types/process | 1 | 1 | 4 | 12 | 5 | 300 | ["global.NodeJS.Process.cwd"] |
 | styles | node | 1 | 2 | 4 | 12 | 5 | 300 | ["ViteDevServer"] |
-| validate-plugin-order | node | 3 | 3 | 1 | 3 | 1 | 300 | ["ResolvedConfig.plugins","Plugin.name","Plugin"] |
-| dev | node | 9 | 14 | 5 | 14 | 5 | 280 | ["ViteDevServer.bindCLIShortcuts","ViteDevServer.listen","ResolvedConfig.logger","createServer","Plugin.name","ResolvedConfig.plugins","ViteDevServer.printUrls","Logger.info","ViteDevServer.config"] |
+| validate-plugin-order | node | 3 | 3 | 1 | 3 | 1 | 300 | ["Plugin","ResolvedConfig.plugins","Plugin.name"] |
+| dev | node | 9 | 14 | 5 | 14 | 5 | 280 | ["ViteDevServer.printUrls","createServer","ResolvedConfig.logger","ViteDevServer.listen","ResolvedConfig.plugins","ViteDevServer.bindCLIShortcuts","ViteDevServer.config","Logger.info","Plugin.name"] |
 | dev | @types/process | 4 | 5 | 5 | 14 | 5 | 280 | ["global.NodeJS.ProcessEnv.hasOwnProperty","global.NodeJS.Process.env","global.NodeJS.ProcessEnv.IS_RR_BUILD_REQUEST","global.NodeJS.Process.exit"] |
 | dev | picocolors | 1 | 1 | 5 | 14 | 5 | 280 | ["picocolors"] |
-| node-adapter | node | 4 | 6 | 2 | 5 | 2 | 250 | ["Connect.IncomingMessage","Connect.IncomingMessage.url","Connect.IncomingMessage.originalUrl"] |
+| node-adapter | node | 4 | 6 | 2 | 5 | 2 | 250 | ["Connect.IncomingMessage","Connect.IncomingMessage.originalUrl","Connect.IncomingMessage.url"] |
 | node-adapter | http | 3 | 3 | 2 | 5 | 2 | 250 | ["IncomingMessage","ServerResponse"] |
-| prompts-multi-select | sisteransi | 4 | 48 | 2 | 5 | 2 | 250 | ["cursor.to","erase","cursor.hide","erase.line"] |
+| prompts-multi-select | sisteransi | 4 | 48 | 2 | 5 | 2 | 250 | ["cursor.to","cursor.hide","erase.line","erase"] |
 | prompts-multi-select | readline | 1 | 12 | 2 | 5 | 2 | 250 | ["Key"] |
-| react-router-architect | @types/api-gateway-proxy | 5 | 5 | 4 | 10 | 4 | 250 | ["APIGatewayProxyResultV2","APIGatewayProxyEventV2","APIGatewayEventRequestContextV2"] |
+| react-router-architect | @types/api-gateway-proxy | 5 | 5 | 4 | 10 | 4 | 250 | ["APIGatewayProxyResultV2","APIGatewayEventRequestContextV2","APIGatewayProxyEventV2"] |
 | react-router-architect | @architect/tables | 3 | 5 | 4 | 10 | 4 | 250 | ["ArcTable.put","ArcTable.get","ArcTable.delete"] |
 | react-router-architect | @architect/functions | 2 | 2 | 4 | 10 | 4 | 250 | ["tables","functions"] |
 | react-router-architect | @types/handler | 2 | 2 | 4 | 10 | 4 | 250 | ["Callback","Context"] |
-| commands | @types/path | 3 | 9 | 5 | 12 | 9 | 240 | ["path.PlatformPath.resolve","path.PlatformPath.relative","path.PlatformPath.dirname"] |
+| commands | @types/path | 3 | 9 | 5 | 12 | 9 | 240 | ["path.PlatformPath.relative","path.PlatformPath.resolve","path.PlatformPath.dirname"] |
 | commands | picocolors | 2 | 6 | 5 | 12 | 9 | 240 | ["picocolors"] |
 | commands | promises | 2 | 3 | 5 | 12 | 9 | 240 | ["writeFile","copyFile"] |
 | commands | @types/module | 1 | 1 | 5 | 12 | 9 | 240 | ["global.NodeJS.Require.resolve"] |
@@ -355,19 +356,19 @@ Which internal TypeScript modules depend on the most external modules?
 | commands | exit-hook | 1 | 1 | 5 | 12 | 9 | 240 | ["exit-hook"] |
 | commands | node | 1 | 1 | 5 | 12 | 9 | 240 | ["createLogger"] |
 | commands | node:fs | 1 | 1 | 5 | 12 | 9 | 240 | ["existsSync"] |
-| react-router-node | @types/stream | 7 | 8 | 7 | 16 | 8 | 228.57142857142858 | ["Stream.Readable","Stream.Writable.end","Stream.Writable","Stream.Writable.write"] |
+| react-router-node | @types/stream | 7 | 8 | 7 | 16 | 8 | 228.57142857142858 | ["Stream.Readable","Stream.Writable.write","Stream.Writable.end","Stream.Writable"] |
 | react-router-node | @types/buffer | 4 | 4 | 7 | 16 | 8 | 228.57142857142858 | ["global.Buffer.toString","global.BufferConstructor.from","global.BufferConstructor.concat"] |
-| react-router-node | promises | 4 | 7 | 7 | 16 | 8 | 228.57142857142858 | [".readFile",".mkdir",".writeFile",".unlink"] |
+| react-router-node | promises | 4 | 7 | 7 | 16 | 8 | 228.57142857142858 | [".writeFile",".mkdir",".readFile",".unlink"] |
 | react-router-node | @mjackson/node-fetch-server | 2 | 10 | 7 | 16 | 8 | 228.57142857142858 | ["ClientAddress","createRequestListener"] |
 | react-router-node | @types/path | 1 | 2 | 7 | 16 | 8 | 228.57142857142858 | ["path.PlatformPath.dirname"] |
 | react-router-node | http | 1 | 1 | 7 | 16 | 8 | 228.57142857142858 | ["RequestListener"] |
 | react-router-node | node:fs | 1 | 7 | 7 | 16 | 8 | 228.57142857142858 | ["promises"] |
-| config | dist | 15 | 43 | 14 | 31 | 15 | 221.42857142857144 | ["dist","PackageJson.dependencies","path.resolve","path.dirname","path.join","ModuleCacheMap.clear","path.relative","path.normalize","ViteNodeRunner.moduleCache"] |
-| config | esm | 5 | 6 | 14 | 31 | 15 | 221.42857142857144 | ["FSWatcher.on","esm","FSWatcher.add","FSWatcher.unwatch","_default.watch"] |
-| config | node | 5 | 8 | 14 | 31 | 15 | 221.42857142857144 | ["ViteDevServer.moduleGraph","createLogger","ModuleGraph.getModuleById","ModuleGraph.invalidateAll","ViteDevServer.close"] |
-| config | @types/process | 3 | 3 | 14 | 31 | 15 | 221.42857142857144 | ["global.NodeJS.Process.env","global.NodeJS.ProcessEnv.REACT_ROUTER_ROOT","global.NodeJS.Process.cwd"] |
+| config | dist | 15 | 43 | 14 | 31 | 15 | 221.42857142857144 | ["path.dirname","dist","path.resolve","PackageJson.dependencies","path.join","ViteNodeRunner.moduleCache","path.relative","ModuleCacheMap.clear","path.normalize"] |
+| config | esm | 5 | 6 | 14 | 31 | 15 | 221.42857142857144 | ["FSWatcher.unwatch","FSWatcher.add","_default.watch","esm","FSWatcher.on"] |
+| config | node | 5 | 8 | 14 | 31 | 15 | 221.42857142857144 | ["ModuleGraph.invalidateAll","ModuleGraph.getModuleById","ViteDevServer.close","ViteDevServer.moduleGraph","createLogger"] |
+| config | @types/process | 3 | 3 | 14 | 31 | 15 | 221.42857142857144 | ["global.NodeJS.Process.env","global.NodeJS.Process.cwd","global.NodeJS.ProcessEnv.REACT_ROUTER_ROOT"] |
 | config | @types/module | 2 | 2 | 14 | 31 | 15 | 221.42857142857144 | ["global.NodeJS.Require.resolve"] |
-| config | fs | 2 | 2 | 14 | 31 | 15 | 221.42857142857144 | ["Stats.isDirectory","Stats.isFile"] |
+| config | fs | 2 | 2 | 14 | 31 | 15 | 221.42857142857144 | ["Stats.isFile","Stats.isDirectory"] |
 | config | node:fs | 2 | 2 | 14 | 31 | 15 | 221.42857142857144 | [".statSync","node:fs"] |
 | config | @types/isEqual | 1 | 2 | 14 | 31 | 15 | 221.42857142857144 | ["isEqual"] |
 | config | @types/pick | 1 | 1 | 14 | 31 | 15 | 221.42857142857144 | ["pick"] |
@@ -375,34 +376,34 @@ Which internal TypeScript modules depend on the most external modules?
 | config | picocolors | 1 | 1 | 14 | 31 | 15 | 221.42857142857144 | ["picocolors"] |
 | loading-indicator | @types/process | 2 | 2 | 1 | 2 | 1 | 200 | ["global.NodeJS.ReadStream","global.NodeJS.WriteStream"] |
 | prerender | @types/path | 3 | 3 | 6 | 12 | 6 | 200 | ["path.PlatformPath.relative","path.PlatformPath.dirname","path.PlatformPath.join"] |
-| prerender | node | 3 | 3 | 6 | 12 | 6 | 200 | ["PreviewServer.close","ResolvedConfig.root","Plugin"] |
+| prerender | node | 3 | 3 | 6 | 12 | 6 | 200 | ["ResolvedConfig.root","PreviewServer.close","Plugin"] |
 | prerender | @types/process | 2 | 6 | 6 | 12 | 6 | 200 | ["global.NodeJS.ProcessEnv.IS_RR_BUILD_REQUEST","global.NodeJS.Process.env"] |
-| prerender | promises | 2 | 2 | 6 | 12 | 6 | 200 | ["writeFile","mkdir"] |
+| prerender | promises | 2 | 2 | 6 | 12 | 6 | 200 | ["mkdir","writeFile"] |
 | prerender | node:path | 1 | 3 | 6 | 12 | 6 | 200 | ["node:path"] |
 | prerender | p-map | 1 | 1 | 6 | 12 | 6 | 200 | ["p-map"] |
-| prompts-select | sisteransi | 4 | 48 | 3 | 6 | 3 | 200 | ["erase","cursor.hide","erase.line","cursor.to"] |
+| prompts-select | sisteransi | 4 | 48 | 3 | 6 | 3 | 200 | ["cursor.hide","erase","erase.line","cursor.to"] |
 | prompts-select | @types/timers | 1 | 12 | 3 | 6 | 3 | 200 | ["global.NodeJS.Timeout"] |
 | prompts-select | readline | 1 | 12 | 3 | 6 | 3 | 200 | ["Key"] |
-| virtual-route-config | dist | 2 | 2 | 1 | 2 | 1 | 200 | ["dist","path.resolve"] |
-| prompts-confirm | sisteransi | 4 | 48 | 3 | 5 | 2 | 166.66666666666669 | ["erase.line","cursor.hide","cursor.to","erase"] |
+| virtual-route-config | dist | 2 | 2 | 1 | 2 | 1 | 200 | ["path.resolve","dist"] |
+| prompts-confirm | sisteransi | 4 | 48 | 3 | 5 | 2 | 166.66666666666669 | ["cursor.to","erase","erase.line","cursor.hide"] |
 | prompts-confirm | readline | 1 | 12 | 3 | 5 | 2 | 166.66666666666669 | ["Key"] |
-| react-router-express | @types/express | 5 | 5 | 3 | 5 | 3 | 166.66666666666669 | ["e.Response","e.NextFunction","e.Request"] |
+| react-router-express | @types/express | 5 | 5 | 3 | 5 | 3 | 166.66666666666669 | ["e.Response","e.Request","e.NextFunction"] |
 | react-router-express | @types/express-serve-static-core | 2 | 2 | 3 | 5 | 3 | 166.66666666666669 | ["ParamsDictionary"] |
 | react-router-express | @types/qs | 2 | 2 | 3 | 5 | 3 | 166.66666666666669 | ["QueryString.ParsedQs"] |
-| typegen | promises | 4 | 4 | 3 | 5 | 3 | 166.66666666666669 | ["promises",".rm"] |
-| typegen | picocolors | 2 | 4 | 3 | 5 | 3 | 166.66666666666669 | ["red","green"] |
+| typegen | promises | 4 | 4 | 3 | 5 | 3 | 166.66666666666669 | [".rm","promises"] |
+| typegen | picocolors | 2 | 4 | 3 | 5 | 3 | 166.66666666666669 | ["green","red"] |
 | typegen | node | 1 | 2 | 3 | 5 | 3 | 166.66666666666669 | ["node"] |
 | create-react-router | @types/process | 2 | 24 | 2 | 3 | 2 | 150 | ["global.NodeJS.ReadStream","global.NodeJS.WriteStream"] |
 | create-react-router | node:process | 1 | 48 | 2 | 3 | 2 | 150 | ["node:process"] |
 | normalizeSlashes | @types/path | 4 | 4 | 2 | 3 | 2 | 150 | ["path.PlatformPath.win32","path.PlatformPath.sep"] |
 | normalizeSlashes | node:path | 2 | 2 | 2 | 3 | 2 | 150 | ["node:path"] |
-| routes | dist | 30 | 96 | 18 | 27 | 4 | 150 | ["resolve","NotValueAction","LazySchema","CustomIssue","OptionalSchema","object","CustomSchema","ArraySchema","pipe","ObjectSchema","array","string","BaseIssue","boolean","optional","BooleanSchema","BaseSchema","notValue","SchemaWithPipe","custom","StringSchema","lazy","relative","isAbsolute","safeParse","flatten"] |
+| routes | dist | 30 | 96 | 18 | 27 | 4 | 150 | ["resolve","custom","BooleanSchema","boolean","array","ObjectSchema","CustomIssue","notValue","object","CustomSchema","optional","lazy","BaseSchema","BaseIssue","pipe","LazySchema","StringSchema","NotValueAction","ArraySchema","OptionalSchema","SchemaWithPipe","string","isAbsolute","relative","safeParse","flatten"] |
 | routes | @types/pick | 3 | 3 | 18 | 27 | 4 | 150 | ["pick"] |
-| stream | @types/stream | 7 | 8 | 4 | 6 | 3 | 150 | ["Stream.Readable","Stream.Writable.write","Stream.Writable.end","Stream.Writable"] |
+| stream | @types/stream | 7 | 8 | 4 | 6 | 3 | 150 | ["Stream.Readable","Stream.Writable.write","Stream.Writable","Stream.Writable.end"] |
 | stream | @types/buffer | 2 | 2 | 4 | 6 | 3 | 150 | ["global.Buffer.toString","global.BufferConstructor.concat"] |
-| route-chunks | @babel/lib | 33 | 66 | 13 | 19 | 3 | 146.15384615384616 | ["isExportDefaultDeclaration","ExportNamedDeclaration.specifiers","isExportAllDeclaration","Program.body","isImportDeclaration","isExportDeclaration","isExportNamedDeclaration","isFunctionDeclaration","File.program","Identifier.name","ExportNamedDeclaration.declaration","ImportDeclaration.specifiers","isNodesEquivalent","isVariableDeclaration","isClassDeclaration","VariableDeclaration.declarations","File"] |
-| route-chunks | @types/babel__generator | 5 | 5 | 13 | 19 | 3 | 146.15384615384616 | ["GeneratorResult","GeneratorOptions"] |
-| server | @types/express | 21 | 25 | 41 | 53 | 14 | 129.2682926829268 | ["e.Response","e.NextFunction","e.Request","e.Response.on","e.Request.protocol","e.Request.method","e.Request.get","e.Request.headers","e.Request.hostname","e.Request.originalUrl","e.Request.app","e.Response.end","e.Response.status","e.Response.flushHeaders","e.Response.append","e.Response.statusMessage"] |
+| route-chunks | @babel/lib | 33 | 66 | 13 | 19 | 3 | 146.15384615384616 | ["isExportDeclaration","ExportNamedDeclaration.declaration","isVariableDeclaration","VariableDeclaration.declarations","isExportAllDeclaration","ImportDeclaration.specifiers","Program.body","isClassDeclaration","Identifier.name","isExportNamedDeclaration","ExportNamedDeclaration.specifiers","isFunctionDeclaration","isNodesEquivalent","isImportDeclaration","isExportDefaultDeclaration","File.program","File"] |
+| route-chunks | @types/babel__generator | 5 | 5 | 13 | 19 | 3 | 146.15384615384616 | ["GeneratorOptions","GeneratorResult"] |
+| server | @types/express | 21 | 25 | 41 | 53 | 14 | 129.2682926829268 | ["e.Response","e.Request","e.NextFunction","e.Request.get","e.Response.on","e.Request.headers","e.Request.protocol","e.Request.originalUrl","e.Request.method","e.Request.hostname","e.Request.app","e.Response.append","e.Response.status","e.Response.statusMessage","e.Response.end","e.Response.flushHeaders"] |
 | server | @types/api-gateway-proxy | 19 | 29 | 41 | 53 | 14 | 129.2682926829268 | ["APIGatewayEventRequestContextV2.http","APIGatewayProxyEventV2.body","APIGatewayEventRequestContextV2.domainName","APIGatewayProxyEventV2.rawQueryString","APIGatewayProxyEventV2.rawPath","APIGatewayProxyEventV2.requestContext","APIGatewayProxyEventV2.isBase64Encoded","APIGatewayProxyEventHeaders.host","APIGatewayEventRequestContextV2","APIGatewayProxyEventV2.cookies","APIGatewayProxyEventV2","APIGatewayProxyEventV2.headers","APIGatewayProxyResultV2","APIGatewayProxyEventHeaders","APIGatewayProxyStructuredResultV2"] |
 | server | @types/react | 6 | 22 | 41 | 53 | 14 | 129.2682926829268 | ["React.Fragment","React.createElement","React.ReactElement","React.ReactNode","React.ComponentClass","React.FunctionComponent"] |
 | server | @types/express-serve-static-core | 4 | 4 | 41 | 53 | 14 | 129.2682926829268 | ["ParamsDictionary","Application.enabled"] |
@@ -415,8 +416,8 @@ Which internal TypeScript modules depend on the most external modules?
 | server | http | 2 | 2 | 41 | 53 | 14 | 129.2682926829268 | ["RequestListener","IncomingHttpHeaders"] |
 | server | @types/APIGatewayProxyEventHeaders."content-type | 1 | 1 | 41 | 53 | 14 | 129.2682926829268 | ["APIGatewayProxyEventHeaders.\"content-type\""] |
 | server | @types/APIGatewayProxyEventHeaders."x-forwarded-host | 1 | 1 | 41 | 53 | 14 | 129.2682926829268 | ["APIGatewayProxyEventHeaders.\"x-forwarded-host\""] |
-| flatRoutes | @types/path | 8 | 18 | 13 | 15 | 5 | 115.38461538461539 | ["path.PlatformPath.win32","path.PlatformPath.sep","path.PlatformPath.join","path.PlatformPath.extname","path.PlatformPath.dirname","path.PlatformPath.relative","path.PlatformPath.posix"] |
-| flatRoutes | fs | 3 | 3 | 13 | 15 | 5 | 115.38461538461539 | ["Dirent.isFile","Dirent.isDirectory","Dirent.name"] |
+| flatRoutes | @types/path | 8 | 18 | 13 | 15 | 5 | 115.38461538461539 | ["path.PlatformPath.sep","path.PlatformPath.win32","path.PlatformPath.join","path.PlatformPath.dirname","path.PlatformPath.relative","path.PlatformPath.extname","path.PlatformPath.posix"] |
+| flatRoutes | fs | 3 | 3 | 13 | 15 | 5 | 115.38461538461539 | ["Dirent.isFile","Dirent.name","Dirent.isDirectory"] |
 | flatRoutes | node:fs | 3 | 4 | 13 | 15 | 5 | 115.38461538461539 | [".readdirSync","node:fs",".existsSync"] |
 | flatRoutes | node:path | 3 | 13 | 13 | 15 | 5 | 115.38461538461539 | ["node:path"] |
 | flatRoutes | esm | 1 | 1 | 13 | 15 | 5 | 115.38461538461539 | ["makeRe"] |
@@ -428,7 +429,7 @@ Which internal TypeScript modules depend on the most external modules?
 | virtual-route-modules | lexer | 2 | 2 | 4 | 4 | 2 | 100 | ["init","parse"] |
 | babel | @types/babel__generator | 1 | 1 | 2 | 1 | 1 | 50 | ["generate"] |
 | sessions | dist | 6 | 32 | 11 | 5 | 1 | 45.45454545454546 | ["StringifyOptions","ParseOptions","SerializeOptions.maxAge","SerializeOptions.expires","SerializeOptions"] |
-| context | @types/react | 27 | 51 | 21 | 9 | 1 | 42.857142857142854 | ["React.createContext","React.Context","React.ReactElement","React.ReactNode","React.useContext","React.Context.Provider","React.ProviderProps","React.FunctionComponentElement","React.createElement"] |
+| context | @types/react | 27 | 51 | 21 | 9 | 1 | 42.857142857142854 | ["React.createContext","React.Context","React.ReactNode","React.ReactElement","React.useContext","React.Context.Provider","React.ProviderProps","React.FunctionComponentElement","React.createElement"] |
 | generate | dist | 4 | 4 | 5 | 2 | 2 | 40 | ["join"] |
 | generate | @types/babel__generator | 1 | 3 | 5 | 2 | 2 | 40 | ["GeneratorResult.code"] |
 | utils | @types/process | 7 | 9 | 149 | 29 | 12 | 19.46308724832215 | ["global.NodeJS.Process.stderr","global.NodeJS.WriteStream","global.NodeJS.ProcessEnv.TERM","global.NodeJS.Process.stdout","global.NodeJS.Process.env"] |
@@ -444,7 +445,7 @@ Which internal TypeScript modules depend on the most external modules?
 | utils | picocolors | 1 | 39 | 149 | 29 | 12 | 19.46308724832215 | ["picocolors"] |
 | utils | types | 1 | 2 | 149 | 29 | 12 | 19.46308724832215 | ["Formatter"] |
 | build | node | 1 | 1 | 7 | 1 | 1 | 14.285714285714286 | ["version"] |
-| routeModules | @types/react | 12 | 86 | 21 | 3 | 1 | 14.285714285714285 | ["React.ReactElement","React.FunctionComponent","React.ComponentClass"] |
+| routeModules | @types/react | 12 | 86 | 21 | 3 | 1 | 14.285714285714285 | ["React.ReactElement","React.ComponentClass","React.FunctionComponent"] |
 | fog-of-war | @types/react | 1 | 1 | 9 | 1 | 1 | 11.11111111111111 | ["React.useEffect"] |
 | react-router | @types/react | 31 | 79 | 178 | 19 | 4 | 10.674157303370787 | ["React.Context.Provider","React.ProviderProps","React.FunctionComponentElement","React.createElement","React.ComponentClass","React.FunctionComponent","React.Fragment","React.ReactElement","React.ReactNode","React.createContext","React.Context","React.useEffect"] |
 | react-router | dist | 7 | 19 | 178 | 19 | 4 | 10.674157303370787 | ["SerializeOptions","ParseOptions","parse","serialize","Cookies.name","StringifyOptions"] |
@@ -614,7 +615,59 @@ Node.js dependencies declared in `package.json` files, ranked by occurrence acro
 
 ---
 
-## 5. Glossary
+## 5. SCIP External Dependencies
+
+Language-agnostic external dependency analysis based on SCIP index data. Groups by external artifact (`module` property). Applicable to any language with a SCIP indexer.
+
+### 5.1 Most Used External Artifacts
+
+External artifacts ranked by the number of distinct internal caller modules.
+
+
+
+#### 5.1.1 Most Used External Artifacts - Excluding Tests
+
+
+
+#### 5.1.2 Most Used External Artifacts - Normalized Names
+
+Groups by `packageId` (slashes replaced with dots) instead of `module`. Resolves ambiguous single-segment names such as `core` → `reactor.core`.
+
+
+
+### 5.2 Most Spread External Artifacts
+
+External artifacts referenced from the highest number of distinct internal artifacts. High spread is a candidate for an Anti-Corruption Layer.
+
+
+
+#### 5.2.1 Most Spread External Artifacts - Excluding Tests
+
+
+
+#### 5.2.2 Most Spread External Artifacts - Normalized Names
+
+
+
+### 5.3 External Artifact Usage per Internal Artifact (Top)
+
+Internal artifacts ranked by the rate of modules with external dependencies.
+
+
+
+### 5.4 External Artifact Usage per Internal Module
+
+Internal modules ranked by the number of distinct external artifacts they depend on.
+
+
+
+### 5.5 SCIP Charts
+
+
+
+---
+
+## 6. Glossary
 
 | Term | Definition |
 |------|-----------|

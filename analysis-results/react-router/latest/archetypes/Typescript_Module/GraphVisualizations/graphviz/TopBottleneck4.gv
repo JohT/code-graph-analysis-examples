@@ -20,12 +20,12 @@ strict digraph TopBottleneck4 {
 	"cookies_90982"  [label = "cookies\n(120.0)"; penwidth = 2; ]; "cookies_90982" -> central [label=90; weight=90; penwidth=0.5];
 	"server_90976"  [label = "server\n(120.0)"; penwidth = 2; ]; "server_90976" -> central [label=60; weight=60; penwidth=0.4];
 	"cookieStorage_90999"  [label = "cookieStorage\n(0.0)"; penwidth = 2; ]; "cookieStorage_90999" -> central [label=45; weight=45; penwidth=0.4];
-	"react-router_90947"  [label = "react-router\n(1327.0)"; penwidth = 5; ]; "react-router_90947" -> central [label=30; weight=30; penwidth=0.4];
+	"react-router_90947"  [label = "react-router\n(1326.83)"; penwidth = 5; ]; "react-router_90947" -> central [label=30; weight=30; penwidth=0.4];
 	"single-fetch_90996"  [label = "single-fetch\n(146.0)"; penwidth = 2; ]; "single-fetch_90996" -> central [label=30; weight=30; penwidth=0.4];
 	"routeModules_90965"  [label = "routeModules\n(321.5)"; penwidth = 2; ]; "routeModules_90965" -> central [label=10; weight=10; penwidth=0.4];
 	"memoryStorage_91001"  [label = "memoryStorage\n(36.0)"; penwidth = 2; ]; "memoryStorage_91001" -> central [label=6; weight=6; penwidth=0.4];
 	"routes_90992"  [label = "routes\n(207.0)"; penwidth = 2; ]; "routes_90992" -> central [label=1; weight=1; penwidth=0.4];
-	"react-router_90947"  [label = "react-router\n(1327.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90947" [label=18; weight=18; penwidth=0.4; color = 5];
+	"react-router_90947"  [label = "react-router\n(1326.83)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90947" [label=18; weight=18; penwidth=0.4; color = 5];
 	"server_90976"  [label = "server\n(120.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server_90976" [label=9; weight=9; penwidth=0.4; color = 5];
 	"utils_90973"  [label = "utils\n(139.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "utils_90973" [label=6; weight=6; penwidth=0.4; color = 5];
 	"cookies_90982"  [label = "cookies\n(120.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cookies_90982" [label=3; weight=3; penwidth=0.4; color = 5];
@@ -65,8 +65,8 @@ strict digraph TopBottleneck4 {
 	"react-router_90947" -> "routeModules_90965" [label=3; weight=3; penwidth=0.3; color = 3]
 	"dom-export_90944" -> "react-router_90947" [label=1; weight=1; penwidth=0.3; color = 3]
 	"dom-export_90944" -> "server_90976" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_90947" -> "cookieStorage_90999" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_90947" -> "memoryStorage_91001" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_90947" -> "href_90954" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_90947" -> "memoryStorage_91001" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_90947" -> "dom-export_90944" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_90947" -> "cookieStorage_90999" [label=1; weight=1; penwidth=0.3; color = 3]
 }

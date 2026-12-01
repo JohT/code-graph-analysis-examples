@@ -9,10 +9,10 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(65.7 515.88)">
 <title>TopBridge5</title>
 <polygon fill="white" stroke="none" points="-65.7,7.2 -65.7,-515.88 1051.7,-515.88 1051.7,7.2 -65.7,7.2"/>
-<text xml:space="preserve" text-anchor="middle" x="493" y="-492.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">Top Rank #5 Typescript Module Bridge</text>
-<text xml:space="preserve" text-anchor="middle" x="493" y="-475.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.7/source/react&#45;router&#45;7.18.7/packages/react&#45;router&#45;dev/config/routes.ts</text>
-<text xml:space="preserve" text-anchor="middle" x="493" y="-442.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
-<text xml:space="preserve" text-anchor="middle" x="493" y="-425.68" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="493" y="-492.08" font-family="Helvetica,Arial,sans-serif" font-size="14.00">Top Rank #5 Typescript Module Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="493" y="-475.28" font-family="Helvetica,Arial,sans-serif" font-size="14.00">/home/runner/work/code&#45;graph&#45;analysis&#45;examples/code&#45;graph&#45;analysis&#45;examples/temp/react&#45;router&#45;7.18.7/source/react&#45;router&#45;7.18.7/packages/react&#45;router&#45;dev/config/routes.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="493" y="-442.48" font-family="Helvetica,Arial,sans-serif" font-size="14.00">dark nodes: incoming dependencies (limited max. 40)</text>
+<text xml:space="preserve" text-anchor="middle" x="493" y="-425.68" font-family="Helvetica,Arial,sans-serif" font-size="14.00">bright nodes: outgoing dependencies (limited max. 40)</text>
 <!-- central&#45;&gt;routes_97180 -->
 <g id="edge8" class="edge">
 <title>central&#45;&gt;routes_97180</title>
@@ -28,7 +28,7 @@
 <text xml:space="preserve" text-anchor="middle" x="493.48" y="-256.18" font-family="Times,serif" font-size="4.00">233</text>
 </g>
 <!-- plugin_97214&#45;&gt;styles_97222 -->
-<g id="edge11" class="edge">
+<g id="edge12" class="edge">
 <title>plugin_97214&#45;&gt;styles_97222</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M479.17,-317.65C461.16,-326.97 439.59,-338.13 421.15,-347.67"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="420.82,-346.26 417.91,-349.34 422.11,-348.75 420.82,-346.26"/>
@@ -42,7 +42,7 @@
 <text xml:space="preserve" text-anchor="middle" x="594.98" y="-261.94" font-family="Times,serif" font-size="4.00">15</text>
 </g>
 <!-- plugin_97214&#45;&gt;resolve&#45;relative&#45;route&#45;file&#45;path_97219 -->
-<g id="edge12" class="edge">
+<g id="edge11" class="edge">
 <title>plugin_97214&#45;&gt;resolve&#45;relative&#45;route&#45;file&#45;path_97219</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M561.76,-307.93C569.92,-309.73 578.63,-311.65 587.38,-313.58"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="587.03,-314.94 591.23,-314.43 587.63,-312.2 587.03,-314.94"/>
@@ -112,14 +112,14 @@
 <text xml:space="preserve" text-anchor="middle" x="537.55" y="-156.22" font-family="Times,serif" font-size="4.00">4</text>
 </g>
 <!-- plugin_97231&#45;&gt;plugin_97214 -->
-<g id="edge16" class="edge">
+<g id="edge17" class="edge">
 <title>plugin_97231&#45;&gt;plugin_97214</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M575.38,-174.26C563.3,-199.9 546.14,-236.33 533.56,-263.04"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="532.37,-262.28 531.93,-266.49 534.9,-263.47 532.37,-262.28"/>
 <text xml:space="preserve" text-anchor="middle" x="552.62" y="-221.65" font-family="Times,serif" font-size="4.00">4</text>
 </g>
 <!-- plugin_97231&#45;&gt;virtual&#45;route&#45;config_97233 -->
-<g id="edge17" class="edge">
+<g id="edge15" class="edge">
 <title>plugin_97231&#45;&gt;virtual&#45;route&#45;config_97233</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M556.94,-119.85C535.28,-104.44 506.88,-84.25 484.24,-68.15"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="485.1,-67.05 481.03,-65.87 483.48,-69.33 485.1,-67.05"/>
@@ -133,7 +133,7 @@
 <text xml:space="preserve" text-anchor="middle" x="632.77" y="-184.62" font-family="Times,serif" font-size="4.00">9</text>
 </g>
 <!-- plugin_97231&#45;&gt;resolve&#45;relative&#45;route&#45;file&#45;path_97219 -->
-<g id="edge15" class="edge">
+<g id="edge16" class="edge">
 <title>plugin_97231&#45;&gt;resolve&#45;relative&#45;route&#45;file&#45;path_97219</title>
 <path fill="none" stroke="#ccece6" stroke-width="0.3" d="M602.19,-175C614.87,-207.81 634.65,-258.99 647.98,-293.5"/>
 <polygon fill="#ccece6" stroke="#ccece6" stroke-width="0.3" points="646.66,-293.97 649.41,-297.19 649.27,-292.96 646.66,-293.97"/>
