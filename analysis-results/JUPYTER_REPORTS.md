@@ -318,3 +318,25 @@ Report | Analysis | Description
 | [java_report.md](./react-router/react-router-7.18.7/java/java_report.md) | react-router-7.18.7 | ☕ Java Report |
 | [node_embeddings_report.md](./react-router/react-router-7.18.7/node-embeddings/node_embeddings_report.md) | react-router-7.18.7 | 🧬 Node Embeddings Report |
 | [overview_report.md](./react-router/react-router-7.18.7/overview/overview_report.md) | react-router-7.18.7 | Overview Report |
+| [GraphVisualizationsReferenceForSummary.md](./requests/latest/anomaly-detection/SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
+| [anomaly_detection_report.md](./requests/latest/anomaly-detection/anomaly_detection_report.md) | latest | 📊 Anomaly Detection Report |
+| [GraphVisualizationsReferenceForSummary.md](./requests/latest/archetypes/SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
+| [archetypes_report.md](./requests/latest/archetypes/archetypes_report.md) | latest | 📊 Archetypes Report |
+| [cyclic_dependencies_report.md](./requests/latest/cyclic-dependencies/cyclic_dependencies_report.md) | latest | ♻️ Cyclic Dependencies Report |
+| [external_dependencies_report.md](./requests/latest/external-dependencies/external_dependencies_report.md) | latest | 📦 External Dependencies Report |
+| [git_history_report.md](./requests/latest/git-history/git_history_report.md) | latest | 📜 Git History Report |
+| [graph_algorithms_report.md](./requests/latest/graph-algorithms/graph_algorithms_report.md) | latest | 📊 Graph Algorithms Report |
+| [internal_dependencies_report.md](./requests/latest/internal-dependencies/internal_dependencies_report.md) | latest | 🔗 Internal Dependencies Report |
+| [node_embeddings_report.md](./requests/latest/node-embeddings/node_embeddings_report.md) | latest | 🧬 Node Embeddings Report |
+| [overview_report.md](./requests/latest/overview/overview_report.md) | latest | Overview Report |
+| [GraphVisualizationsReferenceForSummary.md](./requests/requests-2.34.2/anomaly-detection/SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | requests-2.34.2 | Graph Visualizations |
+| [anomaly_detection_report.md](./requests/requests-2.34.2/anomaly-detection/anomaly_detection_report.md) | requests-2.34.2 | 📊 Anomaly Detection Report |
+| [GraphVisualizationsReferenceForSummary.md](./requests/requests-2.34.2/archetypes/SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | requests-2.34.2 | Graph Visualizations |
+| [archetypes_report.md](./requests/requests-2.34.2/archetypes/archetypes_report.md) | requests-2.34.2 | 📊 Archetypes Report |
+| [cyclic_dependencies_report.md](./requests/requests-2.34.2/cyclic-dependencies/cyclic_dependencies_report.md) | requests-2.34.2 | ♻️ Cyclic Dependencies Report |
+| [external_dependencies_report.md](./requests/requests-2.34.2/external-dependencies/external_dependencies_report.md) | requests-2.34.2 | 📦 External Dependencies Report |
+| [git_history_report.md](./requests/requests-2.34.2/git-history/git_history_report.md) | requests-2.34.2 | 📜 Git History Report |
+| [graph_algorithms_report.md](./requests/requests-2.34.2/graph-algorithms/graph_algorithms_report.md) | requests-2.34.2 | 📊 Graph Algorithms Report |
+| [internal_dependencies_report.md](./requests/requests-2.34.2/internal-dependencies/internal_dependencies_report.md) | requests-2.34.2 | 🔗 Internal Dependencies Report |
+| [node_embeddings_report.md](./requests/requests-2.34.2/node-embeddings/node_embeddings_report.md) | requests-2.34.2 | 🧬 Node Embeddings Report |
+| [overview_report.md](./requests/requests-2.34.2/overview/overview_report.md) | requests-2.34.2 | Overview Report |
