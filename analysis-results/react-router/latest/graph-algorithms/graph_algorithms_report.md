@@ -65,7 +65,7 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["TS","Local","Module"] | ./index.ts | 1326.8333333333333 |
+| ["TS","Local","Module"] | ./index.ts | 1326.8333333333335 |
 | ["TS","Local","Module"] | ./lib/server-runtime/server.ts | 551 |
 | ["TS","Local","Module"] | ./dom-export.ts | 423 |
 | ["TS","Local","Module"] | ./index-react-server.ts | 384.5 |

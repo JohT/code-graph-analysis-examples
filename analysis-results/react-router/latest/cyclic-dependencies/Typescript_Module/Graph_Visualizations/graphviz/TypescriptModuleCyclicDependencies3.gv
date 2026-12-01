@@ -108,8 +108,8 @@ strict digraph cycle {
 "replace_pkg" -> "RedirectFunction" [color="#90CAF9"; penwidth="0.7"];
 "matchRoutes_pkg" -> "matchRoutesImpl" [color="#90CAF9"; penwidth="0.7"];
 "redirectDocument_pkg" -> "RedirectFunction" [color="#90CAF9"; penwidth="0.7"];
-"data" -> "DataWithResponseInit" [color="#90CAF9"; penwidth="0.7"];
 "createStaticHandler" -> "RouteObject" [color="#90CAF9"; penwidth="0.7"];
+"data" -> "DataWithResponseInit" [color="#90CAF9"; penwidth="0.7"];
 "createStaticHandler" -> "getRoutePattern" [color="#90CAF9"; penwidth="0.7"];
 "redirect_pkg" -> "RedirectFunction" [color="#90CAF9"; penwidth="0.7"];
 "createStaticHandler" -> "DataStrategyResult" [color="#90CAF9"; penwidth="0.7"];

@@ -12,26 +12,10 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Typescript Module Bridge\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/config/config.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nconfig"];
-	"generate_97197" [label = "generate"; ]; "generate_97197" -> central [label=40; weight=40; penwidth=0.4];
-	"optimize-deps-entries_97213" [label = "optimize-deps-entries"; ]; "optimize-deps-entries_97213" -> central [label=40; weight=40; penwidth=0.4];
-	"plugin_97214" [label = "plugin"; ]; "plugin_97214" -> central [label=15; weight=15; penwidth=0.4];
-	"plugin_97231" [label = "plugin"; ]; "plugin_97231" -> central [label=9; weight=9; penwidth=0.4];
-	"commands_97184" [label = "commands"; ]; "commands_97184" -> central [label=8; weight=8; penwidth=0.4];
-	"build_97203" [label = "build"; ]; "build_97203" -> central [label=4; weight=4; penwidth=0.4];
-	"cloudflare-dev-proxy_97205" [label = "cloudflare-dev-proxy"; ]; "cloudflare-dev-proxy_97205" -> central [label=4; weight=4; penwidth=0.4];
-	"config_97177" [label = "config"; color = 5; fillcolor = 1; ]; central -> "config_97177" [label=48; weight=48; penwidth=0.4; color = 5];
-	"routes_97194" [label = "routes"; color = 5; fillcolor = 1; ]; central -> "routes_97194" [label=17; weight=17; penwidth=0.4; color = 5];
-	"vite-node_97224" [label = "vite-node"; color = 5; fillcolor = 1; ]; central -> "vite-node_97224" [label=5; weight=5; penwidth=0.4; color = 5];
-	"detectPackageManager_97186" [label = "detectPackageManager"; color = 5; fillcolor = 1; ]; central -> "detectPackageManager_97186" [label=4; weight=4; penwidth=0.4; color = 5];
-	"plugin_97214" -> "routes_97194" [label=233; weight=233; penwidth=0.3; color = 3]
-	"generate_97197" -> "routes_97194" [label=38; weight=38; penwidth=0.3; color = 3]
-	"build_97203" -> "plugin_97214" [label=28; weight=28; penwidth=0.3; color = 3]
-	"commands_97184" -> "build_97203" [label=5; weight=5; penwidth=0.3; color = 3]
-	"plugin_97214" -> "optimize-deps-entries_97213" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_97231" -> "optimize-deps-entries_97213" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_97231" -> "routes_97194" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_97231" -> "plugin_97214" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_97214" -> "config_97177" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 Typescript Module Bridge\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/routes.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nroutes"];
+	"routes_97194" [label = "routes"; ]; "routes_97194" -> central [label=786; weight=786; penwidth=0.9];
+	"virtual-route-config_97233" [label = "virtual-route-config"; ]; "virtual-route-config_97233" -> central [label=37; weight=37; penwidth=0.4];
+	"routes_97194" [label = "routes"; color = 5; fillcolor = 1; ]; central -> "routes_97194" [label=6; weight=6; penwidth=0.4; color = 5];
+	"virtual-route-config_97233" -> "routes_97194" [label=37; weight=37; penwidth=0.3; color = 3]
 }

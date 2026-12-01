@@ -152,7 +152,7 @@
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="172.3,-325.12 168.12,-321.87 169.35,-327.02 172.3,-325.12"/>
 </g>
 <!-- createStaticHandler&#45;&gt;RouteObject -->
-<g id="edge30" class="edge">
+<g id="edge29" class="edge">
 <title>createStaticHandler&#45;&gt;RouteObject</title>
 <path fill="none" stroke="#90caf9" stroke-width="0.7" d="M532.22,-531.37C578.27,-402.14 578.36,-389.47 521.76,-260.67"/>
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="523.41,-260.09 519.8,-256.22 520.21,-261.5 523.41,-260.09"/>
@@ -194,7 +194,7 @@
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="459.93,-98.56 456.14,-94.86 456.8,-100.11 459.93,-98.56"/>
 </g>
 <!-- data&#45;&gt;DataWithResponseInit -->
-<g id="edge29" class="edge">
+<g id="edge30" class="edge">
 <title>data&#45;&gt;DataWithResponseInit</title>
 <path fill="none" stroke="#90caf9" stroke-width="0.7" d="M358.16,-709.84C216.16,-441.94 214.63,-428.82 302.77,-107.44"/>
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="304.42,-108.03 304.05,-102.74 301.04,-107.1 304.42,-108.03"/>

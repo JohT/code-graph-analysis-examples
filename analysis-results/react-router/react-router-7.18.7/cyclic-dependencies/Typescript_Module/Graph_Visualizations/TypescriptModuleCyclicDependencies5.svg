@@ -32,7 +32,7 @@
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="265.31,-148.82 267.88,-144.19 262.98,-146.21 265.31,-148.82"/>
 </g>
 <!-- fetchAndApplyManifestPatches&#45;&gt;Router -->
-<g id="edge2" class="edge">
+<g id="edge1" class="edge">
 <title>fetchAndApplyManifestPatches&#45;&gt;Router</title>
 <path fill="none" stroke="#90caf9" stroke-width="0.7" d="M135.8,-360.68C147.95,-156.15 151.02,-140.27 230.97,-46.62"/>
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="232.23,-47.84 234.15,-42.91 229.57,-45.57 232.23,-47.84"/>
@@ -50,7 +50,7 @@
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="387.52,-106.56 386.59,-101.35 384.07,-106.01 387.52,-106.56"/>
 </g>
 <!-- getPartialManifest&#45;&gt;RouterState -->
-<g id="edge12" class="edge">
+<g id="edge13" class="edge">
 <title>getPartialManifest&#45;&gt;RouterState</title>
 <path fill="none" stroke="#90caf9" stroke-width="0.7" d="M159.41,-411.99C123.06,-338.38 122.8,-325.27 148.68,-203.09"/>
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="150.38,-203.47 149.71,-198.22 146.96,-202.75 150.38,-203.47"/>
@@ -98,7 +98,7 @@
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="392.9,-106.66 390.87,-101.76 389.41,-106.85 392.9,-106.66"/>
 </g>
 <!-- getPatchRoutesOnNavigationFunction_pkg&#45;&gt;RouterState -->
-<g id="edge13" class="edge">
+<g id="edge12" class="edge">
 <title>getPatchRoutesOnNavigationFunction_pkg&#45;&gt;RouterState</title>
 <path fill="none" stroke="#90caf9" stroke-width="0.7" d="M273.98,-315.2C241.42,-294.62 227.19,-277.38 170.31,-200.99"/>
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="171.88,-200.17 167.49,-197.2 169.07,-202.26 171.88,-200.17"/>
@@ -116,7 +116,7 @@
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="301.71,-149.47 297.84,-145.84 298.61,-151.09 301.71,-149.47"/>
 </g>
 <!-- getPatchRoutesOnNavigationFunction_pkg&#45;&gt;Router -->
-<g id="edge1" class="edge">
+<g id="edge2" class="edge">
 <title>getPatchRoutesOnNavigationFunction_pkg&#45;&gt;Router</title>
 <path fill="none" stroke="#90caf9" stroke-width="0.7" d="M304.85,-314.39C309.49,-142.27 308.31,-125.47 262.25,-48.44"/>
 <polygon fill="#90caf9" stroke="#90caf9" stroke-width="0.7" points="263.77,-47.57 259.7,-44.19 260.77,-49.38 263.77,-47.57"/>

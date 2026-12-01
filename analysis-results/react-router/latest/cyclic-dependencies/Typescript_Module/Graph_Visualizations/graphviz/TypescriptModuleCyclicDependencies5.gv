@@ -48,8 +48,8 @@ strict digraph cycle {
 "createPath" [label="createPath"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
-"getPatchRoutesOnNavigationFunction_pkg" -> "Router" [color="#90CAF9"; penwidth="0.7"];
 "fetchAndApplyManifestPatches" -> "Router" [color="#90CAF9"; penwidth="0.7"];
+"getPatchRoutesOnNavigationFunction_pkg" -> "Router" [color="#90CAF9"; penwidth="0.7"];
 "fetchAndApplyManifestPatches" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
 "getPatchRoutesOnNavigationFunction_pkg" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
 "getPatchRoutesOnNavigationFunction_pkg" -> "RouteModules" [color="#90CAF9"; penwidth="0.7"];
@@ -59,8 +59,8 @@ strict digraph cycle {
 "getPartialManifest" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
 "useFogOFWarDiscovery_pkg" -> "RouteModules" [color="#90CAF9"; penwidth="0.7"];
 "getPatchRoutesOnNavigationFunction_pkg" -> "createPath" [color="#90CAF9"; penwidth="0.7"];
-"getPartialManifest" -> "RouterState" [color="#90CAF9"; penwidth="0.7"];
 "getPatchRoutesOnNavigationFunction_pkg" -> "RouterState" [color="#90CAF9"; penwidth="0.7"];
+"getPartialManifest" -> "RouterState" [color="#90CAF9"; penwidth="0.7"];
 "getPatchRoutesOnNavigationFunction_pkg" -> "PatchRoutesOnNavigationFunction" [color="#90CAF9"; penwidth="0.7"];
 "useFogOFWarDiscovery_pkg" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
 "getPartialManifest" -> "RouteMatch" [color="#90CAF9"; penwidth="0.7"];
