@@ -12,10 +12,33 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Type Bridge\nio.axoniq.framework.springboot.autoconfig.MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nMultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies"];
-	"MultiTenancyPersistentStreamAutoConfiguration_54029" [label = "MultiTenancyPersistentStreamAutoConfiguration"; ]; "MultiTenancyPersistentStreamAutoConfiguration_54029" -> central [label=2; weight=2; penwidth=0.4];
-	"MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" [label = "MultiTenancyPersistentStreamAutoConfiguration$\nMultiTenancyApplies$\nMultiTenancyIsInactive"; ]; "MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" -> central [label=1; weight=1; penwidth=0.4];
-	"MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" [label = "MultiTenancyPersistentStreamAutoConfiguration$\nMultiTenancyApplies$\nMultiTenancyIsInactive"; color = 5; fillcolor = 1; ]; central -> "MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MultiTenancyPersistentStreamAutoConfiguration_54029" -> "MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 Java Type Bridge\norg.axonframework.test.util.RecordingMessageMonitor$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nRecordingMessageMonitor$1"];
+	"RecordingMessageMonitor_51090" [label = "RecordingMessageMonitor"; ]; "RecordingMessageMonitor_51090" -> central [label=2; weight=2; penwidth=0.4];
+	"RecordingMessageMonitor_51090" [label = "RecordingMessageMonitor"; color = 5; fillcolor = 1; ]; central -> "RecordingMessageMonitor_51090" [label=8; weight=8; penwidth=0.5; color = 5];
+	"MessageMonitorReport_51089" [label = "MessageMonitorReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport_51089" [label=6; weight=6; penwidth=0.5; color = 5];
+	"MessageMonitor$MonitorCallback_85" [label = "MessageMonitor$\nMonitorCallback"; color = 5; fillcolor = 1; ]; central -> "MessageMonitor$MonitorCallback_85" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Message_99" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_99" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report_51428" [label = "MessageMonitorReport$\nReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report_51428" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Failure_51453" [label = "MessageMonitorReport$\nReport$\nFailure"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Ignored_51452" [label = "MessageMonitorReport$\nReport$\nIgnored"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Success_51451" [label = "MessageMonitorReport$\nReport$\nSuccess"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report_51428" [label=8; weight=8; penwidth=0.3; color = 3]
+	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Ignored_51452" [label=7; weight=7; penwidth=0.3; color = 3]
+	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Failure_51453" [label=7; weight=7; penwidth=0.3; color = 3]
+	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Success_51451" [label=7; weight=7; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor_51090" -> "Message_99" [label=5; weight=5; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor_51090" -> "MessageMonitorReport_51089" [label=5; weight=5; penwidth=0.3; color = 3]
+	"MessageMonitorReport_51089" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Failure_51453" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Ignored_51452" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Success_51451" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Failure_51453" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Ignored_51452" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Success_51451" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor_51090" -> "MessageMonitor$MonitorCallback_85" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report_51428" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.3; color = 3]
 }

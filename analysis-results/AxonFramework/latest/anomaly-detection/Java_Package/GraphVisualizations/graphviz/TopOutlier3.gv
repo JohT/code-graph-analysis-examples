@@ -14,86 +14,86 @@ strict digraph TopOutlier3 {
 
 	graph   [label="Top Rank #3 Java Package Outlier\norg.axonframework.messaging.eventhandling.conversion\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
 	central [label="🧩 outlier #3\nconversion"];
-	"configuration_78"  [label = "configuration\n(95.85%)"; penwidth = 2; ]; "configuration_78" -> central [label=5; weight=5; penwidth=0.5];
-	"event_37183"  [shape = "circle"; height=1.8; label = "event\n(55.65%)"; penwidth = 2; ]; "event_37183" -> central [label=5; weight=5; penwidth=0.5];
-	"annotation_32428"  [label = "annotation\n(100.0%)"; penwidth = 2; ]; "annotation_32428" -> central [label=1; weight=1; penwidth=0.4];
-	"annotation_32426"  [label = "annotation\n(100.0%)"; penwidth = 2; ]; "annotation_32426" -> central [label=1; weight=1; penwidth=0.4];
-	"annotation_32"  [label = "annotation\n(100.0%)"; penwidth = 2; ]; "annotation_32" -> central [label=1; weight=1; penwidth=0.4];
-	"autoconfig_52296"  [label = "autoconfig\n(100.0%)"; penwidth = 2; ]; "autoconfig_52296" -> central [label=1; weight=1; penwidth=0.4];
-	"configuration_43549"  [shape = "circle"; height=1.8; label = "configuration\n(67.33%)"; penwidth = 2; ]; "configuration_43549" -> central [label=1; weight=1; penwidth=0.4];
-	"configuration_54"  [label = "configuration\n(89.33%)"; penwidth = 5; ]; "configuration_54" -> central [label=1; weight=1; penwidth=0.4];
-	"jpa_43546"  [label = "jpa\n(100.0%)"; penwidth = 2; ]; "jpa_43546" -> central [label=1; weight=1; penwidth=0.4];
-	"reflection_43533"  [label = "reflection\n(100.0%)"; penwidth = 2; ]; "reflection_43533" -> central [label=1; weight=1; penwidth=0.4];
-	"annotation_43541"  [shape = "circle"; height=1.8; label = "annotation\n(53.7%)"; penwidth = 5; ]; "annotation_43541" -> central [label=0; weight=0; penwidth=0.4];
-	"configuration_37184"  [shape = "circle"; height=1.8; label = "configuration\n(0.0%)"; penwidth = 2; ]; "configuration_37184" -> central [label=0; weight=0; penwidth=0.4];
+	"configuration_78"  [label = "configuration\n(89.64%)"; penwidth = 2; ]; "configuration_78" -> central [label=5; weight=5; penwidth=0.5];
+	"event_37177"  [shape = "circle"; height=1.8; label = "event\n(53.26%)"; penwidth = 2; ]; "event_37177" -> central [label=5; weight=5; penwidth=0.5];
+	"annotation_32422"  [label = "annotation\n(100.0%)"; penwidth = 2; ]; "annotation_32422" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_32"  [label = "annotation\n(83.07%)"; penwidth = 2; ]; "annotation_32" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_32420"  [label = "annotation\n(100.0%)"; penwidth = 2; ]; "annotation_32420" -> central [label=1; weight=1; penwidth=0.4];
+	"autoconfig_52294"  [label = "autoconfig\n(100.0%)"; penwidth = 2; ]; "autoconfig_52294" -> central [label=1; weight=1; penwidth=0.4];
+	"configuration_43547"  [shape = "circle"; height=1.8; label = "configuration\n(58.16%)"; penwidth = 2; ]; "configuration_43547" -> central [label=1; weight=1; penwidth=0.4];
+	"configuration_54"  [label = "configuration\n(100.0%)"; penwidth = 5; ]; "configuration_54" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_43544"  [label = "jpa\n(100.0%)"; penwidth = 2; ]; "jpa_43544" -> central [label=1; weight=1; penwidth=0.4];
+	"reflection_43531"  [label = "reflection\n(100.0%)"; penwidth = 2; ]; "reflection_43531" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_43539"  [shape = "circle"; height=1.8; label = "annotation\n(0.0%)"; penwidth = 2; ]; "annotation_43539" -> central [label=0; weight=0; penwidth=0.4];
+	"configuration_37178"  [shape = "circle"; height=1.8; label = "configuration\n(0.0%)"; penwidth = 2; ]; "configuration_37178" -> central [label=0; weight=0; penwidth=0.4];
 	"sequencing_69"  [label = "sequencing\n(100.0%)"; penwidth = 2; ]; "sequencing_69" -> central [label=0; weight=0; penwidth=0.4];
 	"conversion_70"  [shape = "circle"; height=1.8; label = "conversion\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_70" [label=4; weight=4; penwidth=0.5; color = 5];
-	"eventhandling_31"  [shape = "circle"; height=1.8; label = "eventhandling\n(70.18%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "eventhandling_31" [label=2; weight=2; penwidth=0.4; color = 5];
+	"eventhandling_31"  [label = "eventhandling\n(71.58%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "eventhandling_31" [label=2; weight=2; penwidth=0.4; color = 5];
 	"annotation_25604"  [shape = "circle"; height=1.8; label = "annotation\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_25604" [label=1; weight=1; penwidth=0.4; color = 5];
-	"conversion_23897"  [shape = "circle"; height=1.8; label = "conversion\n(22.44%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_23897" [label=0; weight=0; penwidth=0.4; color = 5];
-	"infra_25612"  [label = "infra\n(81.6%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_25612" [label=0; weight=0; penwidth=0.4; color = 5];
-	"event_37183" -> "eventhandling_31" [label=24; weight=24; penwidth=0.3; color = 3]
+	"conversion_23897"  [shape = "circle"; height=1.8; label = "conversion\n(15.19%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_23897" [label=0; weight=0; penwidth=0.4; color = 5];
+	"infra_25612"  [label = "infra\n(77.36%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_25612" [label=0; weight=0; penwidth=0.4; color = 5];
+	"event_37177" -> "eventhandling_31" [label=24; weight=24; penwidth=0.3; color = 3]
 	"annotation_32" -> "eventhandling_31" [label=20; weight=20; penwidth=0.3; color = 3]
-	"configuration_37184" -> "event_37183" [label=14; weight=14; penwidth=0.3; color = 3]
+	"configuration_37178" -> "event_37177" [label=14; weight=14; penwidth=0.3; color = 3]
 	"configuration_54" -> "eventhandling_31" [label=12; weight=12; penwidth=0.3; color = 3]
-	"event_37183" -> "annotation_25604" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_43549" -> "annotation_32428" [label=9; weight=9; penwidth=0.3; color = 3]
-	"annotation_32428" -> "annotation_25604" [label=8; weight=8; penwidth=0.3; color = 3]
-	"jpa_43546" -> "conversion_23897" [label=8; weight=8; penwidth=0.3; color = 3]
+	"event_37177" -> "annotation_25604" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_43547" -> "annotation_32422" [label=9; weight=9; penwidth=0.3; color = 3]
+	"annotation_32422" -> "annotation_25604" [label=8; weight=8; penwidth=0.3; color = 3]
+	"jpa_43544" -> "conversion_23897" [label=8; weight=8; penwidth=0.3; color = 3]
 	"configuration_78" -> "configuration_54" [label=7; weight=7; penwidth=0.3; color = 3]
 	"eventhandling_31" -> "sequencing_69" [label=7; weight=7; penwidth=0.3; color = 3]
-	"jpa_43546" -> "eventhandling_31" [label=7; weight=7; penwidth=0.3; color = 3]
-	"configuration_43549" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
+	"jpa_43544" -> "eventhandling_31" [label=7; weight=7; penwidth=0.3; color = 3]
+	"configuration_43547" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
 	"eventhandling_31" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
 	"eventhandling_31" -> "infra_25612" [label=6; weight=6; penwidth=0.3; color = 3]
-	"reflection_43533" -> "annotation_25604" [label=5; weight=5; penwidth=0.3; color = 3]
-	"annotation_32428" -> "annotation_32426" [label=4; weight=4; penwidth=0.3; color = 3]
+	"reflection_43531" -> "annotation_25604" [label=5; weight=5; penwidth=0.3; color = 3]
+	"annotation_32422" -> "annotation_32420" [label=4; weight=4; penwidth=0.3; color = 3]
 	"annotation_32" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "event_37183" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_78" -> "conversion_70" [label=4; weight=4; penwidth=0.3; color = 3]
+	"autoconfig_52294" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
+	"autoconfig_52294" -> "event_37177" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_78" -> "conversion_23897" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_43549" -> "annotation_32426" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_54" -> "configuration_78" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_78" -> "conversion_70" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_43547" -> "annotation_32420" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_54" -> "annotation_32" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_54" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
-	"event_37183" -> "infra_25612" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_54" -> "configuration_78" [label=4; weight=4; penwidth=0.3; color = 3]
+	"event_37177" -> "infra_25612" [label=4; weight=4; penwidth=0.3; color = 3]
 	"eventhandling_31" -> "conversion_23897" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_32428" -> "conversion_70" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_32422" -> "conversion_70" [label=3; weight=3; penwidth=0.3; color = 3]
 	"annotation_32" -> "sequencing_69" [label=3; weight=3; penwidth=0.3; color = 3]
 	"configuration_78" -> "sequencing_69" [label=3; weight=3; penwidth=0.3; color = 3]
-	"annotation_32428" -> "infra_25612" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_32426" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "conversion_70" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_32422" -> "infra_25612" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_32420" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
+	"autoconfig_52294" -> "conversion_70" [label=2; weight=2; penwidth=0.3; color = 3]
 	"configuration_78" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_43549" -> "conversion_70" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_43549" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_37184" -> "conversion_70" [label=2; weight=2; penwidth=0.3; color = 3]
-	"jpa_43546" -> "annotation_25604" [label=2; weight=2; penwidth=0.3; color = 3]
-	"reflection_43533" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_32428" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_32426" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43547" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_43547" -> "conversion_70" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_37178" -> "conversion_70" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_43544" -> "annotation_25604" [label=2; weight=2; penwidth=0.3; color = 3]
+	"reflection_43531" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_32422" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
 	"annotation_32" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_43541" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_43541" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_43541" -> "annotation_32" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "configuration_37184" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43549" -> "configuration_54" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43549" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43549" -> "configuration_78" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_32420" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_43539" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_43539" -> "annotation_32" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_43539" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"autoconfig_52294" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
+	"autoconfig_52294" -> "configuration_37178" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43547" -> "configuration_54" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43547" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43547" -> "configuration_78" [label=1; weight=1; penwidth=0.3; color = 3]
 	"configuration_54" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_70" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_70" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_23897" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_23897" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_43546" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_43544" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
 	"sequencing_69" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"sequencing_69" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_32426" -> "annotation_32" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_43549" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_37184" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
+	"annotation_32420" -> "annotation_32" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_43547" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_37178" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
 	"conversion_70" -> "infra_25612" [label=0; weight=0; penwidth=0.3; color = 3]
-	"sequencing_69" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
 	"sequencing_69" -> "conversion_70" [label=0; weight=0; penwidth=0.3; color = 3]
+	"sequencing_69" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
 }

@@ -60,15 +60,15 @@ Useful to verify that the embedding pipeline ran end-to-end and that the propert
 
 | nodeLabels | nodeName | embeddingDimensions | communityLeidenId | pageRankScore |
 | --- | --- | --- | --- | --- |
-| ["Type","Java","GenericDeclaration","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference | 64 | 2 | 38.1067562581865 |
-| ["Type","Java","GenericDeclaration","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.Context$ResourceKey | 64 | 0 | 25.695315350029492 |
-| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReflectionUtils$VarMap | 64 | 5 | 20.61057060483179 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 64 | 0 | 20.373970759587547 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.Message | 64 | 3 | 18.310239667997774 |
-| ["Package","Java"] | org.axonframework.common | 32 | 0 | 13.242623340767226 |
-| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference$2 | 64 | 2 | 13.106286591971658 |
-| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference$1 | 64 | 2 | 13.106286591971658 |
-| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.infra.ComponentDescriptor | 64 | 1 | 11.531595429308192 |
+| ["Type","Java","GenericDeclaration","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference | 64 | 2 | 38.10675625818649 |
+| ["Type","Java","GenericDeclaration","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.Context$ResourceKey | 64 | 0 | 25.6953153500295 |
+| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReflectionUtils$VarMap | 64 | 6 | 20.610570604831786 |
+| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 64 | 0 | 20.37397075958755 |
+| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.messaging.core.Message | 64 | 1 | 18.310239667997767 |
+| ["Package","Java"] | org.axonframework.common | 32 | 2 | 13.242623340767226 |
+| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference$2 | 64 | 2 | 13.106286591971656 |
+| ["Type","Java","Class","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.TypeReference$1 | 64 | 2 | 13.106286591971656 |
+| ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.infra.ComponentDescriptor | 64 | 4 | 11.53159542930819 |
 | ["Type","Java","Interface","InternalJavaType","ConnectedInternalJavaType"] | org.axonframework.common.infra.DescribableComponent | 64 | 7 | 11.158058267108016 |
 
 ---

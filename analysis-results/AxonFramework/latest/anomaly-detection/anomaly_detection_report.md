@@ -34,12 +34,12 @@ The goal is to detect potential **software quality, design, and architecture iss
 
 | Abstraction Level | Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- | --- |
-| Type,Java,Interface | 430 | 36 | 3 | 0 |
-| Type,Java,Class | 857 | 21 | 5 | 0 |
+| Type,Java,Interface | 430 | 35 | 4 | 0 |
+| Type,Java,Class | 857 | 24 | 5 | 0 |
 | Package,Java | 172 | 8 | 8 | 3 |
-| Type,Java,Record | 75 | 5 | 1 | 0 |
-| Type,Java,Class,Throwable | 43 | 3 | 1 | 0 |
-| Type,Java,Annotation | 47 | 1 | 0 | 0 |
+| Type,Java,Class,Throwable | 43 | 3 | 0 | 0 |
+| Type,Java,Record | 75 | 2 | 0 | 0 |
+| Type,Java,Annotation | 47 | 2 | 1 | 0 |
 | Type,Java,Enum | 18 | 0 | 0 | 0 |
 | Artifact,Jar,Archive,Zip,Java | 10 | 0 | 0 | 0 |
 
@@ -75,37 +75,37 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 | Feature | Mean absolute SHAP value |
 | --- | --- |
-| *Node embeddings aggregated* | 0.031001 |
-| pageRank | 0.019822 |
-| articleRank | 0.018039 |
-| pageToArticleRankDifference | 0.016507 |
-| incomingDependencies | 0.009343 |
-| topologicalComponentLayer | 0.007143 |
-| localClusteringCoefficient | 0.004980 |
-| betweenness | 0.004234 |
-| nodeEmbeddingPCA_1 | 0.004140 |
-| degree | 0.004119 |
-| nodeEmbeddingPCA_19 | 0.003370 |
+| *Node embeddings aggregated* | 0.030610 |
+| pageToArticleRankDifference | 0.018732 |
+| pageRank | 0.018453 |
+| articleRank | 0.016867 |
+| localClusteringCoefficient | 0.009219 |
+| incomingDependencies | 0.007591 |
+| topologicalComponentLayer | 0.006074 |
+| nodeEmbeddingPCA_14 | 0.005301 |
+| nodeEmbeddingPCA_19 | 0.004668 |
+| degree | 0.004331 |
+| betweenness | 0.004116 |
 
 #### Archetype Distribution
 
 | Archetype | Count | Max. Score | Model Status | Examples |
 | --- | --- | --- | --- | --- |
-| Bridge | 8 | 0.0453 | Anomalous | org.axonframework.common.annotation, org.axonframework.messaging.core, org.axonframework.common.tx |
-| Outlier | 3 | -0.039 | Typical | org.axonframework.eventsourcing.snapshot.inmemory, org.axonframework.messaging.eventhandling.conversion, org.axonframework.update.detection |
+| Bridge | 8 | 0.0558 | Anomalous | org.axonframework.common.annotation, org.axonframework.messaging.core, org.axonframework.common |
+| Outlier | 3 | -0.0481 | Typical | org.axonframework.eventsourcing.snapshot.inmemory, org.axonframework.messaging.eventhandling.conversion, org.axonframework.update.detection |
 
 #### Top anomalies with their local contributing features (via SHAP)
 
 | Name | Contained in | Anomaly Score | Archetypes | Top Feature 1 | Top Feature 1 SHAP | Top Feature 2 | Top Feature 2 SHAP | Top Feature 3 | Top Feature 3 SHAP | Model Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| org.axonframework.common.annotation | axon-common-5.4.2.jar | 0.0453 | Bridge, Outlier | pageRank | -0.1862 | articleRank | -0.1549 | pageToArticleRankDifference | -0.1492 | Anomalous |
-| org.axonframework.messaging.core | axon-messaging-5.4.2.jar | 0.0211 | Bridge, Outlier | pageRank | -0.2047 | articleRank | -0.1658 | pageToArticleRankDifference | -0.1529 | Anomalous |
-| org.axonframework.common.tx | axon-common-5.4.2.jar | 0.0178 | Bridge, Outlier | nodeEmbeddingPCA_1 | -0.1005 | nodeEmbeddingPCA_8 | -0.0892 | nodeEmbeddingPCA_10 | -0.0811 | Anomalous |
-| org.axonframework.conversion | axon-conversion-5.4.2.jar | 0.0104 | Bridge, Outlier | pageRank | -0.1967 | articleRank | -0.1646 | pageToArticleRankDifference | -0.1509 | Anomalous |
-| org.axonframework.messaging.eventhandling.processing.streaming.token | axon-messaging-5.4.2.jar | 0.002 | Bridge, Outlier | incomingDependencies | -0.1139 | articleRank | -0.0648 | pageRank | -0.0596 | Anomalous |
-| org.axonframework.messaging.core.annotation | axon-messaging-5.4.2.jar | 0.0016 | Bridge, Outlier | pageRank | -0.1178 | articleRank | -0.1106 | betweenness | -0.1057 | Anomalous |
-| org.axonframework.common | axon-common-5.4.2.jar | 0.0006 | Bridge, Outlier | pageRank | -0.209 | articleRank | -0.1736 | pageToArticleRankDifference | -0.1583 | Anomalous |
-| org.axonframework.messaging.core.unitofwork | axon-messaging-5.4.2.jar | 0.0001 | Bridge, Outlier | pageRank | -0.2019 | articleRank | -0.1695 | pageToArticleRankDifference | -0.1597 | Anomalous |
+| org.axonframework.common.annotation | axon-common-5.4.2.jar | 0.0558 | Bridge, Outlier | pageRank | -0.1804 | pageToArticleRankDifference | -0.1621 | articleRank | -0.1551 | Anomalous |
+| org.axonframework.messaging.core | axon-messaging-5.4.2.jar | 0.0385 | Bridge, Outlier | pageRank | -0.1924 | pageToArticleRankDifference | -0.1757 | articleRank | -0.1706 | Anomalous |
+| org.axonframework.common | axon-common-5.4.2.jar | 0.0135 | Bridge, Outlier | pageRank | -0.1925 | pageToArticleRankDifference | -0.1832 | articleRank | -0.1663 | Anomalous |
+| org.axonframework.messaging.core.annotation | axon-messaging-5.4.2.jar | 0.0133 | Bridge, Outlier | articleRank | -0.1105 | betweenness | -0.1097 | pageRank | -0.1042 | Anomalous |
+| org.axonframework.conversion | axon-conversion-5.4.2.jar | 0.0114 | Bridge, Outlier | pageRank | -0.1808 | pageToArticleRankDifference | -0.1768 | articleRank | -0.1692 | Anomalous |
+| org.axonframework.common.io | axon-common-5.4.2.jar | 0.0022 | Bridge, Outlier | nodeEmbeddingPCA_17 | -0.0763 | nodeEmbeddingPCA_19 | -0.0753 | pageToArticleRankDifference | -0.0726 | Anomalous |
+| org.axonframework.messaging.core.unitofwork | axon-messaging-5.4.2.jar | 0.0003 | Bridge, Outlier | pageRank | -0.1904 | pageToArticleRankDifference | -0.1766 | articleRank | -0.1685 | Anomalous |
+| org.axonframework.messaging.eventhandling.processing.streaming.token | axon-messaging-5.4.2.jar | 0.0002 | Bridge, Outlier | incomingDependencies | -0.1093 | articleRank | -0.067 | pageRank | -0.0573 | Anomalous |
 
 #### Visualizations
 
@@ -210,48 +210,48 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 | Feature | Mean absolute SHAP value |
 | --- | --- |
-| *Node embeddings aggregated* | 0.024457 |
-| pageRank | 0.019787 |
-| articleRank | 0.017463 |
-| pageToArticleRankDifference | 0.014133 |
-| incomingDependencies | 0.008123 |
-| degree | 0.007101 |
-| betweenness | 0.005435 |
-| topologicalComponentLayer | 0.004905 |
-| localClusteringCoefficient | 0.002348 |
-| nodeEmbeddingPCA_27 | 0.001925 |
-| nodeEmbeddingPCA_32 | 0.001765 |
+| *Node embeddings aggregated* | 0.035007 |
+| articleRank | 0.016937 |
+| pageRank | 0.015285 |
+| pageToArticleRankDifference | 0.011486 |
+| degree | 0.008016 |
+| incomingDependencies | 0.007782 |
+| topologicalComponentLayer | 0.005455 |
+| betweenness | 0.004749 |
+| localClusteringCoefficient | 0.002737 |
+| nodeEmbeddingPCA_31 | 0.002326 |
+| nodeEmbeddingPCA_21 | 0.001994 |
 
 #### Archetype Distribution
 
 | Archetype | Count | Max. Score | Model Status | Examples |
 | --- | --- | --- | --- | --- |
-| Bridge | 10 | 0.0252 | Anomalous | org.axonframework.common.TypeReflectionUtils$VarMap$ParameterizedTypeImpl, org.axonframework.common.TypeReflectionUtils$VarMap$UnresolvedTypeVariableException, org.axonframework.test.fixture.AxonTestPhase$Then |
+| Bridge | 10 | 0.0159 | Anomalous | org.axonframework.common.caching.Cache, org.axonframework.test.util.RecordingMessageMonitor$1, org.axonframework.test.util.MessageMonitorReport$Report |
 
 #### Top anomalies with their local contributing features (via SHAP)
 
 | Name | Contained in | Anomaly Score | Archetypes | Top Feature 1 | Top Feature 1 SHAP | Top Feature 2 | Top Feature 2 SHAP | Top Feature 3 | Top Feature 3 SHAP | Model Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| org.axonframework.messaging.core.Message | axon-messaging-5.4.2.jar | 0.0863 | Bridge, Outlier | pageRank | -0.2093 | articleRank | -0.1718 | pageToArticleRankDifference | -0.1486 | Anomalous |
-| org.axonframework.messaging.core.unitofwork.ProcessingContext | axon-messaging-5.4.2.jar | 0.0862 | Bridge, Outlier | pageRank | -0.1999 | articleRank | -0.1786 | pageToArticleRankDifference | -0.1534 | Anomalous |
-| org.axonframework.messaging.core.MessageStream | axon-messaging-5.4.2.jar | 0.0837 | Bridge, Outlier | pageRank | -0.2075 | articleRank | -0.1922 | betweenness | -0.1393 | Anomalous |
-| org.axonframework.common.TypeReference | axon-common-5.4.2.jar | 0.0758 | Bridge, Outlier | pageRank | -0.2162 | articleRank | -0.1814 | pageToArticleRankDifference | -0.1521 | Anomalous |
-| org.axonframework.messaging.eventstreaming.EventCriteria | axon-messaging-5.4.2.jar | 0.0724 | Bridge, Outlier | articleRank | -0.2279 | pageRank | -0.207 | pageToArticleRankDifference | -0.137 | Anomalous |
-| org.axonframework.conversion.Converter | axon-conversion-5.4.2.jar | 0.0695 | Bridge, Outlier | pageRank | -0.2344 | articleRank | -0.2208 | pageToArticleRankDifference | -0.1631 | Anomalous |
-| org.axonframework.common.infra.DescribableComponent | axon-common-5.4.2.jar | 0.0652 | Bridge, Outlier | pageRank | -0.2356 | articleRank | -0.2124 | pageToArticleRankDifference | -0.1726 | Anomalous |
-| org.axonframework.common.infra.ComponentDescriptor | axon-common-5.4.2.jar | 0.0617 | Bridge, Outlier | pageRank | -0.232 | articleRank | -0.2099 | pageToArticleRankDifference | -0.1729 | Anomalous |
-| org.axonframework.common.annotation.Internal | axon-common-5.4.2.jar | 0.061 | Bridge, Outlier | pageRank | -0.2343 | articleRank | -0.2098 | pageToArticleRankDifference | -0.1631 | Anomalous |
-| org.axonframework.messaging.core.Context$ResourceKey | axon-messaging-5.4.2.jar | 0.0583 | Bridge, Outlier | pageRank | -0.2316 | articleRank | -0.2099 | pageToArticleRankDifference | -0.1702 | Anomalous |
-| org.axonframework.common.ReflectionUtils | axon-common-5.4.2.jar | 0.0533 | Bridge, Outlier | pageRank | -0.1876 | betweenness | -0.1679 | articleRank | -0.1531 | Anomalous |
-| org.axonframework.messaging.core.QualifiedName | axon-messaging-5.4.2.jar | 0.0523 | Bridge, Outlier | pageRank | -0.1946 | articleRank | -0.1907 | betweenness | -0.1291 | Anomalous |
-| org.axonframework.common.AxonException | axon-common-5.4.2.jar | 0.0515 | Bridge, Outlier | pageRank | -0.2625 | articleRank | -0.2275 | pageToArticleRankDifference | -0.2071 | Anomalous |
-| org.axonframework.messaging.core.MessageType | axon-messaging-5.4.2.jar | 0.0465 | Bridge, Outlier | articleRank | -0.2099 | pageRank | -0.1835 | betweenness | -0.1552 | Anomalous |
-| org.axonframework.messaging.core.Metadata | axon-messaging-5.4.2.jar | 0.0455 | Bridge, Outlier | articleRank | -0.2276 | pageRank | -0.2258 | pageToArticleRankDifference | -0.1732 | Anomalous |
-| org.axonframework.common.TypeReflectionUtils | axon-common-5.4.2.jar | 0.0421 | Bridge, Outlier | pageRank | -0.2238 | pageToArticleRankDifference | -0.165 | betweenness | -0.1338 | Anomalous |
-| org.axonframework.messaging.core.Context | axon-messaging-5.4.2.jar | 0.0415 | Bridge, Outlier | pageRank | -0.2444 | articleRank | -0.2155 | pageToArticleRankDifference | -0.1793 | Anomalous |
-| org.axonframework.messaging.core.MessageStream$Empty | axon-messaging-5.4.2.jar | 0.041 | Bridge, Outlier | articleRank | -0.227 | degree | -0.1885 | incomingDependencies | -0.1444 | Anomalous |
-| org.axonframework.messaging.core.MessageStream$Single | axon-messaging-5.4.2.jar | 0.0404 | Bridge, Outlier | articleRank | -0.2602 | pageRank | -0.2224 | degree | -0.133 | Anomalous |
-| org.axonframework.common.AxonNonTransientException | axon-common-5.4.2.jar | 0.0395 | Bridge, Outlier | pageRank | -0.2605 | articleRank | -0.2313 | pageToArticleRankDifference | -0.2092 | Anomalous |
+| org.axonframework.messaging.core.unitofwork.ProcessingContext | axon-messaging-5.4.2.jar | 0.1047 | Bridge, Outlier | pageRank | -0.202 | articleRank | -0.1846 | pageToArticleRankDifference | -0.1579 | Anomalous |
+| org.axonframework.common.TypeReference | axon-common-5.4.2.jar | 0.1003 | Bridge, Outlier | pageRank | -0.2053 | articleRank | -0.1871 | pageToArticleRankDifference | -0.17 | Anomalous |
+| org.axonframework.messaging.core.MessageStream | axon-messaging-5.4.2.jar | 0.0948 | Bridge, Outlier | articleRank | -0.2077 | pageRank | -0.2023 | degree | -0.156 | Anomalous |
+| org.axonframework.messaging.core.Message | axon-messaging-5.4.2.jar | 0.0869 | Bridge, Outlier | pageRank | -0.2008 | articleRank | -0.1815 | pageToArticleRankDifference | -0.1606 | Anomalous |
+| org.axonframework.common.annotation.Internal | axon-common-5.4.2.jar | 0.082 | Bridge, Outlier | pageRank | -0.2082 | articleRank | -0.1899 | pageToArticleRankDifference | -0.1591 | Anomalous |
+| org.axonframework.messaging.core.Context$ResourceKey | axon-messaging-5.4.2.jar | 0.0774 | Bridge, Outlier | pageRank | -0.2036 | articleRank | -0.1861 | pageToArticleRankDifference | -0.1656 | Anomalous |
+| org.axonframework.common.AxonException | axon-common-5.4.2.jar | 0.0702 | Bridge, Outlier | pageRank | -0.2612 | pageToArticleRankDifference | -0.2285 | articleRank | -0.2129 | Anomalous |
+| org.axonframework.conversion.Converter | axon-conversion-5.4.2.jar | 0.0663 | Bridge, Outlier | pageRank | -0.212 | articleRank | -0.1929 | pageToArticleRankDifference | -0.1601 | Anomalous |
+| org.axonframework.common.infra.ComponentDescriptor | axon-common-5.4.2.jar | 0.0627 | Bridge, Outlier | pageRank | -0.2089 | articleRank | -0.1902 | pageToArticleRankDifference | -0.1683 | Anomalous |
+| org.axonframework.common.TypeReflectionUtils$VarMap | axon-common-5.4.2.jar | 0.0593 | Bridge, Outlier | pageRank | -0.3085 | pageToArticleRankDifference | -0.2745 | topologicalComponentLayer | -0.153 | Anomalous |
+| org.axonframework.common.TypeReflectionUtils | axon-common-5.4.2.jar | 0.0593 | Bridge, Outlier | pageRank | -0.2493 | pageToArticleRankDifference | -0.223 | topologicalComponentLayer | -0.1343 | Anomalous |
+| org.axonframework.common.infra.DescribableComponent | axon-common-5.4.2.jar | 0.0568 | Bridge, Outlier | pageRank | -0.2097 | articleRank | -0.1987 | pageToArticleRankDifference | -0.1777 | Anomalous |
+| org.axonframework.messaging.core.QualifiedName | axon-messaging-5.4.2.jar | 0.0515 | Bridge, Outlier | articleRank | -0.2017 | pageRank | -0.1842 | degree | -0.1348 | Anomalous |
+| org.axonframework.messaging.eventhandling.processing.streaming.token.TrackingToken | axon-messaging-5.4.2.jar | 0.0489 | Bridge, Outlier | articleRank | -0.2336 | pageRank | -0.186 | degree | -0.1724 | Anomalous |
+| org.axonframework.messaging.core.Context | axon-messaging-5.4.2.jar | 0.0453 | Bridge, Outlier | pageRank | -0.2581 | pageToArticleRankDifference | -0.2213 | articleRank | -0.2205 | Anomalous |
+| org.axonframework.messaging.eventhandling.EventMessage | axon-messaging-5.4.2.jar | 0.0452 | Bridge, Outlier | articleRank | -0.2189 | pageRank | -0.191 | degree | -0.1552 | Anomalous |
+| org.axonframework.messaging.core.Metadata | axon-messaging-5.4.2.jar | 0.0443 | Bridge, Outlier | pageRank | -0.2148 | articleRank | -0.201 | pageToArticleRankDifference | -0.1692 | Anomalous |
+| org.axonframework.common.TypeReflectionUtils$VarMap$UnresolvedTypeVariableException | axon-common-5.4.2.jar | 0.0441 | Bridge, Outlier | pageRank | -0.3099 | pageToArticleRankDifference | -0.2779 | topologicalComponentLayer | -0.1573 | Anomalous |
+| org.axonframework.common.TypeReflectionUtils$VarMap$ParameterizedTypeImpl | axon-common-5.4.2.jar | 0.0399 | Bridge, Outlier | pageRank | -0.3088 | pageToArticleRankDifference | -0.2717 | topologicalComponentLayer | -0.153 | Anomalous |
+| org.axonframework.common.configuration.Configuration | axon-common-5.4.2.jar | 0.0386 | Bridge, Outlier | pageRank | -0.2158 | articleRank | -0.1982 | degree | -0.1561 | Anomalous |
 
 #### Visualizations
 

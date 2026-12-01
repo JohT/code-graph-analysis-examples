@@ -14,13 +14,13 @@ strict digraph TopOutlier2 {
 
 	graph   [label="Top Rank #2 Java Package Outlier\norg.axonframework.update.detection\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
 	central [label="🧩 outlier #2\ndetection"];
-	"update_42556"  [label = "update\n(100.0%)"; penwidth = 2; ]; "update_42556" -> central [label=8; weight=8; penwidth=0.5];
-	"api_42559"  [label = "api\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "api_42559" [label=8; weight=8; penwidth=0.5; color = 5];
+	"update_42549"  [label = "update\n(100.0%)"; penwidth = 2; ]; "update_42549" -> central [label=8; weight=8; penwidth=0.5];
+	"api_42552"  [label = "api\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "api_42552" [label=8; weight=8; penwidth=0.5; color = 5];
 	"annotation_25604"  [shape = "circle"; height=1.8; label = "annotation\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_25604" [label=5; weight=5; penwidth=0.5; color = 5];
-	"common_25602"  [label = "common\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_25602" [label=1; weight=1; penwidth=0.4; color = 5];
-	"update_42556" -> "api_42559" [label=57; weight=57; penwidth=0.3; color = 3]
-	"api_42559" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
+	"common_25602"  [label = "common\n(87.32%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_25602" [label=1; weight=1; penwidth=0.4; color = 5];
+	"update_42549" -> "api_42552" [label=57; weight=57; penwidth=0.3; color = 3]
+	"api_42552" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
 	"annotation_25604" -> "common_25602" [label=5; weight=5; penwidth=0.3; color = 3]
-	"update_42556" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
-	"update_42556" -> "common_25602" [label=1; weight=1; penwidth=0.3; color = 3]
+	"update_42549" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
+	"update_42549" -> "common_25602" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -12,15 +12,27 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 Java Type Bridge\norg.axonframework.eventsourcing.snapshot.api.EvolutionResult\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nEvolutionResult"];
-	"SnapshotPolicy_45068" [label = "SnapshotPolicy"; ]; "SnapshotPolicy_45068" -> central [label=5; weight=5; penwidth=0.5];
-	"SnapshottingEntityLifecycleHandler_45088" [label = "SnapshottingEntityLifecycleHandler"; ]; "SnapshottingEntityLifecycleHandler_45088" -> central [label=2; weight=2; penwidth=0.4];
-	"SnapshotPolicy$1_45126" [label = "SnapshotPolicy$\n1"; ]; "SnapshotPolicy$1_45126" -> central [label=1; weight=1; penwidth=0.4];
-	"SnapshotPolicy$2_45125" [label = "SnapshotPolicy$\n2"; ]; "SnapshotPolicy$2_45125" -> central [label=1; weight=1; penwidth=0.4];
-	"SnapshotPolicy$2_45125" -> "SnapshotPolicy_45068" [label=8; weight=8; penwidth=0.3; color = 3]
-	"SnapshottingEntityLifecycleHandler_45088" -> "SnapshotPolicy_45068" [label=5; weight=5; penwidth=0.3; color = 3]
-	"SnapshotPolicy_45068" -> "SnapshotPolicy$1_45126" [label=2; weight=2; penwidth=0.3; color = 3]
-	"SnapshotPolicy_45068" -> "SnapshotPolicy$2_45125" [label=2; weight=2; penwidth=0.3; color = 3]
-	"SnapshotPolicy$1_45126" -> "SnapshotPolicy_45068" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 Java Type Bridge\norg.axonframework.test.util.MessageMonitorReport$Report\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nMessageMonitorReport$Report"];
+	"MessageMonitorReport_51089" [label = "MessageMonitorReport"; ]; "MessageMonitorReport_51089" -> central [label=8; weight=8; penwidth=0.5];
+	"MessageMonitorReport$Report$Failure_51453" [label = "MessageMonitorReport$\nReport$\nFailure"; ]; "MessageMonitorReport$Report$Failure_51453" -> central [label=2; weight=2; penwidth=0.4];
+	"MessageMonitorReport$Report$Ignored_51452" [label = "MessageMonitorReport$\nReport$\nIgnored"; ]; "MessageMonitorReport$Report$Ignored_51452" -> central [label=2; weight=2; penwidth=0.4];
+	"MessageMonitorReport$Report$Success_51451" [label = "MessageMonitorReport$\nReport$\nSuccess"; ]; "MessageMonitorReport$Report$Success_51451" -> central [label=2; weight=2; penwidth=0.4];
+	"RecordingMessageMonitor$1_51080" [label = "RecordingMessageMonitor$\n1"; ]; "RecordingMessageMonitor$1_51080" -> central [label=1; weight=1; penwidth=0.4];
+	"Message_99" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_99" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Failure_51453" [label = "MessageMonitorReport$\nReport$\nFailure"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Ignored_51452" [label = "MessageMonitorReport$\nReport$\nIgnored"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Success_51451" [label = "MessageMonitorReport$\nReport$\nSuccess"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Ignored_51452" [label=7; weight=7; penwidth=0.3; color = 3]
+	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Failure_51453" [label=7; weight=7; penwidth=0.3; color = 3]
+	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Success_51451" [label=7; weight=7; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor$1_51080" -> "MessageMonitorReport_51089" [label=6; weight=6; penwidth=0.3; color = 3]
+	"MessageMonitorReport_51089" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Failure_51453" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Ignored_51452" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Success_51451" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor$1_51080" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor$1_51080" -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor$1_51080" -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor$1_51080" -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.3; color = 3]
 }

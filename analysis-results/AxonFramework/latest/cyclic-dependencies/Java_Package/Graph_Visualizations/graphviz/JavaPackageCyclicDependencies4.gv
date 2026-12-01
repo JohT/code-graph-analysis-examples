@@ -20,8 +20,8 @@ strict digraph cycle {
 "Command" [label="Command"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "AnnotatedCommandHandlingComponent" [label="AnnotatedCommandHandlingComponent"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "CommandHandler" [label="CommandHandler"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"MethodCommandHandlerDefinition$MethodCommandHandlingMember" [label="MethodCommandHandlerDefinition$MethodCommandHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "CommandDispatcherParameterResolverFactory$1" [label="CommandDispatcherParameterResolverFactory$1"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"MethodCommandHandlerDefinition$MethodCommandHandlingMember" [label="MethodCommandHandlerDefinition$MethodCommandHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "MethodCommandHandlerDefinition" [label="MethodCommandHandlerDefinition"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "CommandDispatcherParameterResolverFactoryConfigurationEnhancer" [label="CommandDispatcherParameterResolverFactoryConfigurationEnhancer"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "CommandHandlingMember" [label="CommandHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
@@ -61,10 +61,10 @@ strict digraph cycle {
 "MethodCommandHandlerDefinition$MethodCommandHandlingMember" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "CommandHandler" -> "MessageHandler" [color="#90CAF9"; penwidth="0.7"];
 "AnnotatedCommandHandlingComponent" -> "HandlerDefinition" [color="#90CAF9"; penwidth="0.7"];
+"CommandDispatcherParameterResolverFactory$1" -> "ParameterResolver" [color="#90CAF9"; penwidth="0.7"];
+"CommandHandlingMember" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "AnnotatedCommandHandlingComponent" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
 "MethodCommandHandlerDefinition$MethodCommandHandlingMember" -> "WrappedMessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
-"CommandHandlingMember" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "CommandDispatcherParameterResolverFactory" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
-"CommandDispatcherParameterResolverFactory$1" -> "ParameterResolver" [color="#90CAF9"; penwidth="0.7"];
 "HandlerTypeResolver" -> "CommandHandler" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }

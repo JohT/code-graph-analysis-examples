@@ -12,14 +12,22 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Type Bridge\norg.axonframework.update.configuration.PropertyFileUsagePropertyProvider\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nPropertyFileUsagePropertyProvider"];
-	"UsagePropertyProvider_42575" [label = "UsagePropertyProvider"; ]; "UsagePropertyProvider_42575" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultUsagePropertyProvider_43306" [label = "DefaultUsagePropertyProvider"; color = 5; fillcolor = 1; ]; central -> "DefaultUsagePropertyProvider_43306" [label=4; weight=4; penwidth=0.5; color = 5];
-	"Internal_26226" [label = "Internal"; color = 5; fillcolor = 1; ]; central -> "Internal_26226" [label=1; weight=1; penwidth=0.4; color = 5];
-	"UsagePropertyProvider_42575" [label = "UsagePropertyProvider"; color = 5; fillcolor = 1; ]; central -> "UsagePropertyProvider_42575" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DefaultUsagePropertyProvider_43306" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultUsagePropertyProvider_43306" -> "UsagePropertyProvider_42575" [label=1; weight=1; penwidth=0.3; color = 3]
-	"UsagePropertyProvider_42575" -> "DefaultUsagePropertyProvider_43306" [label=1; weight=1; penwidth=0.3; color = 3]
-	"UsagePropertyProvider_42575" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Type Bridge\nio.axoniq.framework.axonserver.connector.event.PersistentStreamConnection$SegmentConnection$RetryState\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nPersistentStreamConnection$SegmentConnection$RetryState"];
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label = "PersistentStreamConnection$\nSegmentConnection$\nProcessingState"; ]; "PersistentStreamConnection$SegmentConnection$ProcessingState_39885" -> central [label=3; weight=3; penwidth=0.4];
+	"PersistentStreamConnection_39628" [label = "PersistentStreamConnection"; ]; "PersistentStreamConnection_39628" -> central [label=1; weight=1; penwidth=0.4];
+	"PersistentStreamConnection$SegmentConnection_39626" [label = "PersistentStreamConnection$\nSegmentConnection"; ]; "PersistentStreamConnection$SegmentConnection_39626" -> central [label=1; weight=1; penwidth=0.4];
+	"PersistentStreamConnection$SegmentConnection_39626" [label = "PersistentStreamConnection$\nSegmentConnection"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentConnection_39626" [label=12; weight=12; penwidth=0.6; color = 5];
+	"PersistentStreamConnection_39628" [label = "PersistentStreamConnection"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection_39628" [label=5; weight=5; penwidth=0.5; color = 5];
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label = "PersistentStreamConnection$\nSegmentConnection$\nProcessingState"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label=3; weight=3; penwidth=0.4; color = 5];
+	"PersistentStreamConnection$SegmentState_39625" [label = "PersistentStreamConnection$\nSegmentState"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentState_39625" [label=2; weight=2; penwidth=0.4; color = 5];
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" -> "PersistentStreamConnection$SegmentConnection_39626" [label=27; weight=27; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" -> "PersistentStreamConnection_39628" [label=11; weight=11; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39626" -> "PersistentStreamConnection_39628" [label=10; weight=10; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39628" -> "PersistentStreamConnection$SegmentConnection_39626" [label=8; weight=8; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39626" -> "PersistentStreamConnection$SegmentState_39625" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39626" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" -> "PersistentStreamConnection$SegmentState_39625" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39628" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39628" -> "PersistentStreamConnection$SegmentState_39625" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -12,48 +12,13 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 Java Type Bridge\norg.axonframework.messaging.core.annotation.HandlerEnhancerDefinition\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nHandlerEnhancerDefinition"];
-	"MultiHandlerEnhancerDefinition_15481" [label = "MultiHandlerEnhancerDefinition"; ]; "MultiHandlerEnhancerDefinition_15481" -> central [label=16; weight=16; penwidth=0.6];
-	"HandlerEnhancerDefinitionUtils_15511" [label = "HandlerEnhancerDefinitionUtils"; ]; "HandlerEnhancerDefinitionUtils_15511" -> central [label=9; weight=9; penwidth=0.5];
-	"HierarchicalHandlerEnhancerDefinitionConfigurationEnhancer_15499" [label = "HierarchicalHandlerEnhancerDefinitionConfigurationEnhancer"; ]; "HierarchicalHandlerEnhancerDefinitionConfigurationEnhancer_15499" -> central [label=9; weight=9; penwidth=0.5];
-	"MultiHandlerDefinition_15486" [label = "MultiHandlerDefinition"; ]; "MultiHandlerDefinition_15486" -> central [label=7; weight=7; penwidth=0.5];
-	"ClasspathHandlerEnhancerDefinition_15484" [label = "ClasspathHandlerEnhancerDefinition"; ]; "ClasspathHandlerEnhancerDefinition_15484" -> central [label=4; weight=4; penwidth=0.5];
-	"HandlerDefinitionUtils_15510" [label = "HandlerDefinitionUtils"; ]; "HandlerDefinitionUtils_15510" -> central [label=4; weight=4; penwidth=0.5];
-	"HierarchicalHandlerDefinitionConfigurationEnhancer_15496" [label = "HierarchicalHandlerDefinitionConfigurationEnhancer"; ]; "HierarchicalHandlerDefinitionConfigurationEnhancer_15496" -> central [label=2; weight=2; penwidth=0.4];
-	"ClasspathHandlerDefinitionConfigurationEnhancer_15497" [label = "ClasspathHandlerDefinitionConfigurationEnhancer"; ]; "ClasspathHandlerDefinitionConfigurationEnhancer_15497" -> central [label=1; weight=1; penwidth=0.4];
-	"HandlerTimeoutConfigurationEnhancer_21940" [label = "HandlerTimeoutConfigurationEnhancer"; ]; "HandlerTimeoutConfigurationEnhancer_21940" -> central [label=1; weight=1; penwidth=0.4];
-	"HandlerTimeoutHandlerEnhancerDefinition_21938" [label = "HandlerTimeoutHandlerEnhancerDefinition"; ]; "HandlerTimeoutHandlerEnhancerDefinition_21938" -> central [label=1; weight=1; penwidth=0.4];
-	"MessageHandlerInterceptorDefinition_16699" [label = "MessageHandlerInterceptorDefinition"; ]; "MessageHandlerInterceptorDefinition_16699" -> central [label=1; weight=1; penwidth=0.4];
-	"MethodCommandHandlerDefinition_964" [label = "MethodCommandHandlerDefinition"; ]; "MethodCommandHandlerDefinition_964" -> central [label=1; weight=1; penwidth=0.4];
-	"MethodEventHandlerDefinition_4027" [label = "MethodEventHandlerDefinition"; ]; "MethodEventHandlerDefinition_4027" -> central [label=1; weight=1; penwidth=0.4];
-	"MethodQueryHandlerDefinition_11351" [label = "MethodQueryHandlerDefinition"; ]; "MethodQueryHandlerDefinition_11351" -> central [label=1; weight=1; penwidth=0.4];
-	"MethodSequencingPolicyEventHandlerDefinition_2630" [label = "MethodSequencingPolicyEventHandlerDefinition"; ]; "MethodSequencingPolicyEventHandlerDefinition_2630" -> central [label=1; weight=1; penwidth=0.4];
-	"ReplayAwareMessageHandlerWrapper_4031" [label = "ReplayAwareMessageHandlerWrapper"; ]; "ReplayAwareMessageHandlerWrapper_4031" -> central [label=1; weight=1; penwidth=0.4];
-	"TracingEventTagsHandlerEnhancerDefinition_45128" [label = "TracingEventTagsHandlerEnhancerDefinition"; ]; "TracingEventTagsHandlerEnhancerDefinition_45128" -> central [label=1; weight=1; penwidth=0.4];
-	"TracingHandlerEnhancerDefinition_22879" [label = "TracingHandlerEnhancerDefinition"; ]; "TracingHandlerEnhancerDefinition_22879" -> central [label=1; weight=1; penwidth=0.4];
-	"MessageHandlingMember_160" [label = "MessageHandlingMember"; color = 5; fillcolor = 1; ]; central -> "MessageHandlingMember_160" [label=2; weight=2; penwidth=0.4; color = 5];
-	"ClasspathHandlerEnhancerDefinition_15484" -> "MultiHandlerEnhancerDefinition_15481" [label=9; weight=9; penwidth=0.3; color = 3]
-	"HandlerTimeoutHandlerEnhancerDefinition_21938" -> "MessageHandlingMember_160" [label=8; weight=8; penwidth=0.3; color = 3]
-	"MethodEventHandlerDefinition_4027" -> "MessageHandlingMember_160" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MethodSequencingPolicyEventHandlerDefinition_2630" -> "MessageHandlingMember_160" [label=7; weight=7; penwidth=0.3; color = 3]
-	"TracingHandlerEnhancerDefinition_22879" -> "MessageHandlingMember_160" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MethodQueryHandlerDefinition_11351" -> "MessageHandlingMember_160" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ReplayAwareMessageHandlerWrapper_4031" -> "MessageHandlingMember_160" [label=6; weight=6; penwidth=0.3; color = 3]
-	"MessageHandlerInterceptorDefinition_16699" -> "MessageHandlingMember_160" [label=5; weight=5; penwidth=0.3; color = 3]
-	"MethodCommandHandlerDefinition_964" -> "MessageHandlingMember_160" [label=4; weight=4; penwidth=0.3; color = 3]
-	"TracingEventTagsHandlerEnhancerDefinition_45128" -> "MessageHandlingMember_160" [label=4; weight=4; penwidth=0.3; color = 3]
-	"HandlerDefinitionUtils_15510" -> "MultiHandlerDefinition_15486" [label=2; weight=2; penwidth=0.3; color = 3]
-	"HandlerTimeoutConfigurationEnhancer_21940" -> "HandlerTimeoutHandlerEnhancerDefinition_21938" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MultiHandlerDefinition_15486" -> "MessageHandlingMember_160" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MultiHandlerEnhancerDefinition_15481" -> "MessageHandlingMember_160" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ClasspathHandlerDefinitionConfigurationEnhancer_15497" -> "HandlerEnhancerDefinitionUtils_15511" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ClasspathHandlerDefinitionConfigurationEnhancer_15497" -> "HandlerDefinitionUtils_15510" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ClasspathHandlerDefinitionConfigurationEnhancer_15497" -> "ClasspathHandlerEnhancerDefinition_15484" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HandlerEnhancerDefinitionUtils_15511" -> "MultiHandlerEnhancerDefinition_15481" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HandlerTimeoutConfigurationEnhancer_21940" -> "HandlerEnhancerDefinitionUtils_15511" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HierarchicalHandlerDefinitionConfigurationEnhancer_15496" -> "MultiHandlerDefinition_15486" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HierarchicalHandlerEnhancerDefinitionConfigurationEnhancer_15499" -> "MultiHandlerEnhancerDefinition_15481" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MultiHandlerDefinition_15486" -> "MultiHandlerEnhancerDefinition_15481" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MultiHandlerDefinition_15486" -> "ClasspathHandlerEnhancerDefinition_15484" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 Java Type Bridge\norg.axonframework.common.caching.JCacheAdapter\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nJCacheAdapter"];
+	"Cache$EntryListener_27918" [label = "Cache$\nEntryListener"; color = 5; fillcolor = 1; ]; central -> "Cache$EntryListener_27918" [label=3; weight=3; penwidth=0.4; color = 5];
+	"JCacheAdapter$JCacheListenerAdapter_27971" [label = "JCacheAdapter$\nJCacheListenerAdapter"; color = 5; fillcolor = 1; ]; central -> "JCacheAdapter$JCacheListenerAdapter_27971" [label=3; weight=3; penwidth=0.4; color = 5];
+	"AbstractCacheAdapter_27970" [label = "AbstractCacheAdapter"; color = 5; fillcolor = 1; ]; central -> "AbstractCacheAdapter_27970" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Registration_27917" [label = "Registration"; color = 5; fillcolor = 1; ]; central -> "Registration_27917" [label=2; weight=2; penwidth=0.4; color = 5];
+	"JCacheAdapter$JCacheListenerAdapter_27971" -> "Cache$EntryListener_27918" [label=7; weight=7; penwidth=0.3; color = 3]
+	"AbstractCacheAdapter_27970" -> "Cache$EntryListener_27918" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AbstractCacheAdapter_27970" -> "Registration_27917" [label=4; weight=4; penwidth=0.3; color = 3]
 }
