@@ -12,12 +12,37 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Package Bridge\norg.axonframework.common.util\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nutil"];
-	"util_36375" [label = "util"; ]; "util_36375" -> central [label=10; weight=10; penwidth=0.5];
-	"annotation_57" [label = "annotation"; ]; "annotation_57" -> central [label=1; weight=1; penwidth=0.4];
-	"annotation_64" [label = "annotation"; ]; "annotation_64" -> central [label=1; weight=1; penwidth=0.4];
-	"io_24964" [label = "io"; color = 5; fillcolor = 1; ]; central -> "io_24964" [label=2; weight=2; penwidth=0.4; color = 5];
-	"annotation_57" -> "annotation_64" [label=21; weight=21; penwidth=0.3; color = 3]
-	"annotation_64" -> "annotation_57" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Package Bridge\norg.axonframework.common.tx\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\ntx"];
+	"jdbc_25605" [label = "jdbc"; ]; "jdbc_25605" -> central [label=5; weight=5; penwidth=0.5];
+	"jpa_25615" [label = "jpa"; ]; "jpa_25615" -> central [label=5; weight=5; penwidth=0.5];
+	"jdbc_45" [label = "jdbc"; ]; "jdbc_45" -> central [label=3; weight=3; penwidth=0.4];
+	"transaction_74" [label = "transaction"; ]; "transaction_74" -> central [label=3; weight=3; penwidth=0.4];
+	"jdbc_75" [label = "jdbc"; ]; "jdbc_75" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_76" [label = "jpa"; ]; "jpa_76" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_43546" [label = "jpa"; ]; "jpa_43546" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_46" [label = "jpa"; ]; "jpa_46" -> central [label=0; weight=0; penwidth=0.4];
+	"annotation_25604" [label = "annotation"; color = 5; fillcolor = 1; ]; central -> "annotation_25604" [label=2; weight=2; penwidth=0.4; color = 5];
+	"function_25617" [label = "function"; color = 5; fillcolor = 1; ]; central -> "function_25617" [label=1; weight=1; penwidth=0.4; color = 5];
+	"jdbc_45" -> "jdbc_25605" [label=36; weight=36; penwidth=0.3; color = 3]
+	"jpa_76" -> "jpa_25615" [label=6; weight=6; penwidth=0.3; color = 3]
+	"jdbc_75" -> "jdbc_25605" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_76" -> "transaction_74" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_43546" -> "jdbc_25605" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_43546" -> "annotation_25604" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jdbc_25605" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_45" -> "transaction_74" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_45" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_75" -> "function_25617" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_43546" -> "jpa_25615" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_43546" -> "transaction_74" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_46" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_46" -> "transaction_74" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_46" -> "function_25617" [label=1; weight=1; penwidth=0.3; color = 3]
+	"transaction_74" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_25605" -> "function_25617" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jdbc_75" -> "transaction_74" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jpa_25615" -> "function_25617" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jpa_76" -> "function_25617" [label=0; weight=0; penwidth=0.3; color = 3]
+	"transaction_74" -> "function_25617" [label=0; weight=0; penwidth=0.3; color = 3]
 }

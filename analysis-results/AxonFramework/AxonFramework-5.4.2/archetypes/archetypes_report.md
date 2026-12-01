@@ -16,19 +16,19 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Analyzed Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- |
-| 1652 | 24 | 23 | 7 |
+| 1652 | 16 | 21 | 4 |
 
 ### 1.2 Overview of Analyzed Structures
 
 | Abstraction Level | Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- | --- |
-| Package,Java | 172 | 10 | 10 | 5 |
-| Type,Java,Class | 857 | 8 | 3 | 1 |
-| Artifact,Jar,Archive,Zip,Java | 10 | 4 | 3 | 0 |
+| Type,Java,Class | 857 | 7 | 3 | 0 |
+| Package,Java | 172 | 5 | 10 | 4 |
 | Type,Java,Interface | 430 | 2 | 5 | 0 |
+| Type,Java,Class,Throwable | 43 | 1 | 0 | 0 |
+| Artifact,Jar,Archive,Zip,Java | 10 | 1 | 1 | 0 |
 | Type,Java,Record | 75 | 0 | 2 | 0 |
-| Type,Java,Annotation | 47 | 0 | 0 | 1 |
-| Type,Java,Class,Throwable | 43 | 0 | 0 | 0 |
+| Type,Java,Annotation | 47 | 0 | 0 | 0 |
 | Type,Java,Enum | 18 | 0 | 0 | 0 |
 
 ### 1.3 Overview Charts
@@ -53,8 +53,8 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 4 | 4 | /axon-common-5.4.2.jar, /axon-update-5.4.2.jar, /axon-test-5.4.2.jar |
-| Bottleneck | 3 | 3 | /axon-conversion-5.4.2.jar, /axon-modelling-5.4.2.jar, /axon-eventsourcing-5.4.2.jar |
+| Authority | 1 | 1 | /axon-common-5.4.2.jar |
+| Bottleneck | 1 | 1 | /axon-conversion-5.4.2.jar |
 
 #### Graph Visualizations
 
@@ -64,21 +64,11 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 ![TopBottleneck 1](./Java_Artifact/GraphVisualizations/TopBottleneck1.svg)
 
-![TopBottleneck 2](./Java_Artifact/GraphVisualizations/TopBottleneck2.svg)
-
-![TopBottleneck 3](./Java_Artifact/GraphVisualizations/TopBottleneck3.svg)
-
 ---
 
 ##### TopAuthority Graph Visualizations
 
 ![TopAuthority 1](./Java_Artifact/GraphVisualizations/TopAuthority1.svg)
-
-![TopAuthority 2](./Java_Artifact/GraphVisualizations/TopAuthority2.svg)
-
-![TopAuthority 3](./Java_Artifact/GraphVisualizations/TopAuthority3.svg)
-
-![TopAuthority 4](./Java_Artifact/GraphVisualizations/TopAuthority4.svg)
 
 --
 
@@ -88,9 +78,9 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 10 | 10 | org.axonframework.common, org.axonframework.messaging.core.interception.annotation, org.axonframework.common.tx |
+| Authority | 5 | 5 | org.axonframework.messaging.core.interception.annotation, org.axonframework.common.tx, org.axonframework.common.io |
 | Bottleneck | 10 | 10 | org.axonframework.messaging.core.annotation, org.axonframework.messaging.core, org.axonframework.messaging.core.sequencing |
-| Hub | 5 | 5 | org.axonframework.common.annotation, org.axonframework.common.infra, org.axonframework.messaging.core.unitofwork |
+| Hub | 4 | 4 | org.axonframework.common.annotation, org.axonframework.common.infra, org.axonframework.common |
 
 #### Graph Visualizations
 
@@ -105,8 +95,6 @@ The goal is to identify code that plays a distinctive structural role — such a
 ![TopHub 3](./Java_Package/GraphVisualizations/TopHub3.svg)
 
 ![TopHub 4](./Java_Package/GraphVisualizations/TopHub4.svg)
-
-![TopHub 5](./Java_Package/GraphVisualizations/TopHub5.svg)
 
 ---
 
@@ -146,19 +134,10 @@ The goal is to identify code that plays a distinctive structural role — such a
 | --- | --- | --- | --- |
 | Authority | 10 | 10 | org.axonframework.common.TypeReference, org.axonframework.common.TypeReflectionUtils$VarMap, org.axonframework.common.TypeReference$1 |
 | Bottleneck | 10 | 10 | org.axonframework.messaging.core.MessageStream, org.axonframework.messaging.core.Message, org.axonframework.messaging.core.unitofwork.ProcessingContext |
-| Hub | 2 | 2 | org.axonframework.common.AxonNonTransientException, org.axonframework.common.Priority |
 
 #### Graph Visualizations
 
 #### Graph Visualizations
-
-##### TopHub Graph Visualizations
-
-![TopHub 1](./Java_Type/GraphVisualizations/TopHub1.svg)
-
-![TopHub 2](./Java_Type/GraphVisualizations/TopHub2.svg)
-
----
 
 ##### TopBottleneck Graph Visualizations
 

@@ -1,0 +1,68 @@
+digraph MinimumFeedbackArcSet_Cycle_group_eventstore_SCC_89_Rank_nr2 {
+    rankdir=TB;
+    fontname="Arial";
+    graph [label="Cycle group eventstore (SCC 89, Rank #2) (SCC)\nMinimum Feedback Arc Set"; labelloc=t; fontsize=12; bgcolor="#F0F4F8"];
+    node [fontname="Arial"; shape=box; style=filled; fontsize=11; fontcolor="#1A1A1A"];
+    edge [fontname="Arial"; fontsize=9];
+
+    "org.axonframework.eventsourcing" [label="eventsourcing"; tooltip="org.axonframework.eventsourcing"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.eventsourcing.annotation" [label="annotation"; tooltip="org.axonframework.eventsourcing.annotation"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.eventsourcing.annotation.reflection" [label="reflection"; tooltip="org.axonframework.eventsourcing.annotation.reflection"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.eventsourcing.eventstore" [label="eventstore"; tooltip="org.axonframework.eventsourcing.eventstore"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.eventsourcing.handler" [label="handler"; tooltip="org.axonframework.eventsourcing.handler"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.eventsourcing.snapshot.api" [label="api"; tooltip="org.axonframework.eventsourcing.snapshot.api"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.eventsourcing.snapshot.store" [label="store"; tooltip="org.axonframework.eventsourcing.snapshot.store"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+
+    "org.axonframework.eventsourcing.handler" -> "org.axonframework.eventsourcing.eventstore" [color="#B0BEC5"; penwidth=0.7; label="35"];
+    "org.axonframework.eventsourcing.handler" -> "org.axonframework.eventsourcing" [color="#B0BEC5"; penwidth=0.7; label="18"];
+    "org.axonframework.eventsourcing.handler" -> "org.axonframework.eventsourcing.snapshot.api" [color="#B0BEC5"; penwidth=0.7; label="17"];
+    "org.axonframework.eventsourcing.eventstore" -> "org.axonframework.eventsourcing.annotation" [color="#B0BEC5"; penwidth=0.7; label="8"];
+    "org.axonframework.eventsourcing.eventstore" -> "org.axonframework.eventsourcing.snapshot.api" [color="#B0BEC5"; penwidth=0.7; label="7"];
+    "org.axonframework.eventsourcing.eventstore" -> "org.axonframework.eventsourcing.snapshot.store" [color="#B0BEC5"; penwidth=0.7; label="5"];
+    "org.axonframework.eventsourcing.annotation" -> "org.axonframework.eventsourcing" [color="#B0BEC5"; penwidth=0.7; label="4"];
+    "org.axonframework.eventsourcing.handler" -> "org.axonframework.eventsourcing.snapshot.store" [color="#B0BEC5"; penwidth=0.7; label="4"];
+    "org.axonframework.eventsourcing.annotation.reflection" -> "org.axonframework.eventsourcing" [color="#B0BEC5"; penwidth=0.7; label="2"];
+    "org.axonframework.eventsourcing.snapshot.store" -> "org.axonframework.eventsourcing.snapshot.api" [color="#B0BEC5"; penwidth=0.7; label="2"];
+    "org.axonframework.eventsourcing.annotation.reflection" -> "org.axonframework.eventsourcing.annotation" [color="#B0BEC5"; penwidth=0.7; label="1"];
+
+    "org.axonframework.eventsourcing" -> "org.axonframework.eventsourcing.eventstore" [style=dashed; color="#E91E63"; penwidth=2.5; label="4 refs\n(2 symbols)"];
+    "org_axonframework_eventsourcing__EventSourcingRepository" [label="EventSourcingRepository"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_eventstore__AnnotationBasedTagResolver" [label="AnnotationBasedTagResolver"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing__EventSourcingRepository" -> "org_axonframework_eventsourcing_eventstore__AnnotationBasedTagResolver" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.eventsourcing" -> "org_axonframework_eventsourcing__EventSourcingRepository" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.eventstore" -> "org_axonframework_eventsourcing_eventstore__AnnotationBasedTagResolver" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org_axonframework_eventsourcing__EventSourcingRepository" [label="EventSourcingRepository"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_eventstore__EventStore" [label="EventStore"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing__EventSourcingRepository" -> "org_axonframework_eventsourcing_eventstore__EventStore" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.eventsourcing" -> "org_axonframework_eventsourcing__EventSourcingRepository" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.eventstore" -> "org_axonframework_eventsourcing_eventstore__EventStore" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing" -> "org.axonframework.eventsourcing.handler" [style=dashed; color="#E91E63"; penwidth=2.5; label="10 refs\n(3 symbols)"];
+    "org_axonframework_eventsourcing__EventSourcingRepository" [label="EventSourcingRepository"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_handler__EntityLifecycleHandler" [label="EntityLifecycleHandler"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing__EventSourcingRepository" -> "org_axonframework_eventsourcing_handler__EntityLifecycleHandler" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.eventsourcing" -> "org_axonframework_eventsourcing__EventSourcingRepository" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.handler" -> "org_axonframework_eventsourcing_handler__EntityLifecycleHandler" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org_axonframework_eventsourcing__EventSourcingRepository" [label="EventSourcingRepository"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_handler__InitializingEntityEvolver" [label="InitializingEntityEvolver"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing__EventSourcingRepository" -> "org_axonframework_eventsourcing_handler__InitializingEntityEvolver" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.eventsourcing" -> "org_axonframework_eventsourcing__EventSourcingRepository" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.handler" -> "org_axonframework_eventsourcing_handler__InitializingEntityEvolver" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org_axonframework_eventsourcing__EventSourcingRepository" [label="EventSourcingRepository"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_handler__SimpleEntityLifecycleHandler" [label="SimpleEntityLifecycleHandler"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing__EventSourcingRepository" -> "org_axonframework_eventsourcing_handler__SimpleEntityLifecycleHandler" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.eventsourcing" -> "org_axonframework_eventsourcing__EventSourcingRepository" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.handler" -> "org_axonframework_eventsourcing_handler__SimpleEntityLifecycleHandler" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.annotation" -> "org.axonframework.eventsourcing.annotation.reflection" [style=dashed; color="#E91E63"; penwidth=2.5; label="1 refs\n(1 symbols)"];
+    "org_axonframework_eventsourcing_annotation__EventSourcedEntity" [label="EventSourcedEntity"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_annotation_reflection__AnnotationBasedEventSourcedEntityFactoryDefinition" [label="AnnotationBasedEventSourcedEntityFactoryDefinition"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_annotation__EventSourcedEntity" -> "org_axonframework_eventsourcing_annotation_reflection__AnnotationBasedEventSourcedEntityFactoryDefinition" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.eventsourcing.annotation" -> "org_axonframework_eventsourcing_annotation__EventSourcedEntity" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.annotation.reflection" -> "org_axonframework_eventsourcing_annotation_reflection__AnnotationBasedEventSourcedEntityFactoryDefinition" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.snapshot.api" -> "org.axonframework.eventsourcing.eventstore" [style=dashed; color="#E91E63"; penwidth=2.5; label="3 refs\n(1 symbols)"];
+    "org_axonframework_eventsourcing_snapshot_api__Snapshot" [label="Snapshot"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_eventstore__Position" [label="Position"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_eventsourcing_snapshot_api__Snapshot" -> "org_axonframework_eventsourcing_eventstore__Position" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.eventsourcing.snapshot.api" -> "org_axonframework_eventsourcing_snapshot_api__Snapshot" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.eventsourcing.eventstore" -> "org_axonframework_eventsourcing_eventstore__Position" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "__legend__" [shape=note; style=filled; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth=1.0; fontsize=8; fontcolor="#424242"; label="Legend:\l  box  ──────────▶  box        keep (DAG edge)\l  box  - - - - - ▶  box        cut (feedback arc)\l  box  ♦- - - - -   ellipse    module contains symbol\l  ellipse  - - ▶  ellipse    cut this symbol dependency\l"];
+}

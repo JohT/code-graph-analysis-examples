@@ -12,43 +12,14 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Type Bridge\norg.axonframework.messaging.eventstreaming.AnyEvent\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nAnyEvent"];
-	"EventCriteria_6618" [label = "EventCriteria"; ]; "EventCriteria_6618" -> central [label=2; weight=2; penwidth=0.4];
-	"OrEventCriteria_10422" [label = "OrEventCriteria"; ]; "OrEventCriteria_10422" -> central [label=1; weight=1; penwidth=0.4];
-	"TagAndTypeFilteredEventCriteria_10295" [label = "TagAndTypeFilteredEventCriteria"; ]; "TagAndTypeFilteredEventCriteria_10295" -> central [label=1; weight=1; penwidth=0.4];
-	"TagFilteredEventCriteria_10296" [label = "TagFilteredEventCriteria"; ]; "TagFilteredEventCriteria_10296" -> central [label=1; weight=1; penwidth=0.4];
-	"EventCriteria_6618" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.5; color = 5];
-	"QualifiedName_1913" [label = "QualifiedName"; color = 5; fillcolor = 1; ]; central -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.4; color = 5];
-	"TagAndTypeFilteredEventCriteria_10295" [label = "TagAndTypeFilteredEventCriteria"; color = 5; fillcolor = 1; ]; central -> "TagAndTypeFilteredEventCriteria_10295" [label=2; weight=2; penwidth=0.4; color = 5];
-	"EventCriterion_10293" [label = "EventCriterion"; color = 5; fillcolor = 1; ]; central -> "EventCriterion_10293" [label=1; weight=1; penwidth=0.4; color = 5];
-	"EventTypeRestrictableEventCriteria_6628" [label = "EventTypeRestrictableEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableEventCriteria_6628" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Tag_10333" [label = "Tag"; color = 5; fillcolor = 1; ]; central -> "Tag_10333" [label=1; weight=1; penwidth=0.4; color = 5];
-	"OrEventCriteria_10422" -> "EventCriteria_6618" [label=12; weight=12; penwidth=0.3; color = 3]
-	"EventTypeRestrictableEventCriteria_6628" -> "EventCriteria_6618" [label=6; weight=6; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "QualifiedName_1913" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "OrEventCriteria_10422" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "OrEventCriteria_10422" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "EventCriteria_6618" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "OrEventCriteria_10422" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "EventTypeRestrictableEventCriteria_6628" [label=4; weight=4; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "EventCriterion_10293" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventTypeRestrictableEventCriteria_6628" -> "QualifiedName_1913" [label=3; weight=3; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "QualifiedName_1913" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "TagFilteredEventCriteria_10296" [label=2; weight=2; penwidth=0.3; color = 3]
-	"OrEventCriteria_10422" -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "EventCriterion_10293" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "EventCriterion_10293" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "TagAndTypeFilteredEventCriteria_10295" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "EventCriteria_6618" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
-	"OrEventCriteria_10422" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
-	"OrEventCriteria_10422" -> "EventCriterion_10293" [label=1; weight=1; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "EventTypeRestrictableEventCriteria_6628" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Type Bridge\norg.axonframework.update.configuration.PropertyFileUsagePropertyProvider\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nPropertyFileUsagePropertyProvider"];
+	"UsagePropertyProvider_42575" [label = "UsagePropertyProvider"; ]; "UsagePropertyProvider_42575" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultUsagePropertyProvider_43306" [label = "DefaultUsagePropertyProvider"; color = 5; fillcolor = 1; ]; central -> "DefaultUsagePropertyProvider_43306" [label=4; weight=4; penwidth=0.5; color = 5];
+	"Internal_26226" [label = "Internal"; color = 5; fillcolor = 1; ]; central -> "Internal_26226" [label=1; weight=1; penwidth=0.4; color = 5];
+	"UsagePropertyProvider_42575" [label = "UsagePropertyProvider"; color = 5; fillcolor = 1; ]; central -> "UsagePropertyProvider_42575" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DefaultUsagePropertyProvider_43306" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultUsagePropertyProvider_43306" -> "UsagePropertyProvider_42575" [label=1; weight=1; penwidth=0.3; color = 3]
+	"UsagePropertyProvider_42575" -> "DefaultUsagePropertyProvider_43306" [label=1; weight=1; penwidth=0.3; color = 3]
+	"UsagePropertyProvider_42575" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
 }

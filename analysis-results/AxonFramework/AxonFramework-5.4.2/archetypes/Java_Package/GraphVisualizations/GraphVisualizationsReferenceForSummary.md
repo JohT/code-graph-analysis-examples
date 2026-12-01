@@ -10,8 +10,6 @@
 
 ![TopHub 4](./Java_Package/GraphVisualizations/TopHub4.svg)
 
-![TopHub 5](./Java_Package/GraphVisualizations/TopHub5.svg)
-
 ---
 
 ##### TopBottleneck Graph Visualizations

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="791.767538pt" height="537.478125pt" viewBox="0 0 791.767538 537.478125" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="807.962851pt" height="537.478125pt" viewBox="0 0 807.962851 537.478125" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T22:20:14.078957</dc:date>
+    <dc:date>2026-12-01T07:04:38.684574</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +22,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 537.478125 
-L 791.767538 537.478125 
-L 791.767538 0 
+L 807.962851 537.478125 
+L 807.962851 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
@@ -993,10 +993,10 @@ z
    <g id="legend_1">
     <g id="patch_12">
      <path d="M 554.253476 186.099375 
-L 782.567538 186.099375 
-Q 784.567538 186.099375 784.567538 184.099375 
-L 784.567538 38.318125 
-Q 784.567538 36.318125 782.567538 36.318125 
+L 798.762851 186.099375 
+Q 800.762851 186.099375 800.762851 184.099375 
+L 800.762851 38.318125 
+Q 800.762851 36.318125 798.762851 36.318125 
 L 554.253476 36.318125 
 Q 552.253476 36.318125 552.253476 38.318125 
 L 552.253476 184.099375 
@@ -1013,7 +1013,7 @@ z
 "/>
     </g>
     <g id="text_12">
-     <!-- axon-messaging-5.4.2 -->
+     <!-- axon-messaging-5.4.2.jar -->
      <g transform="translate(584.253476 47.916562) scale(0.1 -0.1)">
       <defs>
        <path id="DejaVuSans-78" d="M 3513 3500 
@@ -1057,6 +1057,25 @@ L 313 1497
 L 313 2009 
 z
 " transform="scale(0.015625)"/>
+       <path id="DejaVuSans-6a" d="M 603 3500 
+L 1178 3500 
+L 1178 -63 
+Q 1178 -731 923 -1031 
+Q 669 -1331 103 -1331 
+L -116 -1331 
+L -116 -844 
+L 38 -844 
+Q 366 -844 484 -692 
+Q 603 -541 603 -63 
+L 603 3500 
+z
+M 603 4863 
+L 1178 4863 
+L 1178 4134 
+L 603 4134 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
       </defs>
       <use xlink:href="#DejaVuSans-61"/>
       <use xlink:href="#DejaVuSans-78" transform="translate(61.279297 0)"/>
@@ -1078,6 +1097,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(952.001953 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(1015.625 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(1047.412109 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(1111.035156 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(1142.822266 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(1170.605469 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(1231.884766 0)"/>
      </g>
     </g>
     <g id="patch_14">
@@ -1089,7 +1112,7 @@ z
 " style="fill: #6d009c"/>
     </g>
     <g id="text_13">
-     <!-- axon-eventsourcing-5.4.2 -->
+     <!-- axon-eventsourcing-5.4.2.jar -->
      <g transform="translate(584.253476 62.594687) scale(0.1 -0.1)">
       <defs>
        <path id="DejaVuSans-76" d="M 191 3500 
@@ -1127,6 +1150,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(1119.429688 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(1183.052734 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(1214.839844 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(1278.462891 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(1310.25 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(1338.033203 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(1399.3125 0)"/>
      </g>
     </g>
     <g id="patch_15">
@@ -1138,7 +1165,7 @@ z
 " style="fill: #002fdd"/>
     </g>
     <g id="text_14">
-     <!-- axon-common-5.4.2 -->
+     <!-- axon-common-5.4.2.jar -->
      <g transform="translate(584.253476 77.272812) scale(0.1 -0.1)">
       <use xlink:href="#DejaVuSans-61"/>
       <use xlink:href="#DejaVuSans-78" transform="translate(61.279297 0)"/>
@@ -1157,6 +1184,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(845.019531 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(908.642578 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(940.429688 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(1004.052734 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(1035.839844 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(1063.623047 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(1124.902344 0)"/>
      </g>
     </g>
     <g id="patch_16">
@@ -1168,7 +1199,7 @@ z
 " style="fill: #00a4bb"/>
     </g>
     <g id="text_15">
-     <!-- axon-modelling-5.4.2 -->
+     <!-- axon-modelling-5.4.2.jar -->
      <g transform="translate(584.253476 91.950937) scale(0.1 -0.1)">
       <defs>
        <path id="DejaVuSans-64" d="M 2906 2969 
@@ -1225,6 +1256,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(903.271484 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(966.894531 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(998.681641 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(1062.304688 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(1094.091797 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(1121.875 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(1183.154297 0)"/>
      </g>
     </g>
     <g id="patch_17">
@@ -1236,7 +1271,7 @@ z
 " style="fill: #009b13"/>
     </g>
     <g id="text_16">
-     <!-- axon-server-connector-5.4.2 -->
+     <!-- axon-server-connector-5.4.2.jar -->
      <g transform="translate(584.253476 106.629062) scale(0.1 -0.1)">
       <use xlink:href="#DejaVuSans-61"/>
       <use xlink:href="#DejaVuSans-78" transform="translate(61.279297 0)"/>
@@ -1265,6 +1300,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(1250.287109 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(1313.910156 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(1345.697266 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(1409.320312 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(1441.107422 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(1468.890625 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(1530.169922 0)"/>
      </g>
     </g>
     <g id="patch_18">
@@ -1276,7 +1315,7 @@ z
 " style="fill: #00e200"/>
     </g>
     <g id="text_17">
-     <!-- axoniq-spring-boot-autoconfigure-5.4.2 -->
+     <!-- axoniq-spring-boot-autoconfigure-5.4.2.jar -->
      <g transform="translate(584.253476 121.307187) scale(0.1 -0.1)">
       <defs>
        <path id="DejaVuSans-71" d="M 947 1747 
@@ -1344,6 +1383,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(1804.097656 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(1867.720703 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(1899.507812 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(1963.130859 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(1994.917969 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(2022.701172 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(2083.980469 0)"/>
      </g>
     </g>
     <g id="patch_19">
@@ -1355,7 +1398,7 @@ z
 " style="fill: #ccf900"/>
     </g>
     <g id="text_18">
-     <!-- axon-conversion-5.4.2 -->
+     <!-- axon-conversion-5.4.2.jar -->
      <g transform="translate(584.253476 135.985312) scale(0.1 -0.1)">
       <use xlink:href="#DejaVuSans-61"/>
       <use xlink:href="#DejaVuSans-78" transform="translate(61.279297 0)"/>
@@ -1378,6 +1421,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(955.273438 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(1018.896484 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(1050.683594 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(1114.306641 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(1146.09375 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(1173.876953 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(1235.15625 0)"/>
      </g>
     </g>
     <g id="patch_20">
@@ -1389,7 +1436,7 @@ z
 " style="fill: #ffad00"/>
     </g>
     <g id="text_19">
-     <!-- axon-test-5.4.2 -->
+     <!-- axon-test-5.4.2.jar -->
      <g transform="translate(584.253476 150.663437) scale(0.1 -0.1)">
       <use xlink:href="#DejaVuSans-61"/>
       <use xlink:href="#DejaVuSans-78" transform="translate(61.279297 0)"/>
@@ -1406,6 +1453,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(601.513672 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(665.136719 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(696.923828 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(760.546875 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(792.333984 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(820.117188 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(881.396484 0)"/>
      </g>
     </g>
     <g id="patch_21">
@@ -1417,7 +1468,7 @@ z
 " style="fill: #e40000"/>
     </g>
     <g id="text_20">
-     <!-- axon-update-5.4.2 -->
+     <!-- axon-update-5.4.2.jar -->
      <g transform="translate(584.253476 165.341562) scale(0.1 -0.1)">
       <use xlink:href="#DejaVuSans-61"/>
       <use xlink:href="#DejaVuSans-78" transform="translate(61.279297 0)"/>
@@ -1436,6 +1487,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(761.816406 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(825.439453 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(857.226562 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(920.849609 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(952.636719 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(980.419922 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(1041.699219 0)"/>
      </g>
     </g>
     <g id="patch_22">
@@ -1447,7 +1502,7 @@ z
 " style="fill: #cccccc"/>
     </g>
     <g id="text_21">
-     <!-- axoniq-tracing-micrometer-5.4.2 -->
+     <!-- axoniq-tracing-micrometer-5.4.2.jar -->
      <g transform="translate(584.253476 180.019687) scale(0.1 -0.1)">
       <use xlink:href="#DejaVuSans-61"/>
       <use xlink:href="#DejaVuSans-78" transform="translate(61.279297 0)"/>
@@ -1480,6 +1535,10 @@ z
       <use xlink:href="#DejaVuSans-34" transform="translate(1462.664062 0)"/>
       <use xlink:href="#DejaVuSans-2e" transform="translate(1526.287109 0)"/>
       <use xlink:href="#DejaVuSans-32" transform="translate(1558.074219 0)"/>
+      <use xlink:href="#DejaVuSans-2e" transform="translate(1621.697266 0)"/>
+      <use xlink:href="#DejaVuSans-6a" transform="translate(1653.484375 0)"/>
+      <use xlink:href="#DejaVuSans-61" transform="translate(1681.267578 0)"/>
+      <use xlink:href="#DejaVuSans-72" transform="translate(1742.546875 0)"/>
      </g>
     </g>
    </g>

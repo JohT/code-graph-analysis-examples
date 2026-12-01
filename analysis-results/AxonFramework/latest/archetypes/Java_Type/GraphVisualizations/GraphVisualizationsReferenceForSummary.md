@@ -1,13 +1,5 @@
 #### Graph Visualizations
 
-##### TopHub Graph Visualizations
-
-![TopHub 1](./Java_Type/GraphVisualizations/TopHub1.svg)
-
-![TopHub 2](./Java_Type/GraphVisualizations/TopHub2.svg)
-
----
-
 ##### TopBottleneck Graph Visualizations
 
 ![TopBottleneck 1](./Java_Type/GraphVisualizations/TopBottleneck1.svg)

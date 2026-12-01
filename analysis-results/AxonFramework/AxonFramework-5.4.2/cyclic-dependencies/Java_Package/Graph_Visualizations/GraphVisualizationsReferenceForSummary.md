@@ -1,14 +1,14 @@
 #### Graph Visualizations
 
-##### Cycle 1: `org.axonframework.messaging.core.annotation` ↔ `org.axonframework.messaging.core`
+##### Cycle 1: `org.axonframework.messaging.eventhandling` ↔ `org.axonframework.messaging.core`
 
 ![Cycle 1](./Java_Package/Graph_Visualizations/JavaPackageCyclicDependencies1.svg)
 
-##### Cycle 2: `org.axonframework.messaging.eventhandling` ↔ `org.axonframework.messaging.core`
+##### Cycle 2: `org.axonframework.messaging.eventhandling.annotation` ↔ `org.axonframework.messaging.core.annotation`
 
 ![Cycle 2](./Java_Package/Graph_Visualizations/JavaPackageCyclicDependencies2.svg)
 
-##### Cycle 3: `org.axonframework.messaging.eventhandling.annotation` ↔ `org.axonframework.messaging.core.annotation`
+##### Cycle 3: `org.axonframework.messaging.core.annotation` ↔ `org.axonframework.messaging.core`
 
 ![Cycle 3](./Java_Package/Graph_Visualizations/JavaPackageCyclicDependencies3.svg)
 

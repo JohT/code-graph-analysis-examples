@@ -1,2 +1,3 @@
-"codeUnitName","shortCodeUnitName","projectName","betweenness","localClusteringCoefficient","degree","incomingDependencies","outgoingDependencies","Source Cypher File: domains/archetypes/queries/AnomalyDetectionFragileStructuralBridges.cypher"
-"org.axonframework.common.AxonNonTransientException","AxonNonTransientException","axon-common-5.4.2",655.4000000000004,0,18,17,1,""
+"codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","localClusteringCoefficient","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionFragileStructuralBridges.cypher"
+"org.axonframework.common.AxonNonTransientException","AxonNonTransientException","axon-common-5.4.2.jar","Strong outlier (betweenness ≥ 1.5 IQRs)",630.4166666666666,0,18,17,1,5.94674012855831,""
+"io.axoniq.framework.springboot.workflow.WorkflowDefinitionLookup","WorkflowDefinitionLookup","axoniq-spring-boot-autoconfigure-5.4.2.jar","Moderate outlier (betweenness ≥ 0.9 IQRs)",217,0,3,1,2,1.3911845730027548,""

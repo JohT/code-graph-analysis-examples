@@ -1,0 +1,7 @@
+"sourceProject","isDifferentTargetProject","distance","distanceTotalPairCount","distanceTotalSourceCount","distanceTotalTargetCount","pairCount","sourceNodeCount","targetNodeCount","examples","exampleProjects","Source Cypher File: domains/internal-dependencies/queries/path-finding/SCC_Longest_paths_distribution_per_project.cypher"
+"Component axoniq-spring-boot-autoconfigure-5.4.2.jar",false,1,2,1,2,2,1,2,"Component axoniq-spring-boot-autoconfigure-5.4.2.jar -> Component axon-server-connector-5.4.2.jar,Component axoniq-spring-boot-autoconfigure-5.4.2.jar -> Component axoniq-tracing-micrometer-5.4.2.jar","",""
+"Component axoniq-spring-boot-autoconfigure-5.4.2.jar",false,2,1,1,1,1,1,1,"Component axoniq-spring-boot-autoconfigure-5.4.2.jar -> Component axon-eventsourcing-5.4.2.jar","",""
+"Component axoniq-spring-boot-autoconfigure-5.4.2.jar",false,3,1,1,1,1,1,1,"Component axoniq-spring-boot-autoconfigure-5.4.2.jar -> Component axon-modelling-5.4.2.jar","",""
+"Component axoniq-spring-boot-autoconfigure-5.4.2.jar",false,4,1,1,1,1,1,1,"Component axoniq-spring-boot-autoconfigure-5.4.2.jar -> Component axon-messaging-5.4.2.jar","",""
+"Component axoniq-spring-boot-autoconfigure-5.4.2.jar",false,5,1,1,1,1,1,1,"Component axoniq-spring-boot-autoconfigure-5.4.2.jar -> Component axon-conversion-5.4.2.jar","",""
+"Component axoniq-spring-boot-autoconfigure-5.4.2.jar",false,6,1,1,1,1,1,1,"Component axoniq-spring-boot-autoconfigure-5.4.2.jar -> Component axon-common-5.4.2.jar","",""

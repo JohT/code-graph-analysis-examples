@@ -12,21 +12,14 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Type Bridge\norg.axonframework.messaging.eventstreaming.EventTypeRestrictableOrEventCriteria\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nEventTypeRestrictableOrEventCriteria"];
-	"OrEventCriteriaBuilder_10423" [label = "OrEventCriteriaBuilder"; ]; "OrEventCriteriaBuilder_10423" -> central [label=2; weight=2; penwidth=0.4];
-	"EventCriteria_6618" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.5; color = 5];
-	"EventTypeRestrictableEventCriteria_6628" [label = "EventTypeRestrictableEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableEventCriteria_6628" [label=4; weight=4; penwidth=0.5; color = 5];
-	"OrEventCriteria_10422" [label = "OrEventCriteria"; color = 5; fillcolor = 1; ]; central -> "OrEventCriteria_10422" [label=2; weight=2; penwidth=0.4; color = 5];
-	"QualifiedName_1913" [label = "QualifiedName"; color = 5; fillcolor = 1; ]; central -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.4; color = 5];
-	"OrEventCriteria_10422" -> "EventCriteria_6618" [label=12; weight=12; penwidth=0.3; color = 3]
-	"EventTypeRestrictableEventCriteria_6628" -> "EventCriteria_6618" [label=6; weight=6; penwidth=0.3; color = 3]
-	"OrEventCriteriaBuilder_10423" -> "EventTypeRestrictableEventCriteria_6628" [label=6; weight=6; penwidth=0.3; color = 3]
-	"OrEventCriteriaBuilder_10423" -> "EventCriteria_6618" [label=6; weight=6; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "OrEventCriteria_10422" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "EventTypeRestrictableEventCriteria_6628" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "OrEventCriteriaBuilder_10423" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventTypeRestrictableEventCriteria_6628" -> "QualifiedName_1913" [label=3; weight=3; penwidth=0.3; color = 3]
-	"OrEventCriteria_10422" -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Type Bridge\norg.axonframework.update.configuration.DefaultUsagePropertyProvider\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nDefaultUsagePropertyProvider"];
+	"PropertyFileUsagePropertyProvider_43305" [label = "PropertyFileUsagePropertyProvider"; ]; "PropertyFileUsagePropertyProvider_43305" -> central [label=4; weight=4; penwidth=0.5];
+	"UsagePropertyProvider_42575" [label = "UsagePropertyProvider"; ]; "UsagePropertyProvider_42575" -> central [label=1; weight=1; penwidth=0.4];
+	"Internal_26226" [label = "Internal"; color = 5; fillcolor = 1; ]; central -> "Internal_26226" [label=1; weight=1; penwidth=0.4; color = 5];
+	"UsagePropertyProvider_42575" [label = "UsagePropertyProvider"; color = 5; fillcolor = 1; ]; central -> "UsagePropertyProvider_42575" [label=1; weight=1; penwidth=0.4; color = 5];
+	"UsagePropertyProvider_42575" -> "PropertyFileUsagePropertyProvider_43305" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PropertyFileUsagePropertyProvider_43305" -> "UsagePropertyProvider_42575" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PropertyFileUsagePropertyProvider_43305" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
+	"UsagePropertyProvider_42575" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
 }

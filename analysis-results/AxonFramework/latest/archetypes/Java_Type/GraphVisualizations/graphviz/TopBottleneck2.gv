@@ -14,170 +14,170 @@ strict digraph TopBottleneck2 {
 
 	graph   [label="Top Rank #2 Java Type Bottleneck\norg.axonframework.messaging.core.Message\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #2\nMessage"];
-	"MessageStream_110"  [label = "MessageStream\n(15655.81)"; penwidth = 5; ]; "MessageStream_110" -> central [label=28; weight=28; penwidth=0.8];
-	"LoggingSpanFactory_22398"  [label = "LoggingSpanFactory\n(9.0)"; penwidth = 2; ]; "LoggingSpanFactory_22398" -> central [label=26; weight=26; penwidth=0.7];
-	"MicrometerSpanFactory_30868"  [label = "MicrometerSpanFactory\n(305.6)"; penwidth = 2; ]; "MicrometerSpanFactory_30868" -> central [label=17; weight=17; penwidth=0.6];
-	"MessageDecorator_2344"  [label = "MessageDecorator\n(92.0)"; penwidth = 2; ]; "MessageDecorator_2344" -> central [label=14; weight=14; penwidth=0.6];
-	"MethodInvokingMessageHandlingMember_14495"  [label = "MethodInvokingMessageHandlingMember\n(8.0)"; penwidth = 2; ]; "MethodInvokingMessageHandlingMember_14495" -> central [label=14; weight=14; penwidth=0.6];
-	"CommandResult_2066"  [label = "CommandResult\n(168.17)"; penwidth = 2; ]; "CommandResult_2066" -> central [label=13; weight=13; penwidth=0.6];
-	"AxonTestThenCommand_49332"  [label = "AxonTestThenCommand\n(180.5)"; penwidth = 2; ]; "AxonTestThenCommand_49332" -> central [label=11; weight=11; penwidth=0.5];
-	"GenericEventMessage_3570"  [label = "GenericEventMessage\n(562.33)"; penwidth = 2; ]; "GenericEventMessage_3570" -> central [label=11; weight=11; penwidth=0.5];
-	"GenericResultMessage_2340"  [label = "GenericResultMessage\n(176.0)"; penwidth = 2; ]; "GenericResultMessage_2340" -> central [label=11; weight=11; penwidth=0.5];
-	"GenericCommandMessage_1941"  [label = "GenericCommandMessage\n(149.28)"; penwidth = 2; ]; "GenericCommandMessage_1941" -> central [label=10; weight=10; penwidth=0.5];
-	"GenericQueryMessage_11429"  [label = "GenericQueryMessage\n(24.0)"; penwidth = 2; ]; "GenericQueryMessage_11429" -> central [label=10; weight=10; penwidth=0.5];
-	"DefaultDispatchInterceptorRegistry_15777"  [label = "DefaultDispatchInterceptorRegistry\n(252.9)"; penwidth = 2; ]; "DefaultDispatchInterceptorRegistry_15777" -> central [label=9; weight=9; penwidth=0.5];
-	"GenericCommandResultMessage_1914"  [label = "GenericCommandResultMessage\n(812.23)"; penwidth = 5; ]; "GenericCommandResultMessage_1914" -> central [label=9; weight=9; penwidth=0.5];
-	"GenericQueryResponseMessage_11444"  [label = "GenericQueryResponseMessage\n(71.67)"; penwidth = 2; ]; "GenericQueryResponseMessage_11444" -> central [label=9; weight=9; penwidth=0.5];
-	"GenericReplayStatusChanged_3579"  [label = "GenericReplayStatusChanged\n(73.0)"; penwidth = 2; ]; "GenericReplayStatusChanged_3579" -> central [label=9; weight=9; penwidth=0.5];
-	"GenericResetContext_3581"  [label = "GenericResetContext\n(137.0)"; penwidth = 2; ]; "GenericResetContext_3581" -> central [label=9; weight=9; penwidth=0.5];
-	"GenericSubscriptionQueryUpdateMessage_12421"  [label = "GenericSubscriptionQueryUpdateMessage\n(91.0)"; penwidth = 2; ]; "GenericSubscriptionQueryUpdateMessage_12421" -> central [label=9; weight=9; penwidth=0.5];
-	"DefaultHandlerInterceptorRegistry_16487"  [label = "DefaultHandlerInterceptorRegistry\n(200.9)"; penwidth = 2; ]; "DefaultHandlerInterceptorRegistry_16487" -> central [label=8; weight=8; penwidth=0.5];
-	"LoggingInterceptor_16453"  [label = "LoggingInterceptor\n(0.0)"; penwidth = 2; ]; "LoggingInterceptor_16453" -> central [label=8; weight=8; penwidth=0.5];
-	"CommandMessage_115"  [label = "CommandMessage\n(748.15)"; penwidth = 5; ]; "CommandMessage_115" -> central [label=6; weight=6; penwidth=0.5];
-	"ConvertingCommandGateway$ConvertingCommandResult_2074"  [label = "ConvertingCommandGateway$\nConvertingCommandResult\n(0.0)"; penwidth = 2; ]; "ConvertingCommandGateway$ConvertingCommandResult_2074" -> central [label=6; weight=6; penwidth=0.5];
-	"EventMessage_105"  [label = "EventMessage\n(2258.46)"; penwidth = 5; ]; "EventMessage_105" -> central [label=6; weight=6; penwidth=0.5];
-	"FluxUtils_12449"  [label = "FluxUtils\n(253.0)"; penwidth = 2; ]; "FluxUtils_12449" -> central [label=6; weight=6; penwidth=0.5];
-	"IgnoredEntriesMessageStream_17809"  [label = "IgnoredEntriesMessageStream\n(0.0)"; penwidth = 2; ]; "IgnoredEntriesMessageStream_17809" -> central [label=6; weight=6; penwidth=0.5];
-	"MessageTypeResolver_1909"  [label = "MessageTypeResolver\n(828.12)"; penwidth = 5; ]; "MessageTypeResolver_1909" -> central [label=6; weight=6; penwidth=0.5];
-	"QueryMessage_111"  [label = "QueryMessage\n(250.85)"; penwidth = 2; ]; "QueryMessage_111" -> central [label=6; weight=6; penwidth=0.5];
-	"ReplayStatusChanged_2363"  [label = "ReplayStatusChanged\n(131.28)"; penwidth = 2; ]; "ReplayStatusChanged_2363" -> central [label=6; weight=6; penwidth=0.5];
-	"ResetContext_2362"  [label = "ResetContext\n(91.64)"; penwidth = 2; ]; "ResetContext_2362" -> central [label=6; weight=6; penwidth=0.5];
-	"ResultMessage_140"  [label = "ResultMessage\n(26.33)"; penwidth = 2; ]; "ResultMessage_140" -> central [label=6; weight=6; penwidth=0.5];
-	"SpanFactory_2346"  [label = "SpanFactory\n(36.33)"; penwidth = 2; ]; "SpanFactory_2346" -> central [label=6; weight=6; penwidth=0.5];
-	"BeanValidationInterceptor_16450"  [label = "BeanValidationInterceptor\n(0.0)"; penwidth = 2; ]; "BeanValidationInterceptor_16450" -> central [label=5; weight=5; penwidth=0.5];
+	"MessageStream_111"  [label = "MessageStream\n(15653.06)"; penwidth = 5; ]; "MessageStream_111" -> central [label=28; weight=28; penwidth=0.8];
+	"LoggingSpanFactory_23053"  [label = "LoggingSpanFactory\n(9.0)"; penwidth = 2; ]; "LoggingSpanFactory_23053" -> central [label=26; weight=26; penwidth=0.7];
+	"MicrometerSpanFactory_31614"  [label = "MicrometerSpanFactory\n(305.6)"; penwidth = 2; ]; "MicrometerSpanFactory_31614" -> central [label=17; weight=17; penwidth=0.6];
+	"MessageDecorator_2681"  [label = "MessageDecorator\n(92.0)"; penwidth = 2; ]; "MessageDecorator_2681" -> central [label=14; weight=14; penwidth=0.6];
+	"MethodInvokingMessageHandlingMember_14091"  [label = "MethodInvokingMessageHandlingMember\n(8.0)"; penwidth = 2; ]; "MethodInvokingMessageHandlingMember_14091" -> central [label=14; weight=14; penwidth=0.6];
+	"CommandResult_1963"  [label = "CommandResult\n(159.67)"; penwidth = 2; ]; "CommandResult_1963" -> central [label=13; weight=13; penwidth=0.6];
+	"AxonTestThenCommand_49675"  [label = "AxonTestThenCommand\n(180.5)"; penwidth = 2; ]; "AxonTestThenCommand_49675" -> central [label=11; weight=11; penwidth=0.5];
+	"GenericEventMessage_4026"  [label = "GenericEventMessage\n(562.33)"; penwidth = 2; ]; "GenericEventMessage_4026" -> central [label=11; weight=11; penwidth=0.5];
+	"GenericResultMessage_2677"  [label = "GenericResultMessage\n(176.0)"; penwidth = 2; ]; "GenericResultMessage_2677" -> central [label=11; weight=11; penwidth=0.5];
+	"GenericCommandMessage_2007"  [label = "GenericCommandMessage\n(149.28)"; penwidth = 2; ]; "GenericCommandMessage_2007" -> central [label=10; weight=10; penwidth=0.5];
+	"GenericQueryMessage_11353"  [label = "GenericQueryMessage\n(24.0)"; penwidth = 2; ]; "GenericQueryMessage_11353" -> central [label=10; weight=10; penwidth=0.5];
+	"DefaultDispatchInterceptorRegistry_16746"  [label = "DefaultDispatchInterceptorRegistry\n(253.15)"; penwidth = 2; ]; "DefaultDispatchInterceptorRegistry_16746" -> central [label=9; weight=9; penwidth=0.5];
+	"GenericCommandResultMessage_1980"  [label = "GenericCommandResultMessage\n(816.9)"; penwidth = 5; ]; "GenericCommandResultMessage_1980" -> central [label=9; weight=9; penwidth=0.5];
+	"GenericQueryResponseMessage_11469"  [label = "GenericQueryResponseMessage\n(71.67)"; penwidth = 2; ]; "GenericQueryResponseMessage_11469" -> central [label=9; weight=9; penwidth=0.5];
+	"GenericReplayStatusChanged_4036"  [label = "GenericReplayStatusChanged\n(73.0)"; penwidth = 2; ]; "GenericReplayStatusChanged_4036" -> central [label=9; weight=9; penwidth=0.5];
+	"GenericResetContext_4038"  [label = "GenericResetContext\n(137.0)"; penwidth = 2; ]; "GenericResetContext_4038" -> central [label=9; weight=9; penwidth=0.5];
+	"GenericSubscriptionQueryUpdateMessage_12541"  [label = "GenericSubscriptionQueryUpdateMessage\n(91.0)"; penwidth = 2; ]; "GenericSubscriptionQueryUpdateMessage_12541" -> central [label=9; weight=9; penwidth=0.5];
+	"DefaultHandlerInterceptorRegistry_16745"  [label = "DefaultHandlerInterceptorRegistry\n(201.15)"; penwidth = 2; ]; "DefaultHandlerInterceptorRegistry_16745" -> central [label=8; weight=8; penwidth=0.5];
+	"LoggingInterceptor_16720"  [label = "LoggingInterceptor\n(0.0)"; penwidth = 2; ]; "LoggingInterceptor_16720" -> central [label=8; weight=8; penwidth=0.5];
+	"CommandMessage_116"  [label = "CommandMessage\n(748.75)"; penwidth = 5; ]; "CommandMessage_116" -> central [label=6; weight=6; penwidth=0.5];
+	"ConvertingCommandGateway$ConvertingCommandResult_2082"  [label = "ConvertingCommandGateway$\nConvertingCommandResult\n(0.0)"; penwidth = 2; ]; "ConvertingCommandGateway$ConvertingCommandResult_2082" -> central [label=6; weight=6; penwidth=0.5];
+	"EventMessage_106"  [label = "EventMessage\n(2254.74)"; penwidth = 5; ]; "EventMessage_106" -> central [label=6; weight=6; penwidth=0.5];
+	"FluxUtils_12487"  [label = "FluxUtils\n(255.17)"; penwidth = 2; ]; "FluxUtils_12487" -> central [label=6; weight=6; penwidth=0.5];
+	"IgnoredEntriesMessageStream_18251"  [label = "IgnoredEntriesMessageStream\n(0.0)"; penwidth = 2; ]; "IgnoredEntriesMessageStream_18251" -> central [label=6; weight=6; penwidth=0.5];
+	"MessageTypeResolver_1975"  [label = "MessageTypeResolver\n(844.28)"; penwidth = 5; ]; "MessageTypeResolver_1975" -> central [label=6; weight=6; penwidth=0.5];
+	"QueryMessage_112"  [label = "QueryMessage\n(251.5)"; penwidth = 2; ]; "QueryMessage_112" -> central [label=6; weight=6; penwidth=0.5];
+	"ReplayStatusChanged_2700"  [label = "ReplayStatusChanged\n(131.28)"; penwidth = 2; ]; "ReplayStatusChanged_2700" -> central [label=6; weight=6; penwidth=0.5];
+	"ResetContext_2699"  [label = "ResetContext\n(91.64)"; penwidth = 2; ]; "ResetContext_2699" -> central [label=6; weight=6; penwidth=0.5];
+	"ResultMessage_142"  [label = "ResultMessage\n(26.33)"; penwidth = 2; ]; "ResultMessage_142" -> central [label=6; weight=6; penwidth=0.5];
+	"SpanFactory_2683"  [label = "SpanFactory\n(36.33)"; penwidth = 2; ]; "SpanFactory_2683" -> central [label=6; weight=6; penwidth=0.5];
+	"BeanValidationInterceptor_16714"  [label = "BeanValidationInterceptor\n(0.0)"; penwidth = 2; ]; "BeanValidationInterceptor_16714" -> central [label=5; weight=5; penwidth=0.5];
 	"CommandResultMessage_86"  [label = "CommandResultMessage\n(560.42)"; penwidth = 2; ]; "CommandResultMessage_86" -> central [label=5; weight=5; penwidth=0.5];
-	"DefaultCommandGateway_1855"  [label = "DefaultCommandGateway\n(30.33)"; penwidth = 2; ]; "DefaultCommandGateway_1855" -> central [label=5; weight=5; penwidth=0.5];
-	"DefaultMessageMonitorRegistry_949"  [label = "DefaultMessageMonitorRegistry\n(315.32)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry_949" -> central [label=5; weight=5; penwidth=0.5];
-	"DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14414"  [label = "DefaultParameterResolverFactory$\nAnnotatedMetadataParameterResolver\n(0.0)"; penwidth = 2; ]; "DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14414" -> central [label=5; weight=5; penwidth=0.5];
-	"DefaultParameterResolverFactory$MessageParameterResolver_14410"  [label = "DefaultParameterResolverFactory$\nMessageParameterResolver\n(0.0)"; penwidth = 2; ]; "DefaultParameterResolverFactory$MessageParameterResolver_14410" -> central [label=5; weight=5; penwidth=0.5];
-	"EventPublishingUtils_4194"  [label = "EventPublishingUtils\n(103.08)"; penwidth = 2; ]; "EventPublishingUtils_4194" -> central [label=5; weight=5; penwidth=0.5];
-	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16455"  [label = "MessageHandlerInterceptorDefinition$\nResultHandlingInterceptorMember\n(18.6)"; penwidth = 2; ]; "MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16455" -> central [label=5; weight=5; penwidth=0.5];
-	"QueryResponseMessage_11384"  [label = "QueryResponseMessage\n(180.12)"; penwidth = 2; ]; "QueryResponseMessage_11384" -> central [label=5; weight=5; penwidth=0.5];
-	"RecordingMessageMonitor_50385"  [label = "RecordingMessageMonitor\n(1.0)"; penwidth = 2; ]; "RecordingMessageMonitor_50385" -> central [label=5; weight=5; penwidth=0.5];
-	"TypeReference_26891"  [label = "TypeReference\n(3567.05)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReference_26891" [label=7; weight=7; penwidth=0.5; color = 5];
-	"Converter_24109"  [label = "Converter\n(783.67)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Converter_24109" [label=6; weight=6; penwidth=0.5; color = 5];
-	"ProcessingContext_108"  [label = "ProcessingContext\n(7233.94)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ProcessingContext_108" [label=5; weight=5; penwidth=0.5; color = 5];
-	"Context$ResourceKey_2373"  [label = "Context$\nResourceKey\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Context$ResourceKey_2373" [label=3; weight=3; penwidth=0.4; color = 5];
-	"MessageType_1917"  [label = "MessageType\n(4720.95)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "MessageType_1917" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Metadata_1940"  [label = "Metadata\n(711.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Metadata_1940" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MicrometerSpanFactory_30868" -> "ProcessingContext_108" [label=15; weight=15; penwidth=0.3; color = 3]
-	"IgnoredEntriesMessageStream_17809" -> "MessageStream_110" [label=13; weight=13; penwidth=0.3; color = 3]
-	"LoggingSpanFactory_22398" -> "ProcessingContext_108" [label=11; weight=11; penwidth=0.3; color = 3]
-	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16455" -> "MessageStream_110" [label=10; weight=10; penwidth=0.3; color = 3]
-	"MethodInvokingMessageHandlingMember_14495" -> "MessageStream_110" [label=10; weight=10; penwidth=0.3; color = 3]
-	"CommandResultMessage_86" -> "Converter_24109" [label=9; weight=9; penwidth=0.3; color = 3]
-	"ProcessingContext_108" -> "Context$ResourceKey_2373" [label=9; weight=9; penwidth=0.3; color = 3]
-	"QueryResponseMessage_11384" -> "Converter_24109" [label=9; weight=9; penwidth=0.3; color = 3]
-	"BeanValidationInterceptor_16450" -> "MessageStream_110" [label=8; weight=8; penwidth=0.3; color = 3]
-	"ConvertingCommandGateway$ConvertingCommandResult_2074" -> "CommandResult_2066" [label=8; weight=8; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_15777" -> "MessageStream_110" [label=8; weight=8; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_15777" -> "ProcessingContext_108" [label=8; weight=8; penwidth=0.3; color = 3]
-	"EventPublishingUtils_4194" -> "GenericEventMessage_3570" [label=8; weight=8; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_15777" -> "CommandMessage_115" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_15777" -> "QueryMessage_111" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_15777" -> "EventMessage_105" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_16487" -> "EventMessage_105" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_16487" -> "QueryMessage_111" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_16487" -> "CommandMessage_115" [label=7; weight=7; penwidth=0.3; color = 3]
-	"EventPublishingUtils_4194" -> "EventMessage_105" [label=7; weight=7; penwidth=0.3; color = 3]
-	"FluxUtils_12449" -> "MessageStream_110" [label=7; weight=7; penwidth=0.3; color = 3]
-	"GenericResultMessage_2340" -> "ResultMessage_140" [label=7; weight=7; penwidth=0.3; color = 3]
-	"SpanFactory_2346" -> "ProcessingContext_108" [label=7; weight=7; penwidth=0.3; color = 3]
-	"CommandMessage_115" -> "Converter_24109" [label=6; weight=6; penwidth=0.3; color = 3]
-	"CommandResultMessage_86" -> "ResultMessage_140" [label=6; weight=6; penwidth=0.3; color = 3]
-	"DefaultCommandGateway_1855" -> "GenericCommandMessage_1941" [label=6; weight=6; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_16487" -> "MessageStream_110" [label=6; weight=6; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_16487" -> "ProcessingContext_108" [label=6; weight=6; penwidth=0.3; color = 3]
-	"EventMessage_105" -> "Converter_24109" [label=6; weight=6; penwidth=0.3; color = 3]
-	"GenericCommandResultMessage_1914" -> "GenericResultMessage_2340" [label=6; weight=6; penwidth=0.3; color = 3]
-	"GenericResultMessage_2340" -> "MessageType_1917" [label=6; weight=6; penwidth=0.3; color = 3]
-	"LoggingInterceptor_16453" -> "MessageStream_110" [label=6; weight=6; penwidth=0.3; color = 3]
-	"MethodInvokingMessageHandlingMember_14495" -> "ProcessingContext_108" [label=6; weight=6; penwidth=0.3; color = 3]
-	"QueryMessage_111" -> "Converter_24109" [label=6; weight=6; penwidth=0.3; color = 3]
-	"QueryResponseMessage_11384" -> "ResultMessage_140" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ReplayStatusChanged_2363" -> "Converter_24109" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ResetContext_2362" -> "Converter_24109" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ResultMessage_140" -> "Converter_24109" [label=6; weight=6; penwidth=0.3; color = 3]
-	"DefaultCommandGateway_1855" -> "CommandMessage_115" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_15777" -> "TypeReference_26891" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_949" -> "TypeReference_26891" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_949" -> "CommandMessage_115" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_949" -> "EventMessage_105" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_949" -> "QueryMessage_111" [label=5; weight=5; penwidth=0.3; color = 3]
-	"GenericReplayStatusChanged_3579" -> "ReplayStatusChanged_2363" [label=5; weight=5; penwidth=0.3; color = 3]
-	"GenericSubscriptionQueryUpdateMessage_12421" -> "Converter_24109" [label=5; weight=5; penwidth=0.3; color = 3]
-	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16455" -> "ProcessingContext_108" [label=5; weight=5; penwidth=0.3; color = 3]
-	"MessageTypeResolver_1909" -> "MessageType_1917" [label=5; weight=5; penwidth=0.3; color = 3]
-	"BeanValidationInterceptor_16450" -> "ProcessingContext_108" [label=4; weight=4; penwidth=0.3; color = 3]
-	"CommandResultMessage_86" -> "TypeReference_26891" [label=4; weight=4; penwidth=0.3; color = 3]
-	"DefaultCommandGateway_1855" -> "MessageTypeResolver_1909" [label=4; weight=4; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_16487" -> "TypeReference_26891" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventPublishingUtils_4194" -> "MessageTypeResolver_1909" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericCommandMessage_1941" -> "CommandMessage_115" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericCommandResultMessage_1914" -> "CommandResultMessage_86" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericCommandResultMessage_1914" -> "MessageType_1917" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericCommandResultMessage_1914" -> "Converter_24109" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericEventMessage_3570" -> "EventMessage_105" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericQueryMessage_11429" -> "QueryMessage_111" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericQueryResponseMessage_11444" -> "GenericResultMessage_2340" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericQueryResponseMessage_11444" -> "MessageType_1917" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericQueryResponseMessage_11444" -> "QueryResponseMessage_11384" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericQueryResponseMessage_11444" -> "Converter_24109" [label=4; weight=4; penwidth=0.3; color = 3]
-	"GenericResetContext_3581" -> "ResetContext_2362" [label=4; weight=4; penwidth=0.3; color = 3]
-	"LoggingInterceptor_16453" -> "MessageType_1917" [label=4; weight=4; penwidth=0.3; color = 3]
-	"QueryResponseMessage_11384" -> "TypeReference_26891" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AxonTestThenCommand_49332" -> "CommandResultMessage_86" [label=3; weight=3; penwidth=0.3; color = 3]
-	"CommandMessage_115" -> "TypeReference_26891" [label=3; weight=3; penwidth=0.3; color = 3]
-	"DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14414" -> "Metadata_1940" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventMessage_105" -> "TypeReference_26891" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericCommandMessage_1941" -> "Converter_24109" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericCommandMessage_1941" -> "MessageType_1917" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericCommandMessage_1941" -> "MessageDecorator_2344" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericCommandResultMessage_1914" -> "ResultMessage_140" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericEventMessage_3570" -> "Converter_24109" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericEventMessage_3570" -> "Metadata_1940" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericEventMessage_3570" -> "MessageDecorator_2344" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericEventMessage_3570" -> "MessageType_1917" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericQueryMessage_11429" -> "MessageDecorator_2344" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericQueryMessage_11429" -> "Converter_24109" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericQueryResponseMessage_11444" -> "ResultMessage_140" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericSubscriptionQueryUpdateMessage_12421" -> "ResultMessage_140" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericSubscriptionQueryUpdateMessage_12421" -> "GenericResultMessage_2340" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericSubscriptionQueryUpdateMessage_12421" -> "QueryResponseMessage_11384" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericSubscriptionQueryUpdateMessage_12421" -> "MessageType_1917" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageStream_110" -> "IgnoredEntriesMessageStream_17809" [label=3; weight=3; penwidth=0.3; color = 3]
-	"QueryMessage_111" -> "TypeReference_26891" [label=3; weight=3; penwidth=0.3; color = 3]
-	"ReplayStatusChanged_2363" -> "TypeReference_26891" [label=3; weight=3; penwidth=0.3; color = 3]
-	"ResetContext_2362" -> "TypeReference_26891" [label=3; weight=3; penwidth=0.3; color = 3]
-	"ResultMessage_140" -> "TypeReference_26891" [label=3; weight=3; penwidth=0.3; color = 3]
-	"DefaultCommandGateway_1855" -> "Metadata_1940" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14414" -> "ProcessingContext_108" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultParameterResolverFactory$MessageParameterResolver_14410" -> "ProcessingContext_108" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventPublishingUtils_4194" -> "Metadata_1940" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericQueryResponseMessage_11444" -> "Metadata_1940" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericReplayStatusChanged_3579" -> "Converter_24109" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericReplayStatusChanged_3579" -> "MessageDecorator_2344" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericReplayStatusChanged_3579" -> "MessageType_1917" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericResetContext_3581" -> "Converter_24109" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericResetContext_3581" -> "MessageType_1917" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericResetContext_3581" -> "MessageDecorator_2344" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericResultMessage_2340" -> "MessageDecorator_2344" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericResultMessage_2340" -> "Converter_24109" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GenericSubscriptionQueryUpdateMessage_12421" -> "Metadata_1940" [label=2; weight=2; penwidth=0.3; color = 3]
-	"LoggingInterceptor_16453" -> "ProcessingContext_108" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageDecorator_2344" -> "Converter_24109" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MicrometerSpanFactory_30868" -> "Metadata_1940" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultCommandGateway_1855" -> "CommandResult_2066" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultCommandGateway_1855" -> "ProcessingContext_108" [label=1; weight=1; penwidth=0.3; color = 3]
-	"GenericCommandMessage_1941" -> "Metadata_1940" [label=1; weight=1; penwidth=0.3; color = 3]
-	"GenericQueryMessage_11429" -> "MessageType_1917" [label=1; weight=1; penwidth=0.3; color = 3]
-	"GenericQueryMessage_11429" -> "Metadata_1940" [label=1; weight=1; penwidth=0.3; color = 3]
-	"GenericReplayStatusChanged_3579" -> "Metadata_1940" [label=1; weight=1; penwidth=0.3; color = 3]
-	"GenericResetContext_3581" -> "Metadata_1940" [label=1; weight=1; penwidth=0.3; color = 3]
-	"GenericResultMessage_2340" -> "Metadata_1940" [label=1; weight=1; penwidth=0.3; color = 3]
-	"LoggingSpanFactory_22398" -> "SpanFactory_2346" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageDecorator_2344" -> "MessageType_1917" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageDecorator_2344" -> "Metadata_1940" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageDecorator_2344" -> "TypeReference_26891" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MicrometerSpanFactory_30868" -> "SpanFactory_2346" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultCommandGateway_2076"  [label = "DefaultCommandGateway\n(30.33)"; penwidth = 2; ]; "DefaultCommandGateway_2076" -> central [label=5; weight=5; penwidth=0.5];
+	"DefaultMessageMonitorRegistry_956"  [label = "DefaultMessageMonitorRegistry\n(362.75)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry_956" -> central [label=5; weight=5; penwidth=0.5];
+	"DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14558"  [label = "DefaultParameterResolverFactory$\nAnnotatedMetadataParameterResolver\n(0.0)"; penwidth = 2; ]; "DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14558" -> central [label=5; weight=5; penwidth=0.5];
+	"DefaultParameterResolverFactory$MessageParameterResolver_14564"  [label = "DefaultParameterResolverFactory$\nMessageParameterResolver\n(0.0)"; penwidth = 2; ]; "DefaultParameterResolverFactory$MessageParameterResolver_14564" -> central [label=5; weight=5; penwidth=0.5];
+	"EventPublishingUtils_5159"  [label = "EventPublishingUtils\n(103.08)"; penwidth = 2; ]; "EventPublishingUtils_5159" -> central [label=5; weight=5; penwidth=0.5];
+	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712"  [label = "MessageHandlerInterceptorDefinition$\nResultHandlingInterceptorMember\n(18.6)"; penwidth = 2; ]; "MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712" -> central [label=5; weight=5; penwidth=0.5];
+	"QueryResponseMessage_11425"  [label = "QueryResponseMessage\n(181.08)"; penwidth = 2; ]; "QueryResponseMessage_11425" -> central [label=5; weight=5; penwidth=0.5];
+	"RecordingMessageMonitor_51234"  [label = "RecordingMessageMonitor\n(1.0)"; penwidth = 2; ]; "RecordingMessageMonitor_51234" -> central [label=5; weight=5; penwidth=0.5];
+	"TypeReference_27972"  [label = "TypeReference\n(3570.41)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReference_27972" [label=7; weight=7; penwidth=0.5; color = 5];
+	"Converter_24136"  [label = "Converter\n(783.67)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Converter_24136" [label=6; weight=6; penwidth=0.5; color = 5];
+	"ProcessingContext_109"  [label = "ProcessingContext\n(7232.1)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ProcessingContext_109" [label=5; weight=5; penwidth=0.5; color = 5];
+	"Context$ResourceKey_2710"  [label = "Context$\nResourceKey\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Context$ResourceKey_2710" [label=3; weight=3; penwidth=0.4; color = 5];
+	"MessageType_1983"  [label = "MessageType\n(4721.28)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "MessageType_1983" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Metadata_2006"  [label = "Metadata\n(711.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Metadata_2006" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MicrometerSpanFactory_31614" -> "ProcessingContext_109" [label=15; weight=15; penwidth=0.3; color = 3]
+	"IgnoredEntriesMessageStream_18251" -> "MessageStream_111" [label=13; weight=13; penwidth=0.3; color = 3]
+	"LoggingSpanFactory_23053" -> "ProcessingContext_109" [label=11; weight=11; penwidth=0.3; color = 3]
+	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712" -> "MessageStream_111" [label=10; weight=10; penwidth=0.3; color = 3]
+	"MethodInvokingMessageHandlingMember_14091" -> "MessageStream_111" [label=10; weight=10; penwidth=0.3; color = 3]
+	"CommandResultMessage_86" -> "Converter_24136" [label=9; weight=9; penwidth=0.3; color = 3]
+	"ProcessingContext_109" -> "Context$ResourceKey_2710" [label=9; weight=9; penwidth=0.3; color = 3]
+	"QueryResponseMessage_11425" -> "Converter_24136" [label=9; weight=9; penwidth=0.3; color = 3]
+	"BeanValidationInterceptor_16714" -> "MessageStream_111" [label=8; weight=8; penwidth=0.3; color = 3]
+	"ConvertingCommandGateway$ConvertingCommandResult_2082" -> "CommandResult_1963" [label=8; weight=8; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_16746" -> "ProcessingContext_109" [label=8; weight=8; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_16746" -> "MessageStream_111" [label=8; weight=8; penwidth=0.3; color = 3]
+	"EventPublishingUtils_5159" -> "GenericEventMessage_4026" [label=8; weight=8; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_16746" -> "EventMessage_106" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_16746" -> "CommandMessage_116" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_16746" -> "QueryMessage_112" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_16745" -> "CommandMessage_116" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_16745" -> "QueryMessage_112" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_16745" -> "EventMessage_106" [label=7; weight=7; penwidth=0.3; color = 3]
+	"EventPublishingUtils_5159" -> "EventMessage_106" [label=7; weight=7; penwidth=0.3; color = 3]
+	"FluxUtils_12487" -> "MessageStream_111" [label=7; weight=7; penwidth=0.3; color = 3]
+	"GenericResultMessage_2677" -> "ResultMessage_142" [label=7; weight=7; penwidth=0.3; color = 3]
+	"SpanFactory_2683" -> "ProcessingContext_109" [label=7; weight=7; penwidth=0.3; color = 3]
+	"CommandMessage_116" -> "Converter_24136" [label=6; weight=6; penwidth=0.3; color = 3]
+	"CommandResultMessage_86" -> "ResultMessage_142" [label=6; weight=6; penwidth=0.3; color = 3]
+	"DefaultCommandGateway_2076" -> "GenericCommandMessage_2007" [label=6; weight=6; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_16745" -> "MessageStream_111" [label=6; weight=6; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_16745" -> "ProcessingContext_109" [label=6; weight=6; penwidth=0.3; color = 3]
+	"EventMessage_106" -> "Converter_24136" [label=6; weight=6; penwidth=0.3; color = 3]
+	"GenericCommandResultMessage_1980" -> "GenericResultMessage_2677" [label=6; weight=6; penwidth=0.3; color = 3]
+	"GenericResultMessage_2677" -> "MessageType_1983" [label=6; weight=6; penwidth=0.3; color = 3]
+	"LoggingInterceptor_16720" -> "MessageStream_111" [label=6; weight=6; penwidth=0.3; color = 3]
+	"MethodInvokingMessageHandlingMember_14091" -> "ProcessingContext_109" [label=6; weight=6; penwidth=0.3; color = 3]
+	"QueryMessage_112" -> "Converter_24136" [label=6; weight=6; penwidth=0.3; color = 3]
+	"QueryResponseMessage_11425" -> "ResultMessage_142" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ReplayStatusChanged_2700" -> "Converter_24136" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ResetContext_2699" -> "Converter_24136" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ResultMessage_142" -> "Converter_24136" [label=6; weight=6; penwidth=0.3; color = 3]
+	"DefaultCommandGateway_2076" -> "CommandMessage_116" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_16746" -> "TypeReference_27972" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_956" -> "TypeReference_27972" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_956" -> "QueryMessage_112" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_956" -> "EventMessage_106" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_956" -> "CommandMessage_116" [label=5; weight=5; penwidth=0.3; color = 3]
+	"GenericReplayStatusChanged_4036" -> "ReplayStatusChanged_2700" [label=5; weight=5; penwidth=0.3; color = 3]
+	"GenericSubscriptionQueryUpdateMessage_12541" -> "Converter_24136" [label=5; weight=5; penwidth=0.3; color = 3]
+	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712" -> "ProcessingContext_109" [label=5; weight=5; penwidth=0.3; color = 3]
+	"MessageTypeResolver_1975" -> "MessageType_1983" [label=5; weight=5; penwidth=0.3; color = 3]
+	"BeanValidationInterceptor_16714" -> "ProcessingContext_109" [label=4; weight=4; penwidth=0.3; color = 3]
+	"CommandResultMessage_86" -> "TypeReference_27972" [label=4; weight=4; penwidth=0.3; color = 3]
+	"DefaultCommandGateway_2076" -> "MessageTypeResolver_1975" [label=4; weight=4; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_16745" -> "TypeReference_27972" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventPublishingUtils_5159" -> "MessageTypeResolver_1975" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericCommandMessage_2007" -> "CommandMessage_116" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericCommandResultMessage_1980" -> "MessageType_1983" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericCommandResultMessage_1980" -> "CommandResultMessage_86" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericCommandResultMessage_1980" -> "Converter_24136" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericEventMessage_4026" -> "EventMessage_106" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericQueryMessage_11353" -> "QueryMessage_112" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericQueryResponseMessage_11469" -> "GenericResultMessage_2677" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericQueryResponseMessage_11469" -> "MessageType_1983" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericQueryResponseMessage_11469" -> "QueryResponseMessage_11425" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericQueryResponseMessage_11469" -> "Converter_24136" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericResetContext_4038" -> "ResetContext_2699" [label=4; weight=4; penwidth=0.3; color = 3]
+	"LoggingInterceptor_16720" -> "MessageType_1983" [label=4; weight=4; penwidth=0.3; color = 3]
+	"QueryResponseMessage_11425" -> "TypeReference_27972" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AxonTestThenCommand_49675" -> "CommandResultMessage_86" [label=3; weight=3; penwidth=0.3; color = 3]
+	"CommandMessage_116" -> "TypeReference_27972" [label=3; weight=3; penwidth=0.3; color = 3]
+	"DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14558" -> "Metadata_2006" [label=3; weight=3; penwidth=0.3; color = 3]
+	"EventMessage_106" -> "TypeReference_27972" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericCommandMessage_2007" -> "Converter_24136" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericCommandMessage_2007" -> "MessageType_1983" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericCommandMessage_2007" -> "MessageDecorator_2681" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericCommandResultMessage_1980" -> "ResultMessage_142" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericEventMessage_4026" -> "Metadata_2006" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericEventMessage_4026" -> "Converter_24136" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericEventMessage_4026" -> "MessageType_1983" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericEventMessage_4026" -> "MessageDecorator_2681" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericQueryMessage_11353" -> "MessageDecorator_2681" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericQueryMessage_11353" -> "Converter_24136" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericQueryResponseMessage_11469" -> "ResultMessage_142" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericSubscriptionQueryUpdateMessage_12541" -> "GenericResultMessage_2677" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericSubscriptionQueryUpdateMessage_12541" -> "ResultMessage_142" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericSubscriptionQueryUpdateMessage_12541" -> "MessageType_1983" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericSubscriptionQueryUpdateMessage_12541" -> "QueryResponseMessage_11425" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageStream_111" -> "IgnoredEntriesMessageStream_18251" [label=3; weight=3; penwidth=0.3; color = 3]
+	"QueryMessage_112" -> "TypeReference_27972" [label=3; weight=3; penwidth=0.3; color = 3]
+	"ReplayStatusChanged_2700" -> "TypeReference_27972" [label=3; weight=3; penwidth=0.3; color = 3]
+	"ResetContext_2699" -> "TypeReference_27972" [label=3; weight=3; penwidth=0.3; color = 3]
+	"ResultMessage_142" -> "TypeReference_27972" [label=3; weight=3; penwidth=0.3; color = 3]
+	"DefaultCommandGateway_2076" -> "Metadata_2006" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14558" -> "ProcessingContext_109" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultParameterResolverFactory$MessageParameterResolver_14564" -> "ProcessingContext_109" [label=2; weight=2; penwidth=0.3; color = 3]
+	"EventPublishingUtils_5159" -> "Metadata_2006" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericQueryResponseMessage_11469" -> "Metadata_2006" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericReplayStatusChanged_4036" -> "Converter_24136" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericReplayStatusChanged_4036" -> "MessageType_1983" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericReplayStatusChanged_4036" -> "MessageDecorator_2681" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericResetContext_4038" -> "Converter_24136" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericResetContext_4038" -> "MessageType_1983" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericResetContext_4038" -> "MessageDecorator_2681" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericResultMessage_2677" -> "MessageDecorator_2681" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericResultMessage_2677" -> "Converter_24136" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GenericSubscriptionQueryUpdateMessage_12541" -> "Metadata_2006" [label=2; weight=2; penwidth=0.3; color = 3]
+	"LoggingInterceptor_16720" -> "ProcessingContext_109" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MessageDecorator_2681" -> "Converter_24136" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MicrometerSpanFactory_31614" -> "Metadata_2006" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultCommandGateway_2076" -> "ProcessingContext_109" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultCommandGateway_2076" -> "CommandResult_1963" [label=1; weight=1; penwidth=0.3; color = 3]
+	"GenericCommandMessage_2007" -> "Metadata_2006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"GenericQueryMessage_11353" -> "MessageType_1983" [label=1; weight=1; penwidth=0.3; color = 3]
+	"GenericQueryMessage_11353" -> "Metadata_2006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"GenericReplayStatusChanged_4036" -> "Metadata_2006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"GenericResetContext_4038" -> "Metadata_2006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"GenericResultMessage_2677" -> "Metadata_2006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"LoggingSpanFactory_23053" -> "SpanFactory_2683" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageDecorator_2681" -> "MessageType_1983" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageDecorator_2681" -> "Metadata_2006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageDecorator_2681" -> "TypeReference_27972" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MicrometerSpanFactory_31614" -> "SpanFactory_2683" [label=1; weight=1; penwidth=0.3; color = 3]
 }

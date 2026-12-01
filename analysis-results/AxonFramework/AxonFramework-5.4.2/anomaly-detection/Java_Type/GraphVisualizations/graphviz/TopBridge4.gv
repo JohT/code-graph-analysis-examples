@@ -12,41 +12,15 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 Java Type Bridge\norg.axonframework.messaging.eventstreaming.OrEventCriteria\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nOrEventCriteria"];
-	"TagAndTypeFilteredEventCriteria_10295" [label = "TagAndTypeFilteredEventCriteria"; ]; "TagAndTypeFilteredEventCriteria_10295" -> central [label=5; weight=5; penwidth=0.5];
-	"TagFilteredEventCriteria_10296" [label = "TagFilteredEventCriteria"; ]; "TagFilteredEventCriteria_10296" -> central [label=5; weight=5; penwidth=0.5];
-	"EventCriteria_6618" [label = "EventCriteria"; ]; "EventCriteria_6618" -> central [label=4; weight=4; penwidth=0.5];
-	"EventTypeRestrictableOrEventCriteria_10414" [label = "EventTypeRestrictableOrEventCriteria"; ]; "EventTypeRestrictableOrEventCriteria_10414" -> central [label=2; weight=2; penwidth=0.4];
-	"EventCriteria_6618" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_6618" [label=12; weight=12; penwidth=0.6; color = 5];
-	"QualifiedName_1913" [label = "QualifiedName"; color = 5; fillcolor = 1; ]; central -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.4; color = 5];
-	"AnyEvent_10421" [label = "AnyEvent"; color = 5; fillcolor = 1; ]; central -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.4; color = 5];
-	"EventCriterion_10293" [label = "EventCriterion"; color = 5; fillcolor = 1; ]; central -> "EventCriterion_10293" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Tag_10333" [label = "Tag"; color = 5; fillcolor = 1; ]; central -> "Tag_10333" [label=1; weight=1; penwidth=0.4; color = 5];
-	"EventCriteria_6618" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "QualifiedName_1913" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "EventCriteria_6618" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventTypeRestrictableOrEventCriteria_10414" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "EventCriterion_10293" [label=3; weight=3; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "QualifiedName_1913" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "TagAndTypeFilteredEventCriteria_10295" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "TagFilteredEventCriteria_10296" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "AnyEvent_10421" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "EventCriterion_10293" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "EventCriterion_10293" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "TagAndTypeFilteredEventCriteria_10295" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "EventCriterion_10293" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "EventCriteria_6618" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventTypeRestrictableOrEventCriteria_10414" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10296" -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 Java Type Bridge\norg.axonframework.eventsourcing.snapshot.api.EvolutionResult\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nEvolutionResult"];
+	"SnapshotPolicy_45068" [label = "SnapshotPolicy"; ]; "SnapshotPolicy_45068" -> central [label=5; weight=5; penwidth=0.5];
+	"SnapshottingEntityLifecycleHandler_45088" [label = "SnapshottingEntityLifecycleHandler"; ]; "SnapshottingEntityLifecycleHandler_45088" -> central [label=2; weight=2; penwidth=0.4];
+	"SnapshotPolicy$1_45126" [label = "SnapshotPolicy$\n1"; ]; "SnapshotPolicy$1_45126" -> central [label=1; weight=1; penwidth=0.4];
+	"SnapshotPolicy$2_45125" [label = "SnapshotPolicy$\n2"; ]; "SnapshotPolicy$2_45125" -> central [label=1; weight=1; penwidth=0.4];
+	"SnapshotPolicy$2_45125" -> "SnapshotPolicy_45068" [label=8; weight=8; penwidth=0.3; color = 3]
+	"SnapshottingEntityLifecycleHandler_45088" -> "SnapshotPolicy_45068" [label=5; weight=5; penwidth=0.3; color = 3]
+	"SnapshotPolicy_45068" -> "SnapshotPolicy$1_45126" [label=2; weight=2; penwidth=0.3; color = 3]
+	"SnapshotPolicy_45068" -> "SnapshotPolicy$2_45125" [label=2; weight=2; penwidth=0.3; color = 3]
+	"SnapshotPolicy$1_45126" -> "SnapshotPolicy_45068" [label=2; weight=2; penwidth=0.3; color = 3]
 }

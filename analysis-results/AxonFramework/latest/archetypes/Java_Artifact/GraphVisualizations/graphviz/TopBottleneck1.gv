@@ -13,25 +13,25 @@ strict digraph TopBottleneck1 {
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
 	graph   [label="Top Rank #1 Java Artifact Bottleneck\n/axon-conversion-5.4.2.jar\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
-	central [label="🔒 bottleneck #1\naxon-conversion-5.4.2"];
-	"axon-messaging-5.4.2_1"  [label = "axon-messaging-5.4.2\n(1.0)"; penwidth = 2; ]; "axon-messaging-5.4.2_1" -> central [label=100; weight=100; penwidth=0.6];
-	"axon-server-connector-5.4.2_36352"  [label = "axon-server-connector-5.4.2\n(1.0)"; penwidth = 2; ]; "axon-server-connector-5.4.2_36352" -> central [label=18; weight=18; penwidth=0.4];
-	"axon-eventsourcing-5.4.2_42607"  [label = "axon-eventsourcing-5.4.2\n(3.0)"; penwidth = 5; ]; "axon-eventsourcing-5.4.2_42607" -> central [label=14; weight=14; penwidth=0.4];
-	"axoniq-spring-boot-autoconfigure-5.4.2_51223"  [label = "axoniq-spring-boot-autoconfigure-5.4.2\n(0.0)"; penwidth = 2; ]; "axoniq-spring-boot-autoconfigure-5.4.2_51223" -> central [label=4; weight=4; penwidth=0.4];
-	"axon-modelling-5.4.2_31628"  [label = "axon-modelling-5.4.2\n(3.0)"; penwidth = 5; ]; "axon-modelling-5.4.2_31628" -> central [label=2; weight=2; penwidth=0.4];
-	"axon-common-5.4.2_24945"  [label = "axon-common-5.4.2\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "axon-common-5.4.2_24945" [label=34; weight=34; penwidth=0.5; color = 5];
-	"axon-messaging-5.4.2_1" -> "axon-common-5.4.2_24945" [label=1204; weight=1204; penwidth=0.3; color = 3]
-	"axon-eventsourcing-5.4.2_42607" -> "axon-messaging-5.4.2_1" [label=568; weight=568; penwidth=0.3; color = 3]
-	"axon-modelling-5.4.2_31628" -> "axon-messaging-5.4.2_1" [label=386; weight=386; penwidth=0.3; color = 3]
-	"axon-server-connector-5.4.2_36352" -> "axon-messaging-5.4.2_1" [label=370; weight=370; penwidth=0.3; color = 3]
-	"axon-eventsourcing-5.4.2_42607" -> "axon-common-5.4.2_24945" [label=304; weight=304; penwidth=0.3; color = 3]
-	"axon-modelling-5.4.2_31628" -> "axon-common-5.4.2_24945" [label=266; weight=266; penwidth=0.3; color = 3]
-	"axon-server-connector-5.4.2_36352" -> "axon-common-5.4.2_24945" [label=160; weight=160; penwidth=0.3; color = 3]
-	"axon-server-connector-5.4.2_36352" -> "axon-eventsourcing-5.4.2_42607" [label=128; weight=128; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2_51223" -> "axon-common-5.4.2_24945" [label=98; weight=98; penwidth=0.3; color = 3]
-	"axon-eventsourcing-5.4.2_42607" -> "axon-modelling-5.4.2_31628" [label=80; weight=80; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2_51223" -> "axon-server-connector-5.4.2_36352" [label=30; weight=30; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2_51223" -> "axon-messaging-5.4.2_1" [label=24; weight=24; penwidth=0.3; color = 3]
-	"axon-server-connector-5.4.2_36352" -> "axon-modelling-5.4.2_31628" [label=2; weight=2; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2_51223" -> "axon-eventsourcing-5.4.2_42607" [label=2; weight=2; penwidth=0.3; color = 3]
+	central [label="🔒 bottleneck #1\naxon-conversion-5.4.2.jar"];
+	"axon-messaging-5.4.2.jar_1"  [label = "axon-messaging-5.4.2.jar\n(1.0)"; penwidth = 2; ]; "axon-messaging-5.4.2.jar_1" -> central [label=100; weight=100; penwidth=0.6];
+	"axon-server-connector-5.4.2.jar_37155"  [label = "axon-server-connector-5.4.2.jar\n(1.0)"; penwidth = 2; ]; "axon-server-connector-5.4.2.jar_37155" -> central [label=18; weight=18; penwidth=0.4];
+	"axon-eventsourcing-5.4.2.jar_43513"  [label = "axon-eventsourcing-5.4.2.jar\n(3.0)"; penwidth = 5; ]; "axon-eventsourcing-5.4.2.jar_43513" -> central [label=14; weight=14; penwidth=0.4];
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52272"  [label = "axoniq-spring-boot-autoconfigure-5.4.2.jar\n(0.0)"; penwidth = 2; ]; "axoniq-spring-boot-autoconfigure-5.4.2.jar_52272" -> central [label=4; weight=4; penwidth=0.4];
+	"axon-modelling-5.4.2.jar_32407"  [label = "axon-modelling-5.4.2.jar\n(3.0)"; penwidth = 5; ]; "axon-modelling-5.4.2.jar_32407" -> central [label=2; weight=2; penwidth=0.4];
+	"axon-common-5.4.2.jar_25584"  [label = "axon-common-5.4.2.jar\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "axon-common-5.4.2.jar_25584" [label=34; weight=34; penwidth=0.5; color = 5];
+	"axon-messaging-5.4.2.jar_1" -> "axon-common-5.4.2.jar_25584" [label=1204; weight=1204; penwidth=0.3; color = 3]
+	"axon-eventsourcing-5.4.2.jar_43513" -> "axon-messaging-5.4.2.jar_1" [label=568; weight=568; penwidth=0.3; color = 3]
+	"axon-modelling-5.4.2.jar_32407" -> "axon-messaging-5.4.2.jar_1" [label=386; weight=386; penwidth=0.3; color = 3]
+	"axon-server-connector-5.4.2.jar_37155" -> "axon-messaging-5.4.2.jar_1" [label=370; weight=370; penwidth=0.3; color = 3]
+	"axon-eventsourcing-5.4.2.jar_43513" -> "axon-common-5.4.2.jar_25584" [label=304; weight=304; penwidth=0.3; color = 3]
+	"axon-modelling-5.4.2.jar_32407" -> "axon-common-5.4.2.jar_25584" [label=266; weight=266; penwidth=0.3; color = 3]
+	"axon-server-connector-5.4.2.jar_37155" -> "axon-common-5.4.2.jar_25584" [label=160; weight=160; penwidth=0.3; color = 3]
+	"axon-server-connector-5.4.2.jar_37155" -> "axon-eventsourcing-5.4.2.jar_43513" [label=128; weight=128; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52272" -> "axon-common-5.4.2.jar_25584" [label=98; weight=98; penwidth=0.3; color = 3]
+	"axon-eventsourcing-5.4.2.jar_43513" -> "axon-modelling-5.4.2.jar_32407" [label=80; weight=80; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52272" -> "axon-server-connector-5.4.2.jar_37155" [label=30; weight=30; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52272" -> "axon-messaging-5.4.2.jar_1" [label=24; weight=24; penwidth=0.3; color = 3]
+	"axon-server-connector-5.4.2.jar_37155" -> "axon-modelling-5.4.2.jar_32407" [label=2; weight=2; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52272" -> "axon-eventsourcing-5.4.2.jar_43513" [label=2; weight=2; penwidth=0.3; color = 3]
 }

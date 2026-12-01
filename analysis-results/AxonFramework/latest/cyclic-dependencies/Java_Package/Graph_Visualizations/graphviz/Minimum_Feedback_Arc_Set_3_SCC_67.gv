@@ -1,0 +1,27 @@
+digraph MinimumFeedbackArcSet_Cycle_group_modelling_SCC_67_Rank_nr3 {
+    rankdir=TB;
+    fontname="Arial";
+    graph [label="Cycle group modelling (SCC 67, Rank #3) (SCC)\nMinimum Feedback Arc Set"; labelloc=t; fontsize=12; bgcolor="#F0F4F8"];
+    node [fontname="Arial"; shape=box; style=filled; fontsize=11; fontcolor="#1A1A1A"];
+    edge [fontname="Arial"; fontsize=9];
+
+    "org.axonframework.modelling" [label="modelling"; tooltip="org.axonframework.modelling"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.modelling.annotation" [label="annotation"; tooltip="org.axonframework.modelling.annotation"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.modelling.entity" [label="entity"; tooltip="org.axonframework.modelling.entity"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.modelling.entity.child" [label="child"; tooltip="org.axonframework.modelling.entity.child"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+
+    "org.axonframework.modelling.annotation" -> "org.axonframework.modelling" [color="#B0BEC5"; penwidth=0.7; label="28"];
+    "org.axonframework.modelling.entity" -> "org.axonframework.modelling.entity.child" [color="#B0BEC5"; penwidth=0.7; label="27"];
+    "org.axonframework.modelling.entity" -> "org.axonframework.modelling" [color="#B0BEC5"; penwidth=0.7; label="19"];
+    "org.axonframework.modelling.annotation" -> "org.axonframework.modelling.entity" [color="#B0BEC5"; penwidth=0.7; label="2"];
+    "org.axonframework.modelling.entity.child" -> "org.axonframework.modelling" [color="#B0BEC5"; penwidth=0.7; label="1"];
+
+    "org.axonframework.modelling" -> "org.axonframework.modelling.annotation" [style=dashed; color="#E91E63"; penwidth=2.5; label="3 refs\n(1 symbols)"];
+    "org_axonframework_modelling__PropertyBasedEntityIdResolver" [label="PropertyBasedEntityIdResolver"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_modelling_annotation__TargetEntityIdMemberMismatchException" [label="TargetEntityIdMemberMismatchException"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_modelling__PropertyBasedEntityIdResolver" -> "org_axonframework_modelling_annotation__TargetEntityIdMemberMismatchException" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.modelling" -> "org_axonframework_modelling__PropertyBasedEntityIdResolver" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.modelling.annotation" -> "org_axonframework_modelling_annotation__TargetEntityIdMemberMismatchException" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.modelling.entity.child" -> "org.axonframework.modelling.entity" [style=dashed; color="#E91E63"; penwidth=2.5; label="27 refs\n(10 symbols)"];
+    "__legend__" [shape=note; style=filled; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth=1.0; fontsize=8; fontcolor="#424242"; label="Legend:\l  box  ──────────▶  box        keep (DAG edge)\l  box  - - - - - ▶  box        cut (feedback arc)\l  box  ♦- - - - -   ellipse    module contains symbol\l  ellipse  - - ▶  ellipse    cut this symbol dependency\l"];
+}

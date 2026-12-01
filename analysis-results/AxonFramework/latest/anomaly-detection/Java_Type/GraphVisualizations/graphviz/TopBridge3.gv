@@ -12,48 +12,10 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Type Bridge\norg.axonframework.messaging.eventstreaming.TagFilteredEventCriteria\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nTagFilteredEventCriteria"];
-	"EventCriteria_6618" [label = "EventCriteria"; ]; "EventCriteria_6618" -> central [label=2; weight=2; penwidth=0.4];
-	"OrEventCriteriaBuilder_10423" [label = "OrEventCriteriaBuilder"; ]; "OrEventCriteriaBuilder_10423" -> central [label=2; weight=2; penwidth=0.4];
-	"EventCriteria_6618" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_6618" [label=5; weight=5; penwidth=0.5; color = 5];
-	"OrEventCriteria_10422" [label = "OrEventCriteria"; color = 5; fillcolor = 1; ]; central -> "OrEventCriteria_10422" [label=5; weight=5; penwidth=0.5; color = 5];
-	"Tag_10333" [label = "Tag"; color = 5; fillcolor = 1; ]; central -> "Tag_10333" [label=5; weight=5; penwidth=0.5; color = 5];
-	"QualifiedName_1913" [label = "QualifiedName"; color = 5; fillcolor = 1; ]; central -> "QualifiedName_1913" [label=3; weight=3; penwidth=0.4; color = 5];
-	"EventCriterion_10293" [label = "EventCriterion"; color = 5; fillcolor = 1; ]; central -> "EventCriterion_10293" [label=2; weight=2; penwidth=0.4; color = 5];
-	"TagAndTypeFilteredEventCriteria_10295" [label = "TagAndTypeFilteredEventCriteria"; color = 5; fillcolor = 1; ]; central -> "TagAndTypeFilteredEventCriteria_10295" [label=2; weight=2; penwidth=0.4; color = 5];
-	"AnyEvent_10421" [label = "AnyEvent"; color = 5; fillcolor = 1; ]; central -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.4; color = 5];
-	"EventTypeRestrictableEventCriteria_6628" [label = "EventTypeRestrictableEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableEventCriteria_6628" [label=1; weight=1; penwidth=0.4; color = 5];
-	"OrEventCriteria_10422" -> "EventCriteria_6618" [label=12; weight=12; penwidth=0.3; color = 3]
-	"EventTypeRestrictableEventCriteria_6628" -> "EventCriteria_6618" [label=6; weight=6; penwidth=0.3; color = 3]
-	"OrEventCriteriaBuilder_10423" -> "EventTypeRestrictableEventCriteria_6628" [label=6; weight=6; penwidth=0.3; color = 3]
-	"OrEventCriteriaBuilder_10423" -> "EventCriteria_6618" [label=6; weight=6; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "Tag_10333" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "QualifiedName_1913" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "OrEventCriteria_10422" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "OrEventCriteria_10422" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "EventTypeRestrictableEventCriteria_6628" [label=4; weight=4; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "EventCriteria_6618" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "EventCriterion_10293" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "OrEventCriteriaBuilder_10423" [label=3; weight=3; penwidth=0.3; color = 3]
-	"EventTypeRestrictableEventCriteria_6628" -> "QualifiedName_1913" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "TagAndTypeFilteredEventCriteria_10295" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "AnyEvent_10421" [label=2; weight=2; penwidth=0.3; color = 3]
-	"OrEventCriteria_10422" -> "QualifiedName_1913" [label=2; weight=2; penwidth=0.3; color = 3]
-	"OrEventCriteriaBuilder_10423" -> "Tag_10333" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "EventCriterion_10293" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "EventCriterion_10293" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnyEvent_10421" -> "EventTypeRestrictableEventCriteria_6628" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriteria_6618" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "EventCriteria_6618" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "QualifiedName_1913" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventCriterion_10293" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
-	"OrEventCriteria_10422" -> "Tag_10333" [label=1; weight=1; penwidth=0.3; color = 3]
-	"OrEventCriteria_10422" -> "EventCriterion_10293" [label=1; weight=1; penwidth=0.3; color = 3]
-	"OrEventCriteria_10422" -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.3; color = 3]
-	"TagAndTypeFilteredEventCriteria_10295" -> "AnyEvent_10421" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 Java Type Bridge\nio.axoniq.framework.springboot.autoconfig.MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nMultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies"];
+	"MultiTenancyPersistentStreamAutoConfiguration_54029" [label = "MultiTenancyPersistentStreamAutoConfiguration"; ]; "MultiTenancyPersistentStreamAutoConfiguration_54029" -> central [label=2; weight=2; penwidth=0.4];
+	"MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" [label = "MultiTenancyPersistentStreamAutoConfiguration$\nMultiTenancyApplies$\nMultiTenancyIsInactive"; ]; "MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" -> central [label=1; weight=1; penwidth=0.4];
+	"MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" [label = "MultiTenancyPersistentStreamAutoConfiguration$\nMultiTenancyApplies$\nMultiTenancyIsInactive"; color = 5; fillcolor = 1; ]; central -> "MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MultiTenancyPersistentStreamAutoConfiguration_54029" -> "MultiTenancyPersistentStreamAutoConfiguration$MultiTenancyApplies$MultiTenancyIsInactive_53479" [label=1; weight=1; penwidth=0.3; color = 3]
 }

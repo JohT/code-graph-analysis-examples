@@ -13,186 +13,186 @@ strict digraph TopHub2 {
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
 	graph   [label="Top Rank #2 Java Package Hub\norg.axonframework.common.infra\n\nnodes: incoming dependencies (limited max. 40)\nnode value: local clustering coefficient\nthick outline: <10% percentile of local clustering coefficient\n\n"];
-	central [label="🎡 hub #2\ninfra\n(in-degree=1758)"];
-	"configuration_24977"  [label = "configuration\n(0.22)"; penwidth = 5; ]; "configuration_24977" -> central [label=9; weight=9; penwidth=0.5];
+	central [label="🎡 hub #2\ninfra\n(in-degree=51)"];
+	"configuration_25616"  [label = "configuration\n(0.22)"; penwidth = 5; ]; "configuration_25616" -> central [label=9; weight=9; penwidth=0.5];
 	"pooled_47"  [label = "pooled\n(0.42)"; penwidth = 2; ]; "pooled_47" -> central [label=7; weight=7; penwidth=0.5];
 	"eventhandling_31"  [label = "eventhandling\n(0.26)"; penwidth = 5; ]; "eventhandling_31" -> central [label=6; weight=6; penwidth=0.5];
-	"entity_31648"  [label = "entity\n(0.67)"; penwidth = 2; ]; "entity_31648" -> central [label=5; weight=5; penwidth=0.5];
-	"handler_42633"  [label = "handler\n(0.61)"; penwidth = 2; ]; "handler_42633" -> central [label=5; weight=5; penwidth=0.5];
-	"modelling_31646"  [label = "modelling\n(0.47)"; penwidth = 2; ]; "modelling_31646" -> central [label=5; weight=5; penwidth=0.5];
-	"event_36380"  [label = "event\n(0.43)"; penwidth = 2; ]; "event_36380" -> central [label=4; weight=4; penwidth=0.5];
+	"entity_32427"  [label = "entity\n(0.67)"; penwidth = 2; ]; "entity_32427" -> central [label=5; weight=5; penwidth=0.5];
+	"handler_43539"  [label = "handler\n(0.61)"; penwidth = 2; ]; "handler_43539" -> central [label=5; weight=5; penwidth=0.5];
+	"modelling_32425"  [label = "modelling\n(0.47)"; penwidth = 2; ]; "modelling_32425" -> central [label=5; weight=5; penwidth=0.5];
+	"event_37183"  [label = "event\n(0.43)"; penwidth = 2; ]; "event_37183" -> central [label=4; weight=4; penwidth=0.5];
 	"queryhandling_56"  [label = "queryhandling\n(0.37)"; penwidth = 2; ]; "queryhandling_56" -> central [label=4; weight=4; penwidth=0.5];
-	"eventstore_42636"  [label = "eventstore\n(0.42)"; penwidth = 2; ]; "eventstore_42636" -> central [label=3; weight=3; penwidth=0.4];
+	"eventstore_43542"  [label = "eventstore\n(0.42)"; penwidth = 2; ]; "eventstore_43542" -> central [label=3; weight=3; penwidth=0.4];
 	"gateway_27"  [label = "gateway\n(0.75)"; penwidth = 2; ]; "gateway_27" -> central [label=3; weight=3; penwidth=0.4];
 	"interception_66"  [label = "interception\n(0.67)"; penwidth = 2; ]; "interception_66" -> central [label=3; weight=3; penwidth=0.4];
 	"retry_71"  [label = "retry\n(0.73)"; penwidth = 2; ]; "retry_71" -> central [label=3; weight=3; penwidth=0.4];
-	"annotation_31649"  [label = "annotation\n(0.57)"; penwidth = 2; ]; "annotation_31649" -> central [label=2; weight=2; penwidth=0.4];
-	"child_31650"  [label = "child\n(0.84)"; penwidth = 2; ]; "child_31650" -> central [label=2; weight=2; penwidth=0.4];
+	"annotation_32428"  [label = "annotation\n(0.57)"; penwidth = 2; ]; "annotation_32428" -> central [label=2; weight=2; penwidth=0.4];
+	"child_32429"  [label = "child\n(0.84)"; penwidth = 2; ]; "child_32429" -> central [label=2; weight=2; penwidth=0.4];
 	"commandhandling_23"  [label = "commandhandling\n(0.29)"; penwidth = 5; ]; "commandhandling_23" -> central [label=2; weight=2; penwidth=0.4];
-	"fixture_49316"  [label = "fixture\n(0.48)"; penwidth = 2; ]; "fixture_49316" -> central [label=2; weight=2; penwidth=0.4];
-	"gateway_60"  [label = "gateway\n(0.75)"; penwidth = 2; ]; "gateway_60" -> central [label=2; weight=2; penwidth=0.4];
+	"fixture_49573"  [label = "fixture\n(0.48)"; penwidth = 2; ]; "fixture_49573" -> central [label=2; weight=2; penwidth=0.4];
 	"gateway_37"  [label = "gateway\n(0.75)"; penwidth = 2; ]; "gateway_37" -> central [label=2; weight=2; penwidth=0.4];
+	"gateway_60"  [label = "gateway\n(0.75)"; penwidth = 2; ]; "gateway_60" -> central [label=2; weight=2; penwidth=0.4];
 	"interception_58"  [label = "interception\n(0.71)"; penwidth = 2; ]; "interception_58" -> central [label=2; weight=2; penwidth=0.4];
 	"interception_25"  [label = "interception\n(0.72)"; penwidth = 2; ]; "interception_25" -> central [label=2; weight=2; penwidth=0.4];
-	"repository_31654"  [label = "repository\n(0.5)"; penwidth = 2; ]; "repository_31654" -> central [label=2; weight=2; penwidth=0.4];
+	"repository_32433"  [label = "repository\n(0.5)"; penwidth = 2; ]; "repository_32433" -> central [label=2; weight=2; penwidth=0.4];
 	"subscribing_51"  [label = "subscribing\n(0.63)"; penwidth = 2; ]; "subscribing_51" -> central [label=2; weight=2; penwidth=0.4];
 	"tracing_53"  [label = "tracing\n(0.75)"; penwidth = 2; ]; "tracing_53" -> central [label=2; weight=2; penwidth=0.4];
-	"annotation_32"  [label = "annotation\n(0.51)"; penwidth = 2; ]; "annotation_32" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_43532"  [label = "annotation\n(0.67)"; penwidth = 2; ]; "annotation_43532" -> central [label=1; weight=1; penwidth=0.4];
 	"annotation_57"  [label = "annotation\n(0.59)"; penwidth = 2; ]; "annotation_57" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_32"  [label = "annotation\n(0.51)"; penwidth = 2; ]; "annotation_32" -> central [label=1; weight=1; penwidth=0.4];
 	"annotation_24"  [label = "annotation\n(0.59)"; penwidth = 2; ]; "annotation_24" -> central [label=1; weight=1; penwidth=0.4];
-	"annotation_42626"  [label = "annotation\n(0.67)"; penwidth = 2; ]; "annotation_42626" -> central [label=1; weight=1; penwidth=0.4];
 	"attributes_82"  [label = "attributes\n(0.55)"; penwidth = 2; ]; "attributes_82" -> central [label=1; weight=1; penwidth=0.4];
-	"avro_23347"  [label = "avro\n(0.83)"; penwidth = 2; ]; "avro_23347" -> central [label=1; weight=1; penwidth=0.4];
-	"command_36382"  [label = "command\n(0.44)"; penwidth = 2; ]; "command_36382" -> central [label=1; weight=1; penwidth=0.4];
+	"avro_23901"  [label = "avro\n(0.83)"; penwidth = 2; ]; "avro_23901" -> central [label=1; weight=1; penwidth=0.4];
+	"command_37185"  [label = "command\n(0.44)"; penwidth = 2; ]; "command_37185" -> central [label=1; weight=1; penwidth=0.4];
 	"configuration_22"  [label = "configuration\n(0.69)"; penwidth = 2; ]; "configuration_22" -> central [label=1; weight=1; penwidth=0.4];
 	"configuration_54"  [label = "configuration\n(0.5)"; penwidth = 2; ]; "configuration_54" -> central [label=1; weight=1; penwidth=0.4];
-	"configuration_42643"  [label = "configuration\n(0.44)"; penwidth = 2; ]; "configuration_42643" -> central [label=1; weight=1; penwidth=0.4];
-	"conversion_23343"  [label = "conversion\n(0.25)"; penwidth = 5; ]; "conversion_23343" -> central [label=1; weight=1; penwidth=0.4];
-	"eventsourcing_42625"  [label = "eventsourcing\n(0.68)"; penwidth = 2; ]; "eventsourcing_42625" -> central [label=1; weight=1; penwidth=0.4];
-	"jackson_23344"  [label = "jackson\n(0.5)"; penwidth = 2; ]; "jackson_23344" -> central [label=1; weight=1; penwidth=0.4];
-	"jackson2_23346"  [label = "jackson2\n(0.67)"; penwidth = 2; ]; "jackson2_23346" -> central [label=1; weight=1; penwidth=0.4];
-	"jpa_42640"  [label = "jpa\n(0.39)"; penwidth = 2; ]; "jpa_42640" -> central [label=1; weight=1; penwidth=0.4];
-	"micrometer_30863"  [label = "micrometer\n(0.6)"; penwidth = 2; ]; "micrometer_30863" -> central [label=1; weight=1; penwidth=0.4];
+	"configuration_43549"  [label = "configuration\n(0.44)"; penwidth = 2; ]; "configuration_43549" -> central [label=1; weight=1; penwidth=0.4];
+	"conversion_23897"  [label = "conversion\n(0.25)"; penwidth = 5; ]; "conversion_23897" -> central [label=1; weight=1; penwidth=0.4];
+	"eventsourcing_43531"  [label = "eventsourcing\n(0.68)"; penwidth = 2; ]; "eventsourcing_43531" -> central [label=1; weight=1; penwidth=0.4];
+	"jackson_23898"  [label = "jackson\n(0.5)"; penwidth = 2; ]; "jackson_23898" -> central [label=1; weight=1; penwidth=0.4];
+	"jackson2_23900"  [label = "jackson2\n(0.67)"; penwidth = 2; ]; "jackson2_23900" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_43546"  [label = "jpa\n(0.39)"; penwidth = 2; ]; "jpa_43546" -> central [label=1; weight=1; penwidth=0.4];
+	"micrometer_31609"  [label = "micrometer\n(0.6)"; penwidth = 2; ]; "micrometer_31609" -> central [label=1; weight=1; penwidth=0.4];
 	"processing_39"  [label = "processing\n(0.62)"; penwidth = 2; ]; "processing_39" -> central [label=1; weight=1; penwidth=0.4];
-	"configuration_24977"  [label = "configuration\n(0.22)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "configuration_24977" [label=5; weight=5; penwidth=0.5; color = 5];
-	"common_24963"  [label = "common\n(0.15)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_24963" [label=3; weight=3; penwidth=0.4; color = 5];
-	"event_36380" -> "eventstore_42636" [label=95; weight=95; penwidth=0.3; color = 3]
-	"pooled_47" -> "common_24963" [label=61; weight=61; penwidth=0.3; color = 3]
-	"jpa_42640" -> "eventstore_42636" [label=54; weight=54; penwidth=0.3; color = 3]
-	"avro_23347" -> "conversion_23343" [label=52; weight=52; penwidth=0.3; color = 3]
-	"configuration_24977" -> "common_24963" [label=43; weight=43; penwidth=0.3; color = 3]
-	"configuration_42643" -> "configuration_24977" [label=42; weight=42; penwidth=0.3; color = 3]
-	"queryhandling_56" -> "common_24963" [label=40; weight=40; penwidth=0.3; color = 3]
-	"annotation_31649" -> "child_31650" [label=36; weight=36; penwidth=0.3; color = 3]
-	"entity_31648" -> "commandhandling_23" [label=33; weight=33; penwidth=0.3; color = 3]
-	"annotation_31649" -> "common_24963" [label=31; weight=31; penwidth=0.3; color = 3]
+	"configuration_25616"  [label = "configuration\n(0.22)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "configuration_25616" [label=5; weight=5; penwidth=0.5; color = 5];
+	"common_25602"  [label = "common\n(0.15)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_25602" [label=3; weight=3; penwidth=0.4; color = 5];
+	"event_37183" -> "eventstore_43542" [label=95; weight=95; penwidth=0.3; color = 3]
+	"avro_23901" -> "conversion_23897" [label=66; weight=66; penwidth=0.3; color = 3]
+	"pooled_47" -> "common_25602" [label=61; weight=61; penwidth=0.3; color = 3]
+	"jpa_43546" -> "eventstore_43542" [label=54; weight=54; penwidth=0.3; color = 3]
+	"configuration_25616" -> "common_25602" [label=43; weight=43; penwidth=0.3; color = 3]
+	"configuration_43549" -> "configuration_25616" [label=42; weight=42; penwidth=0.3; color = 3]
+	"queryhandling_56" -> "common_25602" [label=40; weight=40; penwidth=0.3; color = 3]
+	"annotation_32428" -> "child_32429" [label=37; weight=37; penwidth=0.3; color = 3]
+	"entity_32427" -> "commandhandling_23" [label=36; weight=36; penwidth=0.3; color = 3]
+	"annotation_32428" -> "common_25602" [label=35; weight=35; penwidth=0.3; color = 3]
+	"jackson_23898" -> "conversion_23897" [label=31; weight=31; penwidth=0.3; color = 3]
 	"pooled_47" -> "configuration_54" [label=30; weight=30; penwidth=0.3; color = 3]
 	"subscribing_51" -> "configuration_54" [label=30; weight=30; penwidth=0.3; color = 3]
-	"configuration_54" -> "configuration_24977" [label=29; weight=29; penwidth=0.3; color = 3]
-	"eventstore_42636" -> "eventhandling_31" [label=29; weight=29; penwidth=0.3; color = 3]
-	"interception_66" -> "configuration_24977" [label=29; weight=29; penwidth=0.3; color = 3]
-	"interception_66" -> "common_24963" [label=29; weight=29; penwidth=0.3; color = 3]
+	"configuration_54" -> "configuration_25616" [label=29; weight=29; penwidth=0.3; color = 3]
+	"eventstore_43542" -> "eventhandling_31" [label=29; weight=29; penwidth=0.3; color = 3]
+	"interception_66" -> "common_25602" [label=29; weight=29; penwidth=0.3; color = 3]
+	"interception_66" -> "configuration_25616" [label=29; weight=29; penwidth=0.3; color = 3]
+	"jackson2_23900" -> "conversion_23897" [label=28; weight=28; penwidth=0.3; color = 3]
 	"interception_58" -> "queryhandling_56" [label=26; weight=26; penwidth=0.3; color = 3]
-	"jackson_23344" -> "conversion_23343" [label=26; weight=26; penwidth=0.3; color = 3]
-	"fixture_49316" -> "eventhandling_31" [label=25; weight=25; penwidth=0.3; color = 3]
-	"fixture_49316" -> "commandhandling_23" [label=25; weight=25; penwidth=0.3; color = 3]
-	"pooled_47" -> "configuration_24977" [label=25; weight=25; penwidth=0.3; color = 3]
-	"event_36380" -> "eventhandling_31" [label=24; weight=24; penwidth=0.3; color = 3]
-	"jackson2_23346" -> "conversion_23343" [label=24; weight=24; penwidth=0.3; color = 3]
-	"jpa_42640" -> "common_24963" [label=24; weight=24; penwidth=0.3; color = 3]
-	"configuration_42643" -> "common_24963" [label=22; weight=22; penwidth=0.3; color = 3]
+	"jpa_43546" -> "common_25602" [label=26; weight=26; penwidth=0.3; color = 3]
+	"fixture_49573" -> "commandhandling_23" [label=25; weight=25; penwidth=0.3; color = 3]
+	"fixture_49573" -> "eventhandling_31" [label=25; weight=25; penwidth=0.3; color = 3]
+	"pooled_47" -> "configuration_25616" [label=25; weight=25; penwidth=0.3; color = 3]
+	"event_37183" -> "eventhandling_31" [label=24; weight=24; penwidth=0.3; color = 3]
+	"configuration_43549" -> "common_25602" [label=23; weight=23; penwidth=0.3; color = 3]
 	"gateway_60" -> "queryhandling_56" [label=22; weight=22; penwidth=0.3; color = 3]
-	"child_31650" -> "common_24963" [label=21; weight=21; penwidth=0.3; color = 3]
-	"eventstore_42636" -> "common_24963" [label=21; weight=21; penwidth=0.3; color = 3]
+	"child_32429" -> "common_25602" [label=21; weight=21; penwidth=0.3; color = 3]
+	"eventstore_43542" -> "common_25602" [label=21; weight=21; penwidth=0.3; color = 3]
 	"annotation_32" -> "eventhandling_31" [label=20; weight=20; penwidth=0.3; color = 3]
-	"subscribing_51" -> "configuration_24977" [label=19; weight=19; penwidth=0.3; color = 3]
-	"configuration_22" -> "configuration_24977" [label=18; weight=18; penwidth=0.3; color = 3]
+	"subscribing_51" -> "configuration_25616" [label=19; weight=19; penwidth=0.3; color = 3]
+	"configuration_22" -> "configuration_25616" [label=18; weight=18; penwidth=0.3; color = 3]
 	"pooled_47" -> "eventhandling_31" [label=18; weight=18; penwidth=0.3; color = 3]
+	"annotation_24" -> "common_25602" [label=16; weight=16; penwidth=0.3; color = 3]
+	"gateway_27" -> "commandhandling_23" [label=16; weight=16; penwidth=0.3; color = 3]
 	"interception_25" -> "commandhandling_23" [label=16; weight=16; penwidth=0.3; color = 3]
-	"modelling_31646" -> "repository_31654" [label=16; weight=16; penwidth=0.3; color = 3]
+	"modelling_32425" -> "repository_32433" [label=16; weight=16; penwidth=0.3; color = 3]
 	"pooled_47" -> "processing_39" [label=16; weight=16; penwidth=0.3; color = 3]
-	"commandhandling_23" -> "common_24963" [label=15; weight=15; penwidth=0.3; color = 3]
-	"configuration_22" -> "common_24963" [label=15; weight=15; penwidth=0.3; color = 3]
-	"configuration_42643" -> "eventstore_42636" [label=15; weight=15; penwidth=0.3; color = 3]
+	"commandhandling_23" -> "common_25602" [label=15; weight=15; penwidth=0.3; color = 3]
+	"configuration_22" -> "common_25602" [label=15; weight=15; penwidth=0.3; color = 3]
+	"configuration_43549" -> "eventstore_43542" [label=15; weight=15; penwidth=0.3; color = 3]
 	"annotation_57" -> "queryhandling_56" [label=14; weight=14; penwidth=0.3; color = 3]
-	"annotation_24" -> "common_24963" [label=14; weight=14; penwidth=0.3; color = 3]
-	"gateway_27" -> "commandhandling_23" [label=14; weight=14; penwidth=0.3; color = 3]
-	"annotation_31649" -> "commandhandling_23" [label=13; weight=13; penwidth=0.3; color = 3]
-	"command_36382" -> "commandhandling_23" [label=13; weight=13; penwidth=0.3; color = 3]
-	"fixture_49316" -> "configuration_24977" [label=13; weight=13; penwidth=0.3; color = 3]
+	"annotation_32428" -> "commandhandling_23" [label=13; weight=13; penwidth=0.3; color = 3]
+	"command_37185" -> "commandhandling_23" [label=13; weight=13; penwidth=0.3; color = 3]
+	"fixture_49573" -> "configuration_25616" [label=13; weight=13; penwidth=0.3; color = 3]
 	"gateway_37" -> "eventhandling_31" [label=13; weight=13; penwidth=0.3; color = 3]
 	"configuration_54" -> "eventhandling_31" [label=12; weight=12; penwidth=0.3; color = 3]
-	"event_36380" -> "configuration_24977" [label=12; weight=12; penwidth=0.3; color = 3]
-	"eventhandling_31" -> "common_24963" [label=12; weight=12; penwidth=0.3; color = 3]
-	"handler_42633" -> "eventstore_42636" [label=12; weight=12; penwidth=0.3; color = 3]
+	"event_37183" -> "configuration_25616" [label=12; weight=12; penwidth=0.3; color = 3]
+	"eventhandling_31" -> "common_25602" [label=12; weight=12; penwidth=0.3; color = 3]
+	"handler_43539" -> "eventstore_43542" [label=12; weight=12; penwidth=0.3; color = 3]
+	"subscribing_51" -> "processing_39" [label=12; weight=12; penwidth=0.3; color = 3]
 	"annotation_24" -> "commandhandling_23" [label=11; weight=11; penwidth=0.3; color = 3]
-	"subscribing_51" -> "processing_39" [label=11; weight=11; penwidth=0.3; color = 3]
-	"annotation_31649" -> "entity_31648" [label=10; weight=10; penwidth=0.3; color = 3]
-	"queryhandling_56" -> "conversion_23343" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_54" -> "pooled_47" [label=9; weight=9; penwidth=0.3; color = 3]
+	"annotation_32428" -> "entity_32427" [label=10; weight=10; penwidth=0.3; color = 3]
+	"queryhandling_56" -> "conversion_23897" [label=10; weight=10; penwidth=0.3; color = 3]
 	"configuration_54" -> "subscribing_51" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_42643" -> "annotation_31649" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_54" -> "pooled_47" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_54" -> "common_25602" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_43549" -> "annotation_32428" [label=9; weight=9; penwidth=0.3; color = 3]
 	"tracing_53" -> "eventhandling_31" [label=9; weight=9; penwidth=0.3; color = 3]
-	"child_31650" -> "entity_31648" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_54" -> "common_24963" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_42643" -> "eventsourcing_42625" [label=8; weight=8; penwidth=0.3; color = 3]
-	"entity_31648" -> "child_31650" [label=8; weight=8; penwidth=0.3; color = 3]
-	"eventstore_42636" -> "annotation_42626" [label=8; weight=8; penwidth=0.3; color = 3]
+	"child_32429" -> "entity_32427" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_43549" -> "eventsourcing_43531" [label=8; weight=8; penwidth=0.3; color = 3]
+	"entity_32427" -> "child_32429" [label=8; weight=8; penwidth=0.3; color = 3]
+	"eventstore_43542" -> "annotation_43532" [label=8; weight=8; penwidth=0.3; color = 3]
 	"interception_66" -> "queryhandling_56" [label=8; weight=8; penwidth=0.3; color = 3]
-	"modelling_31646" -> "common_24963" [label=8; weight=8; penwidth=0.3; color = 3]
+	"jpa_43546" -> "conversion_23897" [label=8; weight=8; penwidth=0.3; color = 3]
+	"modelling_32425" -> "common_25602" [label=8; weight=8; penwidth=0.3; color = 3]
 	"processing_39" -> "eventhandling_31" [label=8; weight=8; penwidth=0.3; color = 3]
-	"subscribing_51" -> "common_24963" [label=8; weight=8; penwidth=0.3; color = 3]
-	"annotation_42626" -> "common_24963" [label=7; weight=7; penwidth=0.3; color = 3]
-	"event_36380" -> "common_24963" [label=7; weight=7; penwidth=0.3; color = 3]
-	"jpa_42640" -> "eventhandling_31" [label=7; weight=7; penwidth=0.3; color = 3]
+	"subscribing_51" -> "common_25602" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_43532" -> "common_25602" [label=7; weight=7; penwidth=0.3; color = 3]
+	"entity_32427" -> "modelling_32425" [label=7; weight=7; penwidth=0.3; color = 3]
+	"event_37183" -> "common_25602" [label=7; weight=7; penwidth=0.3; color = 3]
+	"handler_43539" -> "eventsourcing_43531" [label=7; weight=7; penwidth=0.3; color = 3]
+	"handler_43539" -> "repository_32433" [label=7; weight=7; penwidth=0.3; color = 3]
+	"jpa_43546" -> "eventhandling_31" [label=7; weight=7; penwidth=0.3; color = 3]
 	"subscribing_51" -> "eventhandling_31" [label=7; weight=7; penwidth=0.3; color = 3]
-	"commandhandling_23" -> "conversion_23343" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_42643" -> "entity_31648" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_42643" -> "handler_42633" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_42643" -> "modelling_31646" [label=6; weight=6; penwidth=0.3; color = 3]
-	"conversion_23343" -> "common_24963" [label=6; weight=6; penwidth=0.3; color = 3]
-	"entity_31648" -> "modelling_31646" [label=6; weight=6; penwidth=0.3; color = 3]
-	"handler_42633" -> "eventsourcing_42625" [label=6; weight=6; penwidth=0.3; color = 3]
-	"handler_42633" -> "repository_31654" [label=6; weight=6; penwidth=0.3; color = 3]
-	"attributes_82" -> "configuration_24977" [label=5; weight=5; penwidth=0.3; color = 3]
-	"event_36380" -> "subscribing_51" [label=5; weight=5; penwidth=0.3; color = 3]
-	"eventsourcing_42625" -> "repository_31654" [label=5; weight=5; penwidth=0.3; color = 3]
-	"eventsourcing_42625" -> "handler_42633" [label=5; weight=5; penwidth=0.3; color = 3]
+	"commandhandling_23" -> "conversion_23897" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_43549" -> "entity_32427" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_43549" -> "handler_43539" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_43549" -> "modelling_32425" [label=6; weight=6; penwidth=0.3; color = 3]
+	"conversion_23897" -> "common_25602" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventsourcing_43531" -> "repository_32433" [label=6; weight=6; penwidth=0.3; color = 3]
+	"attributes_82" -> "configuration_25616" [label=5; weight=5; penwidth=0.3; color = 3]
+	"event_37183" -> "subscribing_51" [label=5; weight=5; penwidth=0.3; color = 3]
+	"eventsourcing_43531" -> "handler_43539" [label=5; weight=5; penwidth=0.3; color = 3]
 	"interception_66" -> "eventhandling_31" [label=5; weight=5; penwidth=0.3; color = 3]
 	"interception_66" -> "commandhandling_23" [label=5; weight=5; penwidth=0.3; color = 3]
-	"repository_31654" -> "common_24963" [label=5; weight=5; penwidth=0.3; color = 3]
-	"annotation_32" -> "common_24963" [label=4; weight=4; penwidth=0.3; color = 3]
+	"repository_32433" -> "common_25602" [label=5; weight=5; penwidth=0.3; color = 3]
+	"annotation_32" -> "common_25602" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_22" -> "queryhandling_56" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_54" -> "annotation_32" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_42643" -> "annotation_42626" [label=4; weight=4; penwidth=0.3; color = 3]
-	"entity_31648" -> "repository_31654" [label=4; weight=4; penwidth=0.3; color = 3]
-	"eventhandling_31" -> "conversion_23343" [label=4; weight=4; penwidth=0.3; color = 3]
-	"jpa_42640" -> "conversion_23343" [label=4; weight=4; penwidth=0.3; color = 3]
-	"micrometer_30863" -> "configuration_24977" [label=4; weight=4; penwidth=0.3; color = 3]
-	"processing_39" -> "common_24963" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_57" -> "common_24963" [label=3; weight=3; penwidth=0.3; color = 3]
-	"child_31650" -> "commandhandling_23" [label=3; weight=3; penwidth=0.3; color = 3]
-	"command_36382" -> "common_24963" [label=3; weight=3; penwidth=0.3; color = 3]
-	"event_36380" -> "processing_39" [label=3; weight=3; penwidth=0.3; color = 3]
-	"fixture_49316" -> "common_24963" [label=3; weight=3; penwidth=0.3; color = 3]
-	"fixture_49316" -> "eventstore_42636" [label=3; weight=3; penwidth=0.3; color = 3]
-	"gateway_37" -> "common_24963" [label=3; weight=3; penwidth=0.3; color = 3]
-	"handler_42633" -> "eventhandling_31" [label=3; weight=3; penwidth=0.3; color = 3]
-	"annotation_31649" -> "modelling_31646" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_31649" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_42626" -> "configuration_24977" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_43549" -> "annotation_43532" [label=4; weight=4; penwidth=0.3; color = 3]
+	"entity_32427" -> "repository_32433" [label=4; weight=4; penwidth=0.3; color = 3]
+	"eventhandling_31" -> "conversion_23897" [label=4; weight=4; penwidth=0.3; color = 3]
+	"micrometer_31609" -> "configuration_25616" [label=4; weight=4; penwidth=0.3; color = 3]
+	"processing_39" -> "common_25602" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_57" -> "common_25602" [label=3; weight=3; penwidth=0.3; color = 3]
+	"child_32429" -> "commandhandling_23" [label=3; weight=3; penwidth=0.3; color = 3]
+	"command_37185" -> "common_25602" [label=3; weight=3; penwidth=0.3; color = 3]
+	"event_37183" -> "processing_39" [label=3; weight=3; penwidth=0.3; color = 3]
+	"fixture_49573" -> "eventstore_43542" [label=3; weight=3; penwidth=0.3; color = 3]
+	"fixture_49573" -> "common_25602" [label=3; weight=3; penwidth=0.3; color = 3]
+	"gateway_27" -> "conversion_23897" [label=3; weight=3; penwidth=0.3; color = 3]
+	"gateway_37" -> "common_25602" [label=3; weight=3; penwidth=0.3; color = 3]
+	"gateway_60" -> "common_25602" [label=3; weight=3; penwidth=0.3; color = 3]
+	"handler_43539" -> "eventhandling_31" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_32428" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_32428" -> "modelling_32425" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_43532" -> "configuration_25616" [label=2; weight=2; penwidth=0.3; color = 3]
 	"attributes_82" -> "interception_66" [label=2; weight=2; penwidth=0.3; color = 3]
 	"configuration_22" -> "commandhandling_23" [label=2; weight=2; penwidth=0.3; color = 3]
 	"configuration_22" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_42643" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_42643" -> "commandhandling_23" [label=2; weight=2; penwidth=0.3; color = 3]
-	"eventsourcing_42625" -> "eventstore_42636" [label=2; weight=2; penwidth=0.3; color = 3]
-	"gateway_27" -> "conversion_23343" [label=2; weight=2; penwidth=0.3; color = 3]
-	"gateway_60" -> "common_24963" [label=2; weight=2; penwidth=0.3; color = 3]
-	"modelling_31646" -> "configuration_24977" [label=2; weight=2; penwidth=0.3; color = 3]
-	"retry_71" -> "common_24963" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_31649" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43549" -> "commandhandling_23" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_43549" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
+	"eventsourcing_43531" -> "eventstore_43542" [label=2; weight=2; penwidth=0.3; color = 3]
+	"modelling_32425" -> "configuration_25616" [label=2; weight=2; penwidth=0.3; color = 3]
+	"retry_71" -> "common_25602" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_32428" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_43532" -> "eventsourcing_43531" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_43532" -> "annotation_32" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_32" -> "configuration_25616" [label=1; weight=1; penwidth=0.3; color = 3]
 	"annotation_32" -> "gateway_37" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_32" -> "configuration_24977" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_24" -> "configuration_25616" [label=1; weight=1; penwidth=0.3; color = 3]
 	"annotation_24" -> "gateway_27" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_24" -> "configuration_24977" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_42626" -> "eventsourcing_42625" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_42626" -> "annotation_32" [label=1; weight=1; penwidth=0.3; color = 3]
-	"avro_23347" -> "common_24963" [label=1; weight=1; penwidth=0.3; color = 3]
-	"child_31650" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_36382" -> "conversion_23343" [label=1; weight=1; penwidth=0.3; color = 3]
+	"avro_23901" -> "common_25602" [label=1; weight=1; penwidth=0.3; color = 3]
+	"child_32429" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_37185" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
 	"configuration_54" -> "configuration_22" [label=1; weight=1; penwidth=0.3; color = 3]
 	"configuration_54" -> "interception_66" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_42643" -> "repository_31654" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_42643" -> "configuration_54" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_42643" -> "interception_66" [label=1; weight=1; penwidth=0.3; color = 3]
-	"eventsourcing_42625" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
-	"handler_42633" -> "conversion_23343" [label=1; weight=1; penwidth=0.3; color = 3]
-	"handler_42633" -> "modelling_31646" [label=1; weight=1; penwidth=0.3; color = 3]
-	"handler_42633" -> "common_24963" [label=1; weight=1; penwidth=0.3; color = 3]
-	"interception_25" -> "common_24963" [label=1; weight=1; penwidth=0.3; color = 3]
-	"micrometer_30863" -> "attributes_82" [label=1; weight=1; penwidth=0.3; color = 3]
-	"modelling_31646" -> "conversion_23343" [label=1; weight=1; penwidth=0.3; color = 3]
-	"modelling_31646" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
-	"pooled_47" -> "conversion_23343" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43549" -> "configuration_54" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43549" -> "repository_32433" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43549" -> "interception_66" [label=1; weight=1; penwidth=0.3; color = 3]
+	"eventsourcing_43531" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
+	"handler_43539" -> "modelling_32425" [label=1; weight=1; penwidth=0.3; color = 3]
+	"handler_43539" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
+	"handler_43539" -> "common_25602" [label=1; weight=1; penwidth=0.3; color = 3]
+	"interception_25" -> "common_25602" [label=1; weight=1; penwidth=0.3; color = 3]
+	"micrometer_31609" -> "attributes_82" [label=1; weight=1; penwidth=0.3; color = 3]
+	"modelling_32425" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
+	"modelling_32425" -> "eventhandling_31" [label=1; weight=1; penwidth=0.3; color = 3]
+	"pooled_47" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -1,0 +1,6 @@
+"componentId","componentName","componentSize","classification","totalEdgeCount","feedbackArcEdgeCount","dagEdgeCount","dominantPattern"
+3,"Cycle group core",19,"Complex",73,11,62,"Hub Module"
+19,"Cycle group configuration",4,"Intermediate",6,3,3,"Hub Module"
+59,"Cycle group infra",2,"Intermediate",2,1,1,"Directory Locality"
+67,"Cycle group modelling",4,"Intermediate",7,2,5,"Balanced Coupling"
+89,"Cycle group eventstore",7,"Intermediate",15,4,11,"Hub Module"

@@ -1,4 +1,4 @@
 "codeUnitName","shortCodeUnitName","projectName","pageToArticleRankSign","pageToArticleRankDifferenceZScore","pageToArticleRankDifference","pageRank","articleRank","Source Cypher File: domains/archetypes/queries/AnomalyDetectionPotentialImbalancedRoles.cypher"
-"org.axonframework.common","common","axon-common-5.4.2",1,10.81392395925137,6.700513453861183,13.245774089219221,6.545260635358038,""
-"org.axonframework.messaging.core","core","axon-messaging-5.4.2",1,3.536439782498989,2.2671590417343968,7.167491310333455,4.900332268599058,""
-"org.axonframework.common.annotation","annotation","axon-common-5.4.2",1,2.33826728718411,1.537247002136716,3.5002781024542036,1.9630311003174876,""
+"org.axonframework.common","common","axon-common-5.4.2.jar",1,10.804910511430048,6.595701876814567,13.242623340767226,6.646921463952659,""
+"org.axonframework.messaging.core","core","axon-messaging-5.4.2.jar",1,3.521927865867061,2.2252303452394564,7.0742174335703005,4.848987088330844,""
+"org.axonframework.common.annotation","annotation","axon-common-5.4.2.jar",1,2.363701593422644,1.5301861309127067,3.4771217446530738,1.946935613740367,""

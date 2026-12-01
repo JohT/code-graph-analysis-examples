@@ -1,0 +1,35 @@
+digraph MinimumFeedbackArcSet_Cycle_group_infra_SCC_59_Rank_nr5 {
+    rankdir=TB;
+    fontname="Arial";
+    graph [label="Cycle group infra (SCC 59, Rank #5) (SCC)\nMinimum Feedback Arc Set"; labelloc=t; fontsize=12; bgcolor="#F0F4F8"];
+    node [fontname="Arial"; shape=box; style=filled; fontsize=11; fontcolor="#1A1A1A"];
+    edge [fontname="Arial"; fontsize=9];
+
+    "org.axonframework.common.configuration" [label="configuration"; tooltip="org.axonframework.common.configuration"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "org.axonframework.common.infra" [label="infra"; tooltip="org.axonframework.common.infra"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+
+    "org.axonframework.common.configuration" -> "org.axonframework.common.infra" [color="#B0BEC5"; penwidth=0.7; label="38"];
+
+    "org.axonframework.common.infra" -> "org.axonframework.common.configuration" [style=dashed; color="#E91E63"; penwidth=2.5; label="10 refs\n(4 symbols)"];
+    "org_axonframework_common_infra__FilesystemStyleComponentDescriptor" [label="FilesystemStyleComponentDescriptor"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_common_configuration__Component" [label="Component"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_common_infra__FilesystemStyleComponentDescriptor" -> "org_axonframework_common_configuration__Component" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.common.infra" -> "org_axonframework_common_infra__FilesystemStyleComponentDescriptor" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.common.configuration" -> "org_axonframework_common_configuration__Component" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org_axonframework_common_infra__FilesystemStyleComponentDescriptor" [label="FilesystemStyleComponentDescriptor"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_common_configuration__Component$Identifier" [label="Component$Identifier"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_common_infra__FilesystemStyleComponentDescriptor" -> "org_axonframework_common_configuration__Component$Identifier" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.common.infra" -> "org_axonframework_common_infra__FilesystemStyleComponentDescriptor" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.common.configuration" -> "org_axonframework_common_configuration__Component$Identifier" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org_axonframework_common_infra__JacksonComponentDescriptor" [label="JacksonComponentDescriptor"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_common_configuration__Component" [label="Component"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_common_infra__JacksonComponentDescriptor" -> "org_axonframework_common_configuration__Component" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.common.infra" -> "org_axonframework_common_infra__JacksonComponentDescriptor" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.common.configuration" -> "org_axonframework_common_configuration__Component" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org_axonframework_common_infra__JacksonComponentDescriptor" [label="JacksonComponentDescriptor"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_common_configuration__Component$Identifier" [label="Component$Identifier"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "org_axonframework_common_infra__JacksonComponentDescriptor" -> "org_axonframework_common_configuration__Component$Identifier" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "org.axonframework.common.infra" -> "org_axonframework_common_infra__JacksonComponentDescriptor" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "org.axonframework.common.configuration" -> "org_axonframework_common_configuration__Component$Identifier" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "__legend__" [shape=note; style=filled; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth=1.0; fontsize=8; fontcolor="#424242"; label="Legend:\l  box  ──────────▶  box        keep (DAG edge)\l  box  - - - - - ▶  box        cut (feedback arc)\l  box  ♦- - - - -   ellipse    module contains symbol\l  ellipse  - - ▶  ellipse    cut this symbol dependency\l"];
+}

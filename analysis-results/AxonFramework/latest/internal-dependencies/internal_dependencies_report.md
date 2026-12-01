@@ -1,6 +1,6 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-11-30"
+generated: "2026-12-01"
 model_version: "v6.0.0"
 dataset: "AxonFramework-5.4.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -25,11 +25,15 @@ Analyzes internal dependencies: packages, artifacts, modules, NPM packages withi
 1. [Executive Overview](#1-executive-overview)
 1. [Java Internal Structure](#2-java-internal-structure)
 1. [TypeScript Internal Structure](#3-typescript-internal-structure)
+1. [SCIP Semantic Index Structure](#34-scip-semantic-index-structure)
 1. [Path Finding](#4-path-finding)
+1. [SCIP Semantic Index Path Finding](#44-scip-semantic-index-path-finding)
 1. [Topological Sort](#5-topological-sort)
 1. [Graph Visualizations](#6-graph-visualizations)
+1. [SCIP Semantic Index Graphs](#64-scip-semantic-index-graphs)
 1. [Glossary and Column Definitions](#7-glossary-and-column-definitions)
 1. [Object Oriented Design Metrics](#8-object-oriented-design-metrics)
+1. [SCIP Semantic Index OO Design Metrics](#84-scip-semantic-index-oo-design-metrics)
 1. [Visibility Metrics](#9-visibility-metrics)
 1. [Code Vocabulary](#10-code-vocabulary)
 
@@ -64,16 +68,16 @@ ISP (Robert C. Martin): Interfaces declaring many methods but callers use only a
 
 | fullQualifiedTypeName | declaredMethodCount | distinctCalledMethodCount | usageRatio | callerCount | exampleCalledMethods |
 | --- | --- | --- | --- | --- | --- |
-| org.axonframework.messaging.core.MessageStream$Entry | 7 | 1 | 0.14 | 7 | ["message"] |
 | org.axonframework.messaging.commandhandling.CommandBus | 6 | 1 | 0.17 | 7 | ["dispatch"] |
 | org.axonframework.messaging.core.unitofwork.ProcessingContext | 32 | 1 | 0.03 | 6 | ["withResource"] |
 | org.axonframework.messaging.core.unitofwork.ProcessingContext | 32 | 1 | 0.03 | 6 | ["computeResourceIfAbsent"] |
 | org.axonframework.common.configuration.ComponentDefinition$ComponentCreator | 17 | 1 | 0.06 | 6 | ["createComponent"] |
+| org.axonframework.messaging.core.MessageStream$Entry | 7 | 1 | 0.14 | 6 | ["message"] |
 | org.axonframework.messaging.eventhandling.EventMessage | 19 | 1 | 0.05 | 5 | ["identifier"] |
-| org.axonframework.messaging.core.MessageStream$Empty | 50 | 1 | 0.02 | 4 | ["cast"] |
 | org.axonframework.messaging.eventhandling.EventMessage | 19 | 2 | 0.11 | 4 | ["identifier","timestamp"] |
 | org.axonframework.messaging.eventstreaming.EventCriterion | 13 | 1 | 0.08 | 4 | ["tags"] |
 | org.axonframework.messaging.eventhandling.annotation.EventHandlingMember | 12 | 1 | 0.08 | 4 | ["eventName"] |
+| org.axonframework.messaging.eventhandling.EventMessage | 19 | 1 | 0.05 | 3 | ["timestamp"] |
 
 [Full data](./Java_Package/InterfaceSegregationCandidates.csv)
 
@@ -102,16 +106,16 @@ Artifact dependencies where dependents use only a small `usedPackagesPercent`. L
 
 | artifactName | dependentArtifactName | dependentPackages | dependentArtifactPackages | packageUsagePercentage | dependentFullQualifiedPackageNames | dependentPackageNames |
 | --- | --- | --- | --- | --- | --- | --- |
-| axoniq-spring-boot-autoconfigure-5.4.2 | axon-eventsourcing-5.4.2 | 1 | 18 | 0.05555555555555555 | ["org.axonframework.eventsourcing.snapshot.api"] | ["api"] |
-| axon-test-5.4.2 | axon-eventsourcing-5.4.2 | 1 | 18 | 0.05555555555555555 | ["org.axonframework.eventsourcing.eventstore"] | ["eventstore"] |
-| axoniq-tracing-micrometer-5.4.2 | axon-messaging-5.4.2 | 4 | 65 | 0.06153846153846154 | ["org.axonframework.messaging.core","org.axonframework.messaging.core.unitofwork","org.axonframework.messaging.tracing","org.axonframework.messaging.tracing.attributes"] | ["core","unitofwork","tracing","attributes"] |
-| axon-server-connector-5.4.2 | axon-modelling-5.4.2 | 1 | 10 | 0.1 | ["org.axonframework.modelling"] | ["modelling"] |
-| axon-test-5.4.2 | axon-messaging-5.4.2 | 9 | 65 | 0.13846153846153847 | ["org.axonframework.messaging.monitoring","org.axonframework.messaging.commandhandling","org.axonframework.messaging.eventhandling","org.axonframework.messaging.eventhandling.processing.streaming.token","org.axonframework.messaging.eventstreaming","org.axonframework.messaging.core","org.axonframework.messaging.core.annotation","org.axonframework.messaging.core.conversion","org.axonframework.messaging.core.unitofwork"] | ["monitoring","commandhandling","eventhandling","token","eventstreaming","core","annotation","conversion","unitofwork"] |
-| axoniq-spring-boot-autoconfigure-5.4.2 | axon-messaging-5.4.2 | 9 | 65 | 0.13846153846153847 | ["org.axonframework.messaging.eventhandling.conversion","org.axonframework.messaging.eventhandling.processing","org.axonframework.messaging.eventhandling.processing.streaming","org.axonframework.messaging.eventhandling.processing.streaming.pooled","org.axonframework.messaging.eventhandling.processing.subscribing","org.axonframework.messaging.core","org.axonframework.messaging.core.conversion","org.axonframework.messaging.core.unitofwork.transaction.jdbc","org.axonframework.messaging.core.unitofwork.transaction.jpa"] | ["conversion","processing","streaming","pooled","subscribing","core","jdbc","jpa"] |
-| axon-server-connector-5.4.2 | axon-eventsourcing-5.4.2 | 3 | 18 | 0.16666666666666666 | ["org.axonframework.eventsourcing.snapshot.store","org.axonframework.eventsourcing.snapshot.api","org.axonframework.eventsourcing.eventstore"] | ["store","api","eventstore"] |
-| axoniq-spring-boot-autoconfigure-5.4.2 | axon-common-5.4.2 | 3 | 16 | 0.1875 | ["org.axonframework.common","org.axonframework.common.annotation","org.axonframework.common.configuration"] | ["common","annotation","configuration"] |
-| axon-conversion-5.4.2 | axon-common-5.4.2 | 3 | 16 | 0.1875 | ["org.axonframework.common","org.axonframework.common.annotation","org.axonframework.common.infra"] | ["common","annotation","infra"] |
-| axon-update-5.4.2 | axon-common-5.4.2 | 3 | 16 | 0.1875 | ["org.axonframework.common","org.axonframework.common.annotation","org.axonframework.common.configuration"] | ["common","annotation","configuration"] |
+| axoniq-spring-boot-autoconfigure-5.4.2.jar | axon-eventsourcing-5.4.2.jar | 1 | 18 | 0.05555555555555555 | ["org.axonframework.eventsourcing.snapshot.api"] | ["api"] |
+| axon-test-5.4.2.jar | axon-eventsourcing-5.4.2.jar | 1 | 18 | 0.05555555555555555 | ["org.axonframework.eventsourcing.eventstore"] | ["eventstore"] |
+| axoniq-tracing-micrometer-5.4.2.jar | axon-messaging-5.4.2.jar | 4 | 65 | 0.06153846153846154 | ["org.axonframework.messaging.core","org.axonframework.messaging.core.unitofwork","org.axonframework.messaging.tracing","org.axonframework.messaging.tracing.attributes"] | ["core","unitofwork","tracing","attributes"] |
+| axon-server-connector-5.4.2.jar | axon-modelling-5.4.2.jar | 1 | 10 | 0.1 | ["org.axonframework.modelling"] | ["modelling"] |
+| axon-test-5.4.2.jar | axon-messaging-5.4.2.jar | 9 | 65 | 0.13846153846153847 | ["org.axonframework.messaging.monitoring","org.axonframework.messaging.commandhandling","org.axonframework.messaging.eventhandling","org.axonframework.messaging.eventhandling.processing.streaming.token","org.axonframework.messaging.eventstreaming","org.axonframework.messaging.core","org.axonframework.messaging.core.annotation","org.axonframework.messaging.core.conversion","org.axonframework.messaging.core.unitofwork"] | ["monitoring","commandhandling","eventhandling","token","eventstreaming","core","annotation","conversion","unitofwork"] |
+| axoniq-spring-boot-autoconfigure-5.4.2.jar | axon-messaging-5.4.2.jar | 9 | 65 | 0.13846153846153847 | ["org.axonframework.messaging.eventhandling.conversion","org.axonframework.messaging.eventhandling.processing","org.axonframework.messaging.eventhandling.processing.streaming","org.axonframework.messaging.eventhandling.processing.streaming.pooled","org.axonframework.messaging.eventhandling.processing.subscribing","org.axonframework.messaging.core","org.axonframework.messaging.core.conversion","org.axonframework.messaging.core.unitofwork.transaction.jdbc","org.axonframework.messaging.core.unitofwork.transaction.jpa"] | ["conversion","processing","streaming","pooled","subscribing","core","jdbc","jpa"] |
+| axon-server-connector-5.4.2.jar | axon-eventsourcing-5.4.2.jar | 3 | 18 | 0.16666666666666666 | ["org.axonframework.eventsourcing.snapshot.store","org.axonframework.eventsourcing.snapshot.api","org.axonframework.eventsourcing.eventstore"] | ["store","api","eventstore"] |
+| axon-update-5.4.2.jar | axon-common-5.4.2.jar | 3 | 16 | 0.1875 | ["org.axonframework.common","org.axonframework.common.annotation","org.axonframework.common.configuration"] | ["common","annotation","configuration"] |
+| axon-conversion-5.4.2.jar | axon-common-5.4.2.jar | 3 | 16 | 0.1875 | ["org.axonframework.common","org.axonframework.common.annotation","org.axonframework.common.infra"] | ["common","annotation","infra"] |
+| axoniq-spring-boot-autoconfigure-5.4.2.jar | axon-common-5.4.2.jar | 3 | 16 | 0.1875 | ["org.axonframework.common","org.axonframework.common.annotation","org.axonframework.common.configuration"] | ["common","annotation","configuration"] |
 
 [Full data](./Java_Artifact/ArtifactPackageUsage.csv)
 
@@ -123,16 +127,16 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 
 | artifactName | dependentArtifactName | fullPackageName | fullDependentPackageName | dependentTypes | dependentPackageTypes | typeUsagePercentage | dependentTypeNameExamples |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| axon-test-5.4.2 | axon-messaging-5.4.2 | org.axonframework.test.matchers | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Message"] |
-| axon-eventsourcing-5.4.2 | axon-messaging-5.4.2 | org.axonframework.eventsourcing.eventstore.tracing.attributes | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Message"] |
-| axoniq-spring-boot-autoconfigure-5.4.2 | axon-messaging-5.4.2 | io.axoniq.framework.springboot.autoconfig | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.SubscribableEventSource"] |
-| axon-eventsourcing-5.4.2 | axon-messaging-5.4.2 | org.axonframework.eventsourcing.eventstore.tracing | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.MessageStream"] |
-| axoniq-tracing-micrometer-5.4.2 | axon-messaging-5.4.2 | io.axoniq.framework.tracing.micrometer.propagator | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Metadata"] |
-| axon-eventsourcing-5.4.2 | axon-messaging-5.4.2 | org.axonframework.eventsourcing | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Context$ResourceKey"] |
-| axon-modelling-5.4.2 | axon-messaging-5.4.2 | org.axonframework.modelling.repository | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Context$ResourceKey"] |
-| axon-eventsourcing-5.4.2 | axon-messaging-5.4.2 | org.axonframework.eventsourcing.snapshot.inmemory | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
-| axon-eventsourcing-5.4.2 | axon-messaging-5.4.2 | org.axonframework.eventsourcing.snapshot.store | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
-| axon-server-connector-5.4.2 | axon-messaging-5.4.2 | io.axoniq.framework.axonserver.connector.snapshot | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
+| axon-test-5.4.2.jar | axon-messaging-5.4.2.jar | org.axonframework.test.matchers | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Message"] |
+| axon-eventsourcing-5.4.2.jar | axon-messaging-5.4.2.jar | org.axonframework.eventsourcing.eventstore.tracing.attributes | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Message"] |
+| axoniq-tracing-micrometer-5.4.2.jar | axon-messaging-5.4.2.jar | io.axoniq.framework.tracing.micrometer.propagator | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Metadata"] |
+| axon-server-connector-5.4.2.jar | axon-messaging-5.4.2.jar | io.axoniq.framework.axonserver.connector.snapshot | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
+| axon-eventsourcing-5.4.2.jar | axon-messaging-5.4.2.jar | org.axonframework.eventsourcing.snapshot.store.tracing | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
+| axon-eventsourcing-5.4.2.jar | axon-messaging-5.4.2.jar | org.axonframework.eventsourcing.snapshot.inmemory | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
+| axon-eventsourcing-5.4.2.jar | axon-messaging-5.4.2.jar | org.axonframework.eventsourcing.snapshot.store | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
+| axoniq-spring-boot-autoconfigure-5.4.2.jar | axon-messaging-5.4.2.jar | io.axoniq.framework.springboot.autoconfig | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.SubscribableEventSource"] |
+| axon-eventsourcing-5.4.2.jar | axon-messaging-5.4.2.jar | org.axonframework.eventsourcing | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Context$ResourceKey"] |
+| axon-modelling-5.4.2.jar | axon-messaging-5.4.2.jar | org.axonframework.modelling.repository | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Context$ResourceKey"] |
 
 [Full data](./Java_Artifact/ClassesPerPackageUsageAcrossArtifacts.csv)
 
@@ -142,10 +146,8 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 
 | directoryDistance | numberOfDependencies | percentageOfDependencies | numberOfDependencyUsers | numberOfDependencyProviders | examples |
 | --- | --- | --- | --- | --- | --- |
-| 0 | 2373 | 31.02 | 959 | 993 | ["/axon-modelling-5.4.2.jar uses /axon-messaging-5.4.2.jar","/axon-eventsourcing-5.4.2.jar uses /axon-messaging-5.4.2.jar","/axon-server-connector-5.4.2.jar uses /axon-messaging-5.4.2.jar","/axoniq-spring-boot-autoconfigure-5.4.2.jar uses /axon-messaging-5.4.2.jar"] |
-| 1 | 105 | 1.37 | 93 | 40 | ["/org/axonframework/messaging/monitoring/interception uses /org/axonframework/messaging/monitoring","/org/axonframework/messaging/monitoring/configuration uses /org/axonframework/messaging/monitoring","/org/axonframework/messaging/commandhandling/interception uses /org/axonframework/messaging/commandhandling","/org/axonframework/messaging/commandhandling/gateway uses /org/axonframework/messaging/commandhandling"] |
-| 2 | 2531 | 33.08 | 700 | 525 | ["/org/axonframework/messaging/eventhandling/processing/streaming/pooled uses /org/axonframework/messaging/monitoring","/org/axonframework/messaging/eventhandling/processing/subscribing uses /org/axonframework/messaging/monitoring","/org/axonframework/messaging/core/configuration uses /org/axonframework/messaging/monitoring","/org/axonframework/messaging/eventhandling/configuration uses /org/axonframework/messaging/monitoring"] |
-| 4 | 2641 | 34.52 | 772 | 322 | ["/org/axonframework/test/util uses /org/axonframework/messaging/monitoring","/org/axonframework/eventsourcing/configuration uses /org/axonframework/messaging/commandhandling","/org/axonframework/modelling/entity uses /org/axonframework/messaging/commandhandling","/org/axonframework/modelling/configuration uses /org/axonframework/messaging/commandhandling"] |
+| 0 | 5008 | 65.47 | 1219 | 1239 | ["/axoniq-spring-boot-autoconfigure-5.4.2.jar uses /axon-messaging-5.4.2.jar","/axoniq-tracing-micrometer-5.4.2.jar uses /axon-messaging-5.4.2.jar","/axon-server-connector-5.4.2.jar uses /axon-messaging-5.4.2.jar","/axon-modelling-5.4.2.jar uses /axon-messaging-5.4.2.jar"] |
+| 4 | 2641 | 34.53 | 772 | 322 | ["/org/axonframework/test/util uses /org/axonframework/messaging/monitoring","/org/axonframework/test/fixture uses /org/axonframework/messaging/commandhandling","/io/axoniq/framework/axonserver/connector/command uses /org/axonframework/messaging/commandhandling","/io/axoniq/framework/axonserver/connector/api/command uses /org/axonframework/messaging/commandhandling"] |
 
 [Full data](./Distance_distribution_between_dependent_files.csv)
 
@@ -173,6 +175,30 @@ Low `usedElementsPercent` = public API wider than needed. Candidates for narrowe
 
 ---
 
+## 3.4 SCIP Semantic Index Structure
+
+SCIP (Semantic Code Intelligence Protocol) indexes represent language-agnostic dependency graphs for TypeScript, Go, Rust, and other supported languages. Modules map to source directories; artifacts to package identifiers.
+
+### 3.4.1 SCIP Module Listing
+
+Modules by type count and dependency connectivity. High incoming = widely imported; high outgoing = broad consumer.
+
+
+
+### 3.4.2 SCIP Artifact Listing
+
+Artifacts (package + version) by dependency count. `isExternal = true` = no internal source types.
+
+
+
+### 3.4.3 SCIP Internal Types
+
+SCIP internal types are numerous and fine-grained — a live table would be impractical. Topological sort results (build order and level) are available in the CSV files below. Type-level visualization is intentionally omitted; use the module-level graphs for structural overview.
+
+
+
+---
+
 ## 4. Path Finding
 
 Reveals dependency chain **depth and complexity**.
@@ -194,8 +220,8 @@ Graph diameter = longest shortest path. Higher = deeper transitive dependencies.
 | 5 | 117 | 28 | 26 | ["/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/common/io","/io/axoniq/framework/springboot/workflow ->/org/axonframework/common/io"] |
 | 4 | 750 | 101 | 53 | ["/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/messaging/monitoring/interception","/io/axoniq/framework/springboot/autoconfig ->/org/axonframework/messaging/monitoring/interception"] |
 | 3 | 1287 | 118 | 70 | ["/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/messaging/monitoring","/org/axonframework/test/extension ->/org/axonframework/messaging/monitoring"] |
-| 2 | 1226 | 127 | 92 | ["/org/axonframework/messaging/tracing/configuration ->/org/axonframework/messaging/monitoring","/org/axonframework/modelling/configuration ->/org/axonframework/messaging/monitoring"] |
-| 1 | 965 | 137 | 114 | ["/org/axonframework/test/util ->/org/axonframework/messaging/monitoring","/org/axonframework/eventsourcing/configuration ->/org/axonframework/messaging/commandhandling"] |
+| 2 | 1226 | 127 | 92 | ["/org/axonframework/eventsourcing/configuration ->/org/axonframework/messaging/monitoring","/org/axonframework/test/fixture ->/org/axonframework/messaging/monitoring"] |
+| 1 | 965 | 137 | 114 | ["/org/axonframework/messaging/tracing/configuration ->/org/axonframework/messaging/commandhandling","/org/axonframework/modelling/entity ->/org/axonframework/messaging/commandhandling"] |
 
 [Full data per project](./Java_Package/Package_all_pairs_shortest_paths_distribution_per_project.csv)
 
@@ -300,6 +326,48 @@ Deepest sequential TypeScript import chain.
 
 ---
 
+## 4.4 SCIP Semantic Index Path Finding
+
+SCIP graphs may contain cycles; path finding runs on the SCC condensed DAG. Each SCC component represents either a single module or a cycle. Longest paths operate on the component graph.
+
+### 4.4.1 SCIP Module Path Finding
+
+#### 4.4.1.1 All Pairs Shortest Path
+
+Graph diameter over SCIP modules. Higher = deeper transitive dependency chains.
+
+
+
+
+
+#### 4.4.1.2 SCC Longest Path
+
+Longest path through the condensed module DAG. Pre-computed from CSV — SCC projection is ephemeral.
+
+
+
+
+
+### 4.4.2 SCIP Artifact Path Finding
+
+#### 4.4.2.1 All Pairs Shortest Path
+
+Artifact-level graph diameter.
+
+
+
+
+
+#### 4.4.2.2 SCC Longest Path
+
+Longest path through the condensed artifact DAG.
+
+
+
+
+
+---
+
 ## 5. Topological Sort
 
 Assigns **build level** to each node: Level 0 (no dependencies) → Level N (depends on level N−1).
@@ -313,7 +381,7 @@ Max build level per abstraction. Higher = deeper sequential chain.
 | abstractionLevel | nodeCount | maxBuildLevel |
 | --- | --- | --- |
 | Java Artifact | 10 | 6 |
-| Java Package | 74 | 5 |
+| Java Package | 142 | 11 |
 
 Full topological sort results (node-level build order and level assignments) are in the abstraction-level CSV files under each subdirectory of `reports/internal-dependencies/`.
 
@@ -348,6 +416,19 @@ Directed graphs: node color = build level (darker = higher level = more transiti
 Build levels and longest paths for NPM packages (prod + dev dependencies).
 
 ⚠️ _No data available — TypeScript not detected in this codebase._
+
+---
+
+## 6.4 SCIP Semantic Index Graphs
+
+SCC-based build level graphs and longest path visualizations for SCIP modules and artifacts.
+Types are excluded: at the type granularity the graph becomes too large and detailed to be useful — use the module-level graphs for structural overview. Topological sort CSV data for types is available in the CSV report directories.
+
+### 6.4.1 SCIP Module Graphs
+
+**Build levels**: SCC component hierarchy. **Longest paths**: Isolated chain + contributor view (cycle nodes condensed).
+
+
 
 ---
 
@@ -415,6 +496,20 @@ Measures conformance to Stable Abstractions Principle(Robert C. Martin): stable 
 ⚠️ _No data available — TypeScript not detected in this codebase._
 
 ⚠️ _No data available — TypeScript not detected in this codebase._
+
+---
+
+## 8.4 SCIP Semantic Index OO Design Metrics
+
+Same principle as Java/TypeScript. Abstractness = abstract types / total types per module. Instability = outgoing / (incoming + outgoing) module dependencies. Visibility metrics are omitted for SCIP (not applicable).
+
+### 8.4.1 SCIP Semantic Index Modules
+
+
+
+
+
+
 
 ---
 
