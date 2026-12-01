@@ -26,6 +26,7 @@ The process involves three steps:
     - [Java Artifact Dependencies including Longest Paths](#java-artifact-dependencies-including-longest-paths)
     - [All Pairs Shortest Paths of Java Packages per Artifact](#all-pairs-shortest-paths-of-java-packages-per-artifact)
     - [Resolvable Cyclic Dependency of Java Packages](#resolvable-cyclic-dependency-of-java-packages)
+    - [Break Cyclic Dependencies of Java Packages powered by Minimum Feedback Arc Set](#break-cyclic-dependencies-of-java-packages-powered-by-minimum-feedback-arc-set)
     - [Object-Oriented Design Metrics for Java Packages](#object-oriented-design-metrics-for-java-packages)
     - [Effective Line Count of Java Methods](#effective-line-count-of-java-methods)
     - [Cyclomatic Complexity Distribution for Java Methods](#cyclomatic-complexity-distribution-for-java-methods)
@@ -123,6 +124,12 @@ Below are examples drawn from more than a hundred reports produced by the analys
 ### Resolvable Cyclic Dependency of Java Packages
 
 <img src="./analysis-results/AxonFramework/latest/cyclic-dependencies/Java_Package/Graph_Visualizations/JavaPackageCyclicDependencies1.svg" width="600" alt="Resolvable cyclic dependencies of Java packages">
+
+### Break Cyclic Dependencies of Java Packages powered by Minimum Feedback Arc Set
+
+Shows how to resolve cyclic dependencies in a strongly connected component of Java packages using the Minimum Feedback Arc Set approach.
+
+<img src="./analysis-results/AxonFramework/latest/cyclic-dependencies/Java_Package/Graph_Visualizations/Minimum_Feedback_Arc_Set_3_SCC_67.svg" width="600" alt="Break cyclic dependencies of Java packages powered by Minimum Feedback Arc Set">
 
 ### Object-Oriented Design Metrics for Java Packages
 
