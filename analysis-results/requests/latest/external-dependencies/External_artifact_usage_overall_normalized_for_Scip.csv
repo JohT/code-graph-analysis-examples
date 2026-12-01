@@ -1,0 +1,6 @@
+"externalArtifactName","numberOfInternalCallerModules","numberOfInternalCallerSymbols","numberOfSymbolCalls","totalReferenceCount","allInternalModules","allInternalSymbols","tenExternalTypeNames","Source Cypher File: domains/external-dependencies/queries/External_artifact_usage_overall_normalized_for_Scip.cypher"
+"certifi",1,2,3,4,"requests","","where,__init__:",""
+"charset-normalizer",1,4,6,10,"requests","","__init__:,__version__",""
+"idna",1,3,5,7,"requests","","__init__:,encode().(uts46),encode",""
+"python-stdlib",1,220,1105,1806,"requests","","overload,Any,object,getattr,bytes,bool,Unpack,__init__:,cast",""
+"urllib3",1,23,125,150,"requests","","SSLError,ReadTimeoutError,ProtocolError,DecodeError,__init__:,parse_url,Timeout,Retry,proxy_from_url",""

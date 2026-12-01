@@ -1,0 +1,89 @@
+# 📊 Archetypes Report
+
+## 1. Executive Overview
+
+This report classifies code units into structural archetypes based on graph-based features.
+The goal is to identify code that plays a distinctive structural role — such as being a widely-referenced authority, a critical bottleneck, or a highly-connected hub — using centrality and clustering metrics.
+
+## 📚 Table of Contents
+
+1. [Executive Overview](#1-executive-overview)
+1. [Deep Dives by Abstraction Level](#2-deep-dives-by-abstraction-level)
+
+---
+
+### 1.1 Archetypes in total
+
+| Analyzed Units | Authorities | Bottlenecks | Hubs |
+| --- | --- | --- | --- |
+| 660 | 10 | 10 | 0 |
+
+### 1.2 Overview of Analyzed Structures
+
+| Abstraction Level | Units | Authorities | Bottlenecks | Hubs |
+| --- | --- | --- | --- | --- |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | 282 | 6 | 7 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass | 41 | 4 | 3 | 0 |
+| SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 310 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalFile | 19 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexArtifact | 6 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexFile | 1 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexModule | 1 | 0 | 0 | 0 |
+
+### 1.3 Overview Charts
+
+#### Treemap Charts
+
+![SCIPTreemap1ArchetypesOverviewPerDirectory](./SCIPTreemap1ArchetypesOverviewPerDirectory.svg)
+
+![SCIPTreemap2ArchetypeAuthorityPerDirectory](./SCIPTreemap2ArchetypeAuthorityPerDirectory.svg)
+
+![SCIPTreemap3ArchetypeBottleneckPerDirectory](./SCIPTreemap3ArchetypeBottleneckPerDirectory.svg)
+
+![SCIPTreemap4ArchetypeHubPerDirectory](./SCIPTreemap4ArchetypeHubPerDirectory.svg)
+
+---
+
+## 2. Deep Dives by Abstraction Level
+
+### 2.1 SCIP SemanticCodeIndexInternalSymbol
+
+#### Archetype Distribution
+
+| Archetype | Count | Max. Rank | Examples |
+| --- | --- | --- | --- |
+| Authority | 10 | 10 | PreparedRequest, RequestException, Response |
+| Bottleneck | 10 | 10 | RequestException, Request, Response |
+
+#### Graph Visualizations
+
+#### Graph Visualizations
+
+##### TopBottleneck Graph Visualizations
+
+![TopBottleneck 1](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBottleneck1.svg)
+
+![TopBottleneck 2](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBottleneck2.svg)
+
+![TopBottleneck 3](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBottleneck3.svg)
+
+![TopBottleneck 4](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBottleneck4.svg)
+
+![TopBottleneck 5](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBottleneck5.svg)
+
+---
+
+##### TopAuthority Graph Visualizations
+
+![TopAuthority 1](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopAuthority1.svg)
+
+![TopAuthority 2](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopAuthority2.svg)
+
+![TopAuthority 3](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopAuthority3.svg)
+
+![TopAuthority 4](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopAuthority4.svg)
+
+![TopAuthority 5](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopAuthority5.svg)
+
+--
+
