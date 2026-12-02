@@ -55,6 +55,11 @@ jobs:
           name: ${{ inputs.uploaded-artifact-name }}
           path: ${{ inputs.commit-directory }}
       
+      - name: Minify SVG files for disk space efficiency
+        run: |
+          npm install -g svgo
+          find ${{ inputs.commit-directory }} -name "*.svg" -type f -exec svgo {} \;
+      
       - name: Copy artifacts into the second directory
         if: inputs.second-commit-directory != ''
         run: rm -rf ${{ inputs.second-commit-directory }} && cp -r ${{ inputs.commit-directory }} ${{ inputs.second-commit-directory }}
