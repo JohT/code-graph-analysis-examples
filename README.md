@@ -10,6 +10,12 @@ The process involves three steps:
 
 1. **Use**: Download the analysis results with [actions/download-artifact](https://github.com/actions/download-artifact) and consume them as needed.
 
+> [!NOTE]
+> Since this repository is quite large, clone only the parts you need by for example limiting the history depth:
+> ```bash
+> git clone --depth 1 https://github.com/JohT/code-graph-analysis-examples.git
+> ```
+
 ## Table of Contents
 <!-- TOC -->
 
