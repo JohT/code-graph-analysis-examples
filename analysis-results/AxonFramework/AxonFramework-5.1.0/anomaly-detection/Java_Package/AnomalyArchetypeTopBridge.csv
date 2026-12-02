@@ -1,8 +1,0 @@
-"projectName","shortCodeUnitName","codeUnitName","nodeEmbeddingTop3SHAPValueSum","rank","Source Cypher File: domains/anomaly-detection/labels/AnomalyDetectionArchetypeBridge.cypher"
-"axon-eventsourcing-5.1.0","api","org.axonframework.eventsourcing.snapshot.api",-0.5220178032252508,1,""
-"axon-common-5.1.0","annotation","org.axonframework.common.annotation",-0.10343946491810493,2,""
-"axon-conversion-5.1.0","conversion","org.axonframework.conversion",-0.0756150468234779,3,""
-"axon-common-5.1.0","common","org.axonframework.common",-0.07394418513080092,4,""
-"axon-common-5.1.0","configuration","org.axonframework.common.configuration",-0.06521582725516466,5,""
-"axon-messaging-5.1.0","unitofwork","org.axonframework.messaging.core.unitofwork",-0.0404395318348498,6,""
-"axon-messaging-5.1.0","core","org.axonframework.messaging.core",-0.025629711839195653,7,""
