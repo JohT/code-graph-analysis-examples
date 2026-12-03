@@ -12,33 +12,27 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Type Bridge\norg.axonframework.test.util.RecordingMessageMonitor$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nRecordingMessageMonitor$1"];
-	"RecordingMessageMonitor_51090" [label = "RecordingMessageMonitor"; ]; "RecordingMessageMonitor_51090" -> central [label=2; weight=2; penwidth=0.4];
-	"RecordingMessageMonitor_51090" [label = "RecordingMessageMonitor"; color = 5; fillcolor = 1; ]; central -> "RecordingMessageMonitor_51090" [label=8; weight=8; penwidth=0.5; color = 5];
-	"MessageMonitorReport_51089" [label = "MessageMonitorReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport_51089" [label=6; weight=6; penwidth=0.5; color = 5];
-	"MessageMonitor$MonitorCallback_85" [label = "MessageMonitor$\nMonitorCallback"; color = 5; fillcolor = 1; ]; central -> "MessageMonitor$MonitorCallback_85" [label=2; weight=2; penwidth=0.4; color = 5];
+	graph   [label="Top Rank #3 Java Type Bridge\norg.axonframework.messaging.core.retry.RetryPolicy\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nRetryPolicy"];
+	"FilteringRetryPolicy_19892" [label = "FilteringRetryPolicy"; ]; "FilteringRetryPolicy_19892" -> central [label=4; weight=4; penwidth=0.5];
+	"MaxAttemptsPolicy_19887" [label = "MaxAttemptsPolicy"; ]; "MaxAttemptsPolicy_19887" -> central [label=4; weight=4; penwidth=0.5];
+	"AsyncRetryScheduler_19888" [label = "AsyncRetryScheduler"; ]; "AsyncRetryScheduler_19888" -> central [label=3; weight=3; penwidth=0.4];
+	"AsyncRetryScheduler$RetryTask_19908" [label = "AsyncRetryScheduler$\nRetryTask"; ]; "AsyncRetryScheduler$RetryTask_19908" -> central [label=1; weight=1; penwidth=0.4];
+	"ExponentialBackOffRetryPolicy_19891" [label = "ExponentialBackOffRetryPolicy"; ]; "ExponentialBackOffRetryPolicy_19891" -> central [label=1; weight=1; penwidth=0.4];
+	"RetryPolicy$Outcome_19825" [label = "RetryPolicy$\nOutcome"; color = 5; fillcolor = 1; ]; central -> "RetryPolicy$Outcome_19825" [label=2; weight=2; penwidth=0.4; color = 5];
+	"DescribableComponent_28941" [label = "DescribableComponent"; color = 5; fillcolor = 1; ]; central -> "DescribableComponent_28941" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Message_99" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_99" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report_51428" [label = "MessageMonitorReport$\nReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report_51428" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Failure_51453" [label = "MessageMonitorReport$\nReport$\nFailure"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Ignored_51452" [label = "MessageMonitorReport$\nReport$\nIgnored"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Success_51451" [label = "MessageMonitorReport$\nReport$\nSuccess"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report_51428" [label=8; weight=8; penwidth=0.3; color = 3]
-	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Ignored_51452" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Failure_51453" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MessageMonitorReport_51089" -> "MessageMonitorReport$Report$Success_51451" [label=7; weight=7; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_51090" -> "Message_99" [label=5; weight=5; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_51090" -> "MessageMonitorReport_51089" [label=5; weight=5; penwidth=0.3; color = 3]
-	"MessageMonitorReport_51089" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_51453" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_51452" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_51451" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_51453" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_51452" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_51451" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_51090" -> "MessageMonitor$MonitorCallback_85" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_51428" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler_19888" -> "RetryPolicy$Outcome_19825" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler_19888" -> "AsyncRetryScheduler$RetryTask_19908" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler$RetryTask_19908" -> "RetryPolicy$Outcome_19825" [label=4; weight=4; penwidth=0.3; color = 3]
+	"ExponentialBackOffRetryPolicy_19891" -> "RetryPolicy$Outcome_19825" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler_19888" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler$RetryTask_19908" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler$RetryTask_19908" -> "AsyncRetryScheduler_19888" [label=3; weight=3; penwidth=0.3; color = 3]
+	"FilteringRetryPolicy_19892" -> "RetryPolicy$Outcome_19825" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MaxAttemptsPolicy_19887" -> "RetryPolicy$Outcome_19825" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler_19888" -> "DescribableComponent_28941" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ExponentialBackOffRetryPolicy_19891" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
+	"FilteringRetryPolicy_19892" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MaxAttemptsPolicy_19887" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
 }

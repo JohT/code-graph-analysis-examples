@@ -1,5 +1,5 @@
 "codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","articleRank","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","articleRankTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionDependencyHungryOrchestrators.cypher"
-"org.axonframework.messaging.core","core","axon-messaging-5.4.2.jar","Strong outlier (both ≥ 1.5 IQRs)",1386.1555555555558,4.848987088330844,19,15,4,28.177834577924795,86.19174779342117,""
+"org.axonframework.messaging.core","core","axon-messaging-5.4.2.jar","Strong outlier (both ≥ 1.5 IQRs)",1386.1555555555556,4.848987088330844,19,15,4,28.17783457792479,86.19174779342117,""
 "org.axonframework.messaging.core.unitofwork","unitofwork","axon-messaging-5.4.2.jar","Strong outlier (both ≥ 1.5 IQRs)",416.8,1.4052841842164336,5,3,2,7.773417531198316,22.273857179197304,""
 "org.axonframework.messaging.core.annotation","annotation","axon-messaging-5.4.2.jar","Strong outlier (both ≥ 1.5 IQRs)",1610.5555555555559,0.7350204367090027,15,12,3,32.901334803454795,9.833223916474829,""
 "org.axonframework.eventsourcing.eventstore","eventstore","axon-eventsourcing-5.4.2.jar","Strong outlier (both ≥ 1.5 IQRs)",282.9,0.45733980500721183,17,14,3,4.954894000902119,4.679248461275693,""

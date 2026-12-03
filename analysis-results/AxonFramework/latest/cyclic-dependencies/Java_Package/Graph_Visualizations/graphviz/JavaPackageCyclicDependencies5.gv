@@ -20,8 +20,8 @@ strict digraph cycle {
 "QueryHandlingMember" [label="QueryHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "Query" [label="Query"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "MethodQueryHandlerDefinition" [label="MethodQueryHandlerDefinition"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"MethodQueryHandlerDefinition$MethodQueryHandlingMember" [label="MethodQueryHandlerDefinition$MethodQueryHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "QueryResponse" [label="QueryResponse"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"MethodQueryHandlerDefinition$MethodQueryHandlingMember" [label="MethodQueryHandlerDefinition$MethodQueryHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "QueryHandler" [label="QueryHandler"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
     }
 
@@ -44,22 +44,22 @@ strict digraph cycle {
 "ParameterResolverFactory" [label="ParameterResolverFactory"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "Message" [label="Message"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "AnnotatedHandlerInspector" [label="AnnotatedHandlerInspector"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"HandlerDefinition" [label="HandlerDefinition"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "UnsupportedHandlerException" [label="UnsupportedHandlerException"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"HandlerDefinition" [label="HandlerDefinition"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "HandlerEnhancerDefinition" [label="HandlerEnhancerDefinition"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
-"AnnotatedQueryHandlingComponent" -> "AnnotatedHandlerInspector" [color="#90CAF9"; penwidth="0.7"];
-"MethodQueryHandlerDefinition$MethodQueryHandlingMember" -> "WrappedMessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "QueryHandler" -> "MessageHandler" [color="#90CAF9"; penwidth="0.7"];
-"AnnotatedQueryHandlingComponent" -> "HandlerDefinition" [color="#90CAF9"; penwidth="0.7"];
-"MethodQueryHandlerDefinition$MethodQueryHandlingMember" -> "UnsupportedHandlerException" [color="#90CAF9"; penwidth="0.7"];
+"MethodQueryHandlerDefinition$MethodQueryHandlingMember" -> "WrappedMessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
+"AnnotatedQueryHandlingComponent" -> "AnnotatedHandlerInspector" [color="#90CAF9"; penwidth="0.7"];
 "QueryHandlingMember" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
+"MethodQueryHandlerDefinition$MethodQueryHandlingMember" -> "UnsupportedHandlerException" [color="#90CAF9"; penwidth="0.7"];
+"AnnotatedQueryHandlingComponent" -> "HandlerDefinition" [color="#90CAF9"; penwidth="0.7"];
 "MethodQueryHandlerDefinition$MethodQueryHandlingMember" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "MethodQueryHandlerDefinition" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
-"AnnotatedQueryHandlingComponent" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
-"QueryResponse" -> "Message" [color="#90CAF9"; penwidth="0.7"];
 "Query" -> "Message" [color="#90CAF9"; penwidth="0.7"];
+"QueryResponse" -> "Message" [color="#90CAF9"; penwidth="0.7"];
+"AnnotatedQueryHandlingComponent" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
 "MethodQueryHandlerDefinition" -> "HandlerEnhancerDefinition" [color="#90CAF9"; penwidth="0.7"];
 "AnnotatedQueryHandlingComponent" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "HandlerTypeResolver" -> "QueryHandler" [color="#E91E63"; penwidth="2.5"; style="dashed";];

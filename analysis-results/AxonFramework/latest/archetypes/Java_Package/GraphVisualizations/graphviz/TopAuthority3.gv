@@ -14,6 +14,6 @@ strict digraph TopAuthority3 {
 
 	graph   [label="Top Rank #3 Java Package Authority\norg.axonframework.common.io\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #3\nio"];
-	"jpa_43544"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_43544" -> central [label=2; weight=2; penwidth=0.4];
+	"jpa_43546"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_43546" -> central [label=2; weight=2; penwidth=0.4];
 	"util_25606"  [label = "util\n(1.42%)"; penwidth = 2; ]; "util_25606" -> central [label=2; weight=2; penwidth=0.4];
 }

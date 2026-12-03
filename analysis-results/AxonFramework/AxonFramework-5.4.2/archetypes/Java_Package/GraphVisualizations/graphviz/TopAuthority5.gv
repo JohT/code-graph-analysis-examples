@@ -18,8 +18,8 @@ strict digraph TopAuthority5 {
 	"jpa_46"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_46" -> central [label=1; weight=1; penwidth=0.4];
 	"tx_25609"  [label = "tx\n(2.64%)"; penwidth = 5; ]; "tx_25609" -> central [label=1; weight=1; penwidth=0.4];
 	"jdbc_25605"  [label = "jdbc\n(0.51%)"; penwidth = 2; ]; "jdbc_25605" -> central [label=0; weight=0; penwidth=0.4];
-	"jpa_25615"  [label = "jpa\n(0.35%)"; penwidth = 2; ]; "jpa_25615" -> central [label=0; weight=0; penwidth=0.4];
 	"jpa_76"  [label = "jpa\n(0.02%)"; penwidth = 2; ]; "jpa_76" -> central [label=0; weight=0; penwidth=0.4];
+	"jpa_25615"  [label = "jpa\n(0.35%)"; penwidth = 2; ]; "jpa_25615" -> central [label=0; weight=0; penwidth=0.4];
 	"transaction_74"  [label = "transaction\n(0.34%)"; penwidth = 2; ]; "transaction_74" -> central [label=0; weight=0; penwidth=0.4];
 	"jpa_76" -> "jpa_25615" [label=6; weight=6; penwidth=0.3; color = 3]
 	"jdbc_25605" -> "tx_25609" [label=5; weight=5; penwidth=0.3; color = 3]

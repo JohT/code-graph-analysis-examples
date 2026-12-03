@@ -12,22 +12,52 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Type Bridge\nio.axoniq.framework.axonserver.connector.event.PersistentStreamConnection$SegmentState\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nPersistentStreamConnection$SegmentState"];
-	"PersistentStreamConnection$SegmentConnection_39626" [label = "PersistentStreamConnection$\nSegmentConnection"; ]; "PersistentStreamConnection$SegmentConnection_39626" -> central [label=4; weight=4; penwidth=0.5];
-	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label = "PersistentStreamConnection$\nSegmentConnection$\nProcessingState"; ]; "PersistentStreamConnection$SegmentConnection$ProcessingState_39885" -> central [label=2; weight=2; penwidth=0.4];
-	"PersistentStreamConnection$SegmentConnection$RetryState_39627" [label = "PersistentStreamConnection$\nSegmentConnection$\nRetryState"; ]; "PersistentStreamConnection$SegmentConnection$RetryState_39627" -> central [label=2; weight=2; penwidth=0.4];
-	"PersistentStreamConnection_39628" [label = "PersistentStreamConnection"; ]; "PersistentStreamConnection_39628" -> central [label=1; weight=1; penwidth=0.4];
-	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" -> "PersistentStreamConnection$SegmentConnection_39626" [label=27; weight=27; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$RetryState_39627" -> "PersistentStreamConnection$SegmentConnection_39626" [label=12; weight=12; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" -> "PersistentStreamConnection_39628" [label=11; weight=11; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection_39626" -> "PersistentStreamConnection_39628" [label=10; weight=10; penwidth=0.3; color = 3]
-	"PersistentStreamConnection_39628" -> "PersistentStreamConnection$SegmentConnection_39626" [label=8; weight=8; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$RetryState_39627" -> "PersistentStreamConnection_39628" [label=5; weight=5; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection_39626" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label=3; weight=3; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$ProcessingState_39885" -> "PersistentStreamConnection$SegmentConnection$RetryState_39627" [label=3; weight=3; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$RetryState_39627" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label=3; weight=3; penwidth=0.3; color = 3]
-	"PersistentStreamConnection_39628" -> "PersistentStreamConnection$SegmentConnection$RetryState_39627" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PersistentStreamConnection_39628" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39885" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection_39626" -> "PersistentStreamConnection$SegmentConnection$RetryState_39627" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Type Bridge\nio.axoniq.framework.axonserver.connector.event.PersistentStreamConnection\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nPersistentStreamConnection"];
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label = "PersistentStreamConnection$\nSegmentConnection$\nProcessingState"; ]; "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> central [label=11; weight=11; penwidth=0.5];
+	"PersistentStreamConnection$SegmentConnection_39628" [label = "PersistentStreamConnection$\nSegmentConnection"; ]; "PersistentStreamConnection$SegmentConnection_39628" -> central [label=10; weight=10; penwidth=0.5];
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" [label = "PersistentStreamConnection$\nSegmentConnection$\nRetryState"; ]; "PersistentStreamConnection$SegmentConnection$RetryState_39629" -> central [label=5; weight=5; penwidth=0.5];
+	"PersistentStreamEventSource_40928" [label = "PersistentStreamEventSource"; ]; "PersistentStreamEventSource_40928" -> central [label=5; weight=5; penwidth=0.5];
+	"PersistentStreamConnection$SegmentConnection_39628" [label = "PersistentStreamConnection$\nSegmentConnection"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentConnection_39628" [label=8; weight=8; penwidth=0.5; color = 5];
+	"AxonServerConfiguration_38607" [label = "AxonServerConfiguration"; color = 5; fillcolor = 1; ]; central -> "AxonServerConfiguration_38607" [label=7; weight=7; penwidth=0.5; color = 5];
+	"AxonServerConnectionManager_38636" [label = "AxonServerConnectionManager"; color = 5; fillcolor = 1; ]; central -> "AxonServerConnectionManager_38636" [label=5; weight=5; penwidth=0.5; color = 5];
+	"EventConverter_2717" [label = "EventConverter"; color = 5; fillcolor = 1; ]; central -> "EventConverter_2717" [label=4; weight=4; penwidth=0.5; color = 5];
+	"EventTypeResolver_47231" [label = "EventTypeResolver"; color = 5; fillcolor = 1; ]; central -> "EventTypeResolver_47231" [label=4; weight=4; penwidth=0.5; color = 5];
+	"PersistentStreamContextCustomizer_39878" [label = "PersistentStreamContextCustomizer"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamContextCustomizer_39878" [label=4; weight=4; penwidth=0.5; color = 5];
+	"ProcessingContext_109" [label = "ProcessingContext"; color = 5; fillcolor = 1; ]; central -> "ProcessingContext_109" [label=4; weight=4; penwidth=0.5; color = 5];
+	"UnitOfWorkFactory_2671" [label = "UnitOfWorkFactory"; color = 5; fillcolor = 1; ]; central -> "UnitOfWorkFactory_2671" [label=4; weight=4; penwidth=0.5; color = 5];
+	"AxonServerConfiguration$FlowControlConfiguration_38631" [label = "AxonServerConfiguration$\nFlowControlConfiguration"; color = 5; fillcolor = 1; ]; central -> "AxonServerConfiguration$FlowControlConfiguration_38631" [label=3; weight=3; penwidth=0.4; color = 5];
+	"EventMessage_106" [label = "EventMessage"; color = 5; fillcolor = 1; ]; central -> "EventMessage_106" [label=3; weight=3; penwidth=0.4; color = 5];
+	"Internal_26226" [label = "Internal"; color = 5; fillcolor = 1; ]; central -> "Internal_26226" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label = "PersistentStreamConnection$\nSegmentConnection$\nProcessingState"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" [label = "PersistentStreamConnection$\nSegmentConnection$\nRetryState"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PersistentStreamConnection$SegmentState_39627" [label = "PersistentStreamConnection$\nSegmentState"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentState_39627" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection$SegmentConnection_39628" [label=27; weight=27; penwidth=0.3; color = 3]
+	"AxonServerConfiguration_38607" -> "AxonServerConfiguration$FlowControlConfiguration_38631" [label=19; weight=19; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection$SegmentConnection_39628" [label=12; weight=12; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39628" -> "ProcessingContext_109" [label=11; weight=11; penwidth=0.3; color = 3]
+	"PersistentStreamContextCustomizer_39878" -> "ProcessingContext_109" [label=7; weight=7; penwidth=0.3; color = 3]
+	"EventConverter_2717" -> "EventMessage_106" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39628" -> "PersistentStreamConnection$SegmentState_39627" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "ProcessingContext_109" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39628" -> "EventMessage_106" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39628" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "EventMessage_106" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AxonServerConnectionManager_38636" -> "AxonServerConfiguration_38607" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection$SegmentState_39627" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection$SegmentState_39627" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "EventTypeResolver_47231" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "UnitOfWorkFactory_2671" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "PersistentStreamContextCustomizer_39878" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "AxonServerConfiguration_38607" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "AxonServerConnectionManager_38636" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "EventConverter_2717" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39628" -> "EventTypeResolver_47231" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39628" -> "UnitOfWorkFactory_2671" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39628" -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection_39628" -> "PersistentStreamContextCustomizer_39878" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PersistentStreamContextCustomizer_39878" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PersistentStreamEventSource_40928" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -18,18 +18,18 @@ strict digraph TopBottleneck1 {
 	"MergedMessageStream_16719"  [label = "MergedMessageStream\n(0.0)"; penwidth = 2; ]; "MergedMessageStream_16719" -> central [label=28; weight=28; penwidth=0.8];
 	"LazyMessageStream_15508"  [label = "LazyMessageStream\n(1011.21)"; penwidth = 5; ]; "LazyMessageStream_15508" -> central [label=23; weight=23; penwidth=0.7];
 	"FlatMappedMessageStream_18252"  [label = "FlatMappedMessageStream\n(179.87)"; penwidth = 2; ]; "FlatMappedMessageStream_18252" -> central [label=19; weight=19; penwidth=0.7];
-	"ConcreteEntityMetamodel_34451"  [label = "ConcreteEntityMetamodel\n(1210.86)"; penwidth = 5; ]; "ConcreteEntityMetamodel_34451" -> central [label=18; weight=18; penwidth=0.6];
-	"PolymorphicEntityMetamodel_34439"  [label = "PolymorphicEntityMetamodel\n(649.16)"; penwidth = 2; ]; "PolymorphicEntityMetamodel_34439" -> central [label=14; weight=14; penwidth=0.6];
+	"ConcreteEntityMetamodel_34520"  [label = "ConcreteEntityMetamodel\n(1210.86)"; penwidth = 5; ]; "ConcreteEntityMetamodel_34520" -> central [label=18; weight=18; penwidth=0.6];
+	"PolymorphicEntityMetamodel_34508"  [label = "PolymorphicEntityMetamodel\n(649.16)"; penwidth = 2; ]; "PolymorphicEntityMetamodel_34508" -> central [label=14; weight=14; penwidth=0.6];
 	"Coordinator$CoordinationTask_7316"  [label = "Coordinator$\nCoordinationTask\n(54.0)"; penwidth = 2; ]; "Coordinator$CoordinationTask_7316" -> central [label=13; weight=13; penwidth=0.6];
 	"IgnoredEntriesMessageStream_18251"  [label = "IgnoredEntriesMessageStream\n(0.0)"; penwidth = 2; ]; "IgnoredEntriesMessageStream_18251" -> central [label=13; weight=13; penwidth=0.6];
 	"ProcessorEventHandlingComponents_8335"  [label = "ProcessorEventHandlingComponents\n(281.0)"; penwidth = 2; ]; "ProcessorEventHandlingComponents_8335" -> central [label=13; weight=13; penwidth=0.6];
 	"SimpleQueryBus_12619"  [label = "SimpleQueryBus\n(65.92)"; penwidth = 2; ]; "SimpleQueryBus_12619" -> central [label=13; weight=13; penwidth=0.6];
 	"AsyncRetryScheduler$RetryTask_19908"  [label = "AsyncRetryScheduler$\nRetryTask\n(0.0)"; penwidth = 2; ]; "AsyncRetryScheduler$RetryTask_19908" -> central [label=12; weight=12; penwidth=0.6];
 	"MessageStreamResolverUtils_14093"  [label = "MessageStreamResolverUtils\n(405.42)"; penwidth = 2; ]; "MessageStreamResolverUtils_14093" -> central [label=12; weight=12; penwidth=0.6];
-	"AggregateBasedAxonServerEventStorageEngine_39888"  [label = "AggregateBasedAxonServerEventStorageEngine\n(125.5)"; penwidth = 2; ]; "AggregateBasedAxonServerEventStorageEngine_39888" -> central [label=11; weight=11; penwidth=0.5];
+	"AggregateBasedAxonServerEventStorageEngine_39646"  [label = "AggregateBasedAxonServerEventStorageEngine\n(125.5)"; penwidth = 2; ]; "AggregateBasedAxonServerEventStorageEngine_39646" -> central [label=11; weight=11; penwidth=0.5];
 	"AggregateBasedJpaEventStorageEngine_47207"  [label = "AggregateBasedJpaEventStorageEngine\n(451.08)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_47207" -> central [label=11; weight=11; penwidth=0.5];
 	"FilteringMessageStream_16759"  [label = "FilteringMessageStream\n(410.92)"; penwidth = 2; ]; "FilteringMessageStream_16759" -> central [label=11; weight=11; penwidth=0.5];
-	"FlowControlledResponseSender_38573"  [label = "FlowControlledResponseSender\n(12.67)"; penwidth = 2; ]; "FlowControlledResponseSender_38573" -> central [label=11; weight=11; penwidth=0.5];
+	"FlowControlledResponseSender_38575"  [label = "FlowControlledResponseSender\n(12.67)"; penwidth = 2; ]; "FlowControlledResponseSender_38575" -> central [label=11; weight=11; penwidth=0.5];
 	"OnErrorContinueMessageStream_18255"  [label = "OnErrorContinueMessageStream\n(396.33)"; penwidth = 2; ]; "OnErrorContinueMessageStream_18255" -> central [label=11; weight=11; penwidth=0.5];
 	"TracingQueryBus_12620"  [label = "TracingQueryBus\n(5.7)"; penwidth = 2; ]; "TracingQueryBus_12620" -> central [label=11; weight=11; penwidth=0.5];
 	"AxonServerEventStorageEngine_40931"  [label = "AxonServerEventStorageEngine\n(384.25)"; penwidth = 2; ]; "AxonServerEventStorageEngine_40931" -> central [label=10; weight=10; penwidth=0.5];
@@ -38,7 +38,7 @@ strict digraph TopBottleneck1 {
 	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712"  [label = "MessageHandlerInterceptorDefinition$\nResultHandlingInterceptorMember\n(18.6)"; penwidth = 2; ]; "MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712" -> central [label=10; weight=10; penwidth=0.5];
 	"MethodInvokingMessageHandlingMember_14091"  [label = "MethodInvokingMessageHandlingMember\n(8.0)"; penwidth = 2; ]; "MethodInvokingMessageHandlingMember_14091" -> central [label=10; weight=10; penwidth=0.5];
 	"SimpleEventHandlingComponent_2624"  [label = "SimpleEventHandlingComponent\n(149.83)"; penwidth = 2; ]; "SimpleEventHandlingComponent_2624" -> central [label=10; weight=10; penwidth=0.5];
-	"AnnotatedEntityMetamodel_32596"  [label = "AnnotatedEntityMetamodel\n(2701.02)"; penwidth = 5; ]; "AnnotatedEntityMetamodel_32596" -> central [label=9; weight=9; penwidth=0.5];
+	"AnnotatedEntityMetamodel_32621"  [label = "AnnotatedEntityMetamodel\n(2701.02)"; penwidth = 5; ]; "AnnotatedEntityMetamodel_32621" -> central [label=9; weight=9; penwidth=0.5];
 	"DelegatingMessageStream_13036"  [label = "DelegatingMessageStream\n(0.0)"; penwidth = 2; ]; "DelegatingMessageStream_13036" -> central [label=9; weight=9; penwidth=0.5];
 	"MessageStreamUtils$Reducer_18349"  [label = "MessageStreamUtils$\nReducer\n(0.0)"; penwidth = 2; ]; "MessageStreamUtils$Reducer_18349" -> central [label=9; weight=9; penwidth=0.5];
 	"BeanValidationInterceptor_16714"  [label = "BeanValidationInterceptor\n(0.0)"; penwidth = 2; ]; "BeanValidationInterceptor_16714" -> central [label=8; weight=8; penwidth=0.5];
@@ -90,18 +90,18 @@ strict digraph TopBottleneck1 {
 	"MergedMessageStream_16719" -> "MessageStream$Entry_1989" [label=9; weight=9; penwidth=0.3; color = 3]
 	"SimpleEntry_10371" -> "Context_6218" [label=9; weight=9; penwidth=0.3; color = 3]
 	"MessageStream$Empty_1992" -> "MessageStream$Single_146" [label=8; weight=8; penwidth=0.3; color = 3]
-	"AggregateBasedAxonServerEventStorageEngine_39888" -> "Context_6218" [label=7; weight=7; penwidth=0.3; color = 3]
+	"AggregateBasedAxonServerEventStorageEngine_39646" -> "Context_6218" [label=7; weight=7; penwidth=0.3; color = 3]
 	"DelayedMessageStream_1999" -> "MessageStream$Single_146" [label=7; weight=7; penwidth=0.3; color = 3]
 	"MappedMessageStream_14654" -> "MessageStream$Entry_1989" [label=7; weight=7; penwidth=0.3; color = 3]
 	"SimpleEventHandlingComponent_2624" -> "MessageStream$Empty_1992" [label=7; weight=7; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_32596" -> "MessageStream$Single_146" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel_34451" -> "MessageStream$Single_146" [label=6; weight=6; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_32621" -> "MessageStream$Single_146" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ConcreteEntityMetamodel_34520" -> "MessageStream$Single_146" [label=6; weight=6; penwidth=0.3; color = 3]
 	"DefaultQueryGateway_12545" -> "MessageStream$Entry_1989" [label=6; weight=6; penwidth=0.3; color = 3]
 	"FailedMessageStream_18250" -> "MessageStream$Entry_1989" [label=6; weight=6; penwidth=0.3; color = 3]
 	"FluxUtils_12487" -> "Message_99" [label=6; weight=6; penwidth=0.3; color = 3]
 	"IgnoredEntriesMessageStream_18251" -> "Message_99" [label=6; weight=6; penwidth=0.3; color = 3]
 	"ProcessorEventHandlingComponents_8335" -> "MessageStream$Entry_1989" [label=6; weight=6; penwidth=0.3; color = 3]
-	"AggregateBasedAxonServerEventStorageEngine_39888" -> "MessageStream$Entry_1989" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AggregateBasedAxonServerEventStorageEngine_39646" -> "MessageStream$Entry_1989" [label=5; weight=5; penwidth=0.3; color = 3]
 	"BeanValidationInterceptor_16714" -> "Message_99" [label=5; weight=5; penwidth=0.3; color = 3]
 	"FilteringMessageStream_16759" -> "MessageStream$Entry_1989" [label=5; weight=5; penwidth=0.3; color = 3]
 	"FlatMappedMessageStream_18252" -> "MessageStream$Entry_1989" [label=5; weight=5; penwidth=0.3; color = 3]
@@ -110,7 +110,7 @@ strict digraph TopBottleneck1 {
 	"MessageStreamUtils_18254" -> "MessageStreamUtils$Reducer_18349" [label=5; weight=5; penwidth=0.3; color = 3]
 	"MessageStreamUtils$Reducer_18349" -> "MessageStream$Entry_1989" [label=5; weight=5; penwidth=0.3; color = 3]
 	"OnNextMessageStream_13622" -> "MessageStream$Entry_1989" [label=5; weight=5; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel_34439" -> "MessageStream$Single_146" [label=5; weight=5; penwidth=0.3; color = 3]
+	"PolymorphicEntityMetamodel_34508" -> "MessageStream$Single_146" [label=5; weight=5; penwidth=0.3; color = 3]
 	"DelayedMessageStream_1999" -> "MessageStream$Entry_1989" [label=4; weight=4; penwidth=0.3; color = 3]
 	"EmptyMessageStream_16715" -> "MessageStream$Entry_1989" [label=4; weight=4; penwidth=0.3; color = 3]
 	"FailedMessageStream_18250" -> "MessageStream$Empty_1992" [label=4; weight=4; penwidth=0.3; color = 3]
@@ -119,7 +119,7 @@ strict digraph TopBottleneck1 {
 	"MessageStream$Empty_1992" -> "Message_99" [label=4; weight=4; penwidth=0.3; color = 3]
 	"MessageStream$Empty_1992" -> "MessageStream$Entry_1989" [label=4; weight=4; penwidth=0.3; color = 3]
 	"MessageStream$Single_146" -> "Message_99" [label=4; weight=4; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel_34439" -> "ConcreteEntityMetamodel_34451" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PolymorphicEntityMetamodel_34508" -> "ConcreteEntityMetamodel_34520" [label=4; weight=4; penwidth=0.3; color = 3]
 	"SimpleEntry_10371" -> "MessageStream$Entry_1989" [label=4; weight=4; penwidth=0.3; color = 3]
 	"AsyncRetryScheduler$RetryTask_19908" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
 	"CloseCallbackMessageStream_16718" -> "MessageStream$Single_146" [label=3; weight=3; penwidth=0.3; color = 3]
@@ -129,19 +129,19 @@ strict digraph TopBottleneck1 {
 	"DelayedMessageStream_1999" -> "MessageStream$Empty_1992" [label=3; weight=3; penwidth=0.3; color = 3]
 	"EmptyMessageStream_16715" -> "MessageStream$Empty_1992" [label=3; weight=3; penwidth=0.3; color = 3]
 	"FailedMessageStream_18250" -> "MessageStream$Single_146" [label=3; weight=3; penwidth=0.3; color = 3]
-	"FlowControlledResponseSender_38573" -> "MessageStream$Entry_1989" [label=3; weight=3; penwidth=0.3; color = 3]
+	"FlowControlledResponseSender_38575" -> "MessageStream$Entry_1989" [label=3; weight=3; penwidth=0.3; color = 3]
 	"LazyMessageStream_15508" -> "MessageStream$Entry_1989" [label=3; weight=3; penwidth=0.3; color = 3]
 	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712" -> "MessageStream$Entry_1989" [label=3; weight=3; penwidth=0.3; color = 3]
 	"SimpleEntry_10371" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
 	"SimpleEventHandlingComponent_2624" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
 	"Span_2684" -> "SpanScopedMessageStream_22909" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AggregateBasedAxonServerEventStorageEngine_39888" -> "MessageStream$Empty_1992" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AggregateBasedAxonServerEventStorageEngine_39646" -> "MessageStream$Empty_1992" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AggregateBasedJpaEventStorageEngine_47207" -> "MessageStream$Entry_1989" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine_47207" -> "MessageStream$Empty_1992" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AggregateBasedJpaEventStorageEngine_47207" -> "SimpleEntry_10371" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_47207" -> "MessageStream$Empty_1992" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AsyncRetryScheduler$RetryTask_19908" -> "MessageStream$Entry_1989" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AxonServerEventStorageEngine_40931" -> "DelayedMessageStream_1999" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AxonServerEventStorageEngine_40931" -> "MessageStream$Single_146" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AxonServerEventStorageEngine_40931" -> "DelayedMessageStream_1999" [label=2; weight=2; penwidth=0.3; color = 3]
 	"CloseCallbackMessageStream_16718" -> "MessageStream$Entry_1989" [label=2; weight=2; penwidth=0.3; color = 3]
 	"CompletionCallbackMessageStream_17678" -> "MessageStream$Entry_1989" [label=2; weight=2; penwidth=0.3; color = 3]
 	"ConcatenatingMessageStream_14653" -> "MessageStream$Entry_1989" [label=2; weight=2; penwidth=0.3; color = 3]
@@ -173,18 +173,18 @@ strict digraph TopBottleneck1 {
 	"SpanScopedMessageStream_22909" -> "MessageStream$Entry_1989" [label=2; weight=2; penwidth=0.3; color = 3]
 	"TruncateFirstMessageStream_14655" -> "MessageStream$Single_146" [label=2; weight=2; penwidth=0.3; color = 3]
 	"TruncateFirstMessageStream_14655" -> "MessageStream$Entry_1989" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AggregateBasedAxonServerEventStorageEngine_39888" -> "MessageStream$Single_146" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AggregateBasedAxonServerEventStorageEngine_39646" -> "MessageStream$Single_146" [label=1; weight=1; penwidth=0.3; color = 3]
 	"AggregateBasedJpaEventStorageEngine_47207" -> "MessageStream$Single_146" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_32596" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_32596" -> "MessageStream$Empty_1992" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_32596" -> "PolymorphicEntityMetamodel_34439" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_32621" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_32621" -> "MessageStream$Empty_1992" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_32621" -> "PolymorphicEntityMetamodel_34508" [label=1; weight=1; penwidth=0.3; color = 3]
 	"AsyncRetryScheduler$RetryTask_19908" -> "MessageStream$Empty_1992" [label=1; weight=1; penwidth=0.3; color = 3]
 	"AsyncRetryScheduler$RetryTask_19908" -> "DelayedMessageStream_1999" [label=1; weight=1; penwidth=0.3; color = 3]
 	"BeanValidationInterceptor_16714" -> "MessageStream$Single_146" [label=1; weight=1; penwidth=0.3; color = 3]
 	"CompletionCallbackMessageStream_17678" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
 	"ConcatenatingMessageStream_14653" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel_34451" -> "MessageStream$Empty_1992" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel_34451" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ConcreteEntityMetamodel_34520" -> "MessageStream$Empty_1992" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ConcreteEntityMetamodel_34520" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
 	"DefaultMessageDispatchInterceptorChain$InterceptingDispatcher_18324" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
 	"DefaultMessageDispatchInterceptorChain$InterceptingDispatcher_18324" -> "MessageStream$Empty_1992" [label=1; weight=1; penwidth=0.3; color = 3]
 	"EmptyMessageStream_16715" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
@@ -205,7 +205,7 @@ strict digraph TopBottleneck1 {
 	"OnErrorContinueMessageStream_18255" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
 	"OnErrorContinueMessageStream_18255" -> "MessageStreamUtils_18254" [label=1; weight=1; penwidth=0.3; color = 3]
 	"OnNextMessageStream_13622" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PolymorphicEntityMetamodel_34439" -> "MessageStream$Empty_1992" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PolymorphicEntityMetamodel_34508" -> "MessageStream$Empty_1992" [label=1; weight=1; penwidth=0.3; color = 3]
 	"QueryShutdownManager_12542" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
 	"SimpleQueryBus_12619" -> "Context_6218" [label=1; weight=1; penwidth=0.3; color = 3]
 	"SingleValueMessageStream_18348" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]

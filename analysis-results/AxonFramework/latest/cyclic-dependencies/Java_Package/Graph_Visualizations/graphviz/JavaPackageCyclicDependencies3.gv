@@ -16,18 +16,18 @@ strict digraph cycle {
         fontcolor = "#01579B";
         labelfontname = "Arial";
         labelfontsize = 16;
-"MethodInvokingMessageHandlingMember" [label="MethodInvokingMessageHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "AnnotationMessageTypeResolver$1" [label="AnnotationMessageTypeResolver$1"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "WrappedMessageHandlingMember" [label="WrappedMessageHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"MethodInvokingMessageHandlingMember" [label="MethodInvokingMessageHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "AnnotatedMessageHandlingMemberDefinition" [label="AnnotatedMessageHandlingMemberDefinition"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"MessageIdentifierParameterResolverFactory$MessageIdentifierParameterResolver" [label="MessageIdentifierParameterResolverFactory$MessageIdentifierParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "MessageHandler" [label="MessageHandler"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"MessageIdentifierParameterResolverFactory$MessageIdentifierParameterResolver" [label="MessageIdentifierParameterResolverFactory$MessageIdentifierParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "DefaultParameterResolverFactory$MessageParameterResolver" [label="DefaultParameterResolverFactory$MessageParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"AggregateTypeParameterResolverFactory$AggregateTypeParameterResolver" [label="AggregateTypeParameterResolverFactory$AggregateTypeParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "MessageHandlingMember" [label="MessageHandlingMember"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"AggregateTypeParameterResolverFactory$AggregateTypeParameterResolver" [label="AggregateTypeParameterResolverFactory$AggregateTypeParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "DefaultParameterResolverFactory" [label="DefaultParameterResolverFactory"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"Message_pkg" [label="Message"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "SourceIdParameterResolverFactory$SourceIdParameterResolver" [label="SourceIdParameterResolverFactory$SourceIdParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"Message_pkg" [label="Message"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "AnnotatedHandlerInspector" [label="AnnotatedHandlerInspector"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "MessageStreamResolver" [label="MessageStreamResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "MultiHandlerDefinition" [label="MultiHandlerDefinition"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
@@ -36,8 +36,8 @@ strict digraph cycle {
 "HandlerDefinition" [label="HandlerDefinition"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "MessageStreamResolverUtils" [label="MessageStreamResolverUtils"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "PayloadParameterResolver" [label="PayloadParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"AnnotatedHandlerAttributes" [label="AnnotatedHandlerAttributes"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver" [label="DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"AnnotatedHandlerAttributes" [label="AnnotatedHandlerAttributes"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "DefaultParameterResolverFactory$MetadataParameterResolver" [label="DefaultParameterResolverFactory$MetadataParameterResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "AnnotationMessageTypeResolver" [label="AnnotationMessageTypeResolver"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
     }
@@ -61,14 +61,14 @@ strict digraph cycle {
 "DelayedMessageStream" [label="DelayedMessageStream"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "Metadata" [label="Metadata"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "QualifiedName" [label="QualifiedName"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"MessageStream" [label="MessageStream"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "MessageTypeResolver" [label="MessageTypeResolver"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"MessageStream" [label="MessageStream"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "SimpleHandlerAttributes" [label="SimpleHandlerAttributes"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "FluxUtils" [label="FluxUtils"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "Message_dep" [label="Message"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "MonoUtils" [label="MonoUtils"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"MessageStream$Empty" [label="MessageStream$Empty"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "MessageStream$Single" [label="MessageStream$Single"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"MessageStream$Empty" [label="MessageStream$Empty"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "MessageType" [label="MessageType"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
@@ -86,8 +86,8 @@ strict digraph cycle {
 "DefaultParameterResolverFactory$MetadataParameterResolver" -> "Message_dep" [color="#90CAF9"; penwidth="0.7"];
 "WrappedMessageHandlingMember" -> "Message_dep" [color="#90CAF9"; penwidth="0.7"];
 "DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver" -> "Metadata" [color="#90CAF9"; penwidth="0.7"];
-"SourceIdParameterResolverFactory$SourceIdParameterResolver" -> "Context$ResourceKey" [color="#90CAF9"; penwidth="0.7"];
 "AnnotationMessageTypeResolver$1" -> "MessageType" [color="#90CAF9"; penwidth="0.7"];
+"SourceIdParameterResolverFactory$SourceIdParameterResolver" -> "Context$ResourceKey" [color="#90CAF9"; penwidth="0.7"];
 "MessageIdentifierParameterResolverFactory$MessageIdentifierParameterResolver" -> "Message_dep" [color="#90CAF9"; penwidth="0.7"];
 "Message_pkg" -> "Message_dep" [color="#90CAF9"; penwidth="0.7"];
 "WrappedMessageHandlingMember" -> "MessageStream" [color="#90CAF9"; penwidth="0.7"];
@@ -102,8 +102,8 @@ strict digraph cycle {
 "MessageStreamResolverUtils" -> "MessageStream$Single" [color="#90CAF9"; penwidth="0.7"];
 "MessageStreamResolverUtils" -> "MessageTypeResolver" [color="#90CAF9"; penwidth="0.7"];
 "AnnotatedHandlerAttributes" -> "SimpleHandlerAttributes" [color="#90CAF9"; penwidth="0.7"];
-"MethodInvokingMessageHandlingMember" -> "DelayedMessageStream" [color="#90CAF9"; penwidth="0.7"];
 "MessageStreamResolverUtils" -> "Message_dep" [color="#90CAF9"; penwidth="0.7"];
+"MethodInvokingMessageHandlingMember" -> "DelayedMessageStream" [color="#90CAF9"; penwidth="0.7"];
 "AnnotatedHandlerInspector" -> "MessageTypeResolver" [color="#90CAF9"; penwidth="0.7"];
 "MessageHandlingMember" -> "MessageStream" [color="#90CAF9"; penwidth="0.7"];
 "MessageStreamResolverUtils" -> "MonoUtils" [color="#90CAF9"; penwidth="0.7"];
