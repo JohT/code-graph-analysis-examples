@@ -12,22 +12,18 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nInvalidURL\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nInvalidURL"];
-	"PreparedRequest#prepare_url()_173" [label = "PreparedRequest#prepare_url()"; ]; "PreparedRequest#prepare_url()_173" -> central [label=4; weight=4; penwidth=1.7];
-	"HTTPAdapter#get_connection_with_tls_context()_62" [label = "HTTPAdapter#get_connection_with_tls_context()"; ]; "HTTPAdapter#get_connection_with_tls_context()_62" -> central [label=1; weight=1; penwidth=0.7];
-	"HTTPAdapter#send()_66" [label = "HTTPAdapter#send()"; ]; "HTTPAdapter#send()_66" -> central [label=1; weight=1; penwidth=0.7];
-	"InvalidProxyURL_128" [label = "InvalidProxyURL"; ]; "InvalidProxyURL_128" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_275" [label = "__init__:"; ]; "__init__:_275" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_205" [label = "__init__:"; ]; "__init__:_205" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_69" [label = "__init__:"; ]; "__init__:_69" -> central [label=1; weight=1; penwidth=0.7];
-	"requote_uri_310" [label = "requote_uri"; ]; "requote_uri_310" -> central [label=1; weight=1; penwidth=0.7];
-	"unquote_unreserved_322" [label = "unquote_unreserved"; ]; "unquote_unreserved_322" -> central [label=1; weight=1; penwidth=0.7];
-	"RequestException_135" [label = "RequestException"; color = 5; fillcolor = 1; ]; central -> "RequestException_135" [label=1; weight=1; penwidth=0.7; color = 5];
-	"HTTPAdapter#get_connection_with_tls_context()_62" -> "InvalidProxyURL_128" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPAdapter#send()_66" -> "HTTPAdapter#get_connection_with_tls_context()_62" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PreparedRequest#prepare_url()_173" -> "requote_uri_310" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_205" -> "requote_uri_310" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_69" -> "InvalidProxyURL_128" [label=1; weight=1; penwidth=0.3; color = 3]
-	"requote_uri_310" -> "unquote_unreserved_322" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nPreparedRequest#prepare_url()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nPreparedRequest#prepare_url()"];
+	"PreparedRequest#prepare()_155" [label = "PreparedRequest#prepare()"; ]; "PreparedRequest#prepare()_155" -> central [label=1; weight=1; penwidth=0.7];
+	"InvalidURL_130" [label = "InvalidURL"; color = 5; fillcolor = 1; ]; central -> "InvalidURL_130" [label=4; weight=4; penwidth=1.7; color = 5];
+	"url_232" [label = "url"; color = 5; fillcolor = 1; ]; central -> "url_232" [label=2; weight=2; penwidth=1.0; color = 5];
+	"MissingSchema_132" [label = "MissingSchema"; color = 5; fillcolor = 1; ]; central -> "MissingSchema_132" [label=1; weight=1; penwidth=0.7; color = 5];
+	"ParamsType_38" [label = "ParamsType"; color = 5; fillcolor = 1; ]; central -> "ParamsType_38" [label=1; weight=1; penwidth=0.7; color = 5];
+	"UriType_47" [label = "UriType"; color = 5; fillcolor = 1; ]; central -> "UriType_47" [label=1; weight=1; penwidth=0.7; color = 5];
+	"requote_uri_310" [label = "requote_uri"; color = 5; fillcolor = 1; ]; central -> "requote_uri_310" [label=1; weight=1; penwidth=0.7; color = 5];
+	"to_native_string_19" [label = "to_native_string"; color = 5; fillcolor = 1; ]; central -> "to_native_string_19" [label=1; weight=1; penwidth=0.7; color = 5];
+	"unicode_is_ascii_21" [label = "unicode_is_ascii"; color = 5; fillcolor = 1; ]; central -> "unicode_is_ascii_21" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare()_155" -> "UriType_47" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare()_155" -> "ParamsType_38" [label=1; weight=1; penwidth=0.3; color = 3]
+	"requote_uri_310" -> "InvalidURL_130" [label=1; weight=1; penwidth=0.3; color = 3]
 }

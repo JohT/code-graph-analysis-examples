@@ -1,7 +1,7 @@
 ---
 title: "External Dependencies Report"
-generated: "2026-12-01"
-model_version: "v6.0.0"
+generated: "2026-12-03"
+model_version: "v6.0.1"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---

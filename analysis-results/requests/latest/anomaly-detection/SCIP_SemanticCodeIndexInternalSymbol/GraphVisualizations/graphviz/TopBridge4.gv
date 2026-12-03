@@ -12,27 +12,12 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nResponse#content()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nResponse#content()"];
-	"Response_193" [label = "Response"; ]; "Response_193" -> central [label=4; weight=4; penwidth=1.7];
-	"Response#json()_201" [label = "Response#json()"; ]; "Response#json()_201" -> central [label=4; weight=4; penwidth=1.7];
-	"get_unicode_from_response_295" [label = "get_unicode_from_response"; ]; "get_unicode_from_response_295" -> central [label=4; weight=4; penwidth=1.7];
-	"HTTPDigestAuth#handle_401()_90" [label = "HTTPDigestAuth#handle_401()"; ]; "HTTPDigestAuth#handle_401()_90" -> central [label=1; weight=1; penwidth=0.7];
-	"Response#apparent_encoding()_195" [label = "Response#apparent_encoding()"; ]; "Response#apparent_encoding()_195" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#send()_255" [label = "Session#send()"; ]; "Session#send()_255" -> central [label=1; weight=1; penwidth=0.7];
-	"SessionRedirectMixin#resolve_redirects()_261" [label = "SessionRedirectMixin#resolve_redirects()"; ]; "SessionRedirectMixin#resolve_redirects()_261" -> central [label=1; weight=1; penwidth=0.7];
-	"raw_228" [label = "raw"; color = 5; fillcolor = 1; ]; central -> "raw_228" [label=1; weight=1; penwidth=0.7; color = 5];
-	"status_code_231" [label = "status_code"; color = 5; fillcolor = 1; ]; central -> "status_code_231" [label=1; weight=1; penwidth=0.7; color = 5];
-	"SessionRedirectMixin#resolve_redirects()_261" -> "Response_193" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_261" -> "raw_228" [label=3; weight=3; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_90" -> "Response_193" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Session#send()_255" -> "SessionRedirectMixin#resolve_redirects()_261" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Session#send()_255" -> "raw_228" [label=2; weight=2; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_90" -> "status_code_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_90" -> "raw_228" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Response_193" -> "status_code_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Response_193" -> "Response#apparent_encoding()_195" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_255" -> "Response_193" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_261" -> "status_code_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"get_unicode_from_response_295" -> "Response_193" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nto_key_val_list\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nto_key_val_list"];
+	"RequestEncodingMixin#_encode_files()_188" [label = "RequestEncodingMixin#_encode_files()"; ]; "RequestEncodingMixin#_encode_files()_188" -> central [label=2; weight=2; penwidth=1.0];
+	"merge_setting_265" [label = "merge_setting"; ]; "merge_setting_265" -> central [label=2; weight=2; penwidth=1.0];
+	"to_key_val_list().(value)_320" [label = "to_key_val_list().(value)"; ]; "to_key_val_list().(value)_320" -> central [label=2; weight=2; penwidth=1.0];
+	"RequestEncodingMixin_187" [label = "RequestEncodingMixin"; ]; "RequestEncodingMixin_187" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_263" [label = "__init__:"; ]; "__init__:_263" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_205" [label = "__init__:"; ]; "__init__:_205" -> central [label=1; weight=1; penwidth=0.7];
 }

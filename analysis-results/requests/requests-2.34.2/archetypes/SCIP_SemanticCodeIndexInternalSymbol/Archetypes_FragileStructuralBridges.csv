@@ -1,5 +1,5 @@
 "codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","localClusteringCoefficient","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionFragileStructuralBridges.cypher"
-"RequestEncodingMixin","RequestEncodingMixin","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",581.2261904761899,0,14,1,13,17.35934268416499,""
+"RequestEncodingMixin","RequestEncodingMixin","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",581.22619047619,0,14,1,13,17.359342684164993,""
 "PreparedRequest#prepare_headers()","PreparedRequest#prepare_headers()","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",490.6666666666672,0,9,1,8,14.49881547775732,""
 "InvalidHeader","InvalidHeader","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",377.9,0,6,4,2,10.936825480389574,""
 "Response#generate()","Response#generate()","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",262.5,0,11,1,10,7.291655698868123,""
