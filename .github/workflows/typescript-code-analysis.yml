@@ -67,6 +67,7 @@ jobs:
       source-repository: https://github.com/remix-run/react-router.git
       source-repository-branch: react-router@${{ needs.prepare-code-to-analyze.outputs.project-version }}
       run-all-domains: true
+      ref: v6.0.1
 
   commit-analysis-results:
     name: Commit Analysis Results

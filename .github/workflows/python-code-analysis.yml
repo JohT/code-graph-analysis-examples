@@ -131,6 +131,7 @@ jobs:
       # The SCIP index (from indices-upload-name) and git history are the sole data sources.
       analysis-arguments: "--skip-jqassistant"
       run-all-domains: true
+      ref: v6.0.1
 
   commit-analysis-results:
     name: Commit Analysis Results
