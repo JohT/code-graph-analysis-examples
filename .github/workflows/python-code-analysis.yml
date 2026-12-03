@@ -120,7 +120,7 @@ jobs:
   analyze-code-graph:
     name: Analyze Code Graph
     needs: [generate-scip-index]
-    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@d0b55f1db32465c1d433668fdff4e4b1d0e646ad # v6.0.1
+    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.1
     with:
       analysis-name: ${{ needs.generate-scip-index.outputs.analysis-name }}
       indices-upload-name: ${{ needs.generate-scip-index.outputs.indices-upload-name }}
@@ -131,7 +131,6 @@ jobs:
       # The SCIP index (from indices-upload-name) and git history are the sole data sources.
       analysis-arguments: "--skip-jqassistant"
       run-all-domains: true
-      ref: v6.0.0
 
   commit-analysis-results:
     name: Commit Analysis Results

@@ -47,7 +47,7 @@ jobs:
   analyze-code-graph:
     name: Analyze Code Graph
     needs: [prepare-code-to-analyze]
-    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@d0b55f1db32465c1d433668fdff4e4b1d0e646ad # v6.0.1
+    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.1
     with:
       analysis-name: ${{ needs.prepare-code-to-analyze.outputs.analysis-name }}
       maven-artifacts: >
@@ -65,7 +65,6 @@ jobs:
       source-repository-branch: axon-${{ needs.prepare-code-to-analyze.outputs.project-version }}
       source-repository-history-only: true
       run-all-domains: true
-      ref: v6.0.0
 
 
   commit-analysis-results:
