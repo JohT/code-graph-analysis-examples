@@ -5,7 +5,8 @@
     ":combinePatchMinorReleases",
     "schedule:earlyMondays",
     ":automergeRequireAllStatusChecks",
-    ":automergeDigest"
+    ":automergePatch",
+    "github-actions:pinVersions"  // Pin to versions, not digests
   ],
   "customManagers": [
     {
