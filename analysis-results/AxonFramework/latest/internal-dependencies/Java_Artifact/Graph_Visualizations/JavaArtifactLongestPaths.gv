@@ -7,8 +7,8 @@ strict digraph JavaArtifactLongestPaths {
     node [style = filled; fillcolor = "0.560 0.400 0.999";];
     node [color = "0.560 0.900 0.700";];
     edge [color = "0.560 0.900 0.700";];
-	"axon-messaging-5.4.2.jar\n(level 4/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=1204; penwidth=6.0; ];
 	"axon-messaging-5.4.2.jar\n(level 4/6)" -> "axon-conversion-5.4.2.jar\n(level 5/6)" [label=100; penwidth=1.41; color="red"; ];
+	"axon-messaging-5.4.2.jar\n(level 4/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=1204; penwidth=6.0; ];
 	"axon-conversion-5.4.2.jar\n(level 5/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=34; penwidth=1.13; color="red"; ];
 	"axoniq-tracing-micrometer-5.4.2.jar\n(level 1/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=30; penwidth=1.12; ];
 	"axoniq-tracing-micrometer-5.4.2.jar\n(level 1/6)" -> "axon-messaging-5.4.2.jar\n(level 4/6)" [label=50; penwidth=1.2; ];
@@ -16,14 +16,14 @@ strict digraph JavaArtifactLongestPaths {
 	"axon-modelling-5.4.2.jar\n(level 3/6)" -> "axon-messaging-5.4.2.jar\n(level 4/6)" [label=386; penwidth=2.6; color="red"; ];
 	"axon-modelling-5.4.2.jar\n(level 3/6)" -> "axon-conversion-5.4.2.jar\n(level 5/6)" [label=2; penwidth=1.0; ];
 	"axon-server-connector-5.4.2.jar\n(level 1/6)" -> "axon-messaging-5.4.2.jar\n(level 4/6)" [label=370; penwidth=2.53; ];
-	"axon-server-connector-5.4.2.jar\n(level 1/6)" -> "axon-eventsourcing-5.4.2.jar\n(level 2/6)" [label=128; penwidth=1.52; color="red"; ];
 	"axon-server-connector-5.4.2.jar\n(level 1/6)" -> "axon-modelling-5.4.2.jar\n(level 3/6)" [label=2; penwidth=1.0; ];
 	"axon-server-connector-5.4.2.jar\n(level 1/6)" -> "axon-conversion-5.4.2.jar\n(level 5/6)" [label=18; penwidth=1.07; ];
 	"axon-server-connector-5.4.2.jar\n(level 1/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=160; penwidth=1.66; ];
+	"axon-server-connector-5.4.2.jar\n(level 1/6)" -> "axon-eventsourcing-5.4.2.jar\n(level 2/6)" [label=128; penwidth=1.52; color="red"; ];
 	"axon-update-5.4.2.jar\n(level 0/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=58; penwidth=1.23; ];
 	"axon-eventsourcing-5.4.2.jar\n(level 2/6)" -> "axon-modelling-5.4.2.jar\n(level 3/6)" [label=80; penwidth=1.32; color="red"; ];
-	"axon-eventsourcing-5.4.2.jar\n(level 2/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=304; penwidth=2.26; ];
 	"axon-eventsourcing-5.4.2.jar\n(level 2/6)" -> "axon-messaging-5.4.2.jar\n(level 4/6)" [label=568; penwidth=3.35; ];
+	"axon-eventsourcing-5.4.2.jar\n(level 2/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=304; penwidth=2.26; ];
 	"axon-eventsourcing-5.4.2.jar\n(level 2/6)" -> "axon-conversion-5.4.2.jar\n(level 5/6)" [label=14; penwidth=1.05; ];
 	"axon-test-5.4.2.jar\n(level 0/6)" -> "axon-messaging-5.4.2.jar\n(level 4/6)" [label=206; penwidth=1.85; ];
 	"axon-test-5.4.2.jar\n(level 0/6)" -> "axon-common-5.4.2.jar\n(level 6/6)" [label=86; penwidth=1.35; ];

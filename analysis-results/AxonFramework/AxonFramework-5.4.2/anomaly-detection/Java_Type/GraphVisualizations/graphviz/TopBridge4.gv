@@ -12,15 +12,21 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 Java Type Bridge\norg.axonframework.update.api.DetectedVulnerabilitySeverity\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nDetectedVulnerabilitySeverity"];
-	"DetectedVulnerability_42992" [label = "DetectedVulnerability"; ]; "DetectedVulnerability_42992" -> central [label=3; weight=3; penwidth=0.4];
-	"UpdateCheckResponse_42585" [label = "UpdateCheckResponse"; ]; "UpdateCheckResponse_42585" -> central [label=3; weight=3; penwidth=0.4];
-	"LoggingUpdateCheckerReporter_42569" [label = "LoggingUpdateCheckerReporter"; ]; "LoggingUpdateCheckerReporter_42569" -> central [label=2; weight=2; penwidth=0.4];
-	"Internal_26226" [label = "Internal"; color = 5; fillcolor = 1; ]; central -> "Internal_26226" [label=1; weight=1; penwidth=0.4; color = 5];
-	"LoggingUpdateCheckerReporter_42569" -> "DetectedVulnerability_42992" [label=12; weight=12; penwidth=0.3; color = 3]
-	"LoggingUpdateCheckerReporter_42569" -> "UpdateCheckResponse_42585" [label=10; weight=10; penwidth=0.3; color = 3]
-	"UpdateCheckResponse_42585" -> "DetectedVulnerability_42992" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DetectedVulnerability_42992" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
-	"UpdateCheckResponse_42585" -> "Internal_26226" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 Java Type Bridge\norg.axonframework.messaging.eventstreaming.OrEventCriteriaBuilder\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nOrEventCriteriaBuilder"];
+	"EventCriteria_7229" [label = "EventCriteria"; ]; "EventCriteria_7229" -> central [label=3; weight=3; penwidth=0.4];
+	"EventCriteria_7229" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_7229" [label=6; weight=6; penwidth=0.5; color = 5];
+	"EventTypeRestrictableEventCriteria_7239" [label = "EventTypeRestrictableEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableEventCriteria_7239" [label=6; weight=6; penwidth=0.5; color = 5];
+	"EventTypeRestrictableOrEventCriteria_11347" [label = "EventTypeRestrictableOrEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableOrEventCriteria_11347" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Tag_10364" [label = "Tag"; color = 5; fillcolor = 1; ]; central -> "Tag_10364" [label=2; weight=2; penwidth=0.4; color = 5];
+	"TagFilteredEventCriteria_10366" [label = "TagFilteredEventCriteria"; color = 5; fillcolor = 1; ]; central -> "TagFilteredEventCriteria_10366" [label=2; weight=2; penwidth=0.4; color = 5];
+	"EventTypeRestrictableEventCriteria_7239" -> "EventCriteria_7229" [label=6; weight=6; penwidth=0.3; color = 3]
+	"EventCriteria_7229" -> "Tag_10364" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10366" -> "EventCriteria_7229" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10366" -> "Tag_10364" [label=5; weight=5; penwidth=0.3; color = 3]
+	"EventCriteria_7229" -> "EventTypeRestrictableEventCriteria_7239" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventTypeRestrictableOrEventCriteria_11347" -> "EventCriteria_7229" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventTypeRestrictableOrEventCriteria_11347" -> "EventTypeRestrictableEventCriteria_7239" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventCriteria_7229" -> "TagFilteredEventCriteria_10366" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TagFilteredEventCriteria_10366" -> "EventTypeRestrictableEventCriteria_7239" [label=1; weight=1; penwidth=0.3; color = 3]
 }

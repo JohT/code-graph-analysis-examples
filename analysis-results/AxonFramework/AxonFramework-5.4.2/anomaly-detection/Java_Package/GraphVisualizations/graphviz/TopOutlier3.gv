@@ -12,53 +12,35 @@ strict digraph TopOutlier3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Package Outlier\nio.axoniq.framework.axonserver.connector.configuration\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #3\nconfiguration"];
-	"autoconfig_52296"  [label = "autoconfig\n(100.0%)"; penwidth = 2; ]; "autoconfig_52296" -> central [label=1; weight=1; penwidth=0.4];
-	"api_37180"  [shape = "circle"; height=1.8; label = "api\n(54.02%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "api_37180" [label=56; weight=56; penwidth=1.2; color = 5];
-	"configuration_25616"  [shape = "circle"; height=1.8; label = "configuration\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "configuration_25616" [label=28; weight=28; penwidth=0.8; color = 5];
-	"event_37183"  [shape = "circle"; height=1.8; label = "event\n(68.41%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "event_37183" [label=14; weight=14; penwidth=0.6; color = 5];
-	"command_37185"  [shape = "circle"; height=1.8; label = "command\n(67.23%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "command_37185" [label=8; weight=8; penwidth=0.5; color = 5];
-	"query_37179"  [label = "query\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "query_37179" [label=8; weight=8; penwidth=0.5; color = 5];
-	"snapshot_37177"  [label = "snapshot\n(77.18%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "snapshot_37177" [label=3; weight=3; penwidth=0.4; color = 5];
-	"conversion_70"  [shape = "circle"; height=1.8; label = "conversion\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_70" [label=2; weight=2; penwidth=0.4; color = 5];
-	"common_25602"  [label = "common\n(96.3%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_25602" [label=1; weight=1; penwidth=0.4; color = 5];
-	"conversion_23897"  [shape = "circle"; height=1.8; label = "conversion\n(26.26%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_23897" [label=0; weight=0; penwidth=0.4; color = 5];
-	"conversion_38"  [shape = "circle"; height=1.8; label = "conversion\n(68.41%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "conversion_38" [label=0; weight=0; penwidth=0.4; color = 5];
-	"eventstore_43542"  [label = "eventstore\n(94.71%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventstore_43542" [label=0; weight=0; penwidth=0.4; color = 5];
-	"store_43536"  [label = "store\n(83.98%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "store_43536" [label=0; weight=0; penwidth=0.4; color = 5];
-	"event_37183" -> "eventstore_43542" [label=95; weight=95; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "api_37180" [label=44; weight=44; penwidth=0.3; color = 3]
-	"configuration_25616" -> "common_25602" [label=43; weight=43; penwidth=0.3; color = 3]
-	"event_37183" -> "api_37180" [label=38; weight=38; penwidth=0.3; color = 3]
-	"api_37180" -> "common_25602" [label=21; weight=21; penwidth=0.3; color = 3]
-	"eventstore_43542" -> "common_25602" [label=21; weight=21; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "configuration_25616" [label=18; weight=18; penwidth=0.3; color = 3]
-	"query_37179" -> "common_25602" [label=14; weight=14; penwidth=0.3; color = 3]
-	"event_37183" -> "configuration_25616" [label=12; weight=12; penwidth=0.3; color = 3]
-	"snapshot_37177" -> "eventstore_43542" [label=10; weight=10; penwidth=0.3; color = 3]
-	"event_37183" -> "common_25602" [label=7; weight=7; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "common_25602" [label=6; weight=6; penwidth=0.3; color = 3]
-	"conversion_23897" -> "common_25602" [label=6; weight=6; penwidth=0.3; color = 3]
-	"event_37183" -> "snapshot_37177" [label=6; weight=6; penwidth=0.3; color = 3]
-	"event_37183" -> "conversion_38" [label=5; weight=5; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "event_37183" [label=4; weight=4; penwidth=0.3; color = 3]
-	"command_37185" -> "api_37180" [label=4; weight=4; penwidth=0.3; color = 3]
-	"conversion_38" -> "conversion_70" [label=4; weight=4; penwidth=0.3; color = 3]
-	"query_37179" -> "api_37180" [label=4; weight=4; penwidth=0.3; color = 3]
-	"command_37185" -> "common_25602" [label=3; weight=3; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "conversion_70" [label=2; weight=2; penwidth=0.3; color = 3]
-	"query_37179" -> "conversion_23897" [label=2; weight=2; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "conversion_38" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_37185" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_70" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
-	"eventstore_43542" -> "store_43536" [label=1; weight=1; penwidth=0.3; color = 3]
-	"query_37179" -> "conversion_70" [label=1; weight=1; penwidth=0.3; color = 3]
-	"snapshot_37177" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_37185" -> "conversion_70" [label=0; weight=0; penwidth=0.3; color = 3]
-	"conversion_38" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
-	"event_37183" -> "store_43536" [label=0; weight=0; penwidth=0.3; color = 3]
-	"eventstore_43542" -> "configuration_25616" [label=0; weight=0; penwidth=0.3; color = 3]
-	"snapshot_37177" -> "store_43536" [label=0; weight=0; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 Java Package Outlier\norg.axonframework.eventsourcing.snapshot.api\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #3\napi"];
+	"snapshot_37170"  [shape = "circle"; height=1.8; label = "snapshot\n(59.88%)"; penwidth = 2; ]; "snapshot_37170" -> central [label=16; weight=16; penwidth=0.6];
+	"handler_43536"  [label = "handler\n(88.84%)"; penwidth = 2; ]; "handler_43536" -> central [label=13; weight=13; penwidth=0.6];
+	"inmemory_43532"  [shape = "circle"; height=1.8; label = "inmemory\n(4.56%)"; penwidth = 5; ]; "inmemory_43532" -> central [label=13; weight=13; penwidth=0.6];
+	"event_37176"  [shape = "circle"; height=1.8; label = "event\n(62.67%)"; penwidth = 5; ]; "event_37176" -> central [label=8; weight=8; penwidth=0.5];
+	"eventstore_43539"  [shape = "circle"; height=1.8; label = "eventstore\n(59.88%)"; penwidth = 2; ]; "eventstore_43539" -> central [label=7; weight=7; penwidth=0.5];
+	"configuration_43546"  [shape = "circle"; height=1.8; label = "configuration\n(58.12%)"; penwidth = 5; ]; "configuration_43546" -> central [label=4; weight=4; penwidth=0.5];
+	"tracing_43534"  [label = "tracing\n(100.0%)"; penwidth = 2; ]; "tracing_43534" -> central [label=3; weight=3; penwidth=0.4];
+	"store_43533"  [label = "store\n(82.66%)"; penwidth = 5; ]; "store_43533" -> central [label=2; weight=2; penwidth=0.4];
+	"autoconfig_52293"  [label = "autoconfig\n(100.0%)"; penwidth = 2; ]; "autoconfig_52293" -> central [label=1; weight=1; penwidth=0.4];
+	"eventhandling_31"  [shape = "circle"; height=1.8; label = "eventhandling\n(71.64%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "eventhandling_31" [label=1; weight=1; penwidth=0.4; color = 5];
+	"eventstore_43539"  [shape = "circle"; height=1.8; label = "eventstore\n(59.88%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventstore_43539" [label=1; weight=1; penwidth=0.4; color = 5];
+	"event_37176" -> "eventstore_43539" [label=95; weight=95; penwidth=0.3; color = 3]
+	"eventstore_43539" -> "eventhandling_31" [label=29; weight=29; penwidth=0.3; color = 3]
+	"event_37176" -> "eventhandling_31" [label=24; weight=24; penwidth=0.3; color = 3]
+	"configuration_43546" -> "eventstore_43539" [label=15; weight=15; penwidth=0.3; color = 3]
+	"handler_43536" -> "eventstore_43539" [label=12; weight=12; penwidth=0.3; color = 3]
+	"snapshot_37170" -> "eventstore_43539" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_43546" -> "handler_43536" [label=6; weight=6; penwidth=0.3; color = 3]
+	"event_37176" -> "snapshot_37170" [label=6; weight=6; penwidth=0.3; color = 3]
+	"autoconfig_52293" -> "event_37176" [label=4; weight=4; penwidth=0.3; color = 3]
+	"handler_43536" -> "eventhandling_31" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_43546" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_43546" -> "store_43533" [label=1; weight=1; penwidth=0.3; color = 3]
+	"eventstore_43539" -> "store_43533" [label=1; weight=1; penwidth=0.3; color = 3]
+	"handler_43536" -> "store_43533" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tracing_43534" -> "store_43533" [label=1; weight=1; penwidth=0.3; color = 3]
+	"event_37176" -> "store_43533" [label=0; weight=0; penwidth=0.3; color = 3]
+	"inmemory_43532" -> "store_43533" [label=0; weight=0; penwidth=0.3; color = 3]
+	"snapshot_37170" -> "store_43533" [label=0; weight=0; penwidth=0.3; color = 3]
 }

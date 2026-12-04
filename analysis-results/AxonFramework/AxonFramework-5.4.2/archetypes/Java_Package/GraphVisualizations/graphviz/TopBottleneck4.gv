@@ -16,19 +16,19 @@ strict digraph TopBottleneck4 {
 	central [label="🔒 bottleneck #4\nconversion"];
 	"configuration_78"  [label = "configuration\n(142.5)"; penwidth = 2; ]; "configuration_78" -> central [label=4; weight=4; penwidth=0.5];
 	"conversion_38"  [label = "conversion\n(69.06)"; penwidth = 2; ]; "conversion_38" -> central [label=4; weight=4; penwidth=0.5];
-	"annotation_32428"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_32428" -> central [label=3; weight=3; penwidth=0.4];
-	"autoconfig_52296"  [label = "autoconfig\n(0.0)"; penwidth = 2; ]; "autoconfig_52296" -> central [label=2; weight=2; penwidth=0.4];
-	"configuration_43549"  [label = "configuration\n(0.0)"; penwidth = 2; ]; "configuration_43549" -> central [label=2; weight=2; penwidth=0.4];
-	"configuration_37184"  [label = "configuration\n(17.33)"; penwidth = 2; ]; "configuration_37184" -> central [label=2; weight=2; penwidth=0.4];
-	"annotation_57"  [label = "annotation\n(164.42)"; penwidth = 2; ]; "annotation_57" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_32421"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_32421" -> central [label=3; weight=3; penwidth=0.4];
+	"autoconfig_52293"  [label = "autoconfig\n(0.0)"; penwidth = 2; ]; "autoconfig_52293" -> central [label=2; weight=2; penwidth=0.4];
+	"configuration_43546"  [label = "configuration\n(0.0)"; penwidth = 2; ]; "configuration_43546" -> central [label=2; weight=2; penwidth=0.4];
+	"configuration_37177"  [label = "configuration\n(17.33)"; penwidth = 2; ]; "configuration_37177" -> central [label=2; weight=2; penwidth=0.4];
 	"annotation_24"  [label = "annotation\n(250.47)"; penwidth = 5; ]; "annotation_24" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_57"  [label = "annotation\n(164.42)"; penwidth = 2; ]; "annotation_57" -> central [label=1; weight=1; penwidth=0.4];
 	"configuration_62"  [label = "configuration\n(22.98)"; penwidth = 2; ]; "configuration_62" -> central [label=1; weight=1; penwidth=0.4];
-	"fixture_49573"  [label = "fixture\n(45.0)"; penwidth = 2; ]; "fixture_49573" -> central [label=1; weight=1; penwidth=0.4];
-	"gateway_27"  [label = "gateway\n(0.33)"; penwidth = 2; ]; "gateway_27" -> central [label=1; weight=1; penwidth=0.4];
+	"fixture_49570"  [label = "fixture\n(45.0)"; penwidth = 2; ]; "fixture_49570" -> central [label=1; weight=1; penwidth=0.4];
 	"gateway_60"  [label = "gateway\n(0.0)"; penwidth = 2; ]; "gateway_60" -> central [label=1; weight=1; penwidth=0.4];
-	"query_37179"  [label = "query\n(0.5)"; penwidth = 2; ]; "query_37179" -> central [label=1; weight=1; penwidth=0.4];
+	"gateway_27"  [label = "gateway\n(0.33)"; penwidth = 2; ]; "gateway_27" -> central [label=1; weight=1; penwidth=0.4];
+	"query_37172"  [label = "query\n(0.5)"; penwidth = 2; ]; "query_37172" -> central [label=1; weight=1; penwidth=0.4];
 	"queryhandling_56"  [label = "queryhandling\n(150.5)"; penwidth = 2; ]; "queryhandling_56" -> central [label=1; weight=1; penwidth=0.4];
-	"command_37185"  [label = "command\n(1.5)"; penwidth = 2; ]; "command_37185" -> central [label=0; weight=0; penwidth=0.4];
+	"command_37178"  [label = "command\n(1.5)"; penwidth = 2; ]; "command_37178" -> central [label=0; weight=0; penwidth=0.4];
 	"configuration_30"  [label = "configuration\n(69.21)"; penwidth = 2; ]; "configuration_30" -> central [label=0; weight=0; penwidth=0.4];
 	"sequencing_69"  [label = "sequencing\n(550.79)"; penwidth = 5; ]; "sequencing_69" -> central [label=0; weight=0; penwidth=0.4];
 	"core_63"  [label = "core\n(1386.16)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "core_63" [label=2; weight=2; penwidth=0.4; color = 5];
@@ -36,15 +36,15 @@ strict digraph TopBottleneck4 {
 	"conversion_23897"  [label = "conversion\n(40.32)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_23897" [label=1; weight=1; penwidth=0.4; color = 5];
 	"infra_25612"  [label = "infra\n(62.55)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_25612" [label=0; weight=0; penwidth=0.4; color = 5];
 	"queryhandling_56" -> "core_63" [label=137; weight=137; penwidth=0.3; color = 3]
-	"query_37179" -> "core_63" [label=45; weight=45; penwidth=0.3; color = 3]
-	"fixture_49573" -> "core_63" [label=36; weight=36; penwidth=0.3; color = 3]
-	"annotation_32428" -> "core_63" [label=32; weight=32; penwidth=0.3; color = 3]
+	"query_37172" -> "core_63" [label=45; weight=45; penwidth=0.3; color = 3]
+	"fixture_49570" -> "core_63" [label=36; weight=36; penwidth=0.3; color = 3]
+	"annotation_32421" -> "core_63" [label=32; weight=32; penwidth=0.3; color = 3]
 	"configuration_62" -> "queryhandling_56" [label=29; weight=29; penwidth=0.3; color = 3]
-	"query_37179" -> "queryhandling_56" [label=28; weight=28; penwidth=0.3; color = 3]
+	"query_37172" -> "queryhandling_56" [label=28; weight=28; penwidth=0.3; color = 3]
 	"gateway_27" -> "core_63" [label=23; weight=23; penwidth=0.3; color = 3]
-	"gateway_60" -> "queryhandling_56" [label=22; weight=22; penwidth=0.3; color = 3]
 	"gateway_60" -> "core_63" [label=22; weight=22; penwidth=0.3; color = 3]
-	"command_37185" -> "core_63" [label=19; weight=19; penwidth=0.3; color = 3]
+	"gateway_60" -> "queryhandling_56" [label=22; weight=22; penwidth=0.3; color = 3]
+	"command_37178" -> "core_63" [label=19; weight=19; penwidth=0.3; color = 3]
 	"annotation_57" -> "queryhandling_56" [label=14; weight=14; penwidth=0.3; color = 3]
 	"core_63" -> "conversion_23897" [label=14; weight=14; penwidth=0.3; color = 3]
 	"configuration_62" -> "core_63" [label=12; weight=12; penwidth=0.3; color = 3]
@@ -52,22 +52,22 @@ strict digraph TopBottleneck4 {
 	"configuration_78" -> "queryhandling_56" [label=10; weight=10; penwidth=0.3; color = 3]
 	"queryhandling_56" -> "conversion_23897" [label=10; weight=10; penwidth=0.3; color = 3]
 	"configuration_78" -> "core_63" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_43549" -> "annotation_32428" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_43549" -> "core_63" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_43546" -> "annotation_32421" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_43546" -> "core_63" [label=9; weight=9; penwidth=0.3; color = 3]
 	"core_63" -> "annotation_25604" [label=9; weight=9; penwidth=0.3; color = 3]
-	"annotation_32428" -> "annotation_25604" [label=8; weight=8; penwidth=0.3; color = 3]
-	"annotation_57" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_32421" -> "annotation_25604" [label=8; weight=8; penwidth=0.3; color = 3]
 	"annotation_24" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_37184" -> "command_37185" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_37184" -> "query_37179" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_57" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_37177" -> "command_37178" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_37177" -> "query_37172" [label=8; weight=8; penwidth=0.3; color = 3]
 	"sequencing_69" -> "core_63" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_43549" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
-	"fixture_49573" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_78" -> "conversion_38" [label=5; weight=5; penwidth=0.3; color = 3]
+	"configuration_43546" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
+	"fixture_49570" -> "annotation_25604" [label=6; weight=6; penwidth=0.3; color = 3]
 	"configuration_78" -> "gateway_27" [label=5; weight=5; penwidth=0.3; color = 3]
+	"configuration_78" -> "conversion_38" [label=5; weight=5; penwidth=0.3; color = 3]
 	"configuration_62" -> "gateway_60" [label=5; weight=5; penwidth=0.3; color = 3]
-	"query_37179" -> "annotation_25604" [label=5; weight=5; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
+	"query_37172" -> "annotation_25604" [label=5; weight=5; penwidth=0.3; color = 3]
+	"autoconfig_52293" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_78" -> "configuration_62" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_78" -> "conversion_23897" [label=4; weight=4; penwidth=0.3; color = 3]
 	"queryhandling_56" -> "infra_25612" [label=4; weight=4; penwidth=0.3; color = 3]
@@ -75,44 +75,44 @@ strict digraph TopBottleneck4 {
 	"configuration_78" -> "sequencing_69" [label=3; weight=3; penwidth=0.3; color = 3]
 	"gateway_27" -> "conversion_23897" [label=3; weight=3; penwidth=0.3; color = 3]
 	"gateway_27" -> "infra_25612" [label=3; weight=3; penwidth=0.3; color = 3]
-	"annotation_32428" -> "infra_25612" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_32428" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_32421" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_32421" -> "infra_25612" [label=2; weight=2; penwidth=0.3; color = 3]
 	"configuration_78" -> "gateway_60" [label=2; weight=2; penwidth=0.3; color = 3]
 	"configuration_78" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
 	"configuration_62" -> "annotation_57" [label=2; weight=2; penwidth=0.3; color = 3]
 	"configuration_30" -> "annotation_24" [label=2; weight=2; penwidth=0.3; color = 3]
-	"fixture_49573" -> "infra_25612" [label=2; weight=2; penwidth=0.3; color = 3]
+	"fixture_49570" -> "infra_25612" [label=2; weight=2; penwidth=0.3; color = 3]
 	"gateway_60" -> "infra_25612" [label=2; weight=2; penwidth=0.3; color = 3]
-	"query_37179" -> "conversion_23897" [label=2; weight=2; penwidth=0.3; color = 3]
+	"query_37172" -> "conversion_23897" [label=2; weight=2; penwidth=0.3; color = 3]
 	"queryhandling_56" -> "annotation_25604" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_32428" -> "conversion_38" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_32421" -> "conversion_38" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_24" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
+	"annotation_24" -> "gateway_27" [label=1; weight=1; penwidth=0.3; color = 3]
 	"annotation_57" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"annotation_57" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_24" -> "gateway_27" [label=1; weight=1; penwidth=0.3; color = 3]
-	"annotation_24" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "configuration_37184" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "conversion_38" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "core_63" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_52296" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_37185" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_37185" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_37185" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43549" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43549" -> "conversion_38" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43549" -> "configuration_78" [label=1; weight=1; penwidth=0.3; color = 3]
+	"autoconfig_52293" -> "conversion_38" [label=1; weight=1; penwidth=0.3; color = 3]
+	"autoconfig_52293" -> "core_63" [label=1; weight=1; penwidth=0.3; color = 3]
+	"autoconfig_52293" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
+	"autoconfig_52293" -> "configuration_37177" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_37178" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_37178" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_37178" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43546" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43546" -> "configuration_78" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43546" -> "conversion_38" [label=1; weight=1; penwidth=0.3; color = 3]
 	"configuration_62" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_38" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_23897" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_23897" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_23897" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"gateway_27" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
-	"query_37179" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
+	"query_37172" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
 	"sequencing_69" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"configuration_78" -> "configuration_30" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_43549" -> "configuration_62" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_43549" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_43549" -> "configuration_30" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_37184" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
-	"configuration_37184" -> "conversion_38" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_43546" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_43546" -> "configuration_62" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_43546" -> "configuration_30" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_37177" -> "conversion_38" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_37177" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
 	"conversion_38" -> "infra_25612" [label=0; weight=0; penwidth=0.3; color = 3]
 	"conversion_38" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]
 	"sequencing_69" -> "conversion_23897" [label=0; weight=0; penwidth=0.3; color = 3]

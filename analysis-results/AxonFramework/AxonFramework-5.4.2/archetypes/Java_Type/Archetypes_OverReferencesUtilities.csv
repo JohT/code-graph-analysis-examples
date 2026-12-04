@@ -1,6 +1,6 @@
 "codeUnitName","shortCodeUnitName","projectName","outlierClassification","localClusteringCoefficient","pageRank","degree","incomingDependencies","outgoingDependencies","pageRankTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionOverReferencesUtilities.cypher"
-"org.axonframework.common.TypeReference$1","TypeReference$1","axon-common-5.4.2.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0,13.106286591971662,2,1,1,84.79447957650024,""
-"org.axonframework.common.TypeReference$2","TypeReference$2","axon-common-5.4.2.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0,13.106286591971662,2,1,1,84.79447957650024,""
+"org.axonframework.common.TypeReference$1","TypeReference$1","axon-common-5.4.2.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0,13.106286591971653,2,1,1,84.79447957650017,""
+"org.axonframework.common.TypeReference$2","TypeReference$2","axon-common-5.4.2.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0,13.106286591971653,2,1,1,84.79447957650017,""
 "org.axonframework.common.AxonNonTransientException","AxonNonTransientException","axon-common-5.4.2.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0,7.873630788570146,18,17,1,50.12379695458349,""
 "org.axonframework.messaging.core.Metadata$MetadataCollector","Metadata$MetadataCollector","axon-messaging-5.4.2.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0,7.4811774545448735,2,1,1,47.52346826889806,""
 "org.axonframework.eventsourcing.eventstore.StartPosition","StartPosition","axon-eventsourcing-5.4.2.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0,5.5578312798780285,2,1,1,34.77970538837308,""

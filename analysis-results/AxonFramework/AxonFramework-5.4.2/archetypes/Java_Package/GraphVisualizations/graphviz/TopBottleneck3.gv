@@ -30,8 +30,8 @@ strict digraph TopBottleneck3 {
 	"eventhandling_31"  [label = "eventhandling\n(93.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventhandling_31" [label=1; weight=1; penwidth=0.4; color = 5];
 	"property_25607"  [label = "property\n(0.45)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "property_25607" [label=1; weight=1; penwidth=0.4; color = 5];
 	"conversion_23897"  [label = "conversion\n(40.32)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_23897" [label=0; weight=0; penwidth=0.4; color = 5];
-	"conversion_38"  [label = "conversion\n(69.06)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_38" [label=0; weight=0; penwidth=0.4; color = 5];
 	"conversion_70"  [label = "conversion\n(423.27)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "conversion_70" [label=0; weight=0; penwidth=0.4; color = 5];
+	"conversion_38"  [label = "conversion\n(69.06)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_38" [label=0; weight=0; penwidth=0.4; color = 5];
 	"pooled_47" -> "segmenting_49" [label=174; weight=174; penwidth=0.3; color = 3]
 	"annotation_64" -> "core_63" [label=80; weight=80; penwidth=0.3; color = 3]
 	"commandhandling_23" -> "core_63" [label=72; weight=72; penwidth=0.3; color = 3]
@@ -73,12 +73,12 @@ strict digraph TopBottleneck3 {
 	"annotation_25604" -> "common_25602" [label=5; weight=5; penwidth=0.3; color = 3]
 	"configuration_78" -> "conversion_38" [label=5; weight=5; penwidth=0.3; color = 3]
 	"core_63" -> "unitofwork_72" [label=5; weight=5; penwidth=0.3; color = 3]
-	"annotation_32" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
 	"annotation_32" -> "unitofwork_72" [label=4; weight=4; penwidth=0.3; color = 3]
 	"annotation_32" -> "common_25602" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_32" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
 	"commandhandling_23" -> "unitofwork_72" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_78" -> "interception_25" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_78" -> "conversion_70" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_78" -> "interception_25" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_78" -> "conversion_23897" [label=4; weight=4; penwidth=0.3; color = 3]
 	"conversion_38" -> "conversion_70" [label=4; weight=4; penwidth=0.3; color = 3]
 	"eventhandling_31" -> "conversion_23897" [label=4; weight=4; penwidth=0.3; color = 3]
@@ -86,10 +86,10 @@ strict digraph TopBottleneck3 {
 	"processing_39" -> "common_25602" [label=4; weight=4; penwidth=0.3; color = 3]
 	"property_25607" -> "common_25602" [label=3; weight=3; penwidth=0.3; color = 3]
 	"segmenting_49" -> "unitofwork_72" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_78" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
 	"configuration_78" -> "annotation_64" [label=2; weight=2; penwidth=0.3; color = 3]
-	"conversion_38" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_78" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
 	"conversion_70" -> "core_63" [label=2; weight=2; penwidth=0.3; color = 3]
+	"conversion_38" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
 	"interception_25" -> "annotation_25604" [label=2; weight=2; penwidth=0.3; color = 3]
 	"processing_39" -> "unitofwork_72" [label=2; weight=2; penwidth=0.3; color = 3]
 	"segmenting_49" -> "common_25602" [label=2; weight=2; penwidth=0.3; color = 3]
@@ -98,9 +98,9 @@ strict digraph TopBottleneck3 {
 	"annotation_64" -> "annotation_32" [label=1; weight=1; penwidth=0.3; color = 3]
 	"commandhandling_23" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_23897" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_38" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_70" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_70" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_38" -> "annotation_25604" [label=1; weight=1; penwidth=0.3; color = 3]
 	"core_63" -> "annotation_64" [label=1; weight=1; penwidth=0.3; color = 3]
 	"interception_25" -> "common_25602" [label=1; weight=1; penwidth=0.3; color = 3]
 	"pooled_47" -> "conversion_23897" [label=1; weight=1; penwidth=0.3; color = 3]
