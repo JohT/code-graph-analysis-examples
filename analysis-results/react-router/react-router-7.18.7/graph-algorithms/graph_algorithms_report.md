@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-01"
-model_version: "v6.0.0"
+generated: "2026-12-03"
+model_version: "v6.0.1"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -65,7 +65,7 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["TS","Local","Module"] | ./index.ts | 1326.8333333333335 |
+| ["TS","Local","Module"] | ./index.ts | 1326.8333333333333 |
 | ["TS","Local","Module"] | ./lib/server-runtime/server.ts | 551 |
 | ["TS","Local","Module"] | ./dom-export.ts | 423 |
 | ["TS","Local","Module"] | ./index-react-server.ts | 384.5 |

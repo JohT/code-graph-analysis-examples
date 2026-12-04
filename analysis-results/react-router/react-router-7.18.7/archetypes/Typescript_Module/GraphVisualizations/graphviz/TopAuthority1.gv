@@ -28,8 +28,8 @@ strict digraph TopAuthority1 {
 	"plugin_97214" -> "styles_97222" [label=20; weight=20; penwidth=0.3; color = 3]
 	"plugin_97214" -> "config_97190" [label=15; weight=15; penwidth=0.3; color = 3]
 	"plugin_97231" -> "config_97190" [label=9; weight=9; penwidth=0.3; color = 3]
-	"plugin_97231" -> "resolve-relative-route-file-path_97219" [label=4; weight=4; penwidth=0.3; color = 3]
 	"plugin_97231" -> "virtual-route-config_97233" [label=4; weight=4; penwidth=0.3; color = 3]
 	"plugin_97231" -> "plugin_97214" [label=4; weight=4; penwidth=0.3; color = 3]
+	"plugin_97231" -> "resolve-relative-route-file-path_97219" [label=4; weight=4; penwidth=0.3; color = 3]
 	"styles_97222" -> "plugin_97214" [label=4; weight=4; penwidth=0.3; color = 3]
 }

@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-01"
-model_version: "v6.0.0"
+generated: "2026-12-03"
+model_version: "v6.0.1"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -104,9 +104,9 @@ Shows the number of relationships for each type and their share of the total rel
 Shows which node labels are connected by each relationship type, with count and percentage share.
 | sourceLabels | relationshipType | targetLabels | relationshipCount |
 | --- | --- | --- | --- |
+| ["Git","Update","Change"] | UPDATES | ["Git"] | 59708 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 59708 |
 | ["Git","Update","Change"] | MODIFIES | ["Git"] | 59708 |
-| ["Git","Update","Change"] | UPDATES | ["Git"] | 59708 |
 | ["TS","Union"] | CONTAINS | ["TS","NotIdentified"] | 53911 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 17563 |
 | ["Git","Change","Create"] | MODIFIES | ["Git"] | 17563 |
