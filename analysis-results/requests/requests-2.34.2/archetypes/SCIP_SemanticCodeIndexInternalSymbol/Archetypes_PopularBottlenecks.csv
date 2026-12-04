@@ -1,5 +1,5 @@
 "codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","pageRank","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","pageRankTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionPopularBottlenecks.cypher"
-"PreparedRequest","PreparedRequest","requests","Strong outlier (both ≥ 1.5 IQRs)",1186.859523809523,3.0969047008013635,58,39,19,36.489640130861474,30.759844945646687,""
+"PreparedRequest","PreparedRequest","requests","Strong outlier (both ≥ 1.5 IQRs)",1186.8595238095224,3.0969047008013635,58,39,19,36.48964013086146,30.759844945646687,""
 "RequestException","RequestException","requests","Strong outlier (both ≥ 1.5 IQRs)",5742.6238095238095,3.0968416795035534,19,15,4,180.39375023502424,30.75916453152961,""
 "Response","Response","requests","Strong outlier (both ≥ 1.5 IQRs)",3956.249999999999,2.438747281603381,80,42,38,123.96709660436953,23.653999543508927,""
 "Request","Request","requests","Strong outlier (both ≥ 1.5 IQRs)",5481.9793650793645,1.119225486830255,43,9,34,172.16070645157242,9.40768459679759,""

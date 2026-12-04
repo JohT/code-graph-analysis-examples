@@ -12,12 +12,71 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nto_key_val_list\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nto_key_val_list"];
-	"RequestEncodingMixin#_encode_files()_188" [label = "RequestEncodingMixin#_encode_files()"; ]; "RequestEncodingMixin#_encode_files()_188" -> central [label=2; weight=2; penwidth=1.0];
-	"merge_setting_265" [label = "merge_setting"; ]; "merge_setting_265" -> central [label=2; weight=2; penwidth=1.0];
-	"to_key_val_list().(value)_320" [label = "to_key_val_list().(value)"; ]; "to_key_val_list().(value)_320" -> central [label=2; weight=2; penwidth=1.0];
-	"RequestEncodingMixin_187" [label = "RequestEncodingMixin"; ]; "RequestEncodingMixin_187" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_263" [label = "__init__:"; ]; "__init__:_263" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_205" [label = "__init__:"; ]; "__init__:_205" -> central [label=1; weight=1; penwidth=0.7];
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nPreparedRequest#prepare()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nPreparedRequest#prepare()"];
+	"Request_175" [label = "Request"; ]; "Request_175" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#prepare_request()_250" [label = "Session#prepare_request()"; ]; "Session#prepare_request()_250" -> central [label=1; weight=1; penwidth=0.7];
+	"PreparedRequest#prepare().(url)_165" [label = "PreparedRequest#prepare().(url)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(url)_165" [label=4; weight=4; penwidth=1.7; color = 5];
+	"AuthType_22" [label = "AuthType"; color = 5; fillcolor = 1; ]; central -> "AuthType_22" [label=1; weight=1; penwidth=0.7; color = 5];
+	"DataType_28" [label = "DataType"; color = 5; fillcolor = 1; ]; central -> "DataType_28" [label=1; weight=1; penwidth=0.7; color = 5];
+	"FilesType_30" [label = "FilesType"; color = 5; fillcolor = 1; ]; central -> "FilesType_30" [label=1; weight=1; penwidth=0.7; color = 5];
+	"HooksInputType.HooksInputType_34" [label = "HooksInputType.HooksInputType"; color = 5; fillcolor = 1; ]; central -> "HooksInputType.HooksInputType_34" [label=1; weight=1; penwidth=0.7; color = 5];
+	"JsonType_36" [label = "JsonType"; color = 5; fillcolor = 1; ]; central -> "JsonType_36" [label=1; weight=1; penwidth=0.7; color = 5];
+	"ParamsType_38" [label = "ParamsType"; color = 5; fillcolor = 1; ]; central -> "ParamsType_38" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(auth)_156" [label = "PreparedRequest#prepare().(auth)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(auth)_156" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(cookies)_157" [label = "PreparedRequest#prepare().(cookies)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(cookies)_157" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(data)_158" [label = "PreparedRequest#prepare().(data)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(data)_158" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(files)_159" [label = "PreparedRequest#prepare().(files)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(files)_159" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(headers)_160" [label = "PreparedRequest#prepare().(headers)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(headers)_160" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(hooks)_161" [label = "PreparedRequest#prepare().(hooks)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(hooks)_161" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(json)_162" [label = "PreparedRequest#prepare().(json)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(json)_162" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(method)_163" [label = "PreparedRequest#prepare().(method)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(method)_163" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare().(params)_164" [label = "PreparedRequest#prepare().(params)"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare().(params)_164" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare_auth()_166" [label = "PreparedRequest#prepare_auth()"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare_auth()_166" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare_body()_167" [label = "PreparedRequest#prepare_body()"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare_body()_167" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare_cookies()_169" [label = "PreparedRequest#prepare_cookies()"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare_cookies()_169" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare_headers()_170" [label = "PreparedRequest#prepare_headers()"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare_headers()_170" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare_hooks()_171" [label = "PreparedRequest#prepare_hooks()"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare_hooks()_171" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare_method()_172" [label = "PreparedRequest#prepare_method()"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare_method()_172" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare_url()_173" [label = "PreparedRequest#prepare_url()"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest#prepare_url()_173" [label=1; weight=1; penwidth=0.7; color = 5];
+	"RequestsCookieJar_113" [label = "RequestsCookieJar"; color = 5; fillcolor = 1; ]; central -> "RequestsCookieJar_113" [label=1; weight=1; penwidth=0.7; color = 5];
+	"UriType_47" [label = "UriType"; color = 5; fillcolor = 1; ]; central -> "UriType_47" [label=1; weight=1; penwidth=0.7; color = 5];
+	"PreparedRequest#prepare_auth()_166" -> "UriType_47" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_auth()_166" -> "AuthType_22" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_body()_167" -> "JsonType_36" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_body()_167" -> "FilesType_30" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_body()_167" -> "DataType_28" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_cookies()_169" -> "RequestsCookieJar_113" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_hooks()_171" -> "HooksInputType.HooksInputType_34" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_url()_173" -> "UriType_47" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_url()_173" -> "ParamsType_38" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "AuthType_22" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "DataType_28" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "FilesType_30" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "JsonType_36" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "ParamsType_38" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "UriType_47" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "RequestsCookieJar_113" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(auth)_156" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(cookies)_157" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(data)_158" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(files)_159" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(headers)_160" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(hooks)_161" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(json)_162" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(method)_163" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(params)_164" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_175" -> "PreparedRequest#prepare().(url)_165" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "Request_175" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(url)_165" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(params)_164" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(method)_163" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(json)_162" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(hooks)_161" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(headers)_160" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(files)_159" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(data)_158" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(cookies)_157" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "PreparedRequest#prepare().(auth)_156" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_250" -> "RequestsCookieJar_113" [label=1; weight=1; penwidth=0.3; color = 3]
 }

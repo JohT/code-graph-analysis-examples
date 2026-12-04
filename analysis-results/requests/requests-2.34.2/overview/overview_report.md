@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-03"
-model_version: "v6.0.1"
+generated: "2026-12-04"
+model_version: "v6.0.2"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -139,10 +139,10 @@ Shows node labels present on dependency nodes — nodes that represent external 
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 33 | 0.38 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 31 | 0.36 |
 | SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 26 | 0.3 |
-| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 24 | 0.28 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 23 | 0.26 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 22 | 0.25 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 20 | 0.23 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 19 | 0.22 |
 
 [Full data](./Dependency_node_labels.csv)
 

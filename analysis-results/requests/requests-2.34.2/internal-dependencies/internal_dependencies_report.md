@@ -1,7 +1,7 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-03"
-model_version: "v6.0.1"
+generated: "2026-12-04"
+model_version: "v6.0.2"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -127,7 +127,7 @@ Artifacts (package + version) by dependency count. `isExternal = true` = no inte
 | --- | --- | --- | --- | --- | --- |
 | null | certifi | 2026.11.20 | 0 | 0 | true |
 | null | charset-normalizer | 3.5.3 | 0 | 0 | true |
-| null | idna | 3.20 | 0 | 0 | true |
+| null | idna | 3.21 | 0 | 0 | true |
 | null | python-stdlib | 3.12 | 0 | 0 | true |
 | requests-2.34.2 | requests | 6e83187b8feb273ed4c6cdab5efd8d54901dfab3 | 0 | 0 | false |
 | null | urllib3 | 2.8.0 | 0 | 0 | true |
