@@ -30,8 +30,8 @@ strict digraph TopAuthority3 {
 	"build_97203" -> "plugin_97214" [label=28; weight=28; penwidth=0.3; color = 3]
 	"commands_97184" -> "build_97203" [label=5; weight=5; penwidth=0.3; color = 3]
 	"plugin_97214" -> "optimize-deps-entries_97213" [label=4; weight=4; penwidth=0.3; color = 3]
+	"plugin_97231" -> "optimize-deps-entries_97213" [label=4; weight=4; penwidth=0.3; color = 3]
 	"plugin_97231" -> "plugin_97214" [label=4; weight=4; penwidth=0.3; color = 3]
 	"plugin_97231" -> "routes_97194" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_97231" -> "optimize-deps-entries_97213" [label=4; weight=4; penwidth=0.3; color = 3]
 	"plugin_97214" -> "config_97177" [label=2; weight=2; penwidth=0.3; color = 3]
 }

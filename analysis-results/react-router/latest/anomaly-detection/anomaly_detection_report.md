@@ -1,7 +1,7 @@
 ---
 title: "Anomaly Detection Report"
-generated: "2026-12-03"
-model_version: "v6.0.1"
+generated: "2026-12-04"
+model_version: "v6.0.2"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---

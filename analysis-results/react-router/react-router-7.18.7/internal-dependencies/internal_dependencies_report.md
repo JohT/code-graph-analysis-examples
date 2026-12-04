@@ -1,7 +1,7 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-03"
-model_version: "v6.0.1"
+generated: "2026-12-04"
+model_version: "v6.0.2"
 dataset: "react-router-7.18.7"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -82,9 +82,9 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 | directoryDistance | numberOfDependencies | percentageOfDependencies | numberOfDependencyUsers | numberOfDependencyProviders | examples |
 | --- | --- | --- | --- | --- | --- |
 | 0 | 158 | 42.02 | 72 | 90 | ["./worker.ts uses ./index.ts","./index.ts uses ./worker.ts","./index.ts uses ./copy-template.ts","./index.ts uses ./loading-indicator.ts"] |
-| 3 | 46 | 12.23 | 23 | 35 | ["./index.ts uses ./sessions/workersKVStorage.ts","./index.ts uses ./sessions/fileStorage.ts","./lib/errors.ts uses ./index.ts","./lib/context.ts uses ./index.ts"] |
-| 4 | 122 | 32.45 | 44 | 41 | ["./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/types/route-module-annotations.ts uses ./index-react-server.ts"] |
-| 5 | 48 | 12.77 | 23 | 17 | ["./lib/server-runtime/sessions/memoryStorage.ts uses ./index-react-server.ts","./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/memoryStorage.ts uses ./index.ts"] |
+| 3 | 46 | 12.23 | 23 | 35 | ["./index.ts uses ./sessions/workersKVStorage.ts","./index.ts uses ./sessions/fileStorage.ts","./lib/context.ts uses ./index.ts","./lib/errors.ts uses ./index.ts"] |
+| 4 | 122 | 32.45 | 44 | 41 | ["./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/rsc/route-modules.ts uses ./index-react-server.ts"] |
+| 5 | 48 | 12.77 | 23 | 17 | ["./lib/server-runtime/sessions/memoryStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts","./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/memoryStorage.ts uses ./index.ts"] |
 | 6 | 2 | 0.53 | 2 | 2 | ["./vendor/turbo-stream-v2/unflatten.ts uses ./lib/router/utils.ts","./lib/server-runtime/single-fetch.ts uses ./vendor/turbo-stream-v2/turbo-stream.ts"] |
 
 [Full data](./Distance_distribution_between_dependent_files.csv)
@@ -239,8 +239,8 @@ Graph diameter = longest shortest path among module pairs. Higher = deeper trans
 | 5 | 141 | 39 | 23 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/actions.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/errors.ts"] |
 | 4 | 200 | 46 | 70 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./dom-export.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./index-react-server-client.ts"] |
 | 3 | 613 | 53 | 84 | ["./vendor/turbo-stream-v2/unflatten.ts ->./dom-export.ts","./vendor/turbo-stream-v2/unflatten.ts ->./index-react-server-client.ts"] |
-| 2 | 1000 | 65 | 101 | ["./lib/types/route-data.ts ->./dom-export.ts","./lib/types/route-module-annotations.ts ->./dom-export.ts"] |
-| 1 | 362 | 90 | 121 | ["./lib/types/route-module-annotations.ts ->./index-react-server.ts","./lib/types/route-data.ts ->./index.ts"] |
+| 2 | 1000 | 65 | 101 | ["./server.ts ->./sessions/arcTableSessionStorage.ts","./worker.ts ->./sessions/workersKVStorage.ts"] |
+| 1 | 362 | 90 | 121 | ["./worker.ts ->./index.ts","./index.ts ->./worker.ts"] |
 
 [Full data per project](./Typescript_Module/Module_all_pairs_shortest_paths_distribution_per_project.csv)
 
