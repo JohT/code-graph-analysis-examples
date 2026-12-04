@@ -65,7 +65,6 @@ jobs:
       source-repository-branch: axon-${{ needs.prepare-code-to-analyze.outputs.project-version }}
       source-repository-history-only: true
       run-all-domains: true
-      ref: v6.0.2
 
 
   commit-analysis-results:
