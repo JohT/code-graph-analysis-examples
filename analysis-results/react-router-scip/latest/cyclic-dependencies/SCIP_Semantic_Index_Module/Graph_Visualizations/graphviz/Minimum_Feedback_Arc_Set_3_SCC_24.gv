@@ -1,0 +1,36 @@
+digraph MinimumFeedbackArcSet_Cycle_group_src_SCC_24_Rank_nr3 {
+    rankdir=TB;
+    fontname="Arial";
+    graph [label="Cycle group src (SCC 24, Rank #3) (SCC)\nMinimum Feedback Arc Set"; labelloc=t; fontsize=12; bgcolor="#F0F4F8"];
+    node [fontname="Arial"; shape=box; style=filled; fontsize=11; fontcolor="#1A1A1A"];
+    edge [fontname="Arial"; fontsize=9];
+
+    "playground/rsc-vite/src" [label="src"; tooltip="playground/rsc-vite/src"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "playground/rsc-vite/src/routes/about" [label="about"; tooltip="playground/rsc-vite/src/routes/about"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "playground/rsc-vite/src/routes/home" [label="home"; tooltip="playground/rsc-vite/src/routes/home"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+    "playground/rsc-vite/src/routes/root" [label="root"; tooltip="playground/rsc-vite/src/routes/root"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
+
+    "playground/rsc-vite/src/routes/home" -> "playground/rsc-vite/src" [color="#B0BEC5"; penwidth=0.7; label="6"];
+    "playground/rsc-vite/src/routes/root" -> "playground/rsc-vite/src" [color="#B0BEC5"; penwidth=0.7; label="6"];
+    "playground/rsc-vite/src/routes/about" -> "playground/rsc-vite/src" [color="#B0BEC5"; penwidth=0.7; label="3"];
+
+    "playground/rsc-vite/src" -> "playground/rsc-vite/src/routes/about" [style=dashed; color="#E91E63"; penwidth=2.5; label="1 refs\n(1 symbols)"];
+    "playground_rsc-vite_src__routes_ts" [label="routes.ts"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "playground_rsc-vite_src_routes_about__about_tsx" [label="about.tsx"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "playground_rsc-vite_src__routes_ts" -> "playground_rsc-vite_src_routes_about__about_tsx" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "playground/rsc-vite/src" -> "playground_rsc-vite_src__routes_ts" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "playground/rsc-vite/src/routes/about" -> "playground_rsc-vite_src_routes_about__about_tsx" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "playground/rsc-vite/src" -> "playground/rsc-vite/src/routes/home" [style=dashed; color="#E91E63"; penwidth=2.5; label="1 refs\n(1 symbols)"];
+    "playground_rsc-vite_src__routes_ts" [label="routes.ts"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "playground_rsc-vite_src_routes_home__home_tsx" [label="home.tsx"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "playground_rsc-vite_src__routes_ts" -> "playground_rsc-vite_src_routes_home__home_tsx" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "playground/rsc-vite/src" -> "playground_rsc-vite_src__routes_ts" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "playground/rsc-vite/src/routes/home" -> "playground_rsc-vite_src_routes_home__home_tsx" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "playground/rsc-vite/src" -> "playground/rsc-vite/src/routes/root" [style=dashed; color="#E91E63"; penwidth=2.5; label="1 refs\n(1 symbols)"];
+    "playground_rsc-vite_src__routes_ts" [label="routes.ts"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "playground_rsc-vite_src_routes_root__root_tsx" [label="root.tsx"; shape=ellipse; style=filled; fillcolor="#E8F4F8"; color="#01579B"; fontsize=8; penwidth=0.7; fontcolor="#1A1A1A"];
+    "playground_rsc-vite_src__routes_ts" -> "playground_rsc-vite_src_routes_root__root_tsx" [style=dashed; color="#E91E63"; penwidth=1.0; arrowsize=0.7; label="cut"];
+    "playground/rsc-vite/src" -> "playground_rsc-vite_src__routes_ts" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "playground/rsc-vite/src/routes/root" -> "playground_rsc-vite_src_routes_root__root_tsx" [dir=back; arrowtail=diamond; arrowhead=none; color="#8E24AA"; penwidth=1.2; style=dotted];
+    "__legend__" [shape=note; style=filled; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth=1.0; fontsize=8; fontcolor="#424242"; label="Legend:\l  box  ──────────▶  box        keep (DAG edge)\l  box  - - - - - ▶  box        cut (feedback arc)\l  box  ♦- - - - -   ellipse    module contains symbol\l  ellipse  - - ▶  ellipse    cut this symbol dependency\l"];
+}

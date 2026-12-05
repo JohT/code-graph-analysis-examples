@@ -1,0 +1,48 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "packages/react-router-dev/vite";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"route-chunks.ts" [label="route-chunks.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"node-adapter.ts" [label="node-adapter.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"vite.ts_pkg" [label="vite.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"plugin.ts" [label="plugin.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "packages/react-router-dev";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"invariant.ts" [label="invariant.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"manifest.ts" [label="manifest.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"vite.ts_dep" [label="vite.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"plugin.ts" -> "invariant.ts" [color="#90CAF9"; penwidth="0.7"];
+"plugin.ts" -> "manifest.ts" [color="#90CAF9"; penwidth="0.7"];
+"node-adapter.ts" -> "invariant.ts" [color="#90CAF9"; penwidth="0.7"];
+"vite.ts_pkg" -> "invariant.ts" [color="#90CAF9"; penwidth="0.7"];
+"route-chunks.ts" -> "invariant.ts" [color="#90CAF9"; penwidth="0.7"];
+"vite.ts_dep" -> "plugin.ts" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

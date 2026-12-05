@@ -1,0 +1,46 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "packages/react-router/lib/types";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"route-data.ts" [label="route-data.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"route-module-annotations.ts" [label="route-module-annotations.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"utils.ts_pkg" [label="utils.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "packages/react-router/lib/router";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"history.ts" [label="history.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"links.ts" [label="links.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"utils.ts_dep" [label="utils.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"route-module-annotations.ts" -> "links.ts" [color="#90CAF9"; penwidth="0.7"];
+"route-module-annotations.ts" -> "utils.ts_dep" [color="#90CAF9"; penwidth="0.7"];
+"route-module-annotations.ts" -> "history.ts" [color="#90CAF9"; penwidth="0.7"];
+"route-data.ts" -> "utils.ts_dep" [color="#90CAF9"; penwidth="0.7"];
+"utils.ts_dep" -> "utils.ts_pkg" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

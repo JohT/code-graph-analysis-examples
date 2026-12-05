@@ -1,0 +1,2 @@
+"codeUnitName","shortCodeUnitName","projectName","outlierClassification","localClusteringCoefficient","pageRank","degree","incomingDependencies","outgoingDependencies","pageRankTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionOverReferencesUtilities.cypher"
+"playground/rsc-vite/src","src","react-router-8.5.3","Moderate outlier (pageRank ≥ 0.9 IQRs)",0,0.7303896339139061,23,15,8,1.2760377800545335,""

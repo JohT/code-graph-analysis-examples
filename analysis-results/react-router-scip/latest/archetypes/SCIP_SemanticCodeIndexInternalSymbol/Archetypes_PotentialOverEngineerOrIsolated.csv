@@ -1,0 +1,3 @@
+"codeUnitName","shortCodeUnitName","projectName","outlierClassification","localClusteringCoefficient","pageRank","degree","incomingDependencies","outgoingDependencies","localClusteringCoefficientTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionPotentialOverEngineerOrIsolated.cypher"
+"cli.ts","cli.ts","create-react-router","Strong outlier (clustering ≥ 1.5 IQRs)",1,0.15000000000000002,11,0,11,2.0000000000000004,""
+"add.ts","add.ts","react-router-scripts","Moderate outlier (clustering ≥ 0.9 IQRs)",0.6666666666666666,0.15000000000000002,42,0,42,1,""

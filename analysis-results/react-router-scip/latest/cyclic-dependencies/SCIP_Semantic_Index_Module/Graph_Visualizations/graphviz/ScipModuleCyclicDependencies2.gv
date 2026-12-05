@@ -1,0 +1,100 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "packages/react-router";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"dom-export.ts" [label="dom-export.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"index-react-server.ts" [label="index-react-server.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"index.ts" [label="index.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"index-react-server-client.ts" [label="index-react-server-client.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "packages/react-router/lib/rsc";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"RSCRouteMatch" [label="RSCRouteMatch"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"DecodeReplyFunction" [label="DecodeReplyFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"replace" [label="replace"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"RSCMatch" [label="RSCMatch"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"RSCRenderPayload" [label="RSCRenderPayload"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"DecodeActionFunction" [label="DecodeActionFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"RSCManifestPayload" [label="RSCManifestPayload"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"redirect" [label="redirect"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"getRequest" [label="getRequest"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"LoadServerActionFunction" [label="LoadServerActionFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"RSCRouteConfigEntry" [label="RSCRouteConfigEntry"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"matchRSCServerRequest" [label="matchRSCServerRequest"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Await" [label="Await"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"redirectDocument" [label="redirectDocument"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"RSCPayload" [label="RSCPayload"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"DecodeFormStateFunction" [label="DecodeFormStateFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"RSCRouteConfig" [label="RSCRouteConfig"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"server.rsc.ts" [label="server.rsc.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"RSCRouteManifest" [label="RSCRouteManifest"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"index.ts" -> "RSCRouteConfigEntry" [color="#90CAF9"; penwidth="0.7"];
+"dom-export.ts" -> "RSCRenderPayload" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "DecodeFormStateFunction" [color="#90CAF9"; penwidth="0.7"];
+"dom-export.ts" -> "RSCPayload" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "DecodeActionFunction" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "RSCRenderPayload" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "LoadServerActionFunction" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "RSCPayload" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "RSCRouteManifest" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "RSCPayload" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "DecodeActionFunction" [color="#90CAF9"; penwidth="0.7"];
+"dom-export.ts" -> "DecodeReplyFunction" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "redirectDocument" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "redirect" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "server.rsc.ts" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "Await" [color="#90CAF9"; penwidth="0.7"];
+"dom-export.ts" -> "server.rsc.ts" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "matchRSCServerRequest" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "RSCRouteManifest" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "RSCManifestPayload" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "server.rsc.ts" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "matchRSCServerRequest" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "RSCMatch" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "getRequest" [color="#90CAF9"; penwidth="0.7"];
+"dom-export.ts" -> "RSCManifestPayload" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "replace" [color="#90CAF9"; penwidth="0.7"];
+"dom-export.ts" -> "DecodeActionFunction" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "RSCRouteConfig" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "RSCManifestPayload" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "DecodeReplyFunction" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "getRequest" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "RSCRouteMatch" [color="#90CAF9"; penwidth="0.7"];
+"dom-export.ts" -> "DecodeFormStateFunction" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "DecodeFormStateFunction" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "RSCRouteConfig" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "RSCRouteMatch" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "DecodeReplyFunction" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "RSCMatch" [color="#90CAF9"; penwidth="0.7"];
+"index.ts" -> "LoadServerActionFunction" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "RSCRouteConfigEntry" [color="#90CAF9"; penwidth="0.7"];
+"index-react-server.ts" -> "RSCRenderPayload" [color="#90CAF9"; penwidth="0.7"];
+"server.rsc.ts" -> "index-react-server-client.ts" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

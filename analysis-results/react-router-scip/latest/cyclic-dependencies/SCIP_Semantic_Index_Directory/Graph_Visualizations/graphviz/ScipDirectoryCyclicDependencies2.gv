@@ -1,0 +1,55 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "packages/react-router-dev/vite";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"styles.ts" [label="styles.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"vite-runner.ts" [label="vite-runner.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"vite.ts" [label="vite.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"ssr-externals.ts" [label="ssr-externals.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"plugin.ts" [label="plugin.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"resolve-relative-route-file-path.ts" [label="resolve-relative-route-file-path.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"optimize-deps-entries.ts" [label="optimize-deps-entries.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "packages/react-router-dev/config";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"is-react-router-repo.ts" [label="is-react-router-repo.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"routes.ts" [label="routes.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"config.ts" [label="config.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"optimize-deps-entries.ts" -> "config.ts" [color="#90CAF9"; penwidth="0.7"];
+"resolve-relative-route-file-path.ts" -> "config.ts" [color="#90CAF9"; penwidth="0.7"];
+"styles.ts" -> "config.ts" [color="#90CAF9"; penwidth="0.7"];
+"plugin.ts" -> "routes.ts" [color="#90CAF9"; penwidth="0.7"];
+"resolve-relative-route-file-path.ts" -> "routes.ts" [color="#90CAF9"; penwidth="0.7"];
+"styles.ts" -> "routes.ts" [color="#90CAF9"; penwidth="0.7"];
+"ssr-externals.ts" -> "is-react-router-repo.ts" [color="#90CAF9"; penwidth="0.7"];
+"vite.ts" -> "is-react-router-repo.ts" [color="#90CAF9"; penwidth="0.7"];
+"plugin.ts" -> "config.ts" [color="#90CAF9"; penwidth="0.7"];
+"config.ts" -> "vite-runner.ts" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

@@ -1,0 +1,2 @@
+"codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","localClusteringCoefficient","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionFragileStructuralBridges.cypher"
+"playground/rsc-vite/src","src","react-router-8.5.3","Strong outlier (betweenness ≥ 1.5 IQRs)",18,0,23,15,8,35,""

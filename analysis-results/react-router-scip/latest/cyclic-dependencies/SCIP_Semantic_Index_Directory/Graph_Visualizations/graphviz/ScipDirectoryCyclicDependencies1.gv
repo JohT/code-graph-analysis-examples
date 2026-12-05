@@ -1,0 +1,67 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "packages/react-router/lib/server-runtime";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"errors.ts" [label="errors.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"single-fetch.ts" [label="single-fetch.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"routes.ts" [label="routes.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"server.ts" [label="server.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"data.ts" [label="data.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"urls.ts" [label="urls.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"routeMatching.ts" [label="routeMatching.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"build.ts" [label="build.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"headers.ts" [label="headers.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "packages/react-router/lib/router";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"history.ts" [label="history.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"router.ts" [label="router.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"utils.ts" [label="utils.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"instrumentation.ts" [label="instrumentation.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"server.ts" -> "history.ts" [color="#90CAF9"; penwidth="0.7"];
+"headers.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
+"data.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
+"build.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
+"server.ts" -> "instrumentation.ts" [color="#90CAF9"; penwidth="0.7"];
+"single-fetch.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
+"headers.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
+"errors.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
+"errors.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
+"single-fetch.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
+"server.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
+"routes.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
+"routeMatching.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
+"data.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
+"build.ts" -> "instrumentation.ts" [color="#90CAF9"; penwidth="0.7"];
+"urls.ts" -> "history.ts" [color="#90CAF9"; penwidth="0.7"];
+"server.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
+"routeMatching.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
+"instrumentation.ts" -> "server.ts" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}
