@@ -92,11 +92,11 @@ jobs:
         # Downloads the scip CLI binary from GitHub releases and places it in the working directory.
         # The scip CLI converts binary SCIP indices to JSON format required by the analysis pipeline.
         run: |
-          ARCH=$(uname -m)
-          [ "$ARCH" = "x86_64" ] && ARCH="amd64"
-          [ "$ARCH" = "aarch64" ] && ARCH="arm64"
+          ARCHITECTURE=$(uname -m)
+          [ "$ARCHITECTURE" = "x86_64" ] && ARCHITECTURE="amd64"
+          [ "$ARCHITECTURE" = "aarch64" ] && ARCHITECTURE="arm64"
           curl --silent --location \
-            "https://github.com/scip-code/scip/releases/download/v${{ env.SCIP_VERSION }}/scip-linux-${ARCH}.tar.gz" \
+            "https://github.com/scip-code/scip/releases/download/v${{ env.SCIP_VERSION }}/scip-linux-${ARCHITECTURE}.tar.gz" \
             | tar xz scip
           chmod +x ./scip
 
