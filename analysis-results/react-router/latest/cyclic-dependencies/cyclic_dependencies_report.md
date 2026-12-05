@@ -1,8 +1,8 @@
 ---
 title: "Cyclic Dependencies Report"
-generated: "2026-12-04"
+generated: "2026-12-05"
 model_version: "v6.0.2"
-dataset: "react-router-7.18.7"
+dataset: "react-router-8.5.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -76,16 +76,16 @@ TypeScript module cycles. Sorted by `forwardToBackwardBalance` descending (easie
 
 | projectFileName | moduleName | dependentProjectFileName | dependentModulePathName | parentChildCycle | forwardToBackwardBalance | numberForward | numberBackward | forwardDependencyExamples | backwardDependencyExamples |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | false | 0.75 | 7 | 1 | ["createRouter->InstrumentRouterFunction","RouterInit->ClientInstrumentation","createRouter->instrumentClientSideRouter","createStaticHandler->getRouteInstrumentationUpdates","createRouter->getRouteInstrumentationUpdates","createRouter->InstrumentRouteFunction","createStaticHandler->InstrumentRouteFunction"] | ["Router<-instrumentClientSideRouter"] |
-| react-router | ./lib/server-runtime/routes.ts | react-router | ./index.ts | false | 0.75 | 7 | 1 | ["createStaticHandlerDataRoutes->SingleFetchRedirectSymbol","createStaticHandlerDataRoutes->redirectDocument","createStaticHandlerDataRoutes->decodeViaTurboStream","createStaticHandlerDataRoutes->replace","createStaticHandlerDataRoutes->DataRouteObject","createStaticHandlerDataRoutes->MiddlewareFunction","createStaticHandlerDataRoutes->redirect"] | ["ServerRouteManifest<-ServerBuild"] |
-| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | false | 0.7209302325581395 | 37 | 6 | ["redirectDocument->redirectDocument","createStaticHandler->RedirectResult","replace->RedirectFunction","redirect->RedirectFunction","redirectDocument->RedirectFunction","createStaticHandler->SuccessResult","matchRSCServerRequest->RouteMatch","createStaticHandler->RouteMatch","matchRoutes->RouteMatch"] | ["RouterContext<-createContext","MiddlewareFunction<-BaseRouteObject","MiddlewareNextFunction<-MiddlewareFunction","data<-convertRouteMatchToUiMatch","RouterContext<-RouterContextProvider","MiddlewareFunction<-RouteObject"] |
-| react-router | ./lib/server-runtime/data.ts | react-router | ./index.ts | false | 0.6666666666666666 | 5 | 1 | ["callRouteHandler->DataWithResponseInit","callRouteHandler->ActionFunctionArgs","callRouteHandler->LoaderFunction","callRouteHandler->ActionFunction","callRouteHandler->LoaderFunctionArgs"] | ["AppLoadContext<-RequestHandler"] |
-| react-router | ./lib/dom/ssr/fog-of-war.ts | react-router | ./index.ts | false | 0.6363636363636364 | 18 | 4 | ["getPatchRoutesOnNavigationFunction->RouterState","getPartialManifest->RouterState","getPartialManifest->RouteMatch","getPartialManifest->DataRouteObject","getPatchRoutesOnNavigationFunction->PatchRoutesOnNavigationFunction","getPatchRoutesOnNavigationFunction->createPath","useFogOFWarDiscovery->RouteModules","getPatchRoutesOnNavigationFunction->RouteModules","fetchAndApplyManifestPatches->RouteModules"] | ["isFogOfWarEnabled<-getPatchRoutesOnNavigationFunction","fetchAndApplyManifestPatches<-getPatchRoutesOnNavigationFunction","isFogOfWarEnabled<-useFogOFWarDiscovery","fetchAndApplyManifestPatches<-useFogOFWarDiscovery"] |
-| react-router | ./index.ts | react-router | ./lib/router/navigation.ts | false | 0.6 | 4 | 1 | ["href->validateDocumentNavigationTarget","generatePath->validateDocumentNavigationTarget","redirect->validateDocumentNavigationTarget","createRouter->validateNavigationTarget"] | ["Navigator<-getNavigatorCurrentUrl"] |
-| react-router | ./lib/server-runtime/sessions.ts | react-router | ./index-react-server.ts | false | 0.6 | 12 | 3 | ["SessionIdStorageStrategy->Cookie","warnOnceAboutSigningSessionCookie->Cookie","createSessionStorage->Cookie","createSessionStorage->createCookie","isSession->IsSessionFunction","createSessionStorage->isCookie","createSessionStorage->SessionStorage","createSessionStorage->SessionIdStorageStrategy","SessionStorage->Session"] | ["createSessionStorage<-createMemorySessionStorage","warnOnceAboutSigningSessionCookie<-createCookieSessionStorage","createSession<-createCookieSessionStorage"] |
-| react-router | ./lib/server-runtime/sessions.ts | react-router | ./index.ts | false | 0.6 | 12 | 3 | ["createSessionStorage->SessionIdStorageStrategy","SessionIdStorageStrategy->CookieSignatureOptions","createSessionStorage->isCookie","createSessionStorage->SessionStorage","SessionIdStorageStrategy->Cookie","warnOnceAboutSigningSessionCookie->Cookie","createSessionStorage->Cookie","createSessionStorage->createCookie","isSession->IsSessionFunction"] | ["warnOnceAboutSigningSessionCookie<-createCookieSessionStorage","createSession<-createCookieSessionStorage","createSessionStorage<-createMemorySessionStorage"] |
-| react-router-dev | ./vite/plugin.ts | react-router-dev | ./vite/styles.ts | false | 0.5 | 3 | 1 | ["reactRouterVitePlugin->isCssModulesFile","reactRouterVitePlugin->getCssStringFromViteDevModuleCode","reactRouterVitePlugin->getStylesForPathname"] | ["LoadCssContents<-getStylesForPathname"] |
-| react-router | ./lib/router/router.ts | react-router | ./index.ts | false | 0.4766355140186916 | 79 | 28 | ["RouterState->RevalidationState","createRouter->IDLE_FETCHER","RouterInit->ClientInstrumentation","RouterInit->DataStrategyFunction","StaticHandler->DataStrategyFunction","createRouter->DataStrategyFunction","Router->RouterSubscriber","createRouter->RouterSubscriber","createRouter->InstrumentRouterFunction"] | ["RouterState<-getPatchRoutesOnNavigationFunction","Router<-getPatchRoutesOnNavigationFunction","StaticHandlerContext<-EntryContext","RouterState<-DataRouterStateContext","Router<-DataRouterStateContext","RevalidationState<-RouterState","Navigation<-RouterState","Fetcher<-RouterState","Blocker<-RouterState"] |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | false | 0.7560975609756098 | 36 | 5 | ["matchRSCServerRequest->isRouteErrorResponse","createStaticHandler->isRouteErrorResponse","MiddlewareFunction->MaybePromise","matchRoutes->matchRoutesImpl","createStaticHandler->createDataFunctionUrl","MiddlewareFunction->MiddlewareNextFunction","redirectDocument->redirectDocument","createStaticHandler->SuccessResult","replace->replace"] | ["MiddlewareFunction<-RouteObject","RouterContext<-RouterContextProvider","MiddlewareFunction<-BaseRouteObject","RouterContext<-createContext","MiddlewareNextFunction<-MiddlewareFunction"] |
+| react-router | ./lib/server-runtime/routes.ts | react-router | ./index.ts | false | 0.75 | 7 | 1 | ["createStaticHandlerDataRoutes->redirect","createStaticHandlerDataRoutes->decodeViaTurboStream","createStaticHandlerDataRoutes->DataRouteObject","createStaticHandlerDataRoutes->MiddlewareFunction","createStaticHandlerDataRoutes->replace","createStaticHandlerDataRoutes->redirectDocument","createStaticHandlerDataRoutes->SingleFetchRedirectSymbol"] | ["ServerRouteManifest<-ServerBuild"] |
+| react-router | ./lib/dom/ssr/route-discovery.ts | react-router | ./lib/dom/ssr/entry.ts | false | 0.6 | 4 | 1 | ["useRouteDiscovery->FutureConfig","useRouteDiscovery->FrameworkContextObject","useRouteDiscovery->AssetsManifest","RouteDiscoveryRuntime->AssetsManifest"] | ["RouteDiscoveryRuntime<-FrameworkContextObject"] |
+| react-router | ./lib/server-runtime/sessions.ts | react-router | ./index-react-server.ts | false | 0.6 | 12 | 3 | ["createSessionStorage->SessionStorage","SessionStorage->Session","createSession->Session","CreateSessionFunction->Session","SessionIdStorageStrategy->Cookie","createSessionStorage->Cookie","warnOnceAboutSigningSessionCookie->Cookie","isSession->IsSessionFunction","createSessionStorage->createCookie"] | ["warnOnceAboutSigningSessionCookie<-createCookieSessionStorage","createSession<-createCookieSessionStorage","createSessionStorage<-createMemorySessionStorage"] |
+| react-router | ./lib/server-runtime/sessions.ts | react-router | ./index.ts | false | 0.6 | 12 | 3 | ["SessionIdStorageStrategy->CookieSignatureOptions","SessionStorage->Session","createSession->Session","CreateSessionFunction->Session","createSessionStorage->SessionIdStorageStrategy","SessionIdStorageStrategy->Cookie","createSessionStorage->Cookie","warnOnceAboutSigningSessionCookie->Cookie","isSession->IsSessionFunction"] | ["createSessionStorage<-createMemorySessionStorage","warnOnceAboutSigningSessionCookie<-createCookieSessionStorage","createSession<-createCookieSessionStorage"] |
+| react-router | ./index.ts | react-router | ./lib/router/navigation.ts | false | 0.5 | 3 | 1 | ["generatePath->validateDocumentNavigationTarget","redirect->validateDocumentNavigationTarget","createRouter->validateNavigationTarget"] | ["Navigator<-getNavigatorCurrentUrl"] |
+| react-router-dev | ./vite/plugin.ts | react-router-dev | ./vite/styles.ts | false | 0.5 | 3 | 1 | ["reactRouterVitePlugin->getCssStringFromViteDevModuleCode","reactRouterVitePlugin->isCssModulesFile","reactRouterVitePlugin->getStylesForPathname"] | ["LoadCssContents<-getStylesForPathname"] |
+| react-router | ./index.ts | react-router | ./lib/router/history.ts | false | 0.475 | 59 | 21 | ["generatePath->Path","resolvePath->Path","Router->Path","Location->Path","createRouter->Path","StaticHandler->Path","createMemoryHistory->MemoryHistoryOptions","createStaticHandler->createLocation","createRouter->createLocation"] | ["InitialEntry<-MemoryHistoryOptions","Path<-createLocation","parsePath<-createLocation","To<-createLocation","Location<-createLocation","createPath<-createBrowserHistory","Path<-History","To<-History","Action<-History"] |
+| react-router | ./lib/rsc/server.rsc.ts | react-router | ./index.ts | false | 0.46938775510204084 | 36 | 13 | ["RSCActionPayload->RSCRenderPayload","RSCPayload->RSCRenderPayload","RSCRouteManifest->MetaFunction","matchRSCServerRequest->RouterContextProvider","redirect->redirect","RSCRouteManifest->LinksFunction","RSCRouteManifest->ShouldRevalidateFunction","RSCMatch->RSCPayload","RSCPayload->RSCManifestPayload"] | ["getRequest<-unstable_getRequest","RSCRouteMatch<-RSCRenderPayload","RouteDiscovery<-RSCRenderPayload","RSCRouteManifest<-RSCRenderPayload","matchRSCServerRequest<-unstable_matchRSCServerRequest","RSCRenderPayload<-RSCPayload","RSCManifestPayload<-RSCPayload","RSCActionPayload<-RSCPayload","RSCRedirectPayload<-RSCPayload"] |
+| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | false | 0.45454545454545453 | 8 | 3 | ["createRouter->InstrumentRouterFunction","createRouter->instrumentClientSideRouter","createRouter->consumeInstrumentationClientResultMetaReceiver","createStaticHandler->getRouteInstrumentationUpdates","createRouter->getRouteInstrumentationUpdates","RouterInit->ClientInstrumentation","createStaticHandler->InstrumentRouteFunction","createRouter->InstrumentRouteFunction"] | ["Router<-instrumentClientSideRouter","Router<-setInstrumentationClientResultMetaReceiver","Router<-consumeInstrumentationClientResultMetaReceiver"] |
 
 [Full data](./Typescript_Module/Cyclic_Dependencies_for_Typescript.csv)
 
@@ -95,16 +95,16 @@ Individual TypeScript module dependency pairs per cycle group.
 
 | projectFileName | moduleName | dependentProjectFileName | dependentModulePathName | dependency | parentChildCycle | forwardToBackwardBalance | numberForward | numberBackward |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | Router<-instrumentClientSideRouter | false | 0.75 | 7 | 1 |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | createRouter->InstrumentRouterFunction | false | 0.75 | 7 | 1 |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | RouterInit->ClientInstrumentation | false | 0.75 | 7 | 1 |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | createRouter->instrumentClientSideRouter | false | 0.75 | 7 | 1 |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | createStaticHandler->getRouteInstrumentationUpdates | false | 0.75 | 7 | 1 |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | createRouter->getRouteInstrumentationUpdates | false | 0.75 | 7 | 1 |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | createRouter->InstrumentRouteFunction | false | 0.75 | 7 | 1 |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | createStaticHandler->InstrumentRouteFunction | false | 0.75 | 7 | 1 |
-| react-router | ./lib/server-runtime/routes.ts | react-router | ./index.ts | ServerRouteManifest<-ServerBuild | false | 0.75 | 7 | 1 |
-| react-router | ./lib/server-runtime/routes.ts | react-router | ./index.ts | createStaticHandlerDataRoutes->SingleFetchRedirectSymbol | false | 0.75 | 7 | 1 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareFunction<-RouteObject | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | RouterContext<-RouterContextProvider | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareFunction<-BaseRouteObject | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | RouterContext<-createContext | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareNextFunction<-MiddlewareFunction | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | matchRSCServerRequest->isRouteErrorResponse | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | createStaticHandler->isRouteErrorResponse | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareFunction->MaybePromise | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | matchRoutes->matchRoutesImpl | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | createStaticHandler->createDataFunctionUrl | false | 0.7560975609756098 | 36 | 5 |
 
 [Full data](./Typescript_Module/Cyclic_Dependencies_Breakdown_for_Typescript.csv)
 
@@ -114,16 +114,16 @@ Backward TypeScript dependencies — highest-value cycle breakers.
 
 | projectFileName | moduleName | dependentProjectFileName | dependentModulePathName | dependency | parentChildCycle | forwardToBackwardBalance | numberForward | numberBackward |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| react-router | ./lib/router/router.ts | react-router | ./lib/router/instrumentation.ts | Router<-instrumentClientSideRouter | false | 0.75 | 7 | 1 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareFunction<-RouteObject | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | RouterContext<-RouterContextProvider | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareFunction<-BaseRouteObject | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | RouterContext<-createContext | false | 0.7560975609756098 | 36 | 5 |
+| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareNextFunction<-MiddlewareFunction | false | 0.7560975609756098 | 36 | 5 |
 | react-router | ./lib/server-runtime/routes.ts | react-router | ./index.ts | ServerRouteManifest<-ServerBuild | false | 0.75 | 7 | 1 |
-| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | RouterContext<-createContext | false | 0.7209302325581395 | 37 | 6 |
-| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareFunction<-BaseRouteObject | false | 0.7209302325581395 | 37 | 6 |
-| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareNextFunction<-MiddlewareFunction | false | 0.7209302325581395 | 37 | 6 |
-| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | data<-convertRouteMatchToUiMatch | false | 0.7209302325581395 | 37 | 6 |
-| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | RouterContext<-RouterContextProvider | false | 0.7209302325581395 | 37 | 6 |
-| react-router | ./index-react-server.ts | react-router | ./lib/router/utils.ts | MiddlewareFunction<-RouteObject | false | 0.7209302325581395 | 37 | 6 |
-| react-router | ./lib/server-runtime/data.ts | react-router | ./index.ts | AppLoadContext<-RequestHandler | false | 0.6666666666666666 | 5 | 1 |
-| react-router | ./lib/dom/ssr/fog-of-war.ts | react-router | ./index.ts | isFogOfWarEnabled<-getPatchRoutesOnNavigationFunction | false | 0.6363636363636364 | 18 | 4 |
+| react-router | ./lib/dom/ssr/route-discovery.ts | react-router | ./lib/dom/ssr/entry.ts | RouteDiscoveryRuntime<-FrameworkContextObject | false | 0.6 | 4 | 1 |
+| react-router | ./lib/server-runtime/sessions.ts | react-router | ./index-react-server.ts | warnOnceAboutSigningSessionCookie<-createCookieSessionStorage | false | 0.6 | 12 | 3 |
+| react-router | ./lib/server-runtime/sessions.ts | react-router | ./index-react-server.ts | createSession<-createCookieSessionStorage | false | 0.6 | 12 | 3 |
+| react-router | ./lib/server-runtime/sessions.ts | react-router | ./index-react-server.ts | createSessionStorage<-createMemorySessionStorage | false | 0.6 | 12 | 3 |
 
 [Full data](./Typescript_Module/Cyclic_Dependencies_Breakdown_Backward_Only_for_Typescript.csv)
 
@@ -133,7 +133,7 @@ Top TypeScript cycle pairs visualized as graphs. Blue solid arrows: forward depe
 
 #### Graph Visualizations
 
-##### Cycle 1: `./lib/router/router.ts` ↔ `./lib/router/instrumentation.ts`
+##### Cycle 1: `./index-react-server.ts` ↔ `./lib/router/utils.ts`
 
 ![Cycle 1](./Typescript_Module/Graph_Visualizations/TypescriptModuleCyclicDependencies1.svg)
 
@@ -141,15 +141,15 @@ Top TypeScript cycle pairs visualized as graphs. Blue solid arrows: forward depe
 
 ![Cycle 2](./Typescript_Module/Graph_Visualizations/TypescriptModuleCyclicDependencies2.svg)
 
-##### Cycle 3: `./index-react-server.ts` ↔ `./lib/router/utils.ts`
+##### Cycle 3: `./lib/dom/ssr/route-discovery.ts` ↔ `./lib/dom/ssr/entry.ts`
 
 ![Cycle 3](./Typescript_Module/Graph_Visualizations/TypescriptModuleCyclicDependencies3.svg)
 
-##### Cycle 4: `./lib/server-runtime/data.ts` ↔ `./index.ts`
+##### Cycle 4: `./lib/server-runtime/sessions.ts` ↔ `./index-react-server.ts`
 
 ![Cycle 4](./Typescript_Module/Graph_Visualizations/TypescriptModuleCyclicDependencies4.svg)
 
-##### Cycle 5: `./lib/dom/ssr/fog-of-war.ts` ↔ `./index.ts`
+##### Cycle 5: `./lib/server-runtime/sessions.ts` ↔ `./index.ts`
 
 ![Cycle 5](./Typescript_Module/Graph_Visualizations/TypescriptModuleCyclicDependencies5.svg)
 

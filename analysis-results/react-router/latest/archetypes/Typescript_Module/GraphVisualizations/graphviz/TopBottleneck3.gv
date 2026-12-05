@@ -12,19 +12,27 @@ strict digraph TopBottleneck3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Typescript Module Bottleneck\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router/dom-export.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
+	graph   [label="Top Rank #3 Typescript Module Bottleneck\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/dom-export.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #3\ndom-export"];
-	"server_90976"  [label = "server\n(120.0)"; penwidth = 2; ]; "server_90976" -> central [label=195; weight=195; penwidth=0.5];
-	"react-router_90946"  [label = "react-router\n(384.5)"; penwidth = 2; ]; "react-router_90946" -> central [label=1; weight=1; penwidth=0.4];
-	"react-router_90947"  [label = "react-router\n(1326.83)"; penwidth = 5; ]; "react-router_90947" -> central [label=1; weight=1; penwidth=0.4];
-	"browser_90977"  [label = "browser\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "browser_90977" [label=1; weight=1; penwidth=0.4; color = 5];
-	"react-router_90946"  [label = "react-router\n(384.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "react-router_90946" [label=1; weight=1; penwidth=0.4; color = 5];
-	"react-router_90947"  [label = "react-router\n(1326.83)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_90947" [label=1; weight=1; penwidth=0.4; color = 5];
-	"server_90976"  [label = "server\n(120.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server_90976" [label=1; weight=1; penwidth=0.4; color = 5];
-	"server_90976" -> "react-router_90947" [label=525; weight=525; penwidth=0.3; color = 3]
-	"server_90976" -> "react-router_90946" [label=60; weight=60; penwidth=0.3; color = 3]
-	"react-router_90947" -> "react-router_90946" [label=30; weight=30; penwidth=0.3; color = 3]
-	"react-router_90946" -> "react-router_90947" [label=18; weight=18; penwidth=0.3; color = 3]
-	"react-router_90947" -> "server_90976" [label=15; weight=15; penwidth=0.3; color = 3]
-	"react-router_90946" -> "server_90976" [label=9; weight=9; penwidth=0.3; color = 3]
+	"server_91768"  [label = "server\n(97.5)"; penwidth = 2; ]; "server_91768" -> central [label=195; weight=195; penwidth=0.5];
+	"route-discovery_91753"  [label = "route-discovery\n(0.0)"; penwidth = 2; ]; "route-discovery_91753" -> central [label=42; weight=42; penwidth=0.4];
+	"fog-of-war_91749"  [label = "fog-of-war\n(19.5)"; penwidth = 2; ]; "fog-of-war_91749" -> central [label=18; weight=18; penwidth=0.4];
+	"react-router_91732"  [label = "react-router\n(719.0)"; penwidth = 5; ]; "react-router_91732" -> central [label=1; weight=1; penwidth=0.4];
+	"react-router_91733"  [label = "react-router\n(1447.0)"; penwidth = 5; ]; "react-router_91733" -> central [label=1; weight=1; penwidth=0.4];
+	"browser_91769"  [label = "browser\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "browser_91769" [label=1; weight=1; penwidth=0.4; color = 5];
+	"react-router_91733"  [label = "react-router\n(1447.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_91733" [label=1; weight=1; penwidth=0.4; color = 5];
+	"react-router_91732"  [label = "react-router\n(719.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_91732" [label=1; weight=1; penwidth=0.4; color = 5];
+	"server_91768"  [label = "server\n(97.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server_91768" [label=1; weight=1; penwidth=0.4; color = 5];
+	"route-discovery_91753" -> "react-router_91733" [label=580; weight=580; penwidth=0.3; color = 3]
+	"server_91768" -> "react-router_91733" [label=505; weight=505; penwidth=0.3; color = 3]
+	"route-discovery_91753" -> "fog-of-war_91749" [label=195; weight=195; penwidth=0.3; color = 3]
+	"fog-of-war_91749" -> "react-router_91733" [label=156; weight=156; penwidth=0.3; color = 3]
+	"server_91768" -> "react-router_91732" [label=61; weight=61; penwidth=0.3; color = 3]
+	"react-router_91733" -> "react-router_91732" [label=31; weight=31; penwidth=0.3; color = 3]
+	"react-router_91732" -> "react-router_91733" [label=19; weight=19; penwidth=0.3; color = 3]
+	"server_91768" -> "fog-of-war_91749" [label=18; weight=18; penwidth=0.3; color = 3]
+	"react-router_91733" -> "server_91768" [label=15; weight=15; penwidth=0.3; color = 3]
+	"react-router_91732" -> "server_91768" [label=9; weight=9; penwidth=0.3; color = 3]
+	"react-router_91733" -> "route-discovery_91753" [label=5; weight=5; penwidth=0.3; color = 3]
+	"react-router_91733" -> "fog-of-war_91749" [label=2; weight=2; penwidth=0.3; color = 3]
 }

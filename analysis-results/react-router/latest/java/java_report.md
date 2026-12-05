@@ -1,8 +1,8 @@
 ---
 title: "Java Report"
-generated: "2026-12-04"
+generated: "2026-12-05"
 model_version: "v6.0.2"
-dataset: "react-router-7.18.7"
+dataset: "react-router-8.5.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 

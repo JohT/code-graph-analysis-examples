@@ -5,7 +5,7 @@ strict digraph cycle {
     edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
 
     subgraph cluster_package {
-        label = "./lib/dom/ssr/fog-of-war.ts";
+        label = "./lib/server-runtime/sessions.ts";
         style = "filled,rounded";
         fillcolor = "#E8F4F8";
         color = "#01579B";
@@ -16,11 +16,13 @@ strict digraph cycle {
         fontcolor = "#01579B";
         labelfontname = "Arial";
         labelfontsize = 16;
-"fetchAndApplyManifestPatches" [label="fetchAndApplyManifestPatches"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"getPartialManifest" [label="getPartialManifest"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"useFogOFWarDiscovery_pkg" [label="useFogOFWarDiscovery"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"getPatchRoutesOnNavigationFunction_pkg" [label="getPatchRoutesOnNavigationFunction"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"isFogOfWarEnabled" [label="isFogOfWarEnabled"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"isSession" [label="isSession"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"CreateSessionFunction" [label="CreateSessionFunction"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"warnOnceAboutSigningSessionCookie" [label="warnOnceAboutSigningSessionCookie"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createSessionStorage" [label="createSessionStorage"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createSession" [label="createSession"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"SessionIdStorageStrategy_pkg" [label="SessionIdStorageStrategy"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"SessionStorage_pkg" [label="SessionStorage"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
     }
 
     subgraph cluster_dependent {
@@ -35,39 +37,31 @@ strict digraph cycle {
         fontcolor = "#6A1B9A";
         labelfontname = "Arial";
         labelfontsize = 16;
-"AssetsManifest" [label="AssetsManifest"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"RouterState" [label="RouterState"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"PatchRoutesOnNavigationFunction" [label="PatchRoutesOnNavigationFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"DataRouteObject" [label="DataRouteObject"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"useFogOFWarDiscovery_dep" [label="useFogOFWarDiscovery"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"getPatchRoutesOnNavigationFunction_dep" [label="getPatchRoutesOnNavigationFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"RouteModules" [label="RouteModules"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"Router" [label="Router"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"RouteMatch" [label="RouteMatch"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"createClientRoutes" [label="createClientRoutes"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"createPath" [label="createPath"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"isCookie" [label="isCookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createCookieSessionStorage" [label="createCookieSessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Session" [label="Session"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createCookie" [label="createCookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"CookieSignatureOptions" [label="CookieSignatureOptions"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createMemorySessionStorage" [label="createMemorySessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"SessionIdStorageStrategy_dep" [label="SessionIdStorageStrategy"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"IsSessionFunction" [label="IsSessionFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"SessionStorage_dep" [label="SessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Cookie" [label="Cookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
-"fetchAndApplyManifestPatches" -> "Router" [color="#90CAF9"; penwidth="0.7"];
-"getPatchRoutesOnNavigationFunction_pkg" -> "Router" [color="#90CAF9"; penwidth="0.7"];
-"fetchAndApplyManifestPatches" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
-"getPatchRoutesOnNavigationFunction_pkg" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
-"getPatchRoutesOnNavigationFunction_pkg" -> "RouteModules" [color="#90CAF9"; penwidth="0.7"];
-"fetchAndApplyManifestPatches" -> "createClientRoutes" [color="#90CAF9"; penwidth="0.7"];
-"fetchAndApplyManifestPatches" -> "RouteModules" [color="#90CAF9"; penwidth="0.7"];
-"getPartialManifest" -> "Router" [color="#90CAF9"; penwidth="0.7"];
-"getPartialManifest" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
-"useFogOFWarDiscovery_pkg" -> "RouteModules" [color="#90CAF9"; penwidth="0.7"];
-"getPatchRoutesOnNavigationFunction_pkg" -> "createPath" [color="#90CAF9"; penwidth="0.7"];
-"getPartialManifest" -> "RouterState" [color="#90CAF9"; penwidth="0.7"];
-"getPatchRoutesOnNavigationFunction_pkg" -> "RouterState" [color="#90CAF9"; penwidth="0.7"];
-"getPatchRoutesOnNavigationFunction_pkg" -> "PatchRoutesOnNavigationFunction" [color="#90CAF9"; penwidth="0.7"];
-"useFogOFWarDiscovery_pkg" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
-"getPartialManifest" -> "RouteMatch" [color="#90CAF9"; penwidth="0.7"];
-"useFogOFWarDiscovery_pkg" -> "Router" [color="#90CAF9"; penwidth="0.7"];
-"getPartialManifest" -> "DataRouteObject" [color="#90CAF9"; penwidth="0.7"];
-"getPatchRoutesOnNavigationFunction_dep" -> "isFogOfWarEnabled" [color="#E91E63"; penwidth="2.5"; style="dashed";];
-"useFogOFWarDiscovery_dep" -> "fetchAndApplyManifestPatches" [color="#E91E63"; penwidth="2.5"; style="dashed";];
-"useFogOFWarDiscovery_dep" -> "isFogOfWarEnabled" [color="#E91E63"; penwidth="2.5"; style="dashed";];
-"getPatchRoutesOnNavigationFunction_dep" -> "fetchAndApplyManifestPatches" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"isSession" -> "IsSessionFunction" [color="#90CAF9"; penwidth="0.7"];
+"warnOnceAboutSigningSessionCookie" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"createSession" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"SessionStorage_pkg" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "isCookie" [color="#90CAF9"; penwidth="0.7"];
+"SessionIdStorageStrategy_pkg" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "SessionIdStorageStrategy_dep" [color="#90CAF9"; penwidth="0.7"];
+"CreateSessionFunction" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "SessionStorage_dep" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "createCookie" [color="#90CAF9"; penwidth="0.7"];
+"SessionIdStorageStrategy_pkg" -> "CookieSignatureOptions" [color="#90CAF9"; penwidth="0.7"];
+"createMemorySessionStorage" -> "createSessionStorage" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"createCookieSessionStorage" -> "warnOnceAboutSigningSessionCookie" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"createCookieSessionStorage" -> "createSession" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }

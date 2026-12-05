@@ -12,9 +12,9 @@ strict digraph TopOutlier1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Typescript Module Outlier\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-7.18.7/source/react-router-7.18.7/packages/react-router-dev/vite/profiler.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	graph   [label="Top Rank #1 Typescript Module Outlier\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/vite/profiler.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
 	central [label="🧩 outlier #1\nprofiler"];
-	"commands_97184"  [label = "commands\n(7.83%)"; penwidth = 2; ]; "commands_97184" -> central [label=16; weight=16; penwidth=0.4];
-	"dev_97208"  [shape = "circle"; height=1.8; label = "dev\n(2.61%)"; penwidth = 5; ]; "dev_97208" -> central [label=12; weight=12; penwidth=0.4];
-	"commands_97184" -> "dev_97208" [label=5; weight=5; penwidth=0.3; color = 3]
+	"commands_98349"  [label = "commands\n(13.54%)"; penwidth = 2; ]; "commands_98349" -> central [label=16; weight=16; penwidth=0.4];
+	"dev_98372"  [shape = "circle"; height=1.8; label = "dev\n(5.35%)"; penwidth = 5; ]; "dev_98372" -> central [label=12; weight=12; penwidth=0.4];
+	"commands_98349" -> "dev_98372" [label=5; weight=5; penwidth=0.3; color = 3]
 }

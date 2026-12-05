@@ -1,0 +1,53 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "./lib/server-runtime/routes.ts";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"ServerRouteManifest" [label="ServerRouteManifest"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createStaticHandlerDataRoutes" [label="createStaticHandlerDataRoutes"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "./index.ts";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"replace" [label="replace"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"MiddlewareFunction" [label="MiddlewareFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"decodeViaTurboStream" [label="decodeViaTurboStream"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"redirect" [label="redirect"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"ServerBuild" [label="ServerBuild"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"DataRouteObject" [label="DataRouteObject"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"redirectDocument" [label="redirectDocument"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"SingleFetchRedirectSymbol" [label="SingleFetchRedirectSymbol"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"createStaticHandlerDataRoutes" -> "redirectDocument" [color="#90CAF9"; penwidth="0.7"];
+"createStaticHandlerDataRoutes" -> "decodeViaTurboStream" [color="#90CAF9"; penwidth="0.7"];
+"createStaticHandlerDataRoutes" -> "redirect" [color="#90CAF9"; penwidth="0.7"];
+"createStaticHandlerDataRoutes" -> "MiddlewareFunction" [color="#90CAF9"; penwidth="0.7"];
+"createStaticHandlerDataRoutes" -> "SingleFetchRedirectSymbol" [color="#90CAF9"; penwidth="0.7"];
+"createStaticHandlerDataRoutes" -> "DataRouteObject" [color="#90CAF9"; penwidth="0.7"];
+"createStaticHandlerDataRoutes" -> "replace" [color="#90CAF9"; penwidth="0.7"];
+"ServerBuild" -> "ServerRouteManifest" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

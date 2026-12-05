@@ -5,7 +5,7 @@ strict digraph cycle {
     edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
 
     subgraph cluster_package {
-        label = "./lib/server-runtime/data.ts";
+        label = "./lib/server-runtime/sessions.ts";
         style = "filled,rounded";
         fillcolor = "#E8F4F8";
         color = "#01579B";
@@ -16,12 +16,17 @@ strict digraph cycle {
         fontcolor = "#01579B";
         labelfontname = "Arial";
         labelfontsize = 16;
-"callRouteHandler" [label="callRouteHandler"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"AppLoadContext" [label="AppLoadContext"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"isSession" [label="isSession"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"CreateSessionFunction" [label="CreateSessionFunction"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createSessionStorage" [label="createSessionStorage"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"warnOnceAboutSigningSessionCookie" [label="warnOnceAboutSigningSessionCookie"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createSession" [label="createSession"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"SessionIdStorageStrategy_pkg" [label="SessionIdStorageStrategy"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"SessionStorage_pkg" [label="SessionStorage"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
     }
 
     subgraph cluster_dependent {
-        label = "./index.ts";
+        label = "./index-react-server.ts";
         style = "filled,rounded";
         fillcolor = "#F8E8F4";
         color = "#6A1B9A";
@@ -32,18 +37,31 @@ strict digraph cycle {
         fontcolor = "#6A1B9A";
         labelfontname = "Arial";
         labelfontsize = 16;
-"ActionFunction" [label="ActionFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"DataWithResponseInit" [label="DataWithResponseInit"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"LoaderFunctionArgs" [label="LoaderFunctionArgs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"ActionFunctionArgs" [label="ActionFunctionArgs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"RequestHandler" [label="RequestHandler"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"LoaderFunction" [label="LoaderFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"isCookie" [label="isCookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createCookieSessionStorage" [label="createCookieSessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Session" [label="Session"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"CookieSignatureOptions" [label="CookieSignatureOptions"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createCookie" [label="createCookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createMemorySessionStorage" [label="createMemorySessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"SessionIdStorageStrategy_dep" [label="SessionIdStorageStrategy"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"IsSessionFunction" [label="IsSessionFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Cookie" [label="Cookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"SessionStorage_dep" [label="SessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
-"callRouteHandler" -> "LoaderFunction" [color="#90CAF9"; penwidth="0.7"];
-"callRouteHandler" -> "ActionFunction" [color="#90CAF9"; penwidth="0.7"];
-"callRouteHandler" -> "DataWithResponseInit" [color="#90CAF9"; penwidth="0.7"];
-"callRouteHandler" -> "LoaderFunctionArgs" [color="#90CAF9"; penwidth="0.7"];
-"callRouteHandler" -> "ActionFunctionArgs" [color="#90CAF9"; penwidth="0.7"];
-"RequestHandler" -> "AppLoadContext" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"isSession" -> "IsSessionFunction" [color="#90CAF9"; penwidth="0.7"];
+"warnOnceAboutSigningSessionCookie" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"createSession" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"SessionStorage_pkg" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "SessionIdStorageStrategy_dep" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "isCookie" [color="#90CAF9"; penwidth="0.7"];
+"SessionIdStorageStrategy_pkg" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"CreateSessionFunction" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "SessionStorage_dep" [color="#90CAF9"; penwidth="0.7"];
+"SessionIdStorageStrategy_pkg" -> "CookieSignatureOptions" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "createCookie" [color="#90CAF9"; penwidth="0.7"];
+"createMemorySessionStorage" -> "createSessionStorage" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"createCookieSessionStorage" -> "warnOnceAboutSigningSessionCookie" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"createCookieSessionStorage" -> "createSession" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }

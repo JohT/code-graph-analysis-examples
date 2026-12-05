@@ -1,0 +1,6 @@
+"codeUnitName","shortName","topologicalSortIndex","maxDistanceFromSource","overallMaxDistanceFromSource","incomingDependencies","outgoingDependencies","Source Cypher File: domains/internal-dependencies/queries/topological-sort/Topological_Sort_Query.cypher"
+"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/./source/react-router-8.5.3/packages/react-router-dev/package.json","@react-router/dev",0,0,4,20,3,""
+"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/./source/react-router-8.5.3/packages/react-router-serve/package.json","@react-router/serve",1,1,4,12,3,""
+"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/./source/react-router-8.5.3/packages/react-router-express/package.json","@react-router/express",2,2,4,6,2,""
+"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/./source/react-router-8.5.3/packages/react-router-node/package.json","@react-router/node",3,3,4,18,1,""
+"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/./source/react-router-8.5.3/packages/react-router/package.json","react-router",4,4,4,29,0,""

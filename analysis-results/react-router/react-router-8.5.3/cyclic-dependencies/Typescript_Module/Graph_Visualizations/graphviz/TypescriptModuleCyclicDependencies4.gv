@@ -1,0 +1,67 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "./lib/server-runtime/sessions.ts";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"isSession" [label="isSession"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"CreateSessionFunction" [label="CreateSessionFunction"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createSessionStorage" [label="createSessionStorage"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"warnOnceAboutSigningSessionCookie" [label="warnOnceAboutSigningSessionCookie"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"createSession" [label="createSession"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"SessionIdStorageStrategy_pkg" [label="SessionIdStorageStrategy"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"SessionStorage_pkg" [label="SessionStorage"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "./index-react-server.ts";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"isCookie" [label="isCookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createCookieSessionStorage" [label="createCookieSessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Session" [label="Session"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"CookieSignatureOptions" [label="CookieSignatureOptions"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createCookie" [label="createCookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"createMemorySessionStorage" [label="createMemorySessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"SessionIdStorageStrategy_dep" [label="SessionIdStorageStrategy"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"IsSessionFunction" [label="IsSessionFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Cookie" [label="Cookie"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"SessionStorage_dep" [label="SessionStorage"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"isSession" -> "IsSessionFunction" [color="#90CAF9"; penwidth="0.7"];
+"warnOnceAboutSigningSessionCookie" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"createSession" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"SessionStorage_pkg" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "SessionIdStorageStrategy_dep" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "isCookie" [color="#90CAF9"; penwidth="0.7"];
+"SessionIdStorageStrategy_pkg" -> "Cookie" [color="#90CAF9"; penwidth="0.7"];
+"CreateSessionFunction" -> "Session" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "SessionStorage_dep" [color="#90CAF9"; penwidth="0.7"];
+"SessionIdStorageStrategy_pkg" -> "CookieSignatureOptions" [color="#90CAF9"; penwidth="0.7"];
+"createSessionStorage" -> "createCookie" [color="#90CAF9"; penwidth="0.7"];
+"createMemorySessionStorage" -> "createSessionStorage" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"createCookieSessionStorage" -> "warnOnceAboutSigningSessionCookie" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"createCookieSessionStorage" -> "createSession" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}
