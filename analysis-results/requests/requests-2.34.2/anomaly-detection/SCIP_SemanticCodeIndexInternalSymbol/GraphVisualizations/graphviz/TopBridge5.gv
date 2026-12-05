@@ -14,23 +14,23 @@ strict digraph TopBridge5 {
 
 	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nmethod\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
 	central [label="🌉 bridge #5\nmethod"];
-	"PreparedRequest#prepare_method()_172" [label = "PreparedRequest#prepare_method()"; ]; "PreparedRequest#prepare_method()_172" -> central [label=4; weight=4; penwidth=1.7];
-	"PreparedRequest#copy()_154" [label = "PreparedRequest#copy()"; ]; "PreparedRequest#copy()_154" -> central [label=2; weight=2; penwidth=1.0];
-	"SessionRedirectMixin#rebuild_method()_259" [label = "SessionRedirectMixin#rebuild_method()"; ]; "SessionRedirectMixin#rebuild_method()_259" -> central [label=2; weight=2; penwidth=1.0];
-	"HTTPAdapter#send()_66" [label = "HTTPAdapter#send()"; ]; "HTTPAdapter#send()_66" -> central [label=1; weight=1; penwidth=0.7];
-	"HTTPDigestAuth#__call__()_87" [label = "HTTPDigestAuth#__call__()"; ]; "HTTPDigestAuth#__call__()_87" -> central [label=1; weight=1; penwidth=0.7];
-	"HTTPDigestAuth#handle_401()_90" [label = "HTTPDigestAuth#handle_401()"; ]; "HTTPDigestAuth#handle_401()_90" -> central [label=1; weight=1; penwidth=0.7];
-	"PreparedRequest_152" [label = "PreparedRequest"; ]; "PreparedRequest_152" -> central [label=1; weight=1; penwidth=0.7];
-	"PreparedRequest#__init__()_153" [label = "PreparedRequest#__init__()"; ]; "PreparedRequest#__init__()_153" -> central [label=1; weight=1; penwidth=0.7];
-	"PreparedRequest#prepare_content_length()_168" [label = "PreparedRequest#prepare_content_length()"; ]; "PreparedRequest#prepare_content_length()_168" -> central [label=1; weight=1; penwidth=0.7];
-	"is_prepared_51" [label = "is_prepared"; ]; "is_prepared_51" -> central [label=1; weight=1; penwidth=0.7];
-	"HTTPDigestAuth#__call__()_87" -> "PreparedRequest_152" [label=2; weight=2; penwidth=0.3; color = 3]
-	"PreparedRequest#copy()_154" -> "PreparedRequest_152" [label=2; weight=2; penwidth=0.3; color = 3]
-	"HTTPAdapter#send()_66" -> "PreparedRequest_152" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPAdapter#send()_66" -> "is_prepared_51" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#__call__()_87" -> "HTTPDigestAuth#handle_401()_90" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_90" -> "PreparedRequest#copy()_154" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_90" -> "HTTPAdapter#send()_66" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#rebuild_method()_259" -> "PreparedRequest_152" [label=1; weight=1; penwidth=0.3; color = 3]
-	"is_prepared_51" -> "PreparedRequest_152" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_method()_718" [label = "PreparedRequest#prepare_method()"; ]; "PreparedRequest#prepare_method()_718" -> central [label=4; weight=4; penwidth=1.7];
+	"PreparedRequest#copy()_700" [label = "PreparedRequest#copy()"; ]; "PreparedRequest#copy()_700" -> central [label=2; weight=2; penwidth=1.0];
+	"SessionRedirectMixin#rebuild_method()_805" [label = "SessionRedirectMixin#rebuild_method()"; ]; "SessionRedirectMixin#rebuild_method()_805" -> central [label=2; weight=2; penwidth=1.0];
+	"HTTPAdapter#send()_612" [label = "HTTPAdapter#send()"; ]; "HTTPAdapter#send()_612" -> central [label=1; weight=1; penwidth=0.7];
+	"HTTPDigestAuth#__call__()_633" [label = "HTTPDigestAuth#__call__()"; ]; "HTTPDigestAuth#__call__()_633" -> central [label=1; weight=1; penwidth=0.7];
+	"HTTPDigestAuth#handle_401()_636" [label = "HTTPDigestAuth#handle_401()"; ]; "HTTPDigestAuth#handle_401()_636" -> central [label=1; weight=1; penwidth=0.7];
+	"PreparedRequest_698" [label = "PreparedRequest"; ]; "PreparedRequest_698" -> central [label=1; weight=1; penwidth=0.7];
+	"PreparedRequest#__init__()_699" [label = "PreparedRequest#__init__()"; ]; "PreparedRequest#__init__()_699" -> central [label=1; weight=1; penwidth=0.7];
+	"PreparedRequest#prepare_content_length()_714" [label = "PreparedRequest#prepare_content_length()"; ]; "PreparedRequest#prepare_content_length()_714" -> central [label=1; weight=1; penwidth=0.7];
+	"is_prepared_597" [label = "is_prepared"; ]; "is_prepared_597" -> central [label=1; weight=1; penwidth=0.7];
+	"HTTPDigestAuth#__call__()_633" -> "PreparedRequest_698" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PreparedRequest#copy()_700" -> "PreparedRequest_698" [label=2; weight=2; penwidth=0.3; color = 3]
+	"HTTPAdapter#send()_612" -> "PreparedRequest_698" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPAdapter#send()_612" -> "is_prepared_597" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPDigestAuth#__call__()_633" -> "HTTPDigestAuth#handle_401()_636" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPDigestAuth#handle_401()_636" -> "PreparedRequest#copy()_700" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPDigestAuth#handle_401()_636" -> "HTTPAdapter#send()_612" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#rebuild_method()_805" -> "PreparedRequest_698" [label=1; weight=1; penwidth=0.3; color = 3]
+	"is_prepared_597" -> "PreparedRequest_698" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -1,5 +1,5 @@
 "codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","articleRank","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","articleRankTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionDependencyHungryOrchestrators.cypher"
-"PreparedRequest","PreparedRequest","requests","Strong outlier (both ≥ 1.5 IQRs)",1186.8595238095224,1.0650507640806937,58,39,19,36.48964013086146,21.244212940297516,""
+"PreparedRequest","PreparedRequest","requests","Strong outlier (both ≥ 1.5 IQRs)",1186.8595238095227,1.0650507640806937,58,39,19,36.48964013086147,21.244212940297516,""
 "Response","Response","requests","Strong outlier (both ≥ 1.5 IQRs)",3956.249999999999,0.9138578990658722,80,42,38,123.96709660436953,17.55301802388561,""
 "RequestException","RequestException","requests","Strong outlier (both ≥ 1.5 IQRs)",5742.6238095238095,0.7347824290216571,19,15,4,180.39375023502424,13.181102294816773,""
 "DataType","DataType","requests","Strong outlier (both ≥ 1.5 IQRs)",95.86666666666667,0.3286508663903073,19,13,6,2.0281653066596474,3.265880705277447,""

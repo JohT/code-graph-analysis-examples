@@ -12,9 +12,22 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\nLookupDict#__init__().(name)\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nLookupDict#__init__().(name)"];
-	"LookupDict_271" [label = "LookupDict"; ]; "LookupDict_271" -> central [label=1; weight=1; penwidth=0.7];
-	"codes.codes_268" [label = "codes.codes"; ]; "codes.codes_268" -> central [label=1; weight=1; penwidth=0.7];
-	"codes.codes_268" -> "LookupDict_271" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\nInvalidURL\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nInvalidURL"];
+	"PreparedRequest#prepare_url()_719" [label = "PreparedRequest#prepare_url()"; ]; "PreparedRequest#prepare_url()_719" -> central [label=4; weight=4; penwidth=1.7];
+	"HTTPAdapter#get_connection_with_tls_context()_608" [label = "HTTPAdapter#get_connection_with_tls_context()"; ]; "HTTPAdapter#get_connection_with_tls_context()_608" -> central [label=1; weight=1; penwidth=0.7];
+	"HTTPAdapter#send()_612" [label = "HTTPAdapter#send()"; ]; "HTTPAdapter#send()_612" -> central [label=1; weight=1; penwidth=0.7];
+	"InvalidProxyURL_674" [label = "InvalidProxyURL"; ]; "InvalidProxyURL_674" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_821" [label = "__init__:"; ]; "__init__:_821" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_751" [label = "__init__:"; ]; "__init__:_751" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_615" [label = "__init__:"; ]; "__init__:_615" -> central [label=1; weight=1; penwidth=0.7];
+	"requote_uri_856" [label = "requote_uri"; ]; "requote_uri_856" -> central [label=1; weight=1; penwidth=0.7];
+	"unquote_unreserved_868" [label = "unquote_unreserved"; ]; "unquote_unreserved_868" -> central [label=1; weight=1; penwidth=0.7];
+	"RequestException_681" [label = "RequestException"; color = 5; fillcolor = 1; ]; central -> "RequestException_681" [label=1; weight=1; penwidth=0.7; color = 5];
+	"HTTPAdapter#get_connection_with_tls_context()_608" -> "InvalidProxyURL_674" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPAdapter#send()_612" -> "HTTPAdapter#get_connection_with_tls_context()_608" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_url()_719" -> "requote_uri_856" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_751" -> "requote_uri_856" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_615" -> "InvalidProxyURL_674" [label=1; weight=1; penwidth=0.3; color = 3]
+	"requote_uri_856" -> "unquote_unreserved_868" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -24,6 +24,7 @@
 "SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown,SemanticCodeIndexInternalType,_SemanticCodeIndexClass","SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType",5,0.06,""
 "SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown,SemanticCodeIndexInternalType,_SemanticCodeIndexClass,_SemanticCodeIndexFile","SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType",4,0.05,""
 "SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown,SemanticCodeIndexInternalType,_SemanticCodeIndexClass","SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType",3,0.03,""
+"SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass,_SemanticCodeIndexUnknown","SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown",2,0.02,""
 "SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown","SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown",2,0.02,""
 "SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown,SemanticCodeIndexInternalType,_SemanticCodeIndexClass","SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType",2,0.02,""
 "SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass","SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass,_SemanticCodeIndexUnknown",1,0.01,""

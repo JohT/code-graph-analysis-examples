@@ -14,10 +14,10 @@ strict digraph TopBridge1 {
 
 	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nchardet\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
 	central [label="🌉 bridge #1\nchardet"];
-	"Response#apparent_encoding()_195" [label = "Response#apparent_encoding()"; ]; "Response#apparent_encoding()_195" -> central [label=2; weight=2; penwidth=1.0];
-	"__init__:_235" [label = "__init__:"; ]; "__init__:_235" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_205" [label = "__init__:"; ]; "__init__:_205" -> central [label=1; weight=1; penwidth=0.7];
-	"mod_236" [label = "mod"; ]; "mod_236" -> central [label=1; weight=1; penwidth=0.7];
-	"target_237" [label = "target"; ]; "target_237" -> central [label=1; weight=1; penwidth=0.7];
-	"target_237" -> "mod_236" [label=8; weight=8; penwidth=0.3; color = 3]
+	"Response#apparent_encoding()_741" [label = "Response#apparent_encoding()"; ]; "Response#apparent_encoding()_741" -> central [label=2; weight=2; penwidth=1.0];
+	"__init__:_781" [label = "__init__:"; ]; "__init__:_781" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_751" [label = "__init__:"; ]; "__init__:_751" -> central [label=1; weight=1; penwidth=0.7];
+	"mod_782" [label = "mod"; ]; "mod_782" -> central [label=1; weight=1; penwidth=0.7];
+	"target_783" [label = "target"; ]; "target_783" -> central [label=1; weight=1; penwidth=0.7];
+	"target_783" -> "mod_782" [label=8; weight=8; penwidth=0.3; color = 3]
 }

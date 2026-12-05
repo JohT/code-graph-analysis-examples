@@ -12,11 +12,9 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nRequestHooksMixin\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nRequestHooksMixin"];
-	"PreparedRequest_152" [label = "PreparedRequest"; ]; "PreparedRequest_152" -> central [label=1; weight=1; penwidth=0.7];
-	"Request_175" [label = "Request"; ]; "Request_175" -> central [label=1; weight=1; penwidth=0.7];
-	"HookType.HookType_33" [label = "HookType.HookType"; color = 5; fillcolor = 1; ]; central -> "HookType.HookType_33" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request_175" -> "PreparedRequest_152" [label=2; weight=2; penwidth=0.3; color = 3]
-	"PreparedRequest_152" -> "HookType.HookType_33" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nLookupDict#__init__().(name)\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nLookupDict#__init__().(name)"];
+	"LookupDict_817" [label = "LookupDict"; ]; "LookupDict_817" -> central [label=1; weight=1; penwidth=0.7];
+	"codes.codes_814" [label = "codes.codes"; ]; "codes.codes_814" -> central [label=1; weight=1; penwidth=0.7];
+	"codes.codes_814" -> "LookupDict_817" [label=2; weight=2; penwidth=0.3; color = 3]
 }

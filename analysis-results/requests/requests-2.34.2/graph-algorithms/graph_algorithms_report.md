@@ -1,6 +1,6 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-04"
+generated: "2026-12-05"
 model_version: "v6.0.2"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -86,16 +86,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 2 | 59 |
-| 8 | 54 |
-| 1 | 42 |
-| 4 | 40 |
-| 0 | 32 |
-| 5 | 27 |
-| 6 | 26 |
-| 3 | 21 |
-| 7 | 16 |
-| 9 | 1 |
+| 4 | 69 |
+| 7 | 56 |
+| 2 | 52 |
+| 3 | 44 |
+| 1 | 34 |
+| 5 | 26 |
+| 6 | 21 |
+| 0 | 10 |
+| 9 | 5 |
+| 8 | 1 |
 
 ### 3.2 Strongly Connected Components (SCC)
 

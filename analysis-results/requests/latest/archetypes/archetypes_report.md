@@ -27,8 +27,8 @@ The goal is to identify code that plays a distinctive structural role — such a
 | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 310 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalFile | 19 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexArtifact | 6 | 0 | 0 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexFile | 1 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexModule | 1 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexFile | 1 | 0 | 0 | 0 |
 
 ### 1.3 Overview Charts
 

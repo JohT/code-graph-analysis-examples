@@ -14,15 +14,15 @@ strict digraph TopAuthority5 {
 
 	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Authority\nSupportsRead\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #5\nSupportsRead"];
-	"RequestEncodingMixin_187"  [label = "RequestEncodingMixin\n(6.17%)"; penwidth = 5; ]; "RequestEncodingMixin_187" -> central [label=4; weight=4; penwidth=1.7];
-	"BodyType_24"  [label = "BodyType\n(6.53%)"; penwidth = 5; ]; "BodyType_24" -> central [label=1; weight=1; penwidth=0.7];
-	"CookiesType_26"  [label = "CookiesType\n(0.0%)"; penwidth = 5; ]; "CookiesType_26" -> central [label=1; weight=1; penwidth=0.7];
-	"DataType_28"  [label = "DataType\n(5.61%)"; penwidth = 2; ]; "DataType_28" -> central [label=1; weight=1; penwidth=0.7];
-	"PreparedRequest#prepare_body()_167"  [label = "PreparedRequest#prepare_body()\n(0.09%)"; penwidth = 2; ]; "PreparedRequest#prepare_body()_167" -> central [label=1; weight=1; penwidth=0.7];
-	"RawDataType_40"  [label = "RawDataType\n(3.12%)"; penwidth = 5; ]; "RawDataType_40" -> central [label=1; weight=1; penwidth=0.7];
-	"RequestEncodingMixin#_encode_files()_188"  [label = "RequestEncodingMixin#_encode_files()\n(0.12%)"; penwidth = 2; ]; "RequestEncodingMixin#_encode_files()_188" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_205"  [label = "__init__:\n(0.0%)"; penwidth = 5; ]; "__init__:_205" -> central [label=1; weight=1; penwidth=0.7];
-	"PreparedRequest#prepare_body()_167" -> "RequestEncodingMixin#_encode_files()_188" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PreparedRequest#prepare_body()_167" -> "DataType_28" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RequestEncodingMixin#_encode_files()_188" -> "RawDataType_40" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RequestEncodingMixin_733"  [label = "RequestEncodingMixin\n(6.17%)"; penwidth = 5; ]; "RequestEncodingMixin_733" -> central [label=4; weight=4; penwidth=1.7];
+	"BodyType_570"  [label = "BodyType\n(6.53%)"; penwidth = 5; ]; "BodyType_570" -> central [label=1; weight=1; penwidth=0.7];
+	"CookiesType_572"  [label = "CookiesType\n(0.0%)"; penwidth = 5; ]; "CookiesType_572" -> central [label=1; weight=1; penwidth=0.7];
+	"DataType_574"  [label = "DataType\n(5.61%)"; penwidth = 2; ]; "DataType_574" -> central [label=1; weight=1; penwidth=0.7];
+	"PreparedRequest#prepare_body()_713"  [label = "PreparedRequest#prepare_body()\n(0.09%)"; penwidth = 2; ]; "PreparedRequest#prepare_body()_713" -> central [label=1; weight=1; penwidth=0.7];
+	"RawDataType_586"  [label = "RawDataType\n(3.12%)"; penwidth = 5; ]; "RawDataType_586" -> central [label=1; weight=1; penwidth=0.7];
+	"RequestEncodingMixin#_encode_files()_734"  [label = "RequestEncodingMixin#_encode_files()\n(0.12%)"; penwidth = 2; ]; "RequestEncodingMixin#_encode_files()_734" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_751"  [label = "__init__:\n(0.0%)"; penwidth = 5; ]; "__init__:_751" -> central [label=1; weight=1; penwidth=0.7];
+	"PreparedRequest#prepare_body()_713" -> "RequestEncodingMixin#_encode_files()_734" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest#prepare_body()_713" -> "DataType_574" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RequestEncodingMixin#_encode_files()_734" -> "RawDataType_586" [label=1; weight=1; penwidth=0.3; color = 3]
 }
