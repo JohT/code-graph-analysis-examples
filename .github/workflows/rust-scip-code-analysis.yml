@@ -1,0 +1,180 @@
+name: hyperfine Code Graph Analysis (Rust via SCIP)
+
+on:
+  push:
+    branches:
+      - main
+    # Ignore changes in documentation, general configuration and analysis-results for push events
+    paths-ignore:
+      - 'analysis-results/**'
+      - 'documentation/**'
+      - '**/*.md'
+      - '**/*.txt'
+      - '**/*.css'
+      - '**/*.html'
+      - '**/*.js'
+      - '**/*.zip'
+      - '.gitignore'
+      - '.gitattributes'
+      - 'renovate.json'
+      - '**.code-workspace'
+      - '.github/workflows/**'
+      - '!.github/workflows/rust-scip-code-analysis.yml'
+  pull_request:
+    branches:
+      - main
+    # Ignore changes in documentation, general configuration and analysis-results for pull request events
+    paths-ignore:
+      - 'analysis-results/**'
+      - 'documentation/**'
+      - '**/*.md'
+      - '**/*.txt'
+      - '**/*.css'
+      - '**/*.html'
+      - '**/*.js'
+      - '.gitignore'
+      - '.gitattributes'
+      - 'renovate.json'
+      - '**.code-workspace'
+      - '.github/workflows/**'
+      - '!.github/workflows/rust-scip-code-analysis.yml'
+
+jobs:
+  generate-scip-index:
+    name: Generate SCIP Index
+    runs-on: ubuntu-latest
+    outputs:
+      project-name: ${{ env.PROJECT_NAME }}
+      project-version: ${{ env.HYPERFINE_VERSION }}
+      analysis-name: ${{ steps.set-analysis-name.outputs.analysis-name }}
+      indices-upload-name: ${{ steps.set-indices-upload-name.outputs.indices-upload-name }}
+
+    env:
+      PROJECT_NAME: hyperfine
+      # Version variable name matches renovate.json configuration entry
+      HYPERFINE_VERSION: 2.0.0
+      SCIP_VERSION: 0.10.0
+
+    steps:
+      - name: (Generate SCIP Index) Set output variable 'analysis-name'
+        id: set-analysis-name
+        run: echo "analysis-name=${{ env.PROJECT_NAME }}-${{ env.HYPERFINE_VERSION }}" >> "$GITHUB_OUTPUT"
+
+      - name: (Generate SCIP Index) Set source path variable
+        run: echo "SOURCE_PATH=${{ env.PROJECT_NAME }}-${{ env.HYPERFINE_VERSION }}" >> "$GITHUB_ENV"
+
+      - name: (Generate SCIP Index) Clone sharkdp/hyperfine at version ${{ env.HYPERFINE_VERSION }}
+        # Shallow clone is sufficient for SCIP indexing (git history is handled separately by the pipeline)
+        run: git clone --depth=1 --branch v${{ env.HYPERFINE_VERSION }} https://github.com/sharkdp/hyperfine.git ${{ env.SOURCE_PATH }}
+
+      - name: (Generate SCIP Index) Install Rust stable with rust-analyzer component
+        # rust-analyzer is bundled as a rustup component; no separate binary download is needed
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rust-analyzer
+
+      - name: (Generate SCIP Index) Fetch hyperfine Cargo dependencies
+        # Downloads all Cargo dependencies so that rust-analyzer can resolve types during SCIP generation
+        working-directory: ${{ env.SOURCE_PATH }}
+        run: cargo fetch
+
+      - name: (Generate SCIP Index) Generate SCIP index with rust-analyzer
+        # rust-analyzer scip . generates index.scip in the current working directory
+        working-directory: ${{ env.SOURCE_PATH }}
+        run: rust-analyzer scip .
+
+      - name: (Generate SCIP Index) Install scip CLI ${{ env.SCIP_VERSION }}
+        # Downloads the scip CLI binary from GitHub releases and places it in the working directory.
+        # The scip CLI converts binary SCIP indices to JSON format required by the analysis pipeline.
+        run: |
+          ARCHITECTURE=$(uname -m)
+          [ "$ARCHITECTURE" = "x86_64" ] && ARCHITECTURE="amd64"
+          [ "$ARCHITECTURE" = "aarch64" ] && ARCHITECTURE="arm64"
+          curl --silent --location \
+            "https://github.com/scip-code/scip/releases/download/v${{ env.SCIP_VERSION }}/scip-linux-${ARCHITECTURE}.tar.gz" \
+            | tar xz scip
+          chmod +x ./scip
+
+      - name: (Generate SCIP Index) Convert SCIP index to JSON format
+        run: ./scip print --json ${{ env.SOURCE_PATH }}/index.scip > ${{ env.SOURCE_PATH }}/index.scip.json
+
+      - name: (Generate SCIP Index) Generate artifact upload ID
+        run: echo "ARTIFACT_UPLOAD_ID=$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom 2>/dev/null | head -c 10)" >> $GITHUB_ENV
+
+      - name: (Generate SCIP Index) Set output variable 'indices-upload-name'
+        id: set-indices-upload-name
+        run: echo "indices-upload-name=${{ steps.set-analysis-name.outputs.analysis-name }}-scip-indices-${{ env.ARTIFACT_UPLOAD_ID }}" >> "$GITHUB_OUTPUT"
+
+      - name: (Generate SCIP Index) Upload SCIP JSON index as artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.set-indices-upload-name.outputs.indices-upload-name }}
+          path: ${{ env.SOURCE_PATH }}/index.scip.json
+
+  analyze-code-graph:
+    name: Analyze Code Graph
+    needs: [generate-scip-index]
+    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.2
+    with:
+      analysis-name: ${{ needs.generate-scip-index.outputs.analysis-name }}
+      indices-upload-name: ${{ needs.generate-scip-index.outputs.indices-upload-name }}
+      source-repository: https://github.com/sharkdp/hyperfine.git
+      source-repository-branch: v${{ needs.generate-scip-index.outputs.project-version }}
+      source-repository-history-only: 'true'
+      # Skip jQAssistant since the SCIP index is the sole code data source; git history is imported via git log CSV export.
+      analysis-arguments: "--skip-jqassistant"
+      run-all-domains: true
+
+  add-analysis-info:
+    name: Add Analysis Info File
+    runs-on: ubuntu-latest
+    needs: [generate-scip-index, analyze-code-graph]
+    outputs:
+      augmented-artifact-name: ${{ steps.set-augmented-artifact-name.outputs.augmented-artifact-name }}
+
+    steps:
+      - name: (Add Analysis Info) Download analysis results artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ needs.analyze-code-graph.outputs.uploaded-analysis-results }}
+          path: results
+
+      - name: (Add Analysis Info) Create analysis run information file
+        run: |
+          {
+            echo "Hyperfine Version: ${{ needs.generate-scip-index.outputs.project-version }}"
+            echo "Analysis Method: SCIP Index (Rust via rust-analyzer)"
+            echo "Analysis Date: $(date -u +"%Y-%m-%dT%H:%M:%SZ")"
+            echo "Source Repository: https://github.com/sharkdp/hyperfine"
+            echo "Pipeline Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo "Pipeline Trigger: ${{ github.event_name }}"
+          } > results/analysis-info.txt
+
+      - name: (Add Analysis Info) Generate artifact upload ID
+        run: echo "AUGMENTED_ARTIFACT_ID=$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom 2>/dev/null | head -c 10)" >> $GITHUB_ENV
+
+      - name: (Add Analysis Info) Set output variable 'augmented-artifact-name'
+        id: set-augmented-artifact-name
+        run: echo "augmented-artifact-name=${{ needs.generate-scip-index.outputs.analysis-name }}-results-${{ env.AUGMENTED_ARTIFACT_ID }}" >> "$GITHUB_OUTPUT"
+
+      - name: (Add Analysis Info) Upload augmented analysis results as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.set-augmented-artifact-name.outputs.augmented-artifact-name }}
+          path: results
+
+  commit-analysis-results:
+    name: Commit Analysis Results
+    needs: [generate-scip-index, analyze-code-graph, add-analysis-info]
+    uses: ./.github/workflows/internal-commit-results.yml
+    with:
+      commit-author-name: "${{ github.event.repository.name }} Continuous Integration"
+      commit-author-email: "7671054+JohT@users.noreply.github.com"
+      commit-message: "Automated code structure analysis results (CI)"
+      # Only commit to 'latest/' (no versioned directory).
+      # The version is captured in analysis-info.txt for reference.
+      commit-directory: "analysis-results/${{ needs.generate-scip-index.outputs.project-name }}/latest"
+      uploaded-artifact-name: ${{ needs.add-analysis-info.outputs.augmented-artifact-name }}
+    secrets:
+      repository-commit-token: ${{ secrets.WORKFLOW_GIT_ACCESS_TOKEN }}

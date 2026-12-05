@@ -112,6 +112,20 @@
       "extractVersionTemplate": "^v?(?<version>.*?)$"
     },
     {
+      "description": "Update HYPERFINE_VERSION environment variable in GitHub Actions (Rust Analysis Example)",
+      "customType": "regex",
+      "fileMatch": [
+        "(^|/)(workflow-templates|\\.(?:github|gitea|forgejo)/(?:workflows|actions))/.+\\.ya?ml$",
+        "(^|/)action\\.ya?ml$"
+      ],
+      "matchStrings": [
+        "HYPERFINE_VERSION:\\s+?(?<currentValue>.*?)\\s+"
+      ],
+      "depNameTemplate": "sharkdp/hyperfine",
+      "datasourceTemplate": "github-releases",
+      "extractVersionTemplate": "^v?(?<version>.*?)$"
+    },
+    {
       "description": "Update SCIP_VERSION environment variable in GitHub Actions",
       "customType": "regex",
       "fileMatch": [
