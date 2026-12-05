@@ -1,0 +1,198 @@
+name: react-router Code Graph Analysis (TypeScript via SCIP)
+
+on:
+  push:
+    branches:
+      - main
+    # Ignore changes in documentation, general configuration and analysis-results for push events
+    paths-ignore:
+      - 'analysis-results/**'
+      - 'documentation/**'
+      - '**/*.md'
+      - '**/*.txt'
+      - '**/*.css'
+      - '**/*.html'
+      - '**/*.js'
+      - '**/*.zip'
+      - '.gitignore'
+      - '.gitattributes'
+      - 'renovate.json'
+      - '**.code-workspace'
+      - '.github/workflows/**'
+      - '!.github/workflows/typescript-scip-code-analysis.yml'
+  pull_request:
+    branches:
+      - main
+    # Ignore changes in documentation, general configuration and analysis-results for pull request events
+    paths-ignore:
+      - 'analysis-results/**'
+      - 'documentation/**'
+      - '**/*.md'
+      - '**/*.txt'
+      - '**/*.css'
+      - '**/*.html'
+      - '**/*.js'
+      - '.gitignore'
+      - '.gitattributes'
+      - 'renovate.json'
+      - '**.code-workspace'
+      - '.github/workflows/**'
+      - '!.github/workflows/typescript-scip-code-analysis.yml'
+
+jobs:
+  generate-scip-index:
+    name: Generate SCIP Index
+    runs-on: ubuntu-latest
+    outputs:
+      project-name: ${{ env.PROJECT_NAME }}
+      project-version: ${{ env.REACT_ROUTER_VERSION }}
+      analysis-name: ${{ steps.set-analysis-name.outputs.analysis-name }}
+      indices-upload-name: ${{ steps.set-indices-upload-name.outputs.indices-upload-name }}
+
+    env:
+      PROJECT_NAME: react-router-scip
+      # Version variable name matches renovate.json configuration entry
+      REACT_ROUTER_VERSION: 8.5.3
+      SCIP_VERSION: 0.10.0
+
+    steps:
+      - name: (Generate SCIP Index) Set output variable 'analysis-name'
+        id: set-analysis-name
+        run: echo "analysis-name=${{ env.PROJECT_NAME }}-${{ env.REACT_ROUTER_VERSION }}" >> "$GITHUB_OUTPUT"
+
+      - name: (Generate SCIP Index) Set source path variable
+        run: echo "SOURCE_PATH=react-router-${{ env.REACT_ROUTER_VERSION }}" >> "$GITHUB_ENV"
+
+      - name: (Generate SCIP Index) Clone remix-run/react-router at version ${{ env.REACT_ROUTER_VERSION }}
+        # Shallow clone is sufficient for SCIP indexing (git history is handled separately by the pipeline)
+        run: git clone --depth=1 --branch react-router@${{ env.REACT_ROUTER_VERSION }} https://github.com/remix-run/react-router.git ${{ env.SOURCE_PATH }}
+
+      - name: (Generate SCIP Index) Detect node version file .nvmrc in react-router
+        run: echo "NODE_VERSION_FILE_DETECTED=$([ -f '${{ env.SOURCE_PATH }}/.nvmrc' ] && echo 'true' || echo 'false')" >> "$GITHUB_ENV"
+
+      - name: (Generate SCIP Index) Setup Node.js with version in .nvmrc for react-router
+        if: env.NODE_VERSION_FILE_DETECTED == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ${{ env.SOURCE_PATH }}/.nvmrc
+
+      - name: (Generate SCIP Index) Setup Node.js (long-term support version fallback, no .nvmrc) for react-router
+        if: env.NODE_VERSION_FILE_DETECTED != 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+
+      - name: (Generate SCIP Index) Setup pnpm for react-router
+        # Uses the pnpm version from the packageManager field in react-router's package.json
+        uses: pnpm/action-setup@v6.1.1
+        with:
+          package_json_file: ${{ env.SOURCE_PATH }}/package.json
+          run_install: false
+
+      - name: (Generate SCIP Index) Install pnpm dependencies for react-router
+        working-directory: ${{ env.SOURCE_PATH }}
+        run: pnpm install --frozen-lockfile --strict-peer-dependencies
+
+      - name: (Generate SCIP Index) Install scip CLI ${{ env.SCIP_VERSION }}
+        # Downloads the scip CLI binary from GitHub releases and places it in the working directory.
+        # The scip CLI converts binary SCIP indices to JSON format required by the analysis pipeline.
+        run: |
+          ARCHITECTURE=$(uname -m)
+          [ "$ARCHITECTURE" = "x86_64" ] && ARCHITECTURE="amd64"
+          [ "$ARCHITECTURE" = "aarch64" ] && ARCHITECTURE="arm64"
+          curl --silent --location \
+            "https://github.com/scip-code/scip/releases/download/v${{ env.SCIP_VERSION }}/scip-linux-${ARCHITECTURE}.tar.gz" \
+            | tar xz scip
+          chmod +x ./scip
+
+      - name: (Generate SCIP Index) Generate SCIP index with scip-typescript
+        # react-router is a pnpm workspace monorepo; --pnpm-workspaces is required
+        # npx version is tracked by the existing renovate.json npx customManager
+        working-directory: ${{ env.SOURCE_PATH }}
+        run: npx --yes @sourcegraph/scip-typescript@0.4.0 index --pnpm-workspaces
+
+      - name: (Generate SCIP Index) Convert SCIP index to JSON format
+        run: ./scip print --json ${{ env.SOURCE_PATH }}/index.scip > ${{ env.SOURCE_PATH }}/index.scip.json
+
+      - name: (Generate SCIP Index) Generate artifact upload ID
+        run: echo "ARTIFACT_UPLOAD_ID=$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom 2>/dev/null | head -c 10)" >> $GITHUB_ENV
+
+      - name: (Generate SCIP Index) Set output variable 'indices-upload-name'
+        id: set-indices-upload-name
+        run: echo "indices-upload-name=${{ steps.set-analysis-name.outputs.analysis-name }}-scip-indices-${{ env.ARTIFACT_UPLOAD_ID }}" >> "$GITHUB_OUTPUT"
+
+      - name: (Generate SCIP Index) Upload SCIP JSON index as artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.set-indices-upload-name.outputs.indices-upload-name }}
+          path: ${{ env.SOURCE_PATH }}/index.scip.json
+
+  analyze-code-graph:
+    name: Analyze Code Graph
+    needs: [generate-scip-index]
+    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.2
+    with:
+      analysis-name: ${{ needs.generate-scip-index.outputs.analysis-name }}
+      indices-upload-name: ${{ needs.generate-scip-index.outputs.indices-upload-name }}
+      source-repository: https://github.com/remix-run/react-router.git
+      source-repository-branch: react-router@${{ needs.generate-scip-index.outputs.project-version }}
+      source-repository-history-only: 'true'
+      # Skip jQAssistant since the SCIP index is the sole code data source; git history is imported via git log CSV export.
+      analysis-arguments: "--skip-jqassistant"
+      run-all-domains: true
+
+  add-analysis-info:
+    name: Add Analysis Info File
+    runs-on: ubuntu-latest
+    needs: [generate-scip-index, analyze-code-graph]
+    outputs:
+      augmented-artifact-name: ${{ steps.set-augmented-artifact-name.outputs.augmented-artifact-name }}
+
+    steps:
+      - name: (Add Analysis Info) Download analysis results artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ needs.analyze-code-graph.outputs.uploaded-analysis-results }}
+          path: results
+
+      - name: (Add Analysis Info) Create analysis run information file
+        run: |
+          {
+            echo "React Router Version: ${{ needs.generate-scip-index.outputs.project-version }}"
+            echo "Analysis Method: SCIP Index (TypeScript via scip-typescript)"
+            echo "Analysis Date: $(date -u +"%Y-%m-%dT%H:%M:%SZ")"
+            echo "Source Repository: https://github.com/remix-run/react-router"
+            echo "Pipeline Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo "Pipeline Trigger: ${{ github.event_name }}"
+          } > results/analysis-info.txt
+
+      - name: (Add Analysis Info) Generate artifact upload ID
+        run: echo "AUGMENTED_ARTIFACT_ID=$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom 2>/dev/null | head -c 10)" >> $GITHUB_ENV
+
+      - name: (Add Analysis Info) Set output variable 'augmented-artifact-name'
+        id: set-augmented-artifact-name
+        run: echo "augmented-artifact-name=${{ needs.generate-scip-index.outputs.analysis-name }}-results-${{ env.AUGMENTED_ARTIFACT_ID }}" >> "$GITHUB_OUTPUT"
+
+      - name: (Add Analysis Info) Upload augmented analysis results as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.set-augmented-artifact-name.outputs.augmented-artifact-name }}
+          path: results
+
+  commit-analysis-results:
+    name: Commit Analysis Results
+    needs: [generate-scip-index, analyze-code-graph, add-analysis-info]
+    uses: ./.github/workflows/internal-commit-results.yml
+    with:
+      commit-author-name: "${{ github.event.repository.name }} Continuous Integration"
+      commit-author-email: "7671054+JohT@users.noreply.github.com"
+      commit-message: "Automated code structure analysis results (CI)"
+      # Only commit to 'latest/' (no versioned directory).
+      # Unlike python-code-analysis.yml which maintains version history,
+      # this TypeScript SCIP example focuses on demonstrating the latest react-router analysis.
+      # The version is captured in analysis-info.txt for reference.
+      commit-directory: "analysis-results/${{ needs.generate-scip-index.outputs.project-name }}/latest"
+      uploaded-artifact-name: ${{ needs.add-analysis-info.outputs.augmented-artifact-name }}
+    secrets:
+      repository-commit-token: ${{ secrets.WORKFLOW_GIT_ACCESS_TOKEN }}
