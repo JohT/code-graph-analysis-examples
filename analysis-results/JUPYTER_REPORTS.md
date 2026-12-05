@@ -179,6 +179,19 @@ Report | Analysis | Description
 | [java_report.md](./react-router/react-router-7.18.7/java/java_report.md) | react-router-7.18.7 | ☕ Java Report |
 | [node_embeddings_report.md](./react-router/react-router-7.18.7/node-embeddings/node_embeddings_report.md) | react-router-7.18.7 | 🧬 Node Embeddings Report |
 | [overview_report.md](./react-router/react-router-7.18.7/overview/overview_report.md) | react-router-7.18.7 | Overview Report |
+| [GraphVisualizationsReferenceForSummary.md](./react-router/react-router-8.5.3/anomaly-detection/Typescript_Module/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | react-router-8.5.3 | Graph Visualizations |
+| [anomaly_detection_report.md](./react-router/react-router-8.5.3/anomaly-detection/anomaly_detection_report.md) | react-router-8.5.3 | 📊 Anomaly Detection Report |
+| [GraphVisualizationsReferenceForSummary.md](./react-router/react-router-8.5.3/archetypes/Typescript_Module/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | react-router-8.5.3 | Graph Visualizations |
+| [archetypes_report.md](./react-router/react-router-8.5.3/archetypes/archetypes_report.md) | react-router-8.5.3 | 📊 Archetypes Report |
+| [GraphVisualizationsReferenceForSummary.md](./react-router/react-router-8.5.3/cyclic-dependencies/Typescript_Module/Graph_Visualizations/GraphVisualizationsReferenceForSummary.md) | react-router-8.5.3 | Graph Visualizations |
+| [cyclic_dependencies_report.md](./react-router/react-router-8.5.3/cyclic-dependencies/cyclic_dependencies_report.md) | react-router-8.5.3 | ♻️ Cyclic Dependencies Report |
+| [external_dependencies_report.md](./react-router/react-router-8.5.3/external-dependencies/external_dependencies_report.md) | react-router-8.5.3 | 📦 External Dependencies Report |
+| [git_history_report.md](./react-router/react-router-8.5.3/git-history/git_history_report.md) | react-router-8.5.3 | 📜 Git History Report |
+| [graph_algorithms_report.md](./react-router/react-router-8.5.3/graph-algorithms/graph_algorithms_report.md) | react-router-8.5.3 | 📊 Graph Algorithms Report |
+| [internal_dependencies_report.md](./react-router/react-router-8.5.3/internal-dependencies/internal_dependencies_report.md) | react-router-8.5.3 | 🔗 Internal Dependencies Report |
+| [java_report.md](./react-router/react-router-8.5.3/java/java_report.md) | react-router-8.5.3 | ☕ Java Report |
+| [node_embeddings_report.md](./react-router/react-router-8.5.3/node-embeddings/node_embeddings_report.md) | react-router-8.5.3 | 🧬 Node Embeddings Report |
+| [overview_report.md](./react-router/react-router-8.5.3/overview/overview_report.md) | react-router-8.5.3 | Overview Report |
 | [GraphVisualizationsReferenceForSummary.md](./requests/latest/anomaly-detection/SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
 | [anomaly_detection_report.md](./requests/latest/anomaly-detection/anomaly_detection_report.md) | latest | 📊 Anomaly Detection Report |
 | [GraphVisualizationsReferenceForSummary.md](./requests/latest/archetypes/SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
