@@ -4,9 +4,16 @@
     "config:recommended",
     ":combinePatchMinorReleases",
     "schedule:earlyMondays",
+    "helpers:pinGitHubActionDigests",
     ":automergeRequireAllStatusChecks",
-    ":automergePatch",
-    "github-actions:pinVersions"  // Pin to versions, not digests
+    ":automergeDigest"
+  ],
+  "packageRules": [
+    {
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["JohT/code-graph-analysis-pipeline"],
+      "pinDigests": false
+    }
   ],
   "customManagers": [
     {
