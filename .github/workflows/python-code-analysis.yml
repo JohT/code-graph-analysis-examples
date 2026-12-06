@@ -120,7 +120,7 @@ jobs:
   analyze-code-graph:
     name: Analyze Code Graph
     needs: [generate-scip-index]
-    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.2
+    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.4
     with:
       analysis-name: ${{ needs.generate-scip-index.outputs.analysis-name }}
       indices-upload-name: ${{ needs.generate-scip-index.outputs.indices-upload-name }}
