@@ -52,8 +52,8 @@ strict digraph cycle {
 "server.ts" -> "instrumentation.ts" [color="#90CAF9"; penwidth="0.7"];
 "single-fetch.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
 "headers.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
-"errors.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
 "errors.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
+"errors.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
 "single-fetch.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
 "server.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
 "routes.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];

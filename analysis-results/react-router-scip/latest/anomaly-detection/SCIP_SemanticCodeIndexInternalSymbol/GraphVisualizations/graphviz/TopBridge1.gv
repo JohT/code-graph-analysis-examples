@@ -12,9 +12,12 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\ngetPrComments\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\ngetPrComments"];
-	"comment_4561" [label = "comment"; ]; "comment_4561" -> central [label=1; weight=1; penwidth=0.4];
-	"pr.ts_4562" [label = "pr.ts"; ]; "pr.ts_4562" -> central [label=1; weight=1; penwidth=0.4];
-	"pr.ts_4562" -> "comment_4561" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nroute-discovery-test.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nroute-discovery-test.ts"];
+	"js_114" [label = "js"; color = 5; fillcolor = 1; ]; central -> "js_114" [label=8; weight=8; penwidth=0.6; color = 5];
+	"setupRscTest_115" [label = "setupRscTest"; color = 5; fillcolor = 1; ]; central -> "setupRscTest_115" [label=3; weight=3; penwidth=0.5; color = 5];
+	"implementations_113" [label = "implementations"; color = 5; fillcolor = 1; ]; central -> "implementations_113" [label=2; weight=2; penwidth=0.5; color = 5];
+	"typeLiteral0:name_116" [label = "typeLiteral0:name"; color = 5; fillcolor = 1; ]; central -> "typeLiteral0:name_116" [label=2; weight=2; penwidth=0.5; color = 5];
+	"utils.ts_118" [label = "utils.ts"; color = 5; fillcolor = 1; ]; central -> "utils.ts_118" [label=1; weight=1; penwidth=0.4; color = 5];
+	"utils.ts_118" -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.3; color = 3]
 }

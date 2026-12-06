@@ -14,74 +14,74 @@ strict digraph TopAuthority3 {
 
 	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Authority\nPath\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #3\nPath"];
-	"Location_2519"  [shape = "circle"; height=2; label = "Location\n(57.46%)"; penwidth = 2; ]; "Location_2519" -> central [label=2; weight=2; penwidth=0.5];
-	"StaticHandler_2659"  [label = "StaticHandler\n(8.0%)"; penwidth = 2; ]; "StaticHandler_2659" -> central [label=2; weight=2; penwidth=0.5];
-	"history.ts_2537"  [label = "history.ts\n(6.02%)"; penwidth = 2; ]; "history.ts_2537" -> central [label=2; weight=2; penwidth=0.5];
-	"parsePath_2543"  [label = "parsePath\n(8.04%)"; penwidth = 2; ]; "parsePath_2543" -> central [label=2; weight=2; penwidth=0.5];
-	"resolveTo_3434"  [label = "resolveTo\n(0.26%)"; penwidth = 2; ]; "resolveTo_3434" -> central [label=2; weight=2; penwidth=0.5];
-	"History_2510"  [label = "History\n(6.48%)"; penwidth = 2; ]; "History_2510" -> central [label=1; weight=1; penwidth=0.4];
-	"Router_2647"  [shape = "circle"; height=2; label = "Router\n(27.49%)"; penwidth = 2; ]; "Router_2647" -> central [label=1; weight=1; penwidth=0.4];
-	"createLocation_2531"  [label = "createLocation\n(1.18%)"; penwidth = 2; ]; "createLocation_2531" -> central [label=1; weight=1; penwidth=0.4];
-	"createMemoryHistory_2532"  [label = "createMemoryHistory\n(0.04%)"; penwidth = 5; ]; "createMemoryHistory_2532" -> central [label=1; weight=1; penwidth=0.4];
-	"createPath_2533"  [label = "createPath\n(7.18%)"; penwidth = 2; ]; "createPath_2533" -> central [label=1; weight=1; penwidth=0.4];
-	"createRouter_2675"  [label = "createRouter\n(0.04%)"; penwidth = 5; ]; "createRouter_2675" -> central [label=1; weight=1; penwidth=0.4];
-	"defaultNormalizePath_2682"  [label = "defaultNormalizePath\n(0.03%)"; penwidth = 5; ]; "defaultNormalizePath_2682" -> central [label=1; weight=1; penwidth=0.4];
-	"getInvalidPathError_3394"  [label = "getInvalidPathError\n(0.69%)"; penwidth = 2; ]; "getInvalidPathError_3394" -> central [label=1; weight=1; penwidth=0.4];
-	"getNormalizedPath_3661"  [label = "getNormalizedPath\n(1.75%)"; penwidth = 2; ]; "getNormalizedPath_3661" -> central [label=1; weight=1; penwidth=0.4];
-	"getTargetMatch_2701"  [label = "getTargetMatch\n(0.14%)"; penwidth = 2; ]; "getTargetMatch_2701" -> central [label=1; weight=1; penwidth=0.4];
-	"index.ts_2356"  [label = "index.ts\n(0.44%)"; penwidth = 2; ]; "index.ts_2356" -> central [label=1; weight=1; penwidth=0.4];
-	"normalizeTo_3278"  [label = "normalizeTo\n(0.62%)"; penwidth = 2; ]; "normalizeTo_3278" -> central [label=1; weight=1; penwidth=0.4];
-	"resolvePath_3433"  [label = "resolvePath\n(0.33%)"; penwidth = 2; ]; "resolvePath_3433" -> central [label=1; weight=1; penwidth=0.4];
-	"router.ts_3285"  [label = "router.ts\n(6.3%)"; penwidth = 2; ]; "router.ts_3285" -> central [label=1; weight=1; penwidth=0.4];
-	"urls.ts_3662"  [label = "urls.ts\n(0.33%)"; penwidth = 2; ]; "urls.ts_3662" -> central [label=1; weight=1; penwidth=0.4];
-	"utils.ts_3477"  [label = "utils.ts\n(13.93%)"; penwidth = 2; ]; "utils.ts_3477" -> central [label=1; weight=1; penwidth=0.4];
-	"createRouter_2675" -> "Location_2519" [label=10; weight=10; penwidth=0.3; color = 3]
-	"createLocation_2531" -> "Location_2519" [label=4; weight=4; penwidth=0.3; color = 3]
-	"history.ts_2537" -> "Location_2519" [label=4; weight=4; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "utils.ts_3477" [label=4; weight=4; penwidth=0.3; color = 3]
-	"createMemoryHistory_2532" -> "Location_2519" [label=3; weight=3; penwidth=0.3; color = 3]
-	"createRouter_2675" -> "getTargetMatch_2701" [label=3; weight=3; penwidth=0.3; color = 3]
-	"createRouter_2675" -> "createPath_2533" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "router.ts_3285" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "history.ts_2537" [label=3; weight=3; penwidth=0.3; color = 3]
-	"resolveTo_3434" -> "getInvalidPathError_3394" [label=3; weight=3; penwidth=0.3; color = 3]
-	"Router_2647" -> "Location_2519" [label=2; weight=2; penwidth=0.3; color = 3]
-	"createRouter_2675" -> "normalizeTo_3278" [label=2; weight=2; penwidth=0.3; color = 3]
-	"createRouter_2675" -> "Router_2647" [label=2; weight=2; penwidth=0.3; color = 3]
-	"createRouter_2675" -> "createLocation_2531" [label=2; weight=2; penwidth=0.3; color = 3]
-	"history.ts_2537" -> "History_2510" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "createRouter_2675" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "Router_2647" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "createMemoryHistory_2532" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "utils.ts_3477" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "history.ts_2537" [label=2; weight=2; penwidth=0.3; color = 3]
-	"utils.ts_3477" -> "history.ts_2537" [label=2; weight=2; penwidth=0.3; color = 3]
-	"History_2510" -> "Location_2519" [label=1; weight=1; penwidth=0.3; color = 3]
-	"StaticHandler_2659" -> "Location_2519" [label=1; weight=1; penwidth=0.3; color = 3]
-	"createLocation_2531" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"createMemoryHistory_2532" -> "createLocation_2531" [label=1; weight=1; penwidth=0.3; color = 3]
-	"createMemoryHistory_2532" -> "createPath_2533" [label=1; weight=1; penwidth=0.3; color = 3]
-	"createMemoryHistory_2532" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"createRouter_2675" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getTargetMatch_2701" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "resolvePath_3433" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "StaticHandler_2659" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "createPath_2533" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "Location_2519" [label=1; weight=1; penwidth=0.3; color = 3]
-	"normalizeTo_3278" -> "resolveTo_3434" [label=1; weight=1; penwidth=0.3; color = 3]
-	"normalizeTo_3278" -> "createPath_2533" [label=1; weight=1; penwidth=0.3; color = 3]
-	"resolvePath_3433" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"resolveTo_3434" -> "resolvePath_3433" [label=1; weight=1; penwidth=0.3; color = 3]
-	"resolveTo_3434" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "resolveTo_3434" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "resolvePath_3433" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "createPath_2533" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "createLocation_2531" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "Location_2519" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3285" -> "History_2510" [label=1; weight=1; penwidth=0.3; color = 3]
-	"urls.ts_3662" -> "history.ts_2537" [label=1; weight=1; penwidth=0.3; color = 3]
-	"utils.ts_3477" -> "parsePath_2543" [label=1; weight=1; penwidth=0.3; color = 3]
-	"utils.ts_3477" -> "Location_2519" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Location_2091"  [shape = "circle"; height=2; label = "Location\n(57.46%)"; penwidth = 2; ]; "Location_2091" -> central [label=2; weight=2; penwidth=0.5];
+	"StaticHandler_2784"  [label = "StaticHandler\n(8.0%)"; penwidth = 2; ]; "StaticHandler_2784" -> central [label=2; weight=2; penwidth=0.5];
+	"history.ts_2110"  [label = "history.ts\n(6.02%)"; penwidth = 2; ]; "history.ts_2110" -> central [label=2; weight=2; penwidth=0.5];
+	"parsePath_2116"  [label = "parsePath\n(8.04%)"; penwidth = 2; ]; "parsePath_2116" -> central [label=2; weight=2; penwidth=0.5];
+	"resolveTo_3015"  [label = "resolveTo\n(0.26%)"; penwidth = 2; ]; "resolveTo_3015" -> central [label=2; weight=2; penwidth=0.5];
+	"History_2082"  [label = "History\n(6.48%)"; penwidth = 2; ]; "History_2082" -> central [label=1; weight=1; penwidth=0.4];
+	"Router_2772"  [shape = "circle"; height=2; label = "Router\n(27.49%)"; penwidth = 2; ]; "Router_2772" -> central [label=1; weight=1; penwidth=0.4];
+	"createLocation_2103"  [label = "createLocation\n(1.18%)"; penwidth = 2; ]; "createLocation_2103" -> central [label=1; weight=1; penwidth=0.4];
+	"createMemoryHistory_2104"  [label = "createMemoryHistory\n(0.04%)"; penwidth = 5; ]; "createMemoryHistory_2104" -> central [label=1; weight=1; penwidth=0.4];
+	"createPath_2105"  [label = "createPath\n(7.18%)"; penwidth = 2; ]; "createPath_2105" -> central [label=1; weight=1; penwidth=0.4];
+	"createRouter_2800"  [label = "createRouter\n(0.04%)"; penwidth = 5; ]; "createRouter_2800" -> central [label=1; weight=1; penwidth=0.4];
+	"defaultNormalizePath_2807"  [label = "defaultNormalizePath\n(0.03%)"; penwidth = 5; ]; "defaultNormalizePath_2807" -> central [label=1; weight=1; penwidth=0.4];
+	"getInvalidPathError_2975"  [label = "getInvalidPathError\n(0.69%)"; penwidth = 2; ]; "getInvalidPathError_2975" -> central [label=1; weight=1; penwidth=0.4];
+	"getNormalizedPath_3265"  [label = "getNormalizedPath\n(1.75%)"; penwidth = 2; ]; "getNormalizedPath_3265" -> central [label=1; weight=1; penwidth=0.4];
+	"getTargetMatch_2826"  [label = "getTargetMatch\n(0.14%)"; penwidth = 2; ]; "getTargetMatch_2826" -> central [label=1; weight=1; penwidth=0.4];
+	"index.ts_1915"  [label = "index.ts\n(0.44%)"; penwidth = 2; ]; "index.ts_1915" -> central [label=1; weight=1; penwidth=0.4];
+	"normalizeTo_2857"  [label = "normalizeTo\n(0.62%)"; penwidth = 2; ]; "normalizeTo_2857" -> central [label=1; weight=1; penwidth=0.4];
+	"resolvePath_3014"  [label = "resolvePath\n(0.33%)"; penwidth = 2; ]; "resolvePath_3014" -> central [label=1; weight=1; penwidth=0.4];
+	"router.ts_2865"  [label = "router.ts\n(6.3%)"; penwidth = 2; ]; "router.ts_2865" -> central [label=1; weight=1; penwidth=0.4];
+	"urls.ts_3267"  [label = "urls.ts\n(0.33%)"; penwidth = 2; ]; "urls.ts_3267" -> central [label=1; weight=1; penwidth=0.4];
+	"utils.ts_3059"  [label = "utils.ts\n(13.93%)"; penwidth = 2; ]; "utils.ts_3059" -> central [label=1; weight=1; penwidth=0.4];
+	"createRouter_2800" -> "Location_2091" [label=10; weight=10; penwidth=0.3; color = 3]
+	"createLocation_2103" -> "Location_2091" [label=4; weight=4; penwidth=0.3; color = 3]
+	"history.ts_2110" -> "Location_2091" [label=4; weight=4; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "utils.ts_3059" [label=4; weight=4; penwidth=0.3; color = 3]
+	"createMemoryHistory_2104" -> "Location_2091" [label=3; weight=3; penwidth=0.3; color = 3]
+	"createRouter_2800" -> "getTargetMatch_2826" [label=3; weight=3; penwidth=0.3; color = 3]
+	"createRouter_2800" -> "createPath_2105" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "router.ts_2865" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "history.ts_2110" [label=3; weight=3; penwidth=0.3; color = 3]
+	"resolveTo_3015" -> "getInvalidPathError_2975" [label=3; weight=3; penwidth=0.3; color = 3]
+	"Router_2772" -> "Location_2091" [label=2; weight=2; penwidth=0.3; color = 3]
+	"createRouter_2800" -> "normalizeTo_2857" [label=2; weight=2; penwidth=0.3; color = 3]
+	"createRouter_2800" -> "Router_2772" [label=2; weight=2; penwidth=0.3; color = 3]
+	"createRouter_2800" -> "createLocation_2103" [label=2; weight=2; penwidth=0.3; color = 3]
+	"history.ts_2110" -> "History_2082" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "createRouter_2800" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "Router_2772" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "createMemoryHistory_2104" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "utils.ts_3059" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "history.ts_2110" [label=2; weight=2; penwidth=0.3; color = 3]
+	"utils.ts_3059" -> "history.ts_2110" [label=2; weight=2; penwidth=0.3; color = 3]
+	"History_2082" -> "Location_2091" [label=1; weight=1; penwidth=0.3; color = 3]
+	"StaticHandler_2784" -> "Location_2091" [label=1; weight=1; penwidth=0.3; color = 3]
+	"createLocation_2103" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"createMemoryHistory_2104" -> "createLocation_2103" [label=1; weight=1; penwidth=0.3; color = 3]
+	"createMemoryHistory_2104" -> "createPath_2105" [label=1; weight=1; penwidth=0.3; color = 3]
+	"createMemoryHistory_2104" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"createRouter_2800" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"getTargetMatch_2826" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "resolvePath_3014" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "StaticHandler_2784" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "createPath_2105" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "Location_2091" [label=1; weight=1; penwidth=0.3; color = 3]
+	"normalizeTo_2857" -> "resolveTo_3015" [label=1; weight=1; penwidth=0.3; color = 3]
+	"normalizeTo_2857" -> "createPath_2105" [label=1; weight=1; penwidth=0.3; color = 3]
+	"resolvePath_3014" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"resolveTo_3015" -> "resolvePath_3014" [label=1; weight=1; penwidth=0.3; color = 3]
+	"resolveTo_3015" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "resolveTo_3015" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "resolvePath_3014" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "createPath_2105" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "createLocation_2103" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "Location_2091" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2865" -> "History_2082" [label=1; weight=1; penwidth=0.3; color = 3]
+	"urls.ts_3267" -> "history.ts_2110" [label=1; weight=1; penwidth=0.3; color = 3]
+	"utils.ts_3059" -> "parsePath_2116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"utils.ts_3059" -> "Location_2091" [label=1; weight=1; penwidth=0.3; color = 3]
 }

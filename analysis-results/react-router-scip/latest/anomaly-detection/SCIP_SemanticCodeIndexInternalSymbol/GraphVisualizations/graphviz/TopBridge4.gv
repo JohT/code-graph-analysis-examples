@@ -12,15 +12,15 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\ncomment\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\ncomment"];
-	"pr.ts_4562" [label = "pr.ts"; ]; "pr.ts_4562" -> central [label=1; weight=1; penwidth=0.4];
-	"createPrComment_4598" [label = "createPrComment"; color = 5; fillcolor = 1; ]; central -> "createPrComment_4598" [label=1; weight=1; penwidth=0.4; color = 5];
-	"deletePrComment_4600" [label = "deletePrComment"; color = 5; fillcolor = 1; ]; central -> "deletePrComment_4600" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getPrComments_4602" [label = "getPrComments"; color = 5; fillcolor = 1; ]; central -> "getPrComments_4602" [label=1; weight=1; penwidth=0.4; color = 5];
-	"updatePrComment_4608" [label = "updatePrComment"; color = 5; fillcolor = 1; ]; central -> "updatePrComment_4608" [label=1; weight=1; penwidth=0.4; color = 5];
-	"pr.ts_4562" -> "updatePrComment_4608" [label=1; weight=1; penwidth=0.3; color = 3]
-	"pr.ts_4562" -> "getPrComments_4602" [label=1; weight=1; penwidth=0.3; color = 3]
-	"pr.ts_4562" -> "deletePrComment_4600" [label=1; weight=1; penwidth=0.3; color = 3]
-	"pr.ts_4562" -> "createPrComment_4598" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nMetaMatches\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nMetaMatches"];
+	"MetaArgs_2049" [label = "MetaArgs"; ]; "MetaArgs_2049" -> central [label=1; weight=1; penwidth=0.4];
+	"ClientLoaderFunction_2043" [label = "ClientLoaderFunction"; color = 5; fillcolor = 1; ]; central -> "ClientLoaderFunction_2043" [label=1; weight=1; penwidth=0.4; color = 5];
+	"LoaderFunction_2904" [label = "LoaderFunction"; color = 5; fillcolor = 1; ]; central -> "LoaderFunction_2904" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MetaMatch_2052" [label = "MetaMatch"; color = 5; fillcolor = 1; ]; central -> "MetaMatch_2052" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MetaArgs_2049" -> "LoaderFunction_2904" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MetaArgs_2049" -> "ClientLoaderFunction_2043" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MetaMatch_2052" -> "LoaderFunction_2904" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MetaMatch_2052" -> "ClientLoaderFunction_2043" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ClientLoaderFunction_2043" -> "LoaderFunction_2904" [label=1; weight=1; penwidth=0.3; color = 3]
 }

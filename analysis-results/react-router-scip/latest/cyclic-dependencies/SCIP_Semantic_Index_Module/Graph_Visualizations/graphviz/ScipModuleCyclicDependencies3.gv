@@ -16,12 +16,12 @@ strict digraph cycle {
         fontcolor = "#01579B";
         labelfontname = "Arial";
         labelfontsize = 16;
-"assertNodePathIsPattern" [label="assertNodePathIsPattern"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"getReactRouterManifestBuildAssets" [label="getReactRouterManifestBuildAssets"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "node-adapter.ts" [label="node-adapter.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"getReactRouterManifestBuildAssets" [label="getReactRouterManifestBuildAssets"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "route-chunks.ts" [label="route-chunks.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"getChunkedExport" [label="getChunkedExport"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"assertNodePathIsPattern" [label="assertNodePathIsPattern"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "resolveRouteFileCode" [label="resolveRouteFileCode"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"getChunkedExport" [label="getChunkedExport"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "getAddressableRoutes" [label="getAddressableRoutes"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "getServerBuildDirectory" [label="getServerBuildDirectory"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "fromNodeRequest" [label="fromNodeRequest"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
@@ -31,14 +31,14 @@ strict digraph cycle {
 "getCssCodeSplitDisabledFile" [label="getCssCodeSplitDisabledFile"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "vite.ts_pkg" [label="vite.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "reactRouterVitePlugin" [label="reactRouterVitePlugin"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"getClientEntryChunk" [label="getClientEntryChunk"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "assertNodePathIsStatement" [label="assertNodePathIsStatement"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "assertNodePathIsVariableDeclarator" [label="assertNodePathIsVariableDeclarator"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"getClientEntryChunk" [label="getClientEntryChunk"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "plugin.ts" [label="plugin.ts"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "getServerBundleRouteIds" [label="getServerBundleRouteIds"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "ReactRouterPluginContext" [label="ReactRouterPluginContext"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
-"getVite" [label="getVite"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "getExportDependencies" [label="getExportDependencies"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"getVite" [label="getVite"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "validateSsrFalsePrerenderExports" [label="validateSsrFalsePrerenderExports"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
 "getRouteBranch" [label="getRouteBranch"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
     }
@@ -59,21 +59,21 @@ strict digraph cycle {
 "typeLiteral1:entry" [label="typeLiteral1:entry"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral1:entry.typeLiteral2:module" [label="typeLiteral1:entry.typeLiteral2:module"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "invariant.ts" [label="invariant.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"typeLiteral0:index" [label="typeLiteral0:index"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"typeLiteral0:hasErrorBoundary" [label="typeLiteral0:hasErrorBoundary"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:hasClientMiddleware" [label="typeLiteral0:hasClientMiddleware"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"typeLiteral0:hasErrorBoundary" [label="typeLiteral0:hasErrorBoundary"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"typeLiteral0:index" [label="typeLiteral0:index"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:caseSensitive" [label="typeLiteral0:caseSensitive"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:parentId" [label="typeLiteral0:parentId"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"typeLiteral0:hasLoader" [label="typeLiteral0:hasLoader"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"manifest.ts" [label="manifest.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"typeLiteral0:hydrateFallbackModule" [label="typeLiteral0:hydrateFallbackModule"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "ManifestRoute" [label="ManifestRoute"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "Manifest" [label="Manifest"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"manifest.ts" [label="manifest.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"typeLiteral0:hasLoader" [label="typeLiteral0:hasLoader"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "invariant" [label="invariant"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"typeLiteral0:hydrateFallbackModule" [label="typeLiteral0:hydrateFallbackModule"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:imports" [label="typeLiteral0:imports"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"typeLiteral1:routes" [label="typeLiteral1:routes"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:clientActionModule" [label="typeLiteral0:clientActionModule"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral1:sri" [label="typeLiteral1:sri"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"typeLiteral1:routes" [label="typeLiteral1:routes"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "vite.ts_dep" [label="vite.ts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:module" [label="typeLiteral0:module"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:hasAction" [label="typeLiteral0:hasAction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
@@ -82,14 +82,14 @@ strict digraph cycle {
 "typeLiteral0:id" [label="typeLiteral0:id"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:clientMiddlewareModule" [label="typeLiteral0:clientMiddlewareModule"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:clientLoaderModule" [label="typeLiteral0:clientLoaderModule"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"typeLiteral0:path" [label="typeLiteral0:path"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "typeLiteral0:hasClientLoader" [label="typeLiteral0:hasClientLoader"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"typeLiteral0:path" [label="typeLiteral0:path"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
 "reactRouterVitePlugin" -> "typeLiteral0:parentId" [color="#90CAF9"; penwidth="0.7"];
 "reactRouterVitePlugin" -> "typeLiteral1:routes" [color="#90CAF9"; penwidth="0.7"];
-"getRouteMetadata" -> "typeLiteral0:module" [color="#90CAF9"; penwidth="0.7"];
 "reactRouterVitePlugin" -> "Manifest" [color="#90CAF9"; penwidth="0.7"];
+"getRouteMetadata" -> "typeLiteral0:module" [color="#90CAF9"; penwidth="0.7"];
 "resolveRouteFileCode" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
 "plugin.ts" -> "manifest.ts" [color="#90CAF9"; penwidth="0.7"];
 "getRouteBranch" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
@@ -100,12 +100,12 @@ strict digraph cycle {
 "vite.ts_pkg" -> "invariant.ts" [color="#90CAF9"; penwidth="0.7"];
 "getRouteMetadata" -> "typeLiteral0:path" [color="#90CAF9"; penwidth="0.7"];
 "getRouteMetadata" -> "typeLiteral0:hydrateFallbackModule" [color="#90CAF9"; penwidth="0.7"];
-"vite.ts_pkg" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
-"getVite" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
 "reactRouterVitePlugin" -> "typeLiteral0:path" [color="#90CAF9"; penwidth="0.7"];
+"getVite" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
+"vite.ts_pkg" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
 "getRouteMetadata" -> "ManifestRoute" [color="#90CAF9"; penwidth="0.7"];
-"getRouteMetadata" -> "typeLiteral0:hasAction" [color="#90CAF9"; penwidth="0.7"];
 "reactRouterVitePlugin" -> "typeLiteral0:hasClientAction" [color="#90CAF9"; penwidth="0.7"];
+"getRouteMetadata" -> "typeLiteral0:hasAction" [color="#90CAF9"; penwidth="0.7"];
 "node-adapter.ts" -> "invariant.ts" [color="#90CAF9"; penwidth="0.7"];
 "validateSsrFalsePrerenderExports" -> "typeLiteral0:parentId" [color="#90CAF9"; penwidth="0.7"];
 "getReactRouterManifestBuildAssets" -> "typeLiteral1:entry.typeLiteral2:module" [color="#90CAF9"; penwidth="0.7"];
@@ -135,8 +135,8 @@ strict digraph cycle {
 "getRouteMetadata" -> "typeLiteral0:clientActionModule" [color="#90CAF9"; penwidth="0.7"];
 "getServerBundleRouteIds" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
 "getChunkedExport" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
-"assertNodePath" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
 "plugin.ts" -> "invariant.ts" [color="#90CAF9"; penwidth="0.7"];
+"assertNodePath" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
 "getRouteMetadata" -> "typeLiteral0:caseSensitive" [color="#90CAF9"; penwidth="0.7"];
 "node-adapter.ts" -> "invariant" [color="#90CAF9"; penwidth="0.7"];
 "getReactRouterManifestBuildAssets" -> "typeLiteral1:entry" [color="#90CAF9"; penwidth="0.7"];
@@ -165,9 +165,9 @@ strict digraph cycle {
 "reactRouterVitePlugin" -> "typeLiteral0:hasLoader" [color="#90CAF9"; penwidth="0.7"];
 "reactRouterVitePlugin" -> "typeLiteral0:index" [color="#90CAF9"; penwidth="0.7"];
 "validateSsrFalsePrerenderExports" -> "Manifest" [color="#90CAF9"; penwidth="0.7"];
-"reactRouterVitePlugin" -> "typeLiteral0:module" [color="#90CAF9"; penwidth="0.7"];
 "reactRouterVitePlugin" -> "typeLiteral0:imports" [color="#90CAF9"; penwidth="0.7"];
 "reactRouterVitePlugin" -> "ManifestRoute" [color="#90CAF9"; penwidth="0.7"];
+"reactRouterVitePlugin" -> "typeLiteral0:module" [color="#90CAF9"; penwidth="0.7"];
 "vite.ts_dep" -> "plugin.ts" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 "vite.ts_dep" -> "reactRouterVitePlugin" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }

@@ -14,23 +14,23 @@ strict digraph TopAuthority4 {
 
 	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Authority\nRouterContext\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #4\nRouterContext"];
-	"RouterContextProvider#set()_3352"  [label = "RouterContextProvider#set()\n(2.7%)"; penwidth = 2; ]; "RouterContextProvider#set()_3352" -> central [label=2; weight=2; penwidth=0.5];
-	"RouterContextProvider_3349"  [shape = "circle"; height=2; label = "RouterContextProvider\n(52.68%)"; penwidth = 5; ]; "RouterContextProvider_3349" -> central [label=1; weight=1; penwidth=0.4];
-	"RouterContextProvider#<constructor>()_3350"  [label = "RouterContextProvider#<constructor>()\n(0.55%)"; penwidth = 2; ]; "RouterContextProvider#<constructor>()_3350" -> central [label=1; weight=1; penwidth=0.4];
-	"RouterContextProvider#get()_3351"  [label = "RouterContextProvider#get()\n(2.72%)"; penwidth = 2; ]; "RouterContextProvider#get()_3351" -> central [label=1; weight=1; penwidth=0.4];
-	"createContext_3374"  [label = "createContext\n(0.37%)"; penwidth = 2; ]; "createContext_3374" -> central [label=1; weight=1; penwidth=0.4];
-	"getReadonlyContext_2563"  [label = "getReadonlyContext\n(1.01%)"; penwidth = 2; ]; "getReadonlyContext_2563" -> central [label=1; weight=1; penwidth=0.4];
-	"index-react-server.ts_2355"  [label = "index-react-server.ts\n(0.0%)"; penwidth = 5; ]; "index-react-server.ts_2355" -> central [label=1; weight=1; penwidth=0.4];
-	"index.ts_2356"  [label = "index.ts\n(0.44%)"; penwidth = 2; ]; "index.ts_2356" -> central [label=1; weight=1; penwidth=0.4];
-	"instrumentation.ts_2568"  [label = "instrumentation.ts\n(0.86%)"; penwidth = 2; ]; "instrumentation.ts_2568" -> central [label=1; weight=1; penwidth=0.4];
-	"getReadonlyContext_2563" -> "RouterContextProvider#get()_3351" [label=2; weight=2; penwidth=0.3; color = 3]
-	"getReadonlyContext_2563" -> "RouterContextProvider_3349" [label=2; weight=2; penwidth=0.3; color = 3]
-	"instrumentation.ts_2568" -> "createContext_3374" [label=2; weight=2; penwidth=0.3; color = 3]
-	"instrumentation.ts_2568" -> "RouterContextProvider_3349" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RouterContextProvider#<constructor>()_3350" -> "RouterContextProvider#set()_3352" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index-react-server.ts_2355" -> "createContext_3374" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index-react-server.ts_2355" -> "RouterContextProvider_3349" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "createContext_3374" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "RouterContextProvider_3349" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2356" -> "instrumentation.ts_2568" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RouterContextProvider#set()_2933"  [label = "RouterContextProvider#set()\n(2.7%)"; penwidth = 2; ]; "RouterContextProvider#set()_2933" -> central [label=2; weight=2; penwidth=0.5];
+	"RouterContextProvider_2930"  [shape = "circle"; height=2; label = "RouterContextProvider\n(52.68%)"; penwidth = 5; ]; "RouterContextProvider_2930" -> central [label=1; weight=1; penwidth=0.4];
+	"RouterContextProvider#<constructor>()_2931"  [label = "RouterContextProvider#<constructor>()\n(0.55%)"; penwidth = 2; ]; "RouterContextProvider#<constructor>()_2931" -> central [label=1; weight=1; penwidth=0.4];
+	"RouterContextProvider#get()_2932"  [label = "RouterContextProvider#get()\n(2.72%)"; penwidth = 2; ]; "RouterContextProvider#get()_2932" -> central [label=1; weight=1; penwidth=0.4];
+	"createContext_2955"  [label = "createContext\n(0.37%)"; penwidth = 2; ]; "createContext_2955" -> central [label=1; weight=1; penwidth=0.4];
+	"getReadonlyContext_2136"  [label = "getReadonlyContext\n(1.01%)"; penwidth = 2; ]; "getReadonlyContext_2136" -> central [label=1; weight=1; penwidth=0.4];
+	"index-react-server.ts_1913"  [label = "index-react-server.ts\n(0.0%)"; penwidth = 5; ]; "index-react-server.ts_1913" -> central [label=1; weight=1; penwidth=0.4];
+	"index.ts_1915"  [label = "index.ts\n(0.44%)"; penwidth = 2; ]; "index.ts_1915" -> central [label=1; weight=1; penwidth=0.4];
+	"instrumentation.ts_2142"  [label = "instrumentation.ts\n(0.86%)"; penwidth = 2; ]; "instrumentation.ts_2142" -> central [label=1; weight=1; penwidth=0.4];
+	"getReadonlyContext_2136" -> "RouterContextProvider#get()_2932" [label=2; weight=2; penwidth=0.3; color = 3]
+	"getReadonlyContext_2136" -> "RouterContextProvider_2930" [label=2; weight=2; penwidth=0.3; color = 3]
+	"instrumentation.ts_2142" -> "createContext_2955" [label=2; weight=2; penwidth=0.3; color = 3]
+	"instrumentation.ts_2142" -> "RouterContextProvider_2930" [label=2; weight=2; penwidth=0.3; color = 3]
+	"RouterContextProvider#<constructor>()_2931" -> "RouterContextProvider#set()_2933" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index-react-server.ts_1913" -> "createContext_2955" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index-react-server.ts_1913" -> "RouterContextProvider_2930" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "createContext_2955" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "RouterContextProvider_2930" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_1915" -> "instrumentation.ts_2142" [label=1; weight=1; penwidth=0.3; color = 3]
 }

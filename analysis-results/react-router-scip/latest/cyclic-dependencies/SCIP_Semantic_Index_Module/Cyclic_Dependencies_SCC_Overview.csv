@@ -1,4 +1,4 @@
 "componentId","memberCount","density","cumulativeWeight","complexityScore","classification","componentName","exampleMembers","Source Cypher File: domains/cyclic-dependencies/queries/Cyclic_Dependencies_SCC_Overview.cypher"
-14,11,0.345,1532,0.8,"Complex","Cycle group router","lib,sessions,html-stream,router,rsc",""
-11,7,0.548,830,0.55,"Intermediate","Cycle group react-router-dev","vite,plugins,rsc,react-router-dev,config",""
-24,4,0.5,23,0.3,"Intermediate","Cycle group src","home,root,src,about",""
+14,11,0.345,1532,0.8,"Complex","Cycle group router","rsc,dom,react-router,router,ssr",""
+11,7,0.548,830,0.55,"Intermediate","Cycle group react-router-dev","plugins,config,react-router-dev,cli,vite",""
+24,4,0.5,23,0.3,"Intermediate","Cycle group src","root,home,src,about",""

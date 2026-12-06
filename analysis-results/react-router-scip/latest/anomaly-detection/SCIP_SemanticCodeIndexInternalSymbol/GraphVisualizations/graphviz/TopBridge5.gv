@@ -12,12 +12,13 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\ngetPackages\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\ngetPackages"];
-	"add.ts_4506" [label = "add.ts"; ]; "add.ts_4506" -> central [label=1; weight=1; penwidth=0.4];
-	"getAllPackageDirNames_4610" [label = "getAllPackageDirNames"; color = 5; fillcolor = 1; ]; central -> "getAllPackageDirNames_4610" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getPackagePath_4615" [label = "getPackagePath"; color = 5; fillcolor = 1; ]; central -> "getPackagePath_4615" [label=1; weight=1; penwidth=0.4; color = 5];
-	"add.ts_4506" -> "getPackagePath_4615" [label=2; weight=2; penwidth=0.3; color = 3]
-	"add.ts_4506" -> "getAllPackageDirNames_4610" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getAllPackageDirNames_4610" -> "getPackagePath_4615" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nrsc-test.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nrsc-test.ts"];
+	"js_114" [label = "js"; color = 5; fillcolor = 1; ]; central -> "js_114" [label=90; weight=90; penwidth=2.9; color = 5];
+	"validateRSCHtml_119" [label = "validateRSCHtml"; color = 5; fillcolor = 1; ]; central -> "validateRSCHtml_119" [label=28; weight=28; penwidth=1.2; color = 5];
+	"setupRscTest_115" [label = "setupRscTest"; color = 5; fillcolor = 1; ]; central -> "setupRscTest_115" [label=4; weight=4; penwidth=0.5; color = 5];
+	"implementations_113" [label = "implementations"; color = 5; fillcolor = 1; ]; central -> "implementations_113" [label=2; weight=2; penwidth=0.5; color = 5];
+	"typeLiteral0:name_116" [label = "typeLiteral0:name"; color = 5; fillcolor = 1; ]; central -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.4; color = 5];
+	"utils.ts_118" [label = "utils.ts"; color = 5; fillcolor = 1; ]; central -> "utils.ts_118" [label=1; weight=1; penwidth=0.4; color = 5];
+	"utils.ts_118" -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.3; color = 3]
 }

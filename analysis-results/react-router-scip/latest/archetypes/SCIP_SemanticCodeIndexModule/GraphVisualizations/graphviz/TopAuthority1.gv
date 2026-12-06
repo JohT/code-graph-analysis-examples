@@ -33,8 +33,8 @@ strict digraph TopAuthority1 {
 	"cli_1551" -> "react-router-dev_1552" [label=7; weight=7; penwidth=0.3; color = 3]
 	"rsc_1557" -> "react-router-dev_1552" [label=6; weight=6; penwidth=0.3; color = 3]
 	"react-router-dev_1552" -> "cli_1551" [label=4; weight=4; penwidth=0.3; color = 3]
-	"config_1553" -> "react-router-dev_1552" [label=3; weight=3; penwidth=0.3; color = 3]
 	"config_1553" -> "cli_1551" [label=3; weight=3; penwidth=0.3; color = 3]
+	"config_1553" -> "react-router-dev_1552" [label=3; weight=3; penwidth=0.3; color = 3]
 	"plugins_1556" -> "react-router-dev_1552" [label=3; weight=3; penwidth=0.3; color = 3]
 	"react-router-dev_1552" -> "rsc_1557" [label=3; weight=3; penwidth=0.3; color = 3]
 }

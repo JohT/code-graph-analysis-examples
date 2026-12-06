@@ -12,9 +12,20 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\ndeletePrComment\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\ndeletePrComment"];
-	"comment_4561" [label = "comment"; ]; "comment_4561" -> central [label=1; weight=1; penwidth=0.4];
-	"pr.ts_4562" [label = "pr.ts"; ]; "pr.ts_4562" -> central [label=1; weight=1; penwidth=0.4];
-	"pr.ts_4562" -> "comment_4561" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\nutils.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nutils.ts"];
+	"route-discovery-test.ts_107" [label = "route-discovery-test.ts"; ]; "route-discovery-test.ts_107" -> central [label=1; weight=1; penwidth=0.4];
+	"rsc-await-test.ts_96" [label = "rsc-await-test.ts"; ]; "rsc-await-test.ts_96" -> central [label=1; weight=1; penwidth=0.4];
+	"rsc-middleware-test.ts_99" [label = "rsc-middleware-test.ts"; ]; "rsc-middleware-test.ts_99" -> central [label=1; weight=1; penwidth=0.4];
+	"rsc-nojs-test.ts_109" [label = "rsc-nojs-test.ts"; ]; "rsc-nojs-test.ts_109" -> central [label=1; weight=1; penwidth=0.4];
+	"rsc-nonce-test.ts_101" [label = "rsc-nonce-test.ts"; ]; "rsc-nonce-test.ts_101" -> central [label=1; weight=1; penwidth=0.4];
+	"rsc-request-validation-test.ts_103" [label = "rsc-request-validation-test.ts"; ]; "rsc-request-validation-test.ts_103" -> central [label=1; weight=1; penwidth=0.4];
+	"rsc-test.ts_112" [label = "rsc-test.ts"; ]; "rsc-test.ts_112" -> central [label=1; weight=1; penwidth=0.4];
+	"typeLiteral0:name_116" [label = "typeLiteral0:name"; color = 5; fillcolor = 1; ]; central -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.4; color = 5];
+	"route-discovery-test.ts_107" -> "typeLiteral0:name_116" [label=2; weight=2; penwidth=0.3; color = 3]
+	"rsc-middleware-test.ts_99" -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"rsc-nojs-test.ts_109" -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"rsc-nonce-test.ts_101" -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"rsc-request-validation-test.ts_103" -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"rsc-test.ts_112" -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.3; color = 3]
 }

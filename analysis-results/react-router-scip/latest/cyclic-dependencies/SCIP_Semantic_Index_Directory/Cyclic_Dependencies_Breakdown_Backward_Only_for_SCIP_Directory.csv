@@ -18,7 +18,7 @@
 "packages/react-router/lib/server-runtime","packages/react-router/lib/dom/ssr","serverHandoff.ts<-route-discovery.ts",false,0.2857142857142857,9,5,""
 "packages/react-router/lib/server-runtime","packages/react-router/lib/dom/ssr","build.ts<-route-discovery.ts",false,0.2857142857142857,9,5,""
 "packages/react-router/lib/server-runtime","packages/react-router/lib/dom/ssr","serverHandoff.ts<-routeModules.ts",false,0.2857142857142857,9,5,""
-"packages/react-router/lib/dom/ssr","packages/react-router/lib/dom","routeModules.ts<-global.ts",true,0.2,3,2,""
 "packages/react-router/lib/dom/ssr","packages/react-router/lib/dom","entry.ts<-global.ts",true,0.2,3,2,""
+"packages/react-router/lib/dom/ssr","packages/react-router/lib/dom","routeModules.ts<-global.ts",true,0.2,3,2,""
 "packages/react-router-dev/vite","packages/react-router-dev/typegen","babel.ts<-generate.ts",false,0,1,1,""
 "playground/rsc-vite/src/routes/about","playground/rsc-vite/src","about.tsx<-routes.ts",true,0,1,1,""

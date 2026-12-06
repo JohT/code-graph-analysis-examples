@@ -1,7 +1,7 @@
 ---
 title: "External Dependencies Report"
-generated: "2026-12-05"
-model_version: "v6.0.2"
+generated: "2026-12-06"
+model_version: "v6.0.4"
 dataset: "react-router-scip-8.5.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -124,9 +124,9 @@ External artifacts ranked by the number of distinct internal caller modules.
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @types/react | 70 | 128 | 484 | 950 | ["app","routes","src","lib","dom","ssr","router","rsc","_index"] | [] | ["name","content","charSet","meta","html","head","body","lang","h1"] |
-| typescript | 68 | 842 | 9095 | 17765 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","__tests__","react-router-architect","sessions"] | [] | ["ObjectConstructor#keys()","String","String#startsWith()","StringConstructor#raw()","JSON","Array#forEach()","JSON#parse()","Object","String#trim()"] |
-| @types/node | 43 | 333 | 2238 | 5596 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","__tests__","react-router-architect","sessions"] | [] | ["Buffer#toString()","status","stderr","\"node:path\"","path","PlatformPath","PlatformPath#join()","PlatformPath#relative()","\"node:url\""] |
-| vite | 37 | 93 | 394 | 674 | ["integration","rsc-vite","vite-7-template","vite-8-template","vite-plugin-cloudflare-template","config","typegen","vite","plugins"] | [] | ["index.d.ts","normalizePath","preview","build","local","resolvedUrls","httpServer","defineConfig","plugins"] |
+| typescript | 68 | 842 | 9095 | 17765 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","__tests__","react-router-architect","sessions"] | [] | ["String#match()","Array#forEach()","HTMLScriptElement","nonce","String","String#replace()","RegExp#test()","Record","Error"] |
+| @types/node | 43 | 333 | 2238 | 5596 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","__tests__","react-router-architect","sessions"] | [] | ["String","stderr","Buffer#toString()","setTimeout","fetch","Request","Headers","promises\"","readFile"] |
+| vite | 37 | 93 | 394 | 674 | ["integration","rsc-vite","vite-7-template","vite-8-template","vite-plugin-cloudflare-template","config","typegen","vite","plugins"] | [] | ["preview","build","local","resolvedUrls","httpServer","index.d.ts","normalizePath","defineConfig","plugins"] |
 | @remix-run/react-router | 10 | 11 | 22 | 33 | ["create-react-router","react-router-architect","react-router-cloudflare","react-router-dev","react-router-express","react-router-fs-routes","react-router-node","react-router-remix-routes-option-adapter","react-router-serve"] | [] | ["createBanner","build.utils.ts"] |
 | tsdown | 10 | 11 | 110 | 123 | ["create-react-router","react-router-architect","react-router-cloudflare","react-router-dev","react-router-express","react-router-fs-routes","react-router-node","react-router-remix-routes-option-adapter","react-router-serve"] | [] | ["outDir","format","fixedExtension","entry","dts","clean","banner","index.d.mts","defineConfig"] |
 | @types/react-dom | 8 | 17 | 26 | 36 | ["src","lib","ssr","router","rsc","app"] | [] | ["hydrateRoot","client.d.ts","server.edge.d.ts","\"react\"","ReactFormState","createRoot","Root#render()","renderToReadableStream"] |
@@ -136,41 +136,41 @@ External artifacts ranked by the number of distinct internal caller modules.
 | @types/semver | 5 | 12 | 15 | 32 | ["integration","create-react-router","cli","scripts","changes"] | [] | ["index.d.ts","version","major","ReleaseType"] |
 | pathe | 5 | 32 | 43 | 115 | ["integration","config","typegen","vite","rsc"] | [] | ["index.d.mts","_default","utils.d.mts","join"] |
 | @octokit/openapi-types | 4 | 4 | 9 | 17 | ["scripts","changes","previews","utils"] | [] | ["schemas.typeLiteral32:\"diff-entry\".typeLiteral5:status","schemas.typeLiteral32:\"diff-entry\".typeLiteral5:filename","schemas.typeLiteral32:\"pull-request\".typeLiteral57:html_url","schemas.typeLiteral32:\"pull-request\".typeLiteral57:number","schemas.typeLiteral32:\"pull-request-simple\".typeLiteral38:html_url","schemas.typeLiteral32:\"pull-request-simple\".typeLiteral38:number","schemas.typeLiteral32:\"issue-comment\".typeLiteral18:id","schemas.typeLiteral32:\"issue-comment\".typeLiteral18:body","schemas.typeLiteral32:release.typeLiteral33:html_url"] |
-| rollup | 4 | 15 | 41 | 68 | ["integration","vite","plugins","rsc"] | [] | ["AbortSignal","modules","imports","fileName","type","isEntry","PluginContext","name","output"] |
+| rollup | 4 | 15 | 41 | 68 | ["integration","vite","plugins","rsc"] | [] | ["modules","imports","fileName","type","isEntry","AbortSignal","name","id","map"] |
 | vite-tsconfig-paths | 4 | 4 | 8 | 12 | ["vite-7-template","vite-plugin-cloudflare-template","framework-vite-7","vite-plugin-cloudflare"] | [] | ["tsconfigPaths","index.d.mts"] |
 | @playwright/test | 3 | 112 | 112 | 123 | ["integration","reporters","rsc"] | [] | ["index.d.ts","reporter.d.ts"] |
 | @remix-run/node-fetch-server | 3 | 8 | 13 | 16 | ["vite","react-router-node","react-router-serve"] | [] | ["sendResponse","index.d.ts","createRequest","createRequestListener","ClientAddress"] |
-| @types/babel__generator | 3 | 11 | 19 | 26 | ["typegen","vite","rsc"] | [] | ["code","generate","index.d.ts","GeneratorResult","GeneratorOptions","map","sourceMaps","sourceFileName"] |
+| @types/babel__generator | 3 | 11 | 19 | 26 | ["typegen","vite","rsc"] | [] | ["code","GeneratorResult","GeneratorOptions","index.d.ts","generate","map","sourceMaps","sourceFileName"] |
 | @types/express | 3 | 7 | 28 | 84 | ["react-router-express","react-router-serve","middleware"] | [] | ["Response","Request","NextFunction","e","index.d.ts","static","RequestHandler"] |
 | @types/express-serve-static-core | 3 | 4 | 20 | 47 | ["react-router-express","react-router-serve","middleware"] | [] | ["Response#status()","Response#append()","protocol","originalUrl","method","hostname","Request#get()","app","Application#enabled()"] |
-| pkg-types | 3 | 7 | 21 | 23 | ["cli","config","vite"] | [] | ["readPackageJSON","index.d.mts","dependencies","PackageJson","updatePackage","sortPackage"] |
-| playwright | 3 | 114 | 1094 | 9301 | ["integration","reporters","rsc"] | [] | ["GenericAssertions#toBe()","GenericAssertions#toBeFalsy()","GenericAssertions#toEqual()","describe","expect","test","TestType#beforeAll()","TestType#afterAll()","page"] |
-| @babel/types | 2 | 16 | 1073 | 1826 | ["typegen","vite"] | [] | ["optional","index.d.ts","type","argument","value","key","properties","name","elements"] |
+| pkg-types | 3 | 7 | 21 | 23 | ["cli","config","vite"] | [] | ["dependencies","readPackageJSON","index.d.mts","PackageJson","updatePackage","sortPackage"] |
+| playwright | 3 | 114 | 1094 | 9301 | ["integration","reporters","rsc"] | [] | ["expect","describe","TestType#beforeAll()","TestType#afterAll()","page","LocatorAssertions#toBeVisible()","GenericAssertions#toBeTruthy()","GenericAssertions#toBeGreaterThan()","GenericAssertions#toBe()"] |
+| @babel/types | 2 | 16 | 1073 | 1826 | ["typegen","vite"] | [] | ["optional","type","index.d.ts","params","id","generator","body","async","declarations"] |
 | @cloudflare/vite-plugin | 2 | 2 | 4 | 6 | ["vite-plugin-cloudflare-template","vite-plugin-cloudflare"] | [] | ["cloudflare","index.d.mts"] |
 | @types/aws-lambda | 2 | 7 | 32 | 67 | ["__tests__","react-router-architect"] | [] | ["statusCode","isBase64Encoded","headers","cookies","body","APIGatewayProxyStructuredResultV2","requestContext","APIGatewayProxyEventV2","http.typeLiteral62:method"] |
 | @types/babel__core | 2 | 5 | 10 | 13 | ["cli","vite"] | [] | ["index.d.ts","transformSync","code","transformAsync","map"] |
 | @types/compression | 2 | 2 | 6 | 15 | ["react-router-serve","middleware"] | [] | ["compression","index.d.ts"] |
-| @types/lodash | 2 | 9 | 21 | 24 | ["config","vite"] | [] | ["pick.d.ts","LoDashStatic#pick()","LoDashStatic#isEqual()","LoDashStatic#omit()","LoDashStatic#cloneDeep()","omit.d.ts","isEqual.d.ts","cloneDeep.d.ts","LoDashStatic#kebabCase()"] |
+| @types/lodash | 2 | 9 | 21 | 24 | ["config","vite"] | [] | ["LoDashStatic#pick()","pick.d.ts","LoDashStatic#isEqual()","LoDashStatic#omit()","LoDashStatic#cloneDeep()","omit.d.ts","isEqual.d.ts","cloneDeep.d.ts","LoDashStatic#kebabCase()"] |
 | @types/morgan | 2 | 2 | 6 | 15 | ["react-router-serve","middleware"] | [] | ["morgan","index.d.ts"] |
 | @vitejs/plugin-react | 2 | 2 | 6 | 10 | ["rsc-vite"] | [] | ["viteReact","index.d.mts"] |
-| cookie-es | 2 | 10 | 26 | 35 | ["react-router","server-runtime"] | [] | ["CookieSerializeOptions","CookieParseOptions","splitSetCookieString","index.d.mts","serialize","parse","maxAge","expires"] |
-| dedent | 2 | 23 | 43 | 145 | ["integration","typegen"] | [] | ["dedent.d.mts","dedent"] |
-| es-module-lexer | 2 | 5 | 12 | 20 | ["vite","rsc"] | [] | ["parse","init","n","lexer.d.ts"] |
+| cookie-es | 2 | 10 | 26 | 35 | ["react-router","server-runtime"] | [] | ["CookieSerializeOptions","CookieParseOptions","serialize","parse","maxAge","expires","index.d.mts","splitSetCookieString"] |
+| dedent | 2 | 23 | 43 | 145 | ["integration","typegen"] | [] | ["dedent","dedent.d.mts"] |
+| es-module-lexer | 2 | 5 | 12 | 20 | ["vite","rsc"] | [] | ["init","parse","n","lexer.d.ts"] |
 | get-port | 2 | 28 | 56 | 111 | ["integration","rsc"] | [] | ["getPort","index.d.ts"] |
-| playwright-core | 2 | 88 | 631 | 3378 | ["integration","rsc"] | [] | ["Response#json()","Page#reload()","Page#locator()","Page#goto()","Response#status()","Page#on()","Page#getByRole()","Page","Page#goBack()"] |
+| playwright-core | 2 | 88 | 631 | 3378 | ["integration","rsc"] | [] | ["Response#headers()","Page#locator()","Page#goto()","Page#getByRole()","Page","Locator#nth()","Locator#evaluate()","Locator#count()","Locator#click()"] |
 | prettier | 2 | 3 | 5 | 10 | ["cli","scripts"] | [] | ["index.d.ts","format"] |
 | remix-utils | 2 | 4 | 6 | 6 | ["optimistic"] | [] | ["useHydrated","use-hydrated.d.ts"] |
-| @architect/functions | 1 | 2 | 8 | 12 | ["sessions"] | [] | ["ArcTable","tables.d.ts","index.d.ts","ArcTable#put()","ArcTable#get()","ArcTable#delete()","tables"] |
+| @architect/functions | 1 | 2 | 8 | 12 | ["sessions"] | [] | ["ArcTable#put()","ArcTable#get()","ArcTable#delete()","tables","index.d.ts","ArcTable","tables.d.ts"] |
 | @babel/parser | 1 | 9 | 11 | 13 | ["vite"] | [] | ["ParseResult","parse","babel-parser.d.ts"] |
 | @cloudflare/workers-types | 1 | 2 | 3 | 3 | ["react-router-cloudflare"] | [] | ["CacheStorage","index.ts"] |
 | @mdx-js/rollup | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["rollup","index.d.ts"] |
 | @octokit/request | 1 | 12 | 13 | 15 | ["utils"] | [] | ["request","index.d.ts"] |
 | @octokit/types | 1 | 6 | 6 | 9 | ["utils"] | [] | ["data"] |
-| @remix-run/route-pattern | 1 | 7 | 16 | 21 | ["router"] | [] | ["Match","descending","createMultiMatcher","MultiMatcher","specificity.d.ts","match.d.ts","MultiMatcher#typeLiteral16:add()","typeLiteral148:data","MultiMatcher#typeLiteral16:matchAll()"] |
-| @types/babel__traverse | 1 | 12 | 65 | 172 | ["vite"] | [] | ["NodePath","node","parentPath","parentKey","NodePath#isVariableDeclarator()","NodePath#isPattern()","NodePath#isImportDeclaration()","NodePath#isExportNamedDeclaration()","NodePath#get()"] |
+| @remix-run/route-pattern | 1 | 7 | 16 | 21 | ["router"] | [] | ["Match","descending","createMultiMatcher","MultiMatcher","specificity.d.ts","match.d.ts","typeLiteral148:data","MultiMatcher#typeLiteral16:matchAll()","MultiMatcher#typeLiteral16:add()"] |
+| @types/babel__traverse | 1 | 12 | 65 | 172 | ["vite"] | [] | ["node","NodePath","NodePath#remove()","parentPath","NodePath#isProgram()","parentKey","NodePath#isVariableDeclarator()","NodePath#isPattern()","NodePath#isImportDeclaration()"] |
 | @types/cross-spawn | 1 | 1 | 2 | 5 | ["rsc"] | [] | ["sync","index.d.ts"] |
 | @types/gunzip-maybe | 1 | 1 | 2 | 4 | ["create-react-router"] | [] | ["gunzip","index.d.ts"] |
-| @types/jest | 1 | 2 | 20 | 140 | ["__tests__"] | [] | ["restoreAllMocks","fn","MockedFunction","Matchers#toMatchInlineSnapshot()","Matchers#toMatch()","Matchers#toHaveProperty()","Matchers#toEqual()","Matchers#toBe()","each"] |
+| @types/jest | 1 | 2 | 20 | 140 | ["__tests__"] | [] | ["Matchers#toBe()","it","expect","describe","restoreAllMocks","fn","MockedFunction","Matchers#toMatchInlineSnapshot()","Matchers#toMatch()"] |
 | @types/jsesc | 1 | 2 | 5 | 7 | ["vite"] | [] | ["jsesc","index.d.ts"] |
 | @types/lambda-tester | 1 | 1 | 5 | 31 | ["__tests__"] | [] | ["LambdaTester#expectResolve()","LambdaTester#event()","lambdaTester","index.d.ts"] |
 | @types/prompts | 1 | 1 | 3 | 9 | ["changes"] | [] | ["index.d.ts","prompts"] |
@@ -185,7 +185,7 @@ External artifacts ranked by the number of distinct internal caller modules.
 | p-map | 1 | 1 | 2 | 2 | ["plugins"] | [] | ["pMap","index.d.ts"] |
 | remark-frontmatter | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["remarkFrontmatter","index.d.ts"] |
 | remark-mdx-frontmatter | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["remarkMdxFrontmatter","remark-mdx-frontmatter.d.ts"] |
-| sisteransi | 1 | 15 | 56 | 66 | ["create-react-router"] | [] | ["line","erase","to","hide","cursor","sisteransi.d.ts","beep","save","restore"] |
+| sisteransi | 1 | 15 | 56 | 66 | ["create-react-router"] | [] | ["erase","cursor","sisteransi.d.ts","line","to","save","restore","move","down"] |
 | sort-package-json | 1 | 2 | 3 | 3 | ["create-react-router"] | [] | ["sortPackageJsonDefault","index.d.ts"] |
 | strip-ansi | 1 | 1 | 2 | 5 | ["integration"] | [] | ["stripAnsi","index.d.ts"] |
 | tinyglobby | 1 | 2 | 3 | 3 | ["vite"] | [] | ["escapePath","index.d.mts"] |
@@ -197,9 +197,9 @@ External artifacts ranked by the number of distinct internal caller modules.
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @types/react | 70 | 128 | 484 | 950 | ["app","routes","src","lib","dom","ssr","router","rsc","_index"] | [] | ["name","content","charSet","meta","html","head","body","lang","h1"] |
-| typescript | 67 | 841 | 9050 | 17660 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","react-router-architect","sessions","react-router-cloudflare"] | [] | ["ObjectConstructor#keys()","String","String#startsWith()","StringConstructor#raw()","JSON","Array#forEach()","JSON#parse()","Object","String#trim()"] |
-| @types/node | 42 | 332 | 2205 | 5503 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","react-router-architect","sessions","cli"] | [] | ["Buffer#toString()","status","stderr","\"node:path\"","path","PlatformPath","PlatformPath#join()","PlatformPath#relative()","\"node:url\""] |
-| vite | 37 | 93 | 394 | 674 | ["integration","rsc-vite","vite-7-template","vite-8-template","vite-plugin-cloudflare-template","config","typegen","vite","plugins"] | [] | ["index.d.ts","normalizePath","preview","build","local","resolvedUrls","httpServer","defineConfig","plugins"] |
+| typescript | 67 | 841 | 9050 | 17660 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","react-router-architect","sessions","react-router-cloudflare"] | [] | ["String#match()","Array#forEach()","HTMLScriptElement","nonce","String","String#replace()","RegExp#test()","Record","Error"] |
+| @types/node | 42 | 332 | 2205 | 5503 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","react-router-architect","sessions","cli"] | [] | ["String","stderr","Buffer#toString()","setTimeout","fetch","Request","Headers","promises\"","readFile"] |
+| vite | 37 | 93 | 394 | 674 | ["integration","rsc-vite","vite-7-template","vite-8-template","vite-plugin-cloudflare-template","config","typegen","vite","plugins"] | [] | ["preview","build","local","resolvedUrls","httpServer","index.d.ts","normalizePath","defineConfig","plugins"] |
 | @remix-run/react-router | 10 | 11 | 22 | 33 | ["create-react-router","react-router-architect","react-router-cloudflare","react-router-dev","react-router-express","react-router-fs-routes","react-router-node","react-router-remix-routes-option-adapter","react-router-serve"] | [] | ["createBanner","build.utils.ts"] |
 | tsdown | 10 | 11 | 110 | 123 | ["create-react-router","react-router-architect","react-router-cloudflare","react-router-dev","react-router-express","react-router-fs-routes","react-router-node","react-router-remix-routes-option-adapter","react-router-serve"] | [] | ["outDir","format","fixedExtension","entry","dts","clean","banner","index.d.mts","defineConfig"] |
 | @types/react-dom | 8 | 17 | 26 | 36 | ["src","lib","ssr","router","rsc","app"] | [] | ["hydrateRoot","client.d.ts","server.edge.d.ts","\"react\"","ReactFormState","createRoot","Root#render()","renderToReadableStream"] |
@@ -209,38 +209,38 @@ External artifacts ranked by the number of distinct internal caller modules.
 | @types/semver | 5 | 12 | 15 | 32 | ["integration","create-react-router","cli","scripts","changes"] | [] | ["index.d.ts","version","major","ReleaseType"] |
 | pathe | 5 | 32 | 43 | 115 | ["integration","config","typegen","vite","rsc"] | [] | ["index.d.mts","_default","utils.d.mts","join"] |
 | @octokit/openapi-types | 4 | 4 | 9 | 17 | ["scripts","changes","previews","utils"] | [] | ["schemas.typeLiteral32:\"diff-entry\".typeLiteral5:status","schemas.typeLiteral32:\"diff-entry\".typeLiteral5:filename","schemas.typeLiteral32:\"pull-request\".typeLiteral57:html_url","schemas.typeLiteral32:\"pull-request\".typeLiteral57:number","schemas.typeLiteral32:\"pull-request-simple\".typeLiteral38:html_url","schemas.typeLiteral32:\"pull-request-simple\".typeLiteral38:number","schemas.typeLiteral32:\"issue-comment\".typeLiteral18:id","schemas.typeLiteral32:\"issue-comment\".typeLiteral18:body","schemas.typeLiteral32:release.typeLiteral33:html_url"] |
-| rollup | 4 | 15 | 41 | 68 | ["integration","vite","plugins","rsc"] | [] | ["AbortSignal","modules","imports","fileName","type","isEntry","PluginContext","name","output"] |
+| rollup | 4 | 15 | 41 | 68 | ["integration","vite","plugins","rsc"] | [] | ["modules","imports","fileName","type","isEntry","AbortSignal","name","id","map"] |
 | vite-tsconfig-paths | 4 | 4 | 8 | 12 | ["vite-7-template","vite-plugin-cloudflare-template","framework-vite-7","vite-plugin-cloudflare"] | [] | ["tsconfigPaths","index.d.mts"] |
 | @playwright/test | 3 | 112 | 112 | 123 | ["integration","reporters","rsc"] | [] | ["index.d.ts","reporter.d.ts"] |
 | @remix-run/node-fetch-server | 3 | 8 | 13 | 16 | ["vite","react-router-node","react-router-serve"] | [] | ["sendResponse","index.d.ts","createRequest","createRequestListener","ClientAddress"] |
-| @types/babel__generator | 3 | 11 | 19 | 26 | ["typegen","vite","rsc"] | [] | ["code","generate","index.d.ts","GeneratorResult","GeneratorOptions","map","sourceMaps","sourceFileName"] |
+| @types/babel__generator | 3 | 11 | 19 | 26 | ["typegen","vite","rsc"] | [] | ["code","GeneratorResult","GeneratorOptions","index.d.ts","generate","map","sourceMaps","sourceFileName"] |
 | @types/express | 3 | 7 | 28 | 84 | ["react-router-express","react-router-serve","middleware"] | [] | ["Response","Request","NextFunction","e","index.d.ts","static","RequestHandler"] |
 | @types/express-serve-static-core | 3 | 4 | 20 | 47 | ["react-router-express","react-router-serve","middleware"] | [] | ["Response#status()","Response#append()","protocol","originalUrl","method","hostname","Request#get()","app","Application#enabled()"] |
-| pkg-types | 3 | 7 | 21 | 23 | ["cli","config","vite"] | [] | ["readPackageJSON","index.d.mts","dependencies","PackageJson","updatePackage","sortPackage"] |
-| playwright | 3 | 114 | 1094 | 9301 | ["integration","reporters","rsc"] | [] | ["GenericAssertions#toBe()","GenericAssertions#toBeFalsy()","GenericAssertions#toEqual()","describe","expect","test","TestType#beforeAll()","TestType#afterAll()","page"] |
-| @babel/types | 2 | 16 | 1073 | 1826 | ["typegen","vite"] | [] | ["optional","index.d.ts","type","argument","value","key","properties","name","elements"] |
+| pkg-types | 3 | 7 | 21 | 23 | ["cli","config","vite"] | [] | ["dependencies","readPackageJSON","index.d.mts","PackageJson","updatePackage","sortPackage"] |
+| playwright | 3 | 114 | 1094 | 9301 | ["integration","reporters","rsc"] | [] | ["expect","describe","TestType#beforeAll()","TestType#afterAll()","page","LocatorAssertions#toBeVisible()","GenericAssertions#toBeTruthy()","GenericAssertions#toBeGreaterThan()","GenericAssertions#toBe()"] |
+| @babel/types | 2 | 16 | 1073 | 1826 | ["typegen","vite"] | [] | ["optional","type","index.d.ts","params","id","generator","body","async","declarations"] |
 | @cloudflare/vite-plugin | 2 | 2 | 4 | 6 | ["vite-plugin-cloudflare-template","vite-plugin-cloudflare"] | [] | ["cloudflare","index.d.mts"] |
 | @types/babel__core | 2 | 5 | 10 | 13 | ["cli","vite"] | [] | ["index.d.ts","transformSync","code","transformAsync","map"] |
 | @types/compression | 2 | 2 | 6 | 15 | ["react-router-serve","middleware"] | [] | ["compression","index.d.ts"] |
-| @types/lodash | 2 | 9 | 21 | 24 | ["config","vite"] | [] | ["pick.d.ts","LoDashStatic#pick()","LoDashStatic#isEqual()","LoDashStatic#omit()","LoDashStatic#cloneDeep()","omit.d.ts","isEqual.d.ts","cloneDeep.d.ts","LoDashStatic#kebabCase()"] |
+| @types/lodash | 2 | 9 | 21 | 24 | ["config","vite"] | [] | ["LoDashStatic#pick()","pick.d.ts","LoDashStatic#isEqual()","LoDashStatic#omit()","LoDashStatic#cloneDeep()","omit.d.ts","isEqual.d.ts","cloneDeep.d.ts","LoDashStatic#kebabCase()"] |
 | @types/morgan | 2 | 2 | 6 | 15 | ["react-router-serve","middleware"] | [] | ["morgan","index.d.ts"] |
 | @vitejs/plugin-react | 2 | 2 | 6 | 10 | ["rsc-vite"] | [] | ["viteReact","index.d.mts"] |
-| cookie-es | 2 | 10 | 26 | 35 | ["react-router","server-runtime"] | [] | ["CookieSerializeOptions","CookieParseOptions","splitSetCookieString","index.d.mts","serialize","parse","maxAge","expires"] |
-| dedent | 2 | 23 | 43 | 145 | ["integration","typegen"] | [] | ["dedent.d.mts","dedent"] |
-| es-module-lexer | 2 | 5 | 12 | 20 | ["vite","rsc"] | [] | ["parse","init","n","lexer.d.ts"] |
+| cookie-es | 2 | 10 | 26 | 35 | ["react-router","server-runtime"] | [] | ["CookieSerializeOptions","CookieParseOptions","serialize","parse","maxAge","expires","index.d.mts","splitSetCookieString"] |
+| dedent | 2 | 23 | 43 | 145 | ["integration","typegen"] | [] | ["dedent","dedent.d.mts"] |
+| es-module-lexer | 2 | 5 | 12 | 20 | ["vite","rsc"] | [] | ["init","parse","n","lexer.d.ts"] |
 | get-port | 2 | 28 | 56 | 111 | ["integration","rsc"] | [] | ["getPort","index.d.ts"] |
-| playwright-core | 2 | 88 | 631 | 3378 | ["integration","rsc"] | [] | ["Response#json()","Page#reload()","Page#locator()","Page#goto()","Response#status()","Page#on()","Page#getByRole()","Page","Page#goBack()"] |
+| playwright-core | 2 | 88 | 631 | 3378 | ["integration","rsc"] | [] | ["Response#headers()","Page#locator()","Page#goto()","Page#getByRole()","Page","Locator#nth()","Locator#evaluate()","Locator#count()","Locator#click()"] |
 | prettier | 2 | 3 | 5 | 10 | ["cli","scripts"] | [] | ["index.d.ts","format"] |
 | remix-utils | 2 | 4 | 6 | 6 | ["optimistic"] | [] | ["useHydrated","use-hydrated.d.ts"] |
-| @architect/functions | 1 | 2 | 8 | 12 | ["sessions"] | [] | ["ArcTable","tables.d.ts","index.d.ts","ArcTable#put()","ArcTable#get()","ArcTable#delete()","tables"] |
+| @architect/functions | 1 | 2 | 8 | 12 | ["sessions"] | [] | ["ArcTable#put()","ArcTable#get()","ArcTable#delete()","tables","index.d.ts","ArcTable","tables.d.ts"] |
 | @babel/parser | 1 | 9 | 11 | 13 | ["vite"] | [] | ["ParseResult","parse","babel-parser.d.ts"] |
 | @cloudflare/workers-types | 1 | 2 | 3 | 3 | ["react-router-cloudflare"] | [] | ["CacheStorage","index.ts"] |
 | @mdx-js/rollup | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["rollup","index.d.ts"] |
 | @octokit/request | 1 | 12 | 13 | 15 | ["utils"] | [] | ["request","index.d.ts"] |
 | @octokit/types | 1 | 6 | 6 | 9 | ["utils"] | [] | ["data"] |
-| @remix-run/route-pattern | 1 | 7 | 16 | 21 | ["router"] | [] | ["Match","descending","createMultiMatcher","MultiMatcher","specificity.d.ts","match.d.ts","MultiMatcher#typeLiteral16:add()","typeLiteral148:data","MultiMatcher#typeLiteral16:matchAll()"] |
-| @types/aws-lambda | 1 | 6 | 20 | 25 | ["react-router-architect"] | [] | ["domainName","http","http.typeLiteral62:method","APIGatewayProxyEventV2","body","cookies","headers","isBase64Encoded","rawPath"] |
-| @types/babel__traverse | 1 | 12 | 65 | 172 | ["vite"] | [] | ["NodePath","node","parentPath","parentKey","NodePath#isVariableDeclarator()","NodePath#isPattern()","NodePath#isImportDeclaration()","NodePath#isExportNamedDeclaration()","NodePath#get()"] |
+| @remix-run/route-pattern | 1 | 7 | 16 | 21 | ["router"] | [] | ["Match","descending","createMultiMatcher","MultiMatcher","specificity.d.ts","match.d.ts","typeLiteral148:data","MultiMatcher#typeLiteral16:matchAll()","MultiMatcher#typeLiteral16:add()"] |
+| @types/aws-lambda | 1 | 6 | 20 | 25 | ["react-router-architect"] | [] | ["APIGatewayProxyStructuredResultV2","APIGatewayProxyEventV2","APIGatewayProxyHandlerV2","APIGatewayProxyEventHeaders","index.d.ts","domainName","http","http.typeLiteral62:method","body"] |
+| @types/babel__traverse | 1 | 12 | 65 | 172 | ["vite"] | [] | ["node","NodePath","NodePath#remove()","parentPath","NodePath#isProgram()","parentKey","NodePath#isVariableDeclarator()","NodePath#isPattern()","NodePath#isImportDeclaration()"] |
 | @types/cross-spawn | 1 | 1 | 2 | 5 | ["rsc"] | [] | ["sync","index.d.ts"] |
 | @types/gunzip-maybe | 1 | 1 | 2 | 4 | ["create-react-router"] | [] | ["gunzip","index.d.ts"] |
 | @types/jsesc | 1 | 2 | 5 | 7 | ["vite"] | [] | ["jsesc","index.d.ts"] |
@@ -256,7 +256,7 @@ External artifacts ranked by the number of distinct internal caller modules.
 | p-map | 1 | 1 | 2 | 2 | ["plugins"] | [] | ["pMap","index.d.ts"] |
 | remark-frontmatter | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["remarkFrontmatter","index.d.ts"] |
 | remark-mdx-frontmatter | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["remarkMdxFrontmatter","remark-mdx-frontmatter.d.ts"] |
-| sisteransi | 1 | 15 | 56 | 66 | ["create-react-router"] | [] | ["line","erase","to","hide","cursor","sisteransi.d.ts","beep","save","restore"] |
+| sisteransi | 1 | 15 | 56 | 66 | ["create-react-router"] | [] | ["erase","cursor","sisteransi.d.ts","line","to","save","restore","move","down"] |
 | sort-package-json | 1 | 2 | 3 | 3 | ["create-react-router"] | [] | ["sortPackageJsonDefault","index.d.ts"] |
 | strip-ansi | 1 | 1 | 2 | 5 | ["integration"] | [] | ["stripAnsi","index.d.ts"] |
 | tinyglobby | 1 | 2 | 3 | 3 | ["vite"] | [] | ["escapePath","index.d.mts"] |
@@ -270,9 +270,9 @@ Groups by `packageId` (slashes replaced with dots) instead of `module`. Resolves
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @types.react | 70 | 128 | 484 | 950 | ["app","routes","src","lib","dom","ssr","router","rsc","_index"] | [] | ["name","content","charSet","meta","html","head","body","lang","h1"] |
-| typescript | 68 | 842 | 9095 | 17765 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","__tests__","react-router-architect","sessions"] | [] | ["ObjectConstructor#keys()","String","String#startsWith()","StringConstructor#raw()","JSON","Array#forEach()","JSON#parse()","Object","String#trim()"] |
-| @types.node | 43 | 333 | 2238 | 5596 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","__tests__","react-router-architect","sessions"] | [] | ["Buffer#toString()","status","stderr","\"node:path\"","path","PlatformPath","PlatformPath#join()","PlatformPath#relative()","\"node:url\""] |
-| vite | 37 | 93 | 394 | 674 | ["integration","rsc-vite","vite-7-template","vite-8-template","vite-plugin-cloudflare-template","config","typegen","vite","plugins"] | [] | ["index.d.ts","normalizePath","preview","build","local","resolvedUrls","httpServer","defineConfig","plugins"] |
+| typescript | 68 | 842 | 9095 | 17765 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","__tests__","react-router-architect","sessions"] | [] | ["String#match()","Array#forEach()","HTMLScriptElement","nonce","String","String#replace()","RegExp#test()","Record","Error"] |
+| @types.node | 43 | 333 | 2238 | 5596 | ["integration","src","vite-plugin-cloudflare-template","reporters","rsc","create-react-router","__tests__","react-router-architect","sessions"] | [] | ["String","stderr","Buffer#toString()","setTimeout","fetch","Request","Headers","promises\"","readFile"] |
+| vite | 37 | 93 | 394 | 674 | ["integration","rsc-vite","vite-7-template","vite-8-template","vite-plugin-cloudflare-template","config","typegen","vite","plugins"] | [] | ["preview","build","local","resolvedUrls","httpServer","index.d.ts","normalizePath","defineConfig","plugins"] |
 | @remix-run.react-router | 10 | 11 | 22 | 33 | ["create-react-router","react-router-architect","react-router-cloudflare","react-router-dev","react-router-express","react-router-fs-routes","react-router-node","react-router-remix-routes-option-adapter","react-router-serve"] | [] | ["createBanner","build.utils.ts"] |
 | tsdown | 10 | 11 | 110 | 123 | ["create-react-router","react-router-architect","react-router-cloudflare","react-router-dev","react-router-express","react-router-fs-routes","react-router-node","react-router-remix-routes-option-adapter","react-router-serve"] | [] | ["outDir","format","fixedExtension","entry","dts","clean","banner","index.d.mts","defineConfig"] |
 | @types.react-dom | 8 | 17 | 26 | 36 | ["src","lib","ssr","router","rsc","app"] | [] | ["hydrateRoot","client.d.ts","server.edge.d.ts","\"react\"","ReactFormState","createRoot","Root#render()","renderToReadableStream"] |
@@ -282,41 +282,41 @@ Groups by `packageId` (slashes replaced with dots) instead of `module`. Resolves
 | @types.semver | 5 | 12 | 15 | 32 | ["integration","create-react-router","cli","scripts","changes"] | [] | ["index.d.ts","version","major","ReleaseType"] |
 | pathe | 5 | 32 | 43 | 115 | ["integration","config","typegen","vite","rsc"] | [] | ["index.d.mts","_default","utils.d.mts","join"] |
 | @octokit.openapi-types | 4 | 4 | 9 | 17 | ["scripts","changes","previews","utils"] | [] | ["schemas.typeLiteral32:\"diff-entry\".typeLiteral5:status","schemas.typeLiteral32:\"diff-entry\".typeLiteral5:filename","schemas.typeLiteral32:\"pull-request\".typeLiteral57:html_url","schemas.typeLiteral32:\"pull-request\".typeLiteral57:number","schemas.typeLiteral32:\"pull-request-simple\".typeLiteral38:html_url","schemas.typeLiteral32:\"pull-request-simple\".typeLiteral38:number","schemas.typeLiteral32:\"issue-comment\".typeLiteral18:id","schemas.typeLiteral32:\"issue-comment\".typeLiteral18:body","schemas.typeLiteral32:release.typeLiteral33:html_url"] |
-| rollup | 4 | 15 | 41 | 68 | ["integration","vite","plugins","rsc"] | [] | ["AbortSignal","modules","imports","fileName","type","isEntry","PluginContext","name","output"] |
+| rollup | 4 | 15 | 41 | 68 | ["integration","vite","plugins","rsc"] | [] | ["modules","imports","fileName","type","isEntry","AbortSignal","name","id","map"] |
 | vite-tsconfig-paths | 4 | 4 | 8 | 12 | ["vite-7-template","vite-plugin-cloudflare-template","framework-vite-7","vite-plugin-cloudflare"] | [] | ["tsconfigPaths","index.d.mts"] |
 | @playwright.test | 3 | 112 | 112 | 123 | ["integration","reporters","rsc"] | [] | ["index.d.ts","reporter.d.ts"] |
 | @remix-run.node-fetch-server | 3 | 8 | 13 | 16 | ["vite","react-router-node","react-router-serve"] | [] | ["sendResponse","index.d.ts","createRequest","createRequestListener","ClientAddress"] |
-| @types.babel__generator | 3 | 11 | 19 | 26 | ["typegen","vite","rsc"] | [] | ["code","generate","index.d.ts","GeneratorResult","GeneratorOptions","map","sourceMaps","sourceFileName"] |
+| @types.babel__generator | 3 | 11 | 19 | 26 | ["typegen","vite","rsc"] | [] | ["code","GeneratorResult","GeneratorOptions","index.d.ts","generate","map","sourceMaps","sourceFileName"] |
 | @types.express | 3 | 7 | 28 | 84 | ["react-router-express","react-router-serve","middleware"] | [] | ["Response","Request","NextFunction","e","index.d.ts","static","RequestHandler"] |
 | @types.express-serve-static-core | 3 | 4 | 20 | 47 | ["react-router-express","react-router-serve","middleware"] | [] | ["Response#status()","Response#append()","protocol","originalUrl","method","hostname","Request#get()","app","Application#enabled()"] |
-| pkg-types | 3 | 7 | 21 | 23 | ["cli","config","vite"] | [] | ["readPackageJSON","index.d.mts","dependencies","PackageJson","updatePackage","sortPackage"] |
-| playwright | 3 | 114 | 1094 | 9301 | ["integration","reporters","rsc"] | [] | ["GenericAssertions#toBe()","GenericAssertions#toBeFalsy()","GenericAssertions#toEqual()","describe","expect","test","TestType#beforeAll()","TestType#afterAll()","page"] |
-| @babel.types | 2 | 16 | 1073 | 1826 | ["typegen","vite"] | [] | ["optional","index.d.ts","type","argument","value","key","properties","name","elements"] |
+| pkg-types | 3 | 7 | 21 | 23 | ["cli","config","vite"] | [] | ["dependencies","readPackageJSON","index.d.mts","PackageJson","updatePackage","sortPackage"] |
+| playwright | 3 | 114 | 1094 | 9301 | ["integration","reporters","rsc"] | [] | ["expect","describe","TestType#beforeAll()","TestType#afterAll()","page","LocatorAssertions#toBeVisible()","GenericAssertions#toBeTruthy()","GenericAssertions#toBeGreaterThan()","GenericAssertions#toBe()"] |
+| @babel.types | 2 | 16 | 1073 | 1826 | ["typegen","vite"] | [] | ["optional","type","index.d.ts","params","id","generator","body","async","declarations"] |
 | @cloudflare.vite-plugin | 2 | 2 | 4 | 6 | ["vite-plugin-cloudflare-template","vite-plugin-cloudflare"] | [] | ["cloudflare","index.d.mts"] |
 | @types.aws-lambda | 2 | 7 | 32 | 67 | ["__tests__","react-router-architect"] | [] | ["statusCode","isBase64Encoded","headers","cookies","body","APIGatewayProxyStructuredResultV2","requestContext","APIGatewayProxyEventV2","http.typeLiteral62:method"] |
 | @types.babel__core | 2 | 5 | 10 | 13 | ["cli","vite"] | [] | ["index.d.ts","transformSync","code","transformAsync","map"] |
 | @types.compression | 2 | 2 | 6 | 15 | ["react-router-serve","middleware"] | [] | ["compression","index.d.ts"] |
-| @types.lodash | 2 | 9 | 21 | 24 | ["config","vite"] | [] | ["pick.d.ts","LoDashStatic#pick()","LoDashStatic#isEqual()","LoDashStatic#omit()","LoDashStatic#cloneDeep()","omit.d.ts","isEqual.d.ts","cloneDeep.d.ts","LoDashStatic#kebabCase()"] |
+| @types.lodash | 2 | 9 | 21 | 24 | ["config","vite"] | [] | ["LoDashStatic#pick()","pick.d.ts","LoDashStatic#isEqual()","LoDashStatic#omit()","LoDashStatic#cloneDeep()","omit.d.ts","isEqual.d.ts","cloneDeep.d.ts","LoDashStatic#kebabCase()"] |
 | @types.morgan | 2 | 2 | 6 | 15 | ["react-router-serve","middleware"] | [] | ["morgan","index.d.ts"] |
 | @vitejs.plugin-react | 2 | 2 | 6 | 10 | ["rsc-vite"] | [] | ["viteReact","index.d.mts"] |
-| cookie-es | 2 | 10 | 26 | 35 | ["react-router","server-runtime"] | [] | ["CookieSerializeOptions","CookieParseOptions","splitSetCookieString","index.d.mts","serialize","parse","maxAge","expires"] |
-| dedent | 2 | 23 | 43 | 145 | ["integration","typegen"] | [] | ["dedent.d.mts","dedent"] |
-| es-module-lexer | 2 | 5 | 12 | 20 | ["vite","rsc"] | [] | ["parse","init","n","lexer.d.ts"] |
+| cookie-es | 2 | 10 | 26 | 35 | ["react-router","server-runtime"] | [] | ["CookieSerializeOptions","CookieParseOptions","serialize","parse","maxAge","expires","index.d.mts","splitSetCookieString"] |
+| dedent | 2 | 23 | 43 | 145 | ["integration","typegen"] | [] | ["dedent","dedent.d.mts"] |
+| es-module-lexer | 2 | 5 | 12 | 20 | ["vite","rsc"] | [] | ["init","parse","n","lexer.d.ts"] |
 | get-port | 2 | 28 | 56 | 111 | ["integration","rsc"] | [] | ["getPort","index.d.ts"] |
-| playwright-core | 2 | 88 | 631 | 3378 | ["integration","rsc"] | [] | ["Response#json()","Page#reload()","Page#locator()","Page#goto()","Response#status()","Page#on()","Page#getByRole()","Page","Page#goBack()"] |
+| playwright-core | 2 | 88 | 631 | 3378 | ["integration","rsc"] | [] | ["Response#headers()","Page#locator()","Page#goto()","Page#getByRole()","Page","Locator#nth()","Locator#evaluate()","Locator#count()","Locator#click()"] |
 | prettier | 2 | 3 | 5 | 10 | ["cli","scripts"] | [] | ["index.d.ts","format"] |
 | remix-utils | 2 | 4 | 6 | 6 | ["optimistic"] | [] | ["useHydrated","use-hydrated.d.ts"] |
-| @architect.functions | 1 | 2 | 8 | 12 | ["sessions"] | [] | ["ArcTable","tables.d.ts","index.d.ts","ArcTable#put()","ArcTable#get()","ArcTable#delete()","tables"] |
+| @architect.functions | 1 | 2 | 8 | 12 | ["sessions"] | [] | ["ArcTable#put()","ArcTable#get()","ArcTable#delete()","tables","index.d.ts","ArcTable","tables.d.ts"] |
 | @babel.parser | 1 | 9 | 11 | 13 | ["vite"] | [] | ["ParseResult","parse","babel-parser.d.ts"] |
 | @cloudflare.workers-types | 1 | 2 | 3 | 3 | ["react-router-cloudflare"] | [] | ["CacheStorage","index.ts"] |
 | @mdx-js.rollup | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["rollup","index.d.ts"] |
 | @octokit.request | 1 | 12 | 13 | 15 | ["utils"] | [] | ["request","index.d.ts"] |
 | @octokit.types | 1 | 6 | 6 | 9 | ["utils"] | [] | ["data"] |
-| @remix-run.route-pattern | 1 | 7 | 16 | 21 | ["router"] | [] | ["Match","descending","createMultiMatcher","MultiMatcher","specificity.d.ts","match.d.ts","MultiMatcher#typeLiteral16:add()","typeLiteral148:data","MultiMatcher#typeLiteral16:matchAll()"] |
-| @types.babel__traverse | 1 | 12 | 65 | 172 | ["vite"] | [] | ["NodePath","node","parentPath","parentKey","NodePath#isVariableDeclarator()","NodePath#isPattern()","NodePath#isImportDeclaration()","NodePath#isExportNamedDeclaration()","NodePath#get()"] |
+| @remix-run.route-pattern | 1 | 7 | 16 | 21 | ["router"] | [] | ["Match","descending","createMultiMatcher","MultiMatcher","specificity.d.ts","match.d.ts","typeLiteral148:data","MultiMatcher#typeLiteral16:matchAll()","MultiMatcher#typeLiteral16:add()"] |
+| @types.babel__traverse | 1 | 12 | 65 | 172 | ["vite"] | [] | ["node","NodePath","NodePath#remove()","parentPath","NodePath#isProgram()","parentKey","NodePath#isVariableDeclarator()","NodePath#isPattern()","NodePath#isImportDeclaration()"] |
 | @types.cross-spawn | 1 | 1 | 2 | 5 | ["rsc"] | [] | ["sync","index.d.ts"] |
 | @types.gunzip-maybe | 1 | 1 | 2 | 4 | ["create-react-router"] | [] | ["gunzip","index.d.ts"] |
-| @types.jest | 1 | 2 | 20 | 140 | ["__tests__"] | [] | ["restoreAllMocks","fn","MockedFunction","Matchers#toMatchInlineSnapshot()","Matchers#toMatch()","Matchers#toHaveProperty()","Matchers#toEqual()","Matchers#toBe()","each"] |
+| @types.jest | 1 | 2 | 20 | 140 | ["__tests__"] | [] | ["Matchers#toBe()","it","expect","describe","restoreAllMocks","fn","MockedFunction","Matchers#toMatchInlineSnapshot()","Matchers#toMatch()"] |
 | @types.jsesc | 1 | 2 | 5 | 7 | ["vite"] | [] | ["jsesc","index.d.ts"] |
 | @types.lambda-tester | 1 | 1 | 5 | 31 | ["__tests__"] | [] | ["LambdaTester#expectResolve()","LambdaTester#event()","lambdaTester","index.d.ts"] |
 | @types.prompts | 1 | 1 | 3 | 9 | ["changes"] | [] | ["index.d.ts","prompts"] |
@@ -331,7 +331,7 @@ Groups by `packageId` (slashes replaced with dots) instead of `module`. Resolves
 | p-map | 1 | 1 | 2 | 2 | ["plugins"] | [] | ["pMap","index.d.ts"] |
 | remark-frontmatter | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["remarkFrontmatter","index.d.ts"] |
 | remark-mdx-frontmatter | 1 | 1 | 2 | 3 | ["rsc-vite-7-framework"] | [] | ["remarkMdxFrontmatter","remark-mdx-frontmatter.d.ts"] |
-| sisteransi | 1 | 15 | 56 | 66 | ["create-react-router"] | [] | ["line","erase","to","hide","cursor","sisteransi.d.ts","beep","save","restore"] |
+| sisteransi | 1 | 15 | 56 | 66 | ["create-react-router"] | [] | ["erase","cursor","sisteransi.d.ts","line","to","save","restore","move","down"] |
 | sort-package-json | 1 | 2 | 3 | 3 | ["create-react-router"] | [] | ["sortPackageJsonDefault","index.d.ts"] |
 | strip-ansi | 1 | 1 | 2 | 5 | ["integration"] | [] | ["stripAnsi","index.d.ts"] |
 | tinyglobby | 1 | 2 | 3 | 3 | ["vite"] | [] | ["escapePath","index.d.mts"] |
@@ -376,42 +376,42 @@ External artifacts referenced from the highest number of distinct internal artif
 | playwright-core | 1 | 2 | 88 | 3378 |
 | get-port | 1 | 2 | 28 | 111 |
 | @types/aws-lambda | 1 | 2 | 7 | 67 |
-| @babel/types | 1 | 2 | 16 | 1826 |
-| @types/babel__core | 1 | 2 | 5 | 13 |
 | es-module-lexer | 1 | 2 | 5 | 20 |
+| @babel/types | 1 | 2 | 16 | 1826 |
 | @types/lodash | 1 | 2 | 9 | 24 |
+| @types/babel__core | 1 | 2 | 5 | 13 |
 | cookie-es | 1 | 2 | 10 | 35 |
-| @types/cross-spawn | 1 | 1 | 1 | 5 |
 | strip-ansi | 1 | 1 | 1 | 5 |
+| @types/cross-spawn | 1 | 1 | 1 | 5 |
 | sisteransi | 1 | 1 | 15 | 66 |
 | sort-package-json | 1 | 1 | 2 | 3 |
-| log-update | 1 | 1 | 1 | 3 |
 | @types/tar-fs | 1 | 1 | 1 | 15 |
 | @types/gunzip-maybe | 1 | 1 | 1 | 4 |
-| @types/lambda-tester | 1 | 1 | 1 | 31 |
-| @types/jest | 1 | 1 | 2 | 140 |
+| log-update | 1 | 1 | 1 | 3 |
 | @architect/functions | 1 | 1 | 2 | 12 |
+| @types/jest | 1 | 1 | 2 | 140 |
+| @types/lambda-tester | 1 | 1 | 1 | 31 |
 | @cloudflare/workers-types | 1 | 1 | 2 | 3 |
 | @types/babel__traverse | 1 | 1 | 12 | 172 |
-| babel-dead-code-elimination | 1 | 1 | 2 | 5 |
 | @babel/parser | 1 | 1 | 9 | 13 |
+| babel-dead-code-elimination | 1 | 1 | 2 | 5 |
 | tinyglobby | 1 | 1 | 2 | 3 |
 | @types/jsesc | 1 | 1 | 2 | 7 |
+| p-map | 1 | 1 | 1 | 2 |
 | exit-hook | 1 | 1 | 2 | 3 |
 | valibot | 1 | 1 | 2 | 27 |
 | chokidar | 1 | 1 | 2 | 12 |
-| p-map | 1 | 1 | 1 | 2 |
 | @types/source-map-support | 1 | 1 | 1 | 4 |
 | @types/send | 1 | 1 | 1 | 1 |
 | @remix-run/route-pattern | 1 | 1 | 7 | 21 |
 | remark-mdx-frontmatter | 1 | 1 | 1 | 3 |
 | remark-frontmatter | 1 | 1 | 1 | 3 |
 | @mdx-js/rollup | 1 | 1 | 1 | 3 |
+| @octokit/request | 1 | 1 | 12 | 15 |
+| @octokit/types | 1 | 1 | 6 | 9 |
+| @types/prompts | 1 | 1 | 1 | 9 |
 | typedoc | 1 | 1 | 1 | 183 |
 | fast-glob | 1 | 1 | 1 | 9 |
-| @octokit/types | 1 | 1 | 6 | 9 |
-| @octokit/request | 1 | 1 | 12 | 15 |
-| @types/prompts | 1 | 1 | 1 | 9 |
 
 #### 5.2.1 Most Spread External Artifacts - Excluding Tests
 
@@ -442,8 +442,8 @@ External artifacts referenced from the highest number of distinct internal artif
 | @types/compression | 2 | 2 | 2 | 15 |
 | remix-utils | 2 | 2 | 4 | 6 |
 | @octokit/openapi-types | 1 | 4 | 4 | 17 |
-| @playwright/test | 1 | 3 | 112 | 123 |
 | playwright | 1 | 3 | 114 | 9301 |
+| @playwright/test | 1 | 3 | 112 | 123 |
 | pkg-types | 1 | 3 | 7 | 23 |
 | @types/babel__generator | 1 | 3 | 11 | 26 |
 | playwright-core | 1 | 2 | 88 | 3378 |
@@ -457,9 +457,9 @@ External artifacts referenced from the highest number of distinct internal artif
 | @types/cross-spawn | 1 | 1 | 1 | 5 |
 | sisteransi | 1 | 1 | 15 | 66 |
 | sort-package-json | 1 | 1 | 2 | 3 |
-| log-update | 1 | 1 | 1 | 3 |
 | @types/tar-fs | 1 | 1 | 1 | 15 |
 | @types/gunzip-maybe | 1 | 1 | 1 | 4 |
+| log-update | 1 | 1 | 1 | 3 |
 | @types/aws-lambda | 1 | 1 | 6 | 25 |
 | @architect/functions | 1 | 1 | 2 | 12 |
 | @cloudflare/workers-types | 1 | 1 | 2 | 3 |
@@ -467,8 +467,8 @@ External artifacts referenced from the highest number of distinct internal artif
 | valibot | 1 | 1 | 2 | 27 |
 | chokidar | 1 | 1 | 2 | 12 |
 | @types/babel__traverse | 1 | 1 | 12 | 172 |
-| babel-dead-code-elimination | 1 | 1 | 2 | 5 |
 | @babel/parser | 1 | 1 | 9 | 13 |
+| babel-dead-code-elimination | 1 | 1 | 2 | 5 |
 | tinyglobby | 1 | 1 | 2 | 3 |
 | @types/jsesc | 1 | 1 | 2 | 7 |
 | p-map | 1 | 1 | 1 | 2 |
@@ -481,8 +481,8 @@ External artifacts referenced from the highest number of distinct internal artif
 | typedoc | 1 | 1 | 1 | 183 |
 | fast-glob | 1 | 1 | 1 | 9 |
 | @types/prompts | 1 | 1 | 1 | 9 |
-| @octokit/types | 1 | 1 | 6 | 9 |
 | @octokit/request | 1 | 1 | 12 | 15 |
+| @octokit/types | 1 | 1 | 6 | 9 |
 
 #### 5.2.2 Most Spread External Artifacts - Normalized Names
 
@@ -520,42 +520,42 @@ External artifacts referenced from the highest number of distinct internal artif
 | playwright-core | 1 | 2 | 88 | 3378 |
 | get-port | 1 | 2 | 28 | 111 |
 | @types.aws-lambda | 1 | 2 | 7 | 67 |
-| @babel.types | 1 | 2 | 16 | 1826 |
-| @types.babel__core | 1 | 2 | 5 | 13 |
 | es-module-lexer | 1 | 2 | 5 | 20 |
+| @babel.types | 1 | 2 | 16 | 1826 |
 | @types.lodash | 1 | 2 | 9 | 24 |
+| @types.babel__core | 1 | 2 | 5 | 13 |
 | cookie-es | 1 | 2 | 10 | 35 |
-| @types.cross-spawn | 1 | 1 | 1 | 5 |
 | strip-ansi | 1 | 1 | 1 | 5 |
+| @types.cross-spawn | 1 | 1 | 1 | 5 |
 | sisteransi | 1 | 1 | 15 | 66 |
 | sort-package-json | 1 | 1 | 2 | 3 |
-| log-update | 1 | 1 | 1 | 3 |
 | @types.tar-fs | 1 | 1 | 1 | 15 |
 | @types.gunzip-maybe | 1 | 1 | 1 | 4 |
-| @types.lambda-tester | 1 | 1 | 1 | 31 |
-| @types.jest | 1 | 1 | 2 | 140 |
+| log-update | 1 | 1 | 1 | 3 |
 | @architect.functions | 1 | 1 | 2 | 12 |
+| @types.jest | 1 | 1 | 2 | 140 |
+| @types.lambda-tester | 1 | 1 | 1 | 31 |
 | @cloudflare.workers-types | 1 | 1 | 2 | 3 |
 | @types.babel__traverse | 1 | 1 | 12 | 172 |
-| babel-dead-code-elimination | 1 | 1 | 2 | 5 |
 | @babel.parser | 1 | 1 | 9 | 13 |
+| babel-dead-code-elimination | 1 | 1 | 2 | 5 |
 | tinyglobby | 1 | 1 | 2 | 3 |
 | @types.jsesc | 1 | 1 | 2 | 7 |
+| p-map | 1 | 1 | 1 | 2 |
 | exit-hook | 1 | 1 | 2 | 3 |
 | valibot | 1 | 1 | 2 | 27 |
 | chokidar | 1 | 1 | 2 | 12 |
-| p-map | 1 | 1 | 1 | 2 |
 | @types.source-map-support | 1 | 1 | 1 | 4 |
 | @types.send | 1 | 1 | 1 | 1 |
 | @remix-run.route-pattern | 1 | 1 | 7 | 21 |
 | remark-mdx-frontmatter | 1 | 1 | 1 | 3 |
 | remark-frontmatter | 1 | 1 | 1 | 3 |
 | @mdx-js.rollup | 1 | 1 | 1 | 3 |
+| @octokit.request | 1 | 1 | 12 | 15 |
+| @octokit.types | 1 | 1 | 6 | 9 |
+| @types.prompts | 1 | 1 | 1 | 9 |
 | typedoc | 1 | 1 | 1 | 183 |
 | fast-glob | 1 | 1 | 1 | 9 |
-| @octokit.types | 1 | 1 | 6 | 9 |
-| @octokit.request | 1 | 1 | 12 | 15 |
-| @types.prompts | 1 | 1 | 1 | 9 |
 
 ### 5.3 External Artifact Usage per Internal Artifact (Top)
 
