@@ -24,8 +24,8 @@ strict digraph TopAuthority3 {
 	"detectPackageManager_98351"  [label = "detectPackageManager\n(0.57%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "detectPackageManager_98351" [label=4; weight=4; penwidth=0.4; color = 5];
 	"plugin_98378" -> "routes_98359" [label=240; weight=240; penwidth=0.3; color = 3]
 	"plugin_98378" -> "optimize-deps-entries_98377" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_98395" -> "plugin_98378" [label=4; weight=4; penwidth=0.3; color = 3]
 	"plugin_98395" -> "routes_98359" [label=4; weight=4; penwidth=0.3; color = 3]
 	"plugin_98395" -> "optimize-deps-entries_98377" [label=4; weight=4; penwidth=0.3; color = 3]
+	"plugin_98395" -> "plugin_98378" [label=4; weight=4; penwidth=0.3; color = 3]
 	"plugin_98378" -> "config_98341" [label=2; weight=2; penwidth=0.3; color = 3]
 }

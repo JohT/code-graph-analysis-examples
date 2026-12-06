@@ -1,6 +1,6 @@
 "fileDistanceAsFewestChangeDirectoryCommands","numberOfDependencies","numberOfDependencyUsers","numberOfDependencyProviders","examples","Source Cypher File: domains/internal-dependencies/queries/internal-dependencies/Set_file_distance_as_shortest_contains_path_for_dependencies.cypher"
 0,162,73,92,"./worker.ts uses ./index.ts,./index.ts uses ./worker.ts,./index.ts uses ./copy-template.ts,./index.ts uses ./loading-indicator.ts",""
 3,50,26,38,"./index.ts uses ./sessions/workersKVStorage.ts,./index.ts uses ./sessions/fileStorage.ts,./lib/errors.ts uses ./index.ts,./lib/context.ts uses ./index.ts",""
-4,116,44,41,"./lib/rsc/route-modules.ts uses ./dom-export.ts,./lib/rsc/server.rsc.ts uses ./dom-export.ts,./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts,./lib/router/instrumentation.ts uses ./index-react-server.ts",""
+4,116,44,41,"./lib/rsc/route-modules.ts uses ./dom-export.ts,./lib/rsc/server.rsc.ts uses ./dom-export.ts,./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts,./lib/server-runtime/cookies.ts uses ./index-react-server.ts",""
 5,51,21,19,"./lib/dom/ssr/route-discovery.ts uses ./dom-export.ts,./lib/dom/ssr/fog-of-war.ts uses ./dom-export.ts,./lib/server-runtime/sessions/memoryStorage.ts uses ./index-react-server.ts,./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts",""
 6,3,3,3,"./lib/rsc/html-stream/server.ts uses ./lib/dom/ssr/markup.ts,./vendor/turbo-stream-v2/unflatten.ts uses ./lib/router/utils.ts,./lib/server-runtime/single-fetch.ts uses ./vendor/turbo-stream-v2/turbo-stream.ts",""
