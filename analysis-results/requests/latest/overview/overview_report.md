@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-05"
-model_version: "v6.0.2"
+generated: "2026-12-06"
+model_version: "v6.0.4"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -30,16 +30,16 @@ Shows how many nodes carry each combination of labels and their share of the tot
 
 | nodeLabels | nodesWithThatLabels | nodesWithThatLabelsPercent |
 | --- | --- | --- |
-| ["Git","Commit","Log"] | 6444 | 74.1627344918863 |
-| ["Git","Author","Log"] | 821 | 9.448728277132005 |
-| ["File","Git","Log"] | 465 | 5.351593969386581 |
-| ["SCIP","SemanticCodeIndexExternalSymbol","SemanticCodeIndexExternalType"] | 310 | 3.567729312924387 |
-| ["StronglyConnectedComponent","SemanticCodeIndexInternalSymbolMembers"] | 295 | 3.395097249395788 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | 282 | 3.245482794337668 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | 41 | 0.47186097364483826 |
-| ["SCIP","File","SemanticCodeIndexInternalFile"] | 19 | 0.2186672804695592 |
-| ["SCIP","SemanticCodeIndexArtifact"] | 6 | 0.06905282541143976 |
-| ["SemanticCodeIndexInternalSymbolMembers","WeaklyConnectedComponent"] | 2 | 0.023017608470479917 |
+| ["Git","Commit","Log"] | 6444 | 73.98392652123995 |
+| ["Git","Author","Log"] | 821 | 9.425947187141217 |
+| ["File","Git","Log"] | 465 | 5.3386911595866815 |
+| ["SCIP","SemanticCodeIndexExternalSymbol","SemanticCodeIndexExternalType"] | 310 | 3.5591274397244548 |
+| ["StronglyConnectedComponent","SemanticCodeIndexInternalSymbolMembers"] | 297 | 3.409873708381171 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | 282 | 3.2376578645235363 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | 41 | 0.4707233065442021 |
+| ["SCIP","File","SemanticCodeIndexInternalFile"] | 19 | 0.21814006888633755 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexFile"] | 18 | 0.20665901262916186 |
+| ["SCIP","SemanticCodeIndexArtifact"] | 6 | 0.06888633754305395 |
 
 [Full data](./Node_label_combination_count.csv)
 
@@ -56,16 +56,16 @@ Shows the number of nodes carrying each individual label, sorted by count descen
 
 | nodeLabel | nodesWithThatLabel | nodesWithThatLabelPercent |
 | --- | --- | --- |
-| Git | 7731 | 88.97456554264012 |
-| Log | 7730 | 88.96305673840487 |
-| Commit | 6444 | 74.1627344918863 |
-| Author | 821 | 9.448728277132005 |
-| SCIP | 661 | 7.607319599493613 |
-| File | 484 | 5.57026124985614 |
-| SemanticCodeIndexInternalSymbol | 324 | 3.728852572217747 |
-| SemanticCodeIndexExternalSymbol | 310 | 3.567729312924387 |
-| SemanticCodeIndexExternalType | 310 | 3.567729312924387 |
-| SemanticCodeIndexInternalSymbolMembers | 297 | 3.4181148578662675 |
+| Git | 7731 | 88.76004592422503 |
+| Log | 7730 | 88.74856486796784 |
+| Commit | 6444 | 73.98392652123995 |
+| Author | 821 | 9.425947187141217 |
+| SCIP | 678 | 7.784156142365098 |
+| File | 484 | 5.556831228473019 |
+| SemanticCodeIndexInternalSymbol | 341 | 3.9150401836969 |
+| SemanticCodeIndexExternalSymbol | 310 | 3.5591274397244548 |
+| SemanticCodeIndexExternalType | 310 | 3.5591274397244548 |
+| SemanticCodeIndexInternalSymbolMembers | 301 | 3.455797933409874 |
 
 [Full data](./Node_label_count.csv)
 
@@ -79,16 +79,16 @@ Shows the number of relationships for each type and their share of the total rel
 
 | relationshipType | nodesWithThatRelationshipType | nodesWithThatRelationshipTypePercent |
 | --- | --- | --- |
-| CONTAINS_CHANGED | 18279 | 38.760363875400245 |
-| HAS_PARENT | 8037 | 17.042346105727432 |
-| AUTHORED | 6444 | 13.66441188320363 |
-| HAS_COMMIT | 6444 | 13.66441188320363 |
-| DEPENDS_ON | 3180 | 6.743145528955237 |
-| CONTAINS | 979 | 2.075955809071439 |
-| HAS_AUTHOR | 821 | 1.740919018639072 |
-| SIMILAR | 633 | 1.3422676477448632 |
-| IN_WEAKLY_CONNECTED_COMPONENT | 613 | 1.2998579274369686 |
-| HAS_FILE | 465 | 0.9860259971585487 |
+| CONTAINS_CHANGED | 18279 | 38.67507352474451 |
+| HAS_PARENT | 8037 | 17.004845227768023 |
+| AUTHORED | 6444 | 13.634343990013328 |
+| HAS_COMMIT | 6444 | 13.634343990013328 |
+| DEPENDS_ON | 3210 | 6.7917821551742374 |
+| CONTAINS | 1013 | 2.143325645854051 |
+| HAS_AUTHOR | 821 | 1.7370882085352177 |
+| SIMILAR | 633 | 1.3393140511605273 |
+| IN_WEAKLY_CONNECTED_COMPONENT | 617 | 1.305460931383958 |
+| HAS_FILE | 465 | 0.9838562935065486 |
 
 [Full data](./Relationship_type_count.csv)
 
@@ -112,7 +112,7 @@ Shows which node labels are connected by each relationship type, with count and 
 | ["Git","Repository"] | HAS_AUTHOR | ["Git","Author","Log"] | 821 |
 | ["Git","Repository"] | HAS_FILE | ["Git","Log"] | 465 |
 | ["SCIP","SemanticCodeIndexArtifact"] | CONTAINS | ["SCIP","SemanticCodeIndexExternalSymbol","SemanticCodeIndexExternalType"] | 310 |
-| ["StronglyConnectedComponent","SemanticCodeIndexInternalSymbolMembers"] | IN_WEAKLY_CONNECTED_COMPONENT | ["SemanticCodeIndexInternalSymbolMembers","WeaklyConnectedComponent"] | 295 |
+| ["StronglyConnectedComponent","SemanticCodeIndexInternalSymbolMembers"] | IN_WEAKLY_CONNECTED_COMPONENT | ["SemanticCodeIndexInternalSymbolMembers","WeaklyConnectedComponent"] | 297 |
 | ["Git","Log"] | HAS_NEW_NAME | ["Git","Log"] | 111 |
 
 [Full data](./Node_labels_and_their_relationships.csv)
@@ -133,7 +133,7 @@ Shows node labels present on dependency nodes — nodes that represent external 
 
 | sourceLabels | targetLabels | numberOfNodes | percentageOfTotalNodes |
 | --- | --- | --- | --- |
-| StronglyConnectedComponent,SemanticCodeIndexInternalSymbolMembers | StronglyConnectedComponent,SemanticCodeIndexInternalSymbolMembers | 883 | 10.16 |
+| StronglyConnectedComponent,SemanticCodeIndexInternalSymbolMembers | StronglyConnectedComponent,SemanticCodeIndexInternalSymbolMembers | 883 | 10.14 |
 | SCIP,File,SemanticCodeIndexInternalFile | SCIP,File,SemanticCodeIndexInternalFile | 67 | 0.77 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 34 | 0.39 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 33 | 0.38 |
@@ -186,7 +186,7 @@ Overview of SCIP-indexed code: number of artifacts, modules, internal types, ext
 
 | nodeCount | relationshipCount | artifactCount | moduleCount | internalTypeCount | functionCount | variableCount | externalTypeCount | totalReferenceCount |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 8689 | 47159 | 6 | 1 | 42 | 0 | 0 | 310 | 3240 |
+| 8710 | 47263 | 6 | 1 | 59 | 0 | 0 | 310 | 3277 |
 
 [Full data](./Overview_size_for_Scip.csv)
 

@@ -16,7 +16,7 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Analyzed Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- |
-| 660 | 10 | 10 | 0 |
+| 677 | 10 | 10 | 0 |
 
 ### 1.2 Overview of Analyzed Structures
 
@@ -26,9 +26,9 @@ The goal is to identify code that plays a distinctive structural role — such a
 | SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass | 41 | 4 | 3 | 0 |
 | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 310 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalFile | 19 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexFile | 18 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexArtifact | 6 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexModule | 1 | 0 | 0 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexFile | 1 | 0 | 0 | 0 |
 
 ### 1.3 Overview Charts
 

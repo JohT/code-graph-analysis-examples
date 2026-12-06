@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-05"
-model_version: "v6.0.2"
+generated: "2026-12-06"
+model_version: "v6.0.4"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -50,23 +50,23 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | articleRankScore |
 | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | str | 2.9218663717308866 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest | 1.0650507640806937 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Response | 0.9138578990658722 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | RequestException | 0.7347824290216571 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HookType.HookType | 0.5245861824693483 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | bytes | 0.5142510129823521 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | CaseInsensitiveDict | 0.5091499625589475 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | RequestsCookieJar | 0.5045063115603676 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | url | 0.4715620003894556 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | UriType | 0.46963653657909205 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | str | 2.930653483332778 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest | 1.0684996957276975 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Response | 0.9165137185264629 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | RequestException | 0.7378502394347916 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HookType.HookType | 0.5262708167737729 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | bytes | 0.5154313739396577 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | CaseInsensitiveDict | 0.5104742426796743 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | RequestsCookieJar | 0.5059268256309063 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | url | 0.47233855109263945 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | UriType | 0.4704353809950153 |
 
 ### 2.3 Top Nodes by Betweenness Centrality
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | RequestException | 5742.6238095238095 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | Request | 5481.9793650793645 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | Request | 5481.979365079364 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Response | 3956.249999999999 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare() | 3553.1000000000017 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#request() | 2216.2666666666664 |
@@ -86,16 +86,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 4 | 69 |
-| 7 | 56 |
-| 2 | 52 |
-| 3 | 44 |
-| 1 | 34 |
-| 5 | 26 |
-| 6 | 21 |
-| 0 | 10 |
-| 9 | 5 |
-| 8 | 1 |
+| 2 | 60 |
+| 9 | 56 |
+| 4 | 45 |
+| 1 | 39 |
+| 3 | 32 |
+| 5 | 27 |
+| 6 | 26 |
+| 7 | 14 |
+| 0 | 13 |
+| 11 | 5 |
 
 ### 3.2 Strongly Connected Components (SCC)
 
@@ -103,7 +103,7 @@ Components with more than one member = circular dependencies.
 
 | componentId | componentSize |
 | --- | --- |
-| 118 | 23 |
+| 119 | 23 |
 | 2 | 2 |
 | 5 | 1 |
 | 4 | 1 |
@@ -122,6 +122,8 @@ Weakly connected components identify isolated clusters of code units.
 | --- | --- |
 | 0 | 317 |
 | 1 | 1 |
+| 2 | 1 |
+| 3 | 1 |
 
 ### 3.4 Local Clustering Coefficient
 

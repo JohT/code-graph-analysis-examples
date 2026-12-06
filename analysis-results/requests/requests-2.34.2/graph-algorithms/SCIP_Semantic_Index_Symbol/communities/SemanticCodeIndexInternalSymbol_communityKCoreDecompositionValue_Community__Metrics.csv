@@ -1,5 +1,5 @@
 "communityId","conductance","modularity","memberCount","someMemberNamesShort","someMemberNames","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_9_Community_Metrics.cypher"
-0,0,0,1,"certs.py","certs.py",""
+0,0,0,3,"_types.py,certs.py,structures.py","_types.py,certs.py,structures.py",""
 1,0.9411764705882353,0.0006105936110844682,23,"__all__,__init__:,__author__,__author_email__,__build__,__cake__,__copyright__,__description__,__license__","__all__,__init__:,__author__,__author_email__,__build__,__cake__,__copyright__,__description__,__license__",""
 2,0.7860082304526749,0.011331557972854287,71,"_check_cryptography,check_compatibility,__version__,to_native_string().(encoding),unicode_is_ascii,CookiesType,EncodableDataType,HooksType,_ValidatedRequest","_check_cryptography,check_compatibility,__version__,to_native_string().(encoding),unicode_is_ascii,CookiesType,EncodableDataType,HooksType,_ValidatedRequest",""
 3,0.8441558441558441,0.004134985070547384,70,"HEADER_VALIDATORS,_HEADER_VALIDATORS_BYTE,_HEADER_VALIDATORS_STR,BodyType,HeadersType,KVDataType,RawDataType,SupportsItems,BaseAdapter","HEADER_VALIDATORS,_HEADER_VALIDATORS_BYTE,_HEADER_VALIDATORS_STR,BodyType,HeadersType,KVDataType,RawDataType,SupportsItems,BaseAdapter",""

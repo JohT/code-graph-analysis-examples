@@ -1,7 +1,7 @@
 ---
 title: "External Dependencies Report"
-generated: "2026-12-05"
-model_version: "v6.0.2"
+generated: "2026-12-06"
+model_version: "v6.0.4"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -123,21 +123,21 @@ External artifacts ranked by the number of distinct internal caller modules.
 
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| certifi | 1 | 2 | 3 | 4 | ["requests"] | [] | ["where","__init__:"] |
+| certifi | 1 | 2 | 3 | 4 | ["requests"] | [] | ["__init__:","where"] |
 | charset-normalizer | 1 | 4 | 6 | 10 | ["requests"] | [] | ["__init__:","__version__"] |
 | idna | 1 | 3 | 5 | 7 | ["requests"] | [] | ["__init__:","encode().(uts46)","encode"] |
-| python-stdlib | 1 | 220 | 1105 | 1806 | ["requests"] | [] | ["overload","Any","object","getattr","bytes","bool","Unpack","__init__:","cast"] |
-| urllib3 | 1 | 23 | 125 | 150 | ["requests"] | [] | ["SSLError","ReadTimeoutError","ProtocolError","DecodeError","__init__:","parse_url","Timeout","Retry","proxy_from_url"] |
+| python-stdlib | 1 | 222 | 1135 | 1843 | ["requests"] | [] | ["overload","Any","type","super","str","dict#get()","dict#__init__()","dict","__name__"] |
+| urllib3 | 1 | 23 | 125 | 150 | ["requests"] | [] | ["__init__:","parse_url","encode_multipart_formdata","RequestField","SSLError","ReadTimeoutError","ProtocolError","LocationParseError","DecodeError"] |
 
 #### 5.1.1 Most Used External Artifacts - Excluding Tests
 
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| certifi | 1 | 2 | 3 | 4 | ["requests"] | [] | ["where","__init__:"] |
+| certifi | 1 | 2 | 3 | 4 | ["requests"] | [] | ["__init__:","where"] |
 | charset-normalizer | 1 | 4 | 6 | 10 | ["requests"] | [] | ["__init__:","__version__"] |
 | idna | 1 | 3 | 5 | 7 | ["requests"] | [] | ["__init__:","encode().(uts46)","encode"] |
-| python-stdlib | 1 | 220 | 1105 | 1806 | ["requests"] | [] | ["overload","Any","object","getattr","bytes","bool","Unpack","__init__:","cast"] |
-| urllib3 | 1 | 23 | 125 | 150 | ["requests"] | [] | ["SSLError","ReadTimeoutError","ProtocolError","DecodeError","__init__:","parse_url","Timeout","Retry","proxy_from_url"] |
+| python-stdlib | 1 | 222 | 1135 | 1843 | ["requests"] | [] | ["overload","Any","type","super","str","dict#get()","dict#__init__()","dict","__name__"] |
+| urllib3 | 1 | 23 | 125 | 150 | ["requests"] | [] | ["__init__:","parse_url","encode_multipart_formdata","RequestField","SSLError","ReadTimeoutError","ProtocolError","LocationParseError","DecodeError"] |
 
 #### 5.1.2 Most Used External Artifacts - Normalized Names
 
@@ -145,11 +145,11 @@ Groups by `packageId` (slashes replaced with dots) instead of `module`. Resolves
 
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| certifi | 1 | 2 | 3 | 4 | ["requests"] | [] | ["where","__init__:"] |
+| certifi | 1 | 2 | 3 | 4 | ["requests"] | [] | ["__init__:","where"] |
 | charset-normalizer | 1 | 4 | 6 | 10 | ["requests"] | [] | ["__init__:","__version__"] |
 | idna | 1 | 3 | 5 | 7 | ["requests"] | [] | ["__init__:","encode().(uts46)","encode"] |
-| python-stdlib | 1 | 220 | 1105 | 1806 | ["requests"] | [] | ["overload","Any","object","getattr","bytes","bool","Unpack","__init__:","cast"] |
-| urllib3 | 1 | 23 | 125 | 150 | ["requests"] | [] | ["SSLError","ReadTimeoutError","ProtocolError","DecodeError","__init__:","parse_url","Timeout","Retry","proxy_from_url"] |
+| python-stdlib | 1 | 222 | 1135 | 1843 | ["requests"] | [] | ["overload","Any","type","super","str","dict#get()","dict#__init__()","dict","__name__"] |
+| urllib3 | 1 | 23 | 125 | 150 | ["requests"] | [] | ["__init__:","parse_url","encode_multipart_formdata","RequestField","SSLError","ReadTimeoutError","ProtocolError","LocationParseError","DecodeError"] |
 
 ### 5.2 Most Spread External Artifacts
 
@@ -157,31 +157,31 @@ External artifacts referenced from the highest number of distinct internal artif
 
 | externalArtifactName | numberOfInternalArtifacts | sumNumberOfModules | sumNumberOfSymbols | sumReferenceCount |
 | --- | --- | --- | --- | --- |
-| python-stdlib | 1 | 1 | 220 | 1806 |
+| python-stdlib | 1 | 1 | 222 | 1843 |
 | urllib3 | 1 | 1 | 23 | 150 |
 | idna | 1 | 1 | 3 | 7 |
-| certifi | 1 | 1 | 2 | 4 |
 | charset-normalizer | 1 | 1 | 4 | 10 |
+| certifi | 1 | 1 | 2 | 4 |
 
 #### 5.2.1 Most Spread External Artifacts - Excluding Tests
 
 | externalArtifactName | numberOfInternalArtifacts | sumNumberOfModules | sumNumberOfSymbols | sumReferenceCount |
 | --- | --- | --- | --- | --- |
-| python-stdlib | 1 | 1 | 220 | 1806 |
+| python-stdlib | 1 | 1 | 222 | 1843 |
 | urllib3 | 1 | 1 | 23 | 150 |
 | idna | 1 | 1 | 3 | 7 |
-| certifi | 1 | 1 | 2 | 4 |
 | charset-normalizer | 1 | 1 | 4 | 10 |
+| certifi | 1 | 1 | 2 | 4 |
 
 #### 5.2.2 Most Spread External Artifacts - Normalized Names
 
 | externalArtifactName | numberOfInternalArtifacts | sumNumberOfModules | sumNumberOfSymbols | sumReferenceCount |
 | --- | --- | --- | --- | --- |
-| python-stdlib | 1 | 1 | 220 | 1806 |
+| python-stdlib | 1 | 1 | 222 | 1843 |
 | urllib3 | 1 | 1 | 23 | 150 |
 | idna | 1 | 1 | 3 | 7 |
-| certifi | 1 | 1 | 2 | 4 |
 | charset-normalizer | 1 | 1 | 4 | 10 |
+| certifi | 1 | 1 | 2 | 4 |
 
 ### 5.3 External Artifact Usage per Internal Artifact (Top)
 
@@ -197,7 +197,7 @@ Internal modules ranked by the number of distinct external artifacts they depend
 
 | internalModuleName | internalArtifactName | numberOfExternalArtifacts | numberOfExternalTypes | totalReferenceCount |
 | --- | --- | --- | --- | --- |
-| requests | requests | 5 | 309 | 1977 |
+| requests | requests | 5 | 310 | 2014 |
 
 ### 5.5 SCIP Charts
 

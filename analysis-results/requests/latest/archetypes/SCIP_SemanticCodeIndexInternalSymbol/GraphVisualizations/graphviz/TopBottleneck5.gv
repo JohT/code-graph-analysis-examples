@@ -14,83 +14,83 @@ strict digraph TopBottleneck5 {
 
 	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bottleneck\nSession#request()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #5\nSession#request()"];
-	"Session#delete()_787"  [label = "Session#delete()\n(0.0)"; penwidth = 2; ]; "Session#delete()_787" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#get()_788"  [label = "Session#get()\n(0.0)"; penwidth = 2; ]; "Session#get()_788" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#head()_790"  [label = "Session#head()\n(0.0)"; penwidth = 2; ]; "Session#head()_790" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#options()_793"  [label = "Session#options()\n(0.0)"; penwidth = 2; ]; "Session#options()_793" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#patch()_794"  [label = "Session#patch()\n(0.0)"; penwidth = 2; ]; "Session#patch()_794" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#post()_795"  [label = "Session#post()\n(0.0)"; penwidth = 2; ]; "Session#post()_795" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#put()_797"  [label = "Session#put()\n(0.0)"; penwidth = 2; ]; "Session#put()_797" -> central [label=1; weight=1; penwidth=0.7];
-	"request_625"  [label = "request\n(1132.14)"; penwidth = 2; ]; "request_625" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#request().(url)_800"  [label = "Session#request().(url)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#request().(url)_800" [label=4; weight=4; penwidth=1.7; color = 5];
-	"AuthType_568"  [label = "AuthType\n(193.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "AuthType_568" [label=1; weight=1; penwidth=0.7; color = 5];
-	"CertType_571"  [label = "CertType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "CertType_571" [label=1; weight=1; penwidth=0.7; color = 5];
-	"DataType_574"  [label = "DataType\n(95.87)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataType_574" [label=1; weight=1; penwidth=0.7; color = 5];
-	"FilesType_576"  [label = "FilesType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FilesType_576" [label=1; weight=1; penwidth=0.7; color = 5];
-	"HeadersType_578"  [label = "HeadersType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HeadersType_578" [label=1; weight=1; penwidth=0.7; color = 5];
-	"HooksInputType.HooksInputType_580"  [label = "HooksInputType.HooksInputType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HooksInputType.HooksInputType_580" [label=1; weight=1; penwidth=0.7; color = 5];
-	"JsonType_582"  [label = "JsonType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "JsonType_582" [label=1; weight=1; penwidth=0.7; color = 5];
-	"ParamsType_584"  [label = "ParamsType\n(69.66)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ParamsType_584" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request_721"  [label = "Request\n(5481.98)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Request_721" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(auth)_723"  [label = "Request#__init__().(auth)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(auth)_723" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(cookies)_724"  [label = "Request#__init__().(cookies)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(cookies)_724" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(data)_725"  [label = "Request#__init__().(data)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(data)_725" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(files)_726"  [label = "Request#__init__().(files)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(files)_726" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(headers)_727"  [label = "Request#__init__().(headers)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(headers)_727" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(hooks)_728"  [label = "Request#__init__().(hooks)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(hooks)_728" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(json)_729"  [label = "Request#__init__().(json)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(json)_729" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(method)_730"  [label = "Request#__init__().(method)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(method)_730" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(params)_731"  [label = "Request#__init__().(params)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(params)_731" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request#__init__().(url)_732"  [label = "Request#__init__().(url)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(url)_732" [label=1; weight=1; penwidth=0.7; color = 5];
-	"RequestsCookieJar_659"  [label = "RequestsCookieJar\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RequestsCookieJar_659" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Response_739"  [label = "Response\n(3956.25)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Response_739" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Session#merge_environment_settings()_791"  [label = "Session#merge_environment_settings()\n(99.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#merge_environment_settings()_791" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Session#prepare_request()_796"  [label = "Session#prepare_request()\n(579.97)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#prepare_request()_796" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Session#request().(method)_799"  [label = "Session#request().(method)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#request().(method)_799" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Session#send()_801"  [label = "Session#send()\n(702.93)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#send()_801" [label=1; weight=1; penwidth=0.7; color = 5];
-	"TimeoutType_592"  [label = "TimeoutType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "TimeoutType_592" [label=1; weight=1; penwidth=0.7; color = 5];
-	"UriType_593"  [label = "UriType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "UriType_593" [label=1; weight=1; penwidth=0.7; color = 5];
-	"VerifyType_594"  [label = "VerifyType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "VerifyType_594" [label=1; weight=1; penwidth=0.7; color = 5];
-	"is_prepared_597"  [label = "is_prepared\n(426.57)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "is_prepared_597" [label=1; weight=1; penwidth=0.7; color = 5];
-	"url_778"  [label = "url\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "url_778" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request_721" -> "AuthType_568" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Request_721" -> "DataType_574" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Request_721" -> "FilesType_576" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Request_721" -> "JsonType_582" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Request_721" -> "ParamsType_584" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Request_721" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Request_721" -> "RequestsCookieJar_659" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Response_739" -> "RequestsCookieJar_659" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#delete()_787" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#delete()_787" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#get()_788" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#get()_788" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#get()_788" -> "ParamsType_584" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#head()_790" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#head()_790" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#merge_environment_settings()_791" -> "VerifyType_594" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#merge_environment_settings()_791" -> "CertType_571" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#options()_793" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#options()_793" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#patch()_794" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#patch()_794" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#patch()_794" -> "DataType_574" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#post()_795" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#post()_795" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#post()_795" -> "JsonType_582" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#post()_795" -> "DataType_574" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#prepare_request()_796" -> "Request_721" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#prepare_request()_796" -> "RequestsCookieJar_659" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#put()_797" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#put()_797" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#put()_797" -> "DataType_574" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_801" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_801" -> "Request_721" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_801" -> "url_778" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_801" -> "is_prepared_597" [label=1; weight=1; penwidth=0.3; color = 3]
-	"is_prepared_597" -> "url_778" [label=1; weight=1; penwidth=0.3; color = 3]
-	"request_625" -> "Session#request().(url)_800" [label=1; weight=1; penwidth=0.3; color = 3]
-	"request_625" -> "Session#request().(method)_799" [label=1; weight=1; penwidth=0.3; color = 3]
-	"request_625" -> "Response_739" [label=1; weight=1; penwidth=0.3; color = 3]
-	"request_625" -> "UriType_593" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#delete()_800"  [label = "Session#delete()\n(0.0)"; penwidth = 2; ]; "Session#delete()_800" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#get()_801"  [label = "Session#get()\n(0.0)"; penwidth = 2; ]; "Session#get()_801" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#head()_803"  [label = "Session#head()\n(0.0)"; penwidth = 2; ]; "Session#head()_803" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#options()_806"  [label = "Session#options()\n(0.0)"; penwidth = 2; ]; "Session#options()_806" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#patch()_807"  [label = "Session#patch()\n(0.0)"; penwidth = 2; ]; "Session#patch()_807" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#post()_808"  [label = "Session#post()\n(0.0)"; penwidth = 2; ]; "Session#post()_808" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#put()_810"  [label = "Session#put()\n(0.0)"; penwidth = 2; ]; "Session#put()_810" -> central [label=1; weight=1; penwidth=0.7];
+	"request_630"  [label = "request\n(1132.14)"; penwidth = 2; ]; "request_630" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#request().(url)_813"  [label = "Session#request().(url)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#request().(url)_813" [label=4; weight=4; penwidth=1.7; color = 5];
+	"AuthType_570"  [label = "AuthType\n(193.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "AuthType_570" [label=1; weight=1; penwidth=0.7; color = 5];
+	"CertType_573"  [label = "CertType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "CertType_573" [label=1; weight=1; penwidth=0.7; color = 5];
+	"DataType_576"  [label = "DataType\n(95.87)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataType_576" [label=1; weight=1; penwidth=0.7; color = 5];
+	"FilesType_578"  [label = "FilesType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FilesType_578" [label=1; weight=1; penwidth=0.7; color = 5];
+	"HeadersType_580"  [label = "HeadersType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HeadersType_580" [label=1; weight=1; penwidth=0.7; color = 5];
+	"HooksInputType.HooksInputType_582"  [label = "HooksInputType.HooksInputType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HooksInputType.HooksInputType_582" [label=1; weight=1; penwidth=0.7; color = 5];
+	"JsonType_584"  [label = "JsonType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "JsonType_584" [label=1; weight=1; penwidth=0.7; color = 5];
+	"ParamsType_586"  [label = "ParamsType\n(69.66)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ParamsType_586" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request_732"  [label = "Request\n(5481.98)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Request_732" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(auth)_734"  [label = "Request#__init__().(auth)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(auth)_734" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(cookies)_735"  [label = "Request#__init__().(cookies)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(cookies)_735" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(data)_736"  [label = "Request#__init__().(data)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(data)_736" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(files)_737"  [label = "Request#__init__().(files)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(files)_737" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(headers)_738"  [label = "Request#__init__().(headers)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(headers)_738" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(hooks)_739"  [label = "Request#__init__().(hooks)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(hooks)_739" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(json)_740"  [label = "Request#__init__().(json)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(json)_740" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(method)_741"  [label = "Request#__init__().(method)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(method)_741" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(params)_742"  [label = "Request#__init__().(params)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(params)_742" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request#__init__().(url)_743"  [label = "Request#__init__().(url)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#__init__().(url)_743" [label=1; weight=1; penwidth=0.7; color = 5];
+	"RequestsCookieJar_666"  [label = "RequestsCookieJar\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Response_750"  [label = "Response\n(3956.25)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Response_750" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Session#merge_environment_settings()_804"  [label = "Session#merge_environment_settings()\n(99.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#merge_environment_settings()_804" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Session#prepare_request()_809"  [label = "Session#prepare_request()\n(579.97)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#prepare_request()_809" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Session#request().(method)_812"  [label = "Session#request().(method)\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#request().(method)_812" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Session#send()_814"  [label = "Session#send()\n(702.93)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Session#send()_814" [label=1; weight=1; penwidth=0.7; color = 5];
+	"TimeoutType_594"  [label = "TimeoutType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "TimeoutType_594" [label=1; weight=1; penwidth=0.7; color = 5];
+	"UriType_595"  [label = "UriType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "UriType_595" [label=1; weight=1; penwidth=0.7; color = 5];
+	"VerifyType_596"  [label = "VerifyType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "VerifyType_596" [label=1; weight=1; penwidth=0.7; color = 5];
+	"is_prepared_600"  [label = "is_prepared\n(426.57)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "is_prepared_600" [label=1; weight=1; penwidth=0.7; color = 5];
+	"url_790"  [label = "url\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "url_790" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request_732" -> "AuthType_570" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_732" -> "DataType_576" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_732" -> "FilesType_578" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_732" -> "JsonType_584" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_732" -> "ParamsType_586" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_732" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Request_732" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Response_750" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#delete()_800" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#delete()_800" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#get()_801" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#get()_801" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#get()_801" -> "ParamsType_586" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#head()_803" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#head()_803" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#merge_environment_settings()_804" -> "VerifyType_596" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#merge_environment_settings()_804" -> "CertType_573" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#options()_806" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#options()_806" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#patch()_807" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#patch()_807" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#patch()_807" -> "DataType_576" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#post()_808" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#post()_808" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#post()_808" -> "JsonType_584" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#post()_808" -> "DataType_576" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_809" -> "Request_732" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#prepare_request()_809" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#put()_810" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#put()_810" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#put()_810" -> "DataType_576" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "Request_732" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "url_790" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "is_prepared_600" [label=1; weight=1; penwidth=0.3; color = 3]
+	"is_prepared_600" -> "url_790" [label=1; weight=1; penwidth=0.3; color = 3]
+	"request_630" -> "Session#request().(url)_813" [label=1; weight=1; penwidth=0.3; color = 3]
+	"request_630" -> "Session#request().(method)_812" [label=1; weight=1; penwidth=0.3; color = 3]
+	"request_630" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
+	"request_630" -> "UriType_595" [label=1; weight=1; penwidth=0.3; color = 3]
 }

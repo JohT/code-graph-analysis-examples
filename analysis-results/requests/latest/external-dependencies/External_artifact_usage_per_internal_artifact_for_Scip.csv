@@ -1,6 +1,6 @@
 "internalArtifactName","externalArtifactName","numberOfModules","numberOfSymbols","totalReferenceCount","Source Cypher File: domains/external-dependencies/queries/External_artifact_usage_per_internal_artifact_for_Scip.cypher"
-"requests","python-stdlib",1,220,1806,""
+"requests","python-stdlib",1,222,1843,""
 "requests","urllib3",1,23,150,""
 "requests","idna",1,3,7,""
-"requests","certifi",1,2,4,""
 "requests","charset-normalizer",1,4,10,""
+"requests","certifi",1,2,4,""

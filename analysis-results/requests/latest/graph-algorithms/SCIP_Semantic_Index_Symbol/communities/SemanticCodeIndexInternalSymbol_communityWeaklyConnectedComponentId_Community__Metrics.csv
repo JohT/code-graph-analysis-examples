@@ -1,3 +1,5 @@
 "communityId","conductance","modularity","memberCount","someMemberNamesShort","someMemberNames","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_9_Community_Metrics.cypher"
 0,0,0,295,"__all__,__init__:,_check_cryptography,_check_cryptography().(cryptography_version),check_compatibility,__author__,__author_email__,__build__,__cake__","__all__,__init__:,_check_cryptography,_check_cryptography().(cryptography_version),check_compatibility,__author__,__author_email__,__build__,__cake__",""
-1,0,0,1,"certs.py","certs.py",""
+1,0,0,1,"_types.py","_types.py",""
+2,0,0,1,"certs.py","certs.py",""
+3,0,0,1,"structures.py","structures.py",""

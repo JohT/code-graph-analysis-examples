@@ -12,9 +12,21 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nLookupDict#__init__().(name)\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nLookupDict#__init__().(name)"];
-	"LookupDict_817" [label = "LookupDict"; ]; "LookupDict_817" -> central [label=1; weight=1; penwidth=0.7];
-	"codes.codes_814" [label = "codes.codes"; ]; "codes.codes_814" -> central [label=1; weight=1; penwidth=0.7];
-	"codes.codes_814" -> "LookupDict_817" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nSession\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nSession"];
+	"session_825" [label = "session"; ]; "session_825" -> central [label=2; weight=2; penwidth=1.0];
+	"_check_cryptography().(cryptography_version)_550" [label = "_check_cryptography().(cryptography_version)"; ]; "_check_cryptography().(cryptography_version)_550" -> central [label=1; weight=1; penwidth=0.7];
+	"request_630" [label = "request"; ]; "request_630" -> central [label=1; weight=1; penwidth=0.7];
+	"AuthType_570" [label = "AuthType"; color = 5; fillcolor = 1; ]; central -> "AuthType_570" [label=1; weight=1; penwidth=0.7; color = 5];
+	"BaseAdapter_602" [label = "BaseAdapter"; color = 5; fillcolor = 1; ]; central -> "BaseAdapter_602" [label=1; weight=1; penwidth=0.7; color = 5];
+	"CaseInsensitiveDict_830" [label = "CaseInsensitiveDict"; color = 5; fillcolor = 1; ]; central -> "CaseInsensitiveDict_830" [label=1; weight=1; penwidth=0.7; color = 5];
+	"CertType_573" [label = "CertType"; color = 5; fillcolor = 1; ]; central -> "CertType_573" [label=1; weight=1; penwidth=0.7; color = 5];
+	"HookType.HookType_581" [label = "HookType.HookType"; color = 5; fillcolor = 1; ]; central -> "HookType.HookType_581" [label=1; weight=1; penwidth=0.7; color = 5];
+	"RequestsCookieJar_666" [label = "RequestsCookieJar"; color = 5; fillcolor = 1; ]; central -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Session#close()_799" [label = "Session#close()"; color = 5; fillcolor = 1; ]; central -> "Session#close()_799" [label=1; weight=1; penwidth=0.7; color = 5];
+	"SessionRedirectMixin_815" [label = "SessionRedirectMixin"; color = 5; fillcolor = 1; ]; central -> "SessionRedirectMixin_815" [label=1; weight=1; penwidth=0.7; color = 5];
+	"VerifyType_596" [label = "VerifyType"; color = 5; fillcolor = 1; ]; central -> "VerifyType_596" [label=1; weight=1; penwidth=0.7; color = 5];
+	"SessionRedirectMixin_815" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "session_825" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "request_630" [label=1; weight=1; penwidth=0.3; color = 3]
 }
