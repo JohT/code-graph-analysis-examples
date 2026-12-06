@@ -7,7 +7,7 @@
 "org.axonframework.common.Assert: void isTrue(boolean,java.util.function.Supplier)","isTrue","centralityArticleRank",1.0752192598299681,""
 "org.axonframework.modelling.entity.annotation.AnnotatedEntityMetamodel: java.lang.Class getExpectedRepresentation(org.axonframework.messaging.core.QualifiedName)","getExpectedRepresentation","centralityArticleRank",0.9717760646368383,""
 "org.axonframework.common.ObjectUtils: java.lang.Class nullSafeTypeOf(java.lang.Object)","nullSafeTypeOf","centralityArticleRank",0.9093980303338095,""
-"org.axonframework.common.configuration.DecoratorDefinition: org.axonframework.common.configuration.DecoratorDefinition$PartialDecoratorDefinition forType(java.lang.Class)","forType","centralityArticleRank",0.8885283935627376,""
+"org.axonframework.common.configuration.DecoratorDefinition: org.axonframework.common.configuration.DecoratorDefinition$PartialDecoratorDefinition forType(java.lang.Class)","forType","centralityArticleRank",0.8885283935627375,""
 "org.axonframework.messaging.eventhandling.processing.streaming.token.WrappedToken: java.util.Optional unwrap(org.axonframework.messaging.eventhandling.processing.streaming.token.TrackingToken,java.lang.Class)","unwrap","centralityArticleRank",0.7029021483938579,""
 "org.axonframework.common.ExceptionUtils: boolean isExplicitlyNonTransient(java.lang.Throwable)","isExplicitlyNonTransient","centralityArticleRank",0.6832128908479753,""
 "org.axonframework.messaging.tracing.SpanScope: org.axonframework.messaging.core.unitofwork.ProcessingContext addToContext(org.axonframework.messaging.core.unitofwork.ProcessingContext,org.axonframework.messaging.tracing.SpanScope)","addToContext","centralityArticleRank",0.6398089014475511,""

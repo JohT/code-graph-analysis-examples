@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-04"
-model_version: "v6.0.2"
+generated: "2026-12-06"
+model_version: "v6.0.4"
 dataset: "AxonFramework-5.4.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -30,16 +30,16 @@ Shows how many nodes carry each combination of labels and their share of the tot
 
 | nodeLabels | nodesWithThatLabels | nodesWithThatLabelsPercent |
 | --- | --- | --- |
-| ["Git","Update","Change"] | 331998 | 50.24327273332617 |
-| ["Git","Change","Create"] | 125936 | 19.058659374285885 |
-| ["Git","Change","Delete"] | 76228 | 11.536045981951661 |
-| ["Git","Change","Rename"] | 29095 | 4.403122971150805 |
-| ["File","Git"] | 19826 | 3.000388933701181 |
-| ["Commit","Git"] | 19382 | 2.9331957183998933 |
-| ["Java","ByteCode","Parameter"] | 11199 | 1.6948126535115264 |
-| ["Java","ByteCode","Member","Method"] | 10299 | 1.558610190062971 |
-| ["Java","ByteCode","Bound"] | 7584 | 1.1477327586598283 |
-| ["Java","ByteCode","ParameterizedType","Bound"] | 5871 | 0.8884940698960776 |
+| ["Git","Update","Change"] | 331998 | 50.243196697246596 |
+| ["Git","Change","Create"] | 125936 | 19.058630531703347 |
+| ["Git","Change","Delete"] | 76228 | 11.536028523779402 |
+| ["Git","Change","Rename"] | 29095 | 4.403116307647605 |
+| ["File","Git"] | 19826 | 3.0003843930373404 |
+| ["Commit","Git"] | 19382 | 2.933191279423471 |
+| ["Java","ByteCode","Parameter"] | 11199 | 1.6948100886525361 |
+| ["Java","ByteCode","Member","Method"] | 10299 | 1.5586078313271245 |
+| ["Java","ByteCode","Bound"] | 7584 | 1.1477310217288001 |
+| ["Java","ByteCode","ParameterizedType","Bound"] | 5871 | 0.8884927252861003 |
 
 [Full data](./Node_label_combination_count.csv)
 
@@ -56,16 +56,16 @@ Shows the number of nodes carrying each individual label, sorted by count descen
 
 | nodeLabel | nodesWithThatLabel | nodesWithThatLabelPercent |
 | --- | --- | --- |
-| Git | 604814 | 91.53017414241631 |
-| Change | 564860 | 85.48369278172345 |
-| Update | 331998 | 50.24327273332617 |
-| Create | 125936 | 19.058659374285885 |
-| Delete | 76228 | 11.536045981951661 |
-| Java | 49443 | 7.482509333652149 |
-| ByteCode | 49214 | 7.447853373508015 |
-| Rename | 29095 | 4.403122971150805 |
-| File | 23390 | 3.539750688957461 |
-| Commit | 19382 | 2.9331957183998933 |
+| Git | 604814 | 91.53003562445708 |
+| Change | 564860 | 85.48356341425766 |
+| Update | 331998 | 50.243196697246596 |
+| Create | 125936 | 19.058630531703347 |
+| Delete | 76228 | 11.536028523779402 |
+| Java | 49444 | 7.482649345775156 |
+| ByteCode | 49215 | 7.447993438077914 |
+| Rename | 29095 | 4.403116307647605 |
+| File | 23390 | 3.5397453320459698 |
+| Commit | 19382 | 2.933191279423471 |
 
 [Full data](./Node_label_count.csv)
 
@@ -79,16 +79,16 @@ Shows the number of relationships for each type and their share of the total rel
 
 | relationshipType | nodesWithThatRelationshipType | nodesWithThatRelationshipTypePercent |
 | --- | --- | --- |
-| CONTAINS_CHANGE | 564860 | 27.43935613744647 |
-| MODIFIES | 564860 | 27.43935613744647 |
-| UPDATES | 331998 | 16.127556135891997 |
-| CREATES | 156634 | 7.608851944256613 |
-| DELETES | 105323 | 5.116303697313094 |
-| COMMITTED | 38764 | 1.883049253464531 |
-| RENAMES | 29095 | 1.4133556400152338 |
-| INVOKES | 27021 | 1.3126063842189941 |
-| DEPENDS_ON | 26128 | 1.2692268830492535 |
-| HAS_PARENT | 23604 | 1.1466178562268285 |
+| CONTAINS_CHANGE | 564860 | 27.438809647447776 |
+| MODIFIES | 564860 | 27.438809647447776 |
+| UPDATES | 331998 | 16.127234934910184 |
+| CREATES | 156634 | 7.608700404203404 |
+| DELETES | 105323 | 5.116201799557664 |
+| COMMITTED | 38764 | 1.8830117501215622 |
+| RENAMES | 29095 | 1.4133274912234768 |
+| INVOKES | 27055 | 1.3142318362279142 |
+| DEPENDS_ON | 26128 | 1.2692016047666952 |
+| HAS_PARENT | 23604 | 1.146595019860421 |
 
 [Full data](./Relationship_type_count.csv)
 
@@ -104,16 +104,16 @@ Shows the number of relationships for each type and their share of the total rel
 Shows which node labels are connected by each relationship type, with count and percentage share.
 | sourceLabels | relationshipType | targetLabels | relationshipCount |
 | --- | --- | --- | --- |
-| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 331998 |
 | ["Git","Update","Change"] | MODIFIES | ["Git"] | 331998 |
 | ["Git","Update","Change"] | UPDATES | ["Git"] | 331998 |
-| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 125936 |
+| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 331998 |
 | ["Git","Change","Create"] | MODIFIES | ["Git"] | 125936 |
+| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 125936 |
 | ["Git","Change","Create"] | CREATES | ["Git"] | 125936 |
-| ["Git","Change","Delete"] | MODIFIES | ["Git"] | 76228 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Delete"] | 76228 |
+| ["Git","Change","Delete"] | MODIFIES | ["Git"] | 76228 |
 | ["Git","Change","Delete"] | DELETES | ["Git"] | 76228 |
-| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Rename"] | 29095 |
+| ["Git","Change","Rename"] | MODIFIES | ["Git"] | 29095 |
 
 [Full data](./Node_labels_and_their_relationships.csv)
 
@@ -156,7 +156,7 @@ Overview of scanned Java artifacts: number of packages, types, methods, and line
 
 | nodeCount | relationshipCount | artifactCount | packageCount | typeCount | methodCount | memberCount |
 | --- | --- | --- | --- | --- | --- | --- |
-| 660781 | 2058576 | 10 | 154 | 2111 | 6524 | 8197 |
+| 660782 | 2058617 | 10 | 154 | 2111 | 6524 | 8197 |
 
 [Full data](./Overview_size.csv)
 

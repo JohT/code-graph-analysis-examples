@@ -4,7 +4,7 @@
 "org.axonframework.messaging.core.sequencing","sequencing","centralityBetweenness",550.7928571428571,""
 "org.axonframework.messaging.core.conversion","conversion","centralityBetweenness",423.26746031746035,""
 "org.axonframework.messaging.core.unitofwork","unitofwork","centralityBetweenness",416.8,""
-"org.axonframework.messaging.eventhandling.annotation","annotation","centralityBetweenness",347.66111111111104,""
+"org.axonframework.messaging.eventhandling.annotation","annotation","centralityBetweenness",347.6611111111111,""
 "org.axonframework.eventsourcing.eventstore","eventstore","centralityBetweenness",282.9,""
 "org.axonframework.messaging.eventhandling.configuration","configuration","centralityBetweenness",272.33333333333337,""
 "org.axonframework.eventsourcing.snapshot.store","store","centralityBetweenness",255.86666666666667,""

@@ -12,35 +12,22 @@ strict digraph TopOutlier3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Package Outlier\norg.axonframework.eventsourcing.snapshot.api\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #3\napi"];
-	"snapshot_37170"  [shape = "circle"; height=1.8; label = "snapshot\n(59.88%)"; penwidth = 2; ]; "snapshot_37170" -> central [label=16; weight=16; penwidth=0.6];
-	"handler_43536"  [label = "handler\n(88.84%)"; penwidth = 2; ]; "handler_43536" -> central [label=13; weight=13; penwidth=0.6];
-	"inmemory_43532"  [shape = "circle"; height=1.8; label = "inmemory\n(4.56%)"; penwidth = 5; ]; "inmemory_43532" -> central [label=13; weight=13; penwidth=0.6];
-	"event_37176"  [shape = "circle"; height=1.8; label = "event\n(62.67%)"; penwidth = 5; ]; "event_37176" -> central [label=8; weight=8; penwidth=0.5];
-	"eventstore_43539"  [shape = "circle"; height=1.8; label = "eventstore\n(59.88%)"; penwidth = 2; ]; "eventstore_43539" -> central [label=7; weight=7; penwidth=0.5];
-	"configuration_43546"  [shape = "circle"; height=1.8; label = "configuration\n(58.12%)"; penwidth = 5; ]; "configuration_43546" -> central [label=4; weight=4; penwidth=0.5];
-	"tracing_43534"  [label = "tracing\n(100.0%)"; penwidth = 2; ]; "tracing_43534" -> central [label=3; weight=3; penwidth=0.4];
-	"store_43533"  [label = "store\n(82.66%)"; penwidth = 5; ]; "store_43533" -> central [label=2; weight=2; penwidth=0.4];
-	"autoconfig_52293"  [label = "autoconfig\n(100.0%)"; penwidth = 2; ]; "autoconfig_52293" -> central [label=1; weight=1; penwidth=0.4];
-	"eventhandling_31"  [shape = "circle"; height=1.8; label = "eventhandling\n(71.64%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "eventhandling_31" [label=1; weight=1; penwidth=0.4; color = 5];
-	"eventstore_43539"  [shape = "circle"; height=1.8; label = "eventstore\n(59.88%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventstore_43539" [label=1; weight=1; penwidth=0.4; color = 5];
-	"event_37176" -> "eventstore_43539" [label=95; weight=95; penwidth=0.3; color = 3]
-	"eventstore_43539" -> "eventhandling_31" [label=29; weight=29; penwidth=0.3; color = 3]
-	"event_37176" -> "eventhandling_31" [label=24; weight=24; penwidth=0.3; color = 3]
-	"configuration_43546" -> "eventstore_43539" [label=15; weight=15; penwidth=0.3; color = 3]
-	"handler_43536" -> "eventstore_43539" [label=12; weight=12; penwidth=0.3; color = 3]
-	"snapshot_37170" -> "eventstore_43539" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_43546" -> "handler_43536" [label=6; weight=6; penwidth=0.3; color = 3]
-	"event_37176" -> "snapshot_37170" [label=6; weight=6; penwidth=0.3; color = 3]
-	"autoconfig_52293" -> "event_37176" [label=4; weight=4; penwidth=0.3; color = 3]
-	"handler_43536" -> "eventhandling_31" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_43546" -> "eventhandling_31" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_43546" -> "store_43533" [label=1; weight=1; penwidth=0.3; color = 3]
-	"eventstore_43539" -> "store_43533" [label=1; weight=1; penwidth=0.3; color = 3]
-	"handler_43536" -> "store_43533" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tracing_43534" -> "store_43533" [label=1; weight=1; penwidth=0.3; color = 3]
-	"event_37176" -> "store_43533" [label=0; weight=0; penwidth=0.3; color = 3]
-	"inmemory_43532" -> "store_43533" [label=0; weight=0; penwidth=0.3; color = 3]
-	"snapshot_37170" -> "store_43533" [label=0; weight=0; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 Java Package Outlier\norg.axonframework.eventsourcing.handler.tracing\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #3\ntracing"];
+	"handler_43537"  [label = "handler\n(90.3%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "handler_43537" [label=2; weight=2; penwidth=0.4; color = 5];
+	"tracing_80"  [label = "tracing\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "tracing_80" [label=2; weight=2; penwidth=0.4; color = 5];
+	"annotation_25604"  [shape = "circle"; height=1.8; label = "annotation\n(32.66%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "annotation_25604" [label=1; weight=1; penwidth=0.4; color = 5];
+	"infra_25612"  [label = "infra\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_25612" [label=1; weight=1; penwidth=0.4; color = 5];
+	"unitofwork_72"  [label = "unitofwork\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_72" [label=1; weight=1; penwidth=0.4; color = 5];
+	"repository_32427"  [label = "repository\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "repository_32427" [label=0; weight=0; penwidth=0.4; color = 5];
+	"tracing_80" -> "unitofwork_72" [label=12; weight=12; penwidth=0.3; color = 3]
+	"handler_43537" -> "repository_32427" [label=7; weight=7; penwidth=0.3; color = 3]
+	"repository_32427" -> "unitofwork_72" [label=6; weight=6; penwidth=0.3; color = 3]
+	"handler_43537" -> "unitofwork_72" [label=5; weight=5; penwidth=0.3; color = 3]
+	"handler_43537" -> "infra_25612" [label=5; weight=5; penwidth=0.3; color = 3]
+	"handler_43537" -> "annotation_25604" [label=4; weight=4; penwidth=0.3; color = 3]
+	"repository_32427" -> "infra_25612" [label=2; weight=2; penwidth=0.3; color = 3]
+	"tracing_80" -> "annotation_25604" [label=2; weight=2; penwidth=0.3; color = 3]
+	"unitofwork_72" -> "annotation_25604" [label=2; weight=2; penwidth=0.3; color = 3]
+	"tracing_80" -> "infra_25612" [label=0; weight=0; penwidth=0.3; color = 3]
 }

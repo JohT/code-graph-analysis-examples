@@ -81,7 +81,7 @@
 "org.axonframework.common.configuration.ComponentRegistry",5,1,0.2,1,"registerComponent",""
 "org.axonframework.common.configuration.Configuration",5,2,0.4,1,"getOptionalComponent,getComponent",""
 "org.axonframework.common.configuration.Configuration",5,2,0.4,1,"getComponent",""
-"org.axonframework.eventsourcing.eventstore.SourcingCondition",5,2,0.4,1,"conditionFor,strategy",""
+"org.axonframework.eventsourcing.eventstore.SourcingCondition",5,2,0.4,1,"strategy,conditionFor",""
 "org.axonframework.messaging.eventhandling.EventHandlingComponent",5,1,0.2,1,"unwrap",""
 "org.axonframework.messaging.eventhandling.EventHandlingComponent",5,1,0.2,1,"supportedEvents",""
 "org.axonframework.messaging.commandhandling.CommandHandlingComponent",4,1,0.25,1,"supportedCommands",""

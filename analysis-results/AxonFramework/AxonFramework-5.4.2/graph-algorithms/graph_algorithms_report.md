@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-04"
-model_version: "v6.0.2"
+generated: "2026-12-06"
+model_version: "v6.0.4"
 dataset: "AxonFramework-5.4.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -36,9 +36,9 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | nodeLabels | nodeName | pageRankScore |
 | --- | --- | --- |
 | ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 38.1067562581865 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 25.69531535002949 |
+| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 25.695315350029492 |
 | ["Type","Java","Class"] | org.axonframework.common.TypeReflectionUtils$VarMap | 20.610570604831786 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 20.373970759587547 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 20.37397075958755 |
 | ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 18.310239667997767 |
 | ["Package","Java"] | org.axonframework.common | 13.242623340767226 |
 | ["Type","Java","Class"] | org.axonframework.common.TypeReference$1 | 13.106286591971658 |
@@ -54,14 +54,14 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | --- | --- | --- |
 | ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 8.86475110395578 |
 | ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 8.615161154650973 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 8.42690882946384 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 8.426908829463843 |
 | ["Package","Java"] | org.axonframework.common | 6.646921463952659 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 6.053172085885809 |
+| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 6.05317208588581 |
 | ["Package","Java"] | org.axonframework.messaging.core | 4.848987088330844 |
-| ["Type","Java","Interface"] | org.axonframework.conversion.Converter | 4.557143248971822 |
-| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 4.052488035081977 |
+| ["Type","Java","Interface"] | org.axonframework.conversion.Converter | 4.5571432489718235 |
+| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 4.052488035081978 |
 | ["Type","Java","Interface"] | org.axonframework.messaging.core.Context | 3.5763998300898314 |
-| ["Type","Java","Interface"] | org.axonframework.common.configuration.Configuration | 3.1140162375751284 |
+| ["Type","Java","Interface"] | org.axonframework.common.configuration.Configuration | 3.114016237575128 |
 
 [Full data](./Java_Package/centrality/Package_Centrality_Article_Rank.csv)
 
@@ -70,7 +70,7 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
 | ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 15653.060173160175 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 10307.230519480518 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 10307.230519480516 |
 | ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 7232.1019841269845 |
 | ["Type","Java","Record"] | org.axonframework.messaging.core.MessageType | 4721.283333333333 |
 | ["Type","Java","Record"] | org.axonframework.messaging.core.QualifiedName | 4520.542857142857 |
@@ -92,16 +92,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 2 | 227 |
-| 0 | 156 |
-| 3 | 131 |
-| 9 | 111 |
-| 1 | 107 |
-| 4 | 107 |
-| 7 | 103 |
-| 11 | 101 |
-| 5 | 95 |
-| 6 | 77 |
+| 2 | 191 |
+| 6 | 182 |
+| 3 | 151 |
+| 0 | 131 |
+| 4 | 125 |
+| 1 | 110 |
+| 10 | 101 |
+| 5 | 98 |
+| 8 | 98 |
+| 9 | 64 |
 
 [Full data](./Java_Package/communities/Package_Communities_Leiden.csv)
 

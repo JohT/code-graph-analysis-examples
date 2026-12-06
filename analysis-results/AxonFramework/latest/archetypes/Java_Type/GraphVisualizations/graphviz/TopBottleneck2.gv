@@ -16,11 +16,11 @@ strict digraph TopBottleneck2 {
 	central [label="🔒 bottleneck #2\nMessage"];
 	"MessageStream_111"  [label = "MessageStream\n(15653.06)"; penwidth = 5; ]; "MessageStream_111" -> central [label=28; weight=28; penwidth=0.8];
 	"LoggingSpanFactory_23053"  [label = "LoggingSpanFactory\n(9.0)"; penwidth = 2; ]; "LoggingSpanFactory_23053" -> central [label=26; weight=26; penwidth=0.7];
-	"MicrometerSpanFactory_31607"  [label = "MicrometerSpanFactory\n(305.6)"; penwidth = 2; ]; "MicrometerSpanFactory_31607" -> central [label=17; weight=17; penwidth=0.6];
+	"MicrometerSpanFactory_31608"  [label = "MicrometerSpanFactory\n(305.6)"; penwidth = 2; ]; "MicrometerSpanFactory_31608" -> central [label=17; weight=17; penwidth=0.6];
 	"MessageDecorator_2681"  [label = "MessageDecorator\n(92.0)"; penwidth = 2; ]; "MessageDecorator_2681" -> central [label=14; weight=14; penwidth=0.6];
 	"MethodInvokingMessageHandlingMember_14091"  [label = "MethodInvokingMessageHandlingMember\n(8.0)"; penwidth = 2; ]; "MethodInvokingMessageHandlingMember_14091" -> central [label=14; weight=14; penwidth=0.6];
 	"CommandResult_1963"  [label = "CommandResult\n(159.67)"; penwidth = 2; ]; "CommandResult_1963" -> central [label=13; weight=13; penwidth=0.6];
-	"AxonTestThenCommand_49672"  [label = "AxonTestThenCommand\n(180.5)"; penwidth = 2; ]; "AxonTestThenCommand_49672" -> central [label=11; weight=11; penwidth=0.5];
+	"AxonTestThenCommand_49673"  [label = "AxonTestThenCommand\n(180.5)"; penwidth = 2; ]; "AxonTestThenCommand_49673" -> central [label=11; weight=11; penwidth=0.5];
 	"GenericEventMessage_4026"  [label = "GenericEventMessage\n(562.33)"; penwidth = 2; ]; "GenericEventMessage_4026" -> central [label=11; weight=11; penwidth=0.5];
 	"GenericResultMessage_2677"  [label = "GenericResultMessage\n(176.0)"; penwidth = 2; ]; "GenericResultMessage_2677" -> central [label=11; weight=11; penwidth=0.5];
 	"GenericCommandMessage_2007"  [label = "GenericCommandMessage\n(149.28)"; penwidth = 2; ]; "GenericCommandMessage_2007" -> central [label=10; weight=10; penwidth=0.5];
@@ -53,14 +53,14 @@ strict digraph TopBottleneck2 {
 	"EventPublishingUtils_5159"  [label = "EventPublishingUtils\n(103.08)"; penwidth = 2; ]; "EventPublishingUtils_5159" -> central [label=5; weight=5; penwidth=0.5];
 	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712"  [label = "MessageHandlerInterceptorDefinition$\nResultHandlingInterceptorMember\n(18.6)"; penwidth = 2; ]; "MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712" -> central [label=5; weight=5; penwidth=0.5];
 	"QueryResponseMessage_11425"  [label = "QueryResponseMessage\n(181.08)"; penwidth = 2; ]; "QueryResponseMessage_11425" -> central [label=5; weight=5; penwidth=0.5];
-	"RecordingMessageMonitor_51034"  [label = "RecordingMessageMonitor\n(1.0)"; penwidth = 2; ]; "RecordingMessageMonitor_51034" -> central [label=5; weight=5; penwidth=0.5];
+	"RecordingMessageMonitor_51090"  [label = "RecordingMessageMonitor\n(1.0)"; penwidth = 2; ]; "RecordingMessageMonitor_51090" -> central [label=5; weight=5; penwidth=0.5];
 	"TypeReference_27972"  [label = "TypeReference\n(3570.41)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReference_27972" [label=7; weight=7; penwidth=0.5; color = 5];
 	"Converter_24136"  [label = "Converter\n(783.67)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Converter_24136" [label=6; weight=6; penwidth=0.5; color = 5];
 	"ProcessingContext_109"  [label = "ProcessingContext\n(7232.1)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ProcessingContext_109" [label=5; weight=5; penwidth=0.5; color = 5];
 	"Context$ResourceKey_2710"  [label = "Context$\nResourceKey\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Context$ResourceKey_2710" [label=3; weight=3; penwidth=0.4; color = 5];
 	"MessageType_1983"  [label = "MessageType\n(4721.28)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "MessageType_1983" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Metadata_2006"  [label = "Metadata\n(711.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Metadata_2006" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MicrometerSpanFactory_31607" -> "ProcessingContext_109" [label=15; weight=15; penwidth=0.3; color = 3]
+	"MicrometerSpanFactory_31608" -> "ProcessingContext_109" [label=15; weight=15; penwidth=0.3; color = 3]
 	"IgnoredEntriesMessageStream_18251" -> "MessageStream_111" [label=13; weight=13; penwidth=0.3; color = 3]
 	"LoggingSpanFactory_23053" -> "ProcessingContext_109" [label=11; weight=11; penwidth=0.3; color = 3]
 	"MessageHandlerInterceptorDefinition$ResultHandlingInterceptorMember_16712" -> "MessageStream_111" [label=10; weight=10; penwidth=0.3; color = 3]
@@ -126,7 +126,7 @@ strict digraph TopBottleneck2 {
 	"GenericResetContext_4038" -> "ResetContext_2699" [label=4; weight=4; penwidth=0.3; color = 3]
 	"LoggingInterceptor_16720" -> "MessageType_1983" [label=4; weight=4; penwidth=0.3; color = 3]
 	"QueryResponseMessage_11425" -> "TypeReference_27972" [label=4; weight=4; penwidth=0.3; color = 3]
-	"AxonTestThenCommand_49672" -> "CommandResultMessage_86" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AxonTestThenCommand_49673" -> "CommandResultMessage_86" [label=3; weight=3; penwidth=0.3; color = 3]
 	"CommandMessage_116" -> "TypeReference_27972" [label=3; weight=3; penwidth=0.3; color = 3]
 	"DefaultParameterResolverFactory$AnnotatedMetadataParameterResolver_14558" -> "Metadata_2006" [label=3; weight=3; penwidth=0.3; color = 3]
 	"EventMessage_106" -> "TypeReference_27972" [label=3; weight=3; penwidth=0.3; color = 3]
@@ -166,7 +166,7 @@ strict digraph TopBottleneck2 {
 	"GenericSubscriptionQueryUpdateMessage_12541" -> "Metadata_2006" [label=2; weight=2; penwidth=0.3; color = 3]
 	"LoggingInterceptor_16720" -> "ProcessingContext_109" [label=2; weight=2; penwidth=0.3; color = 3]
 	"MessageDecorator_2681" -> "Converter_24136" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MicrometerSpanFactory_31607" -> "Metadata_2006" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MicrometerSpanFactory_31608" -> "Metadata_2006" [label=2; weight=2; penwidth=0.3; color = 3]
 	"DefaultCommandGateway_2076" -> "ProcessingContext_109" [label=1; weight=1; penwidth=0.3; color = 3]
 	"DefaultCommandGateway_2076" -> "CommandResult_1963" [label=1; weight=1; penwidth=0.3; color = 3]
 	"GenericCommandMessage_2007" -> "Metadata_2006" [label=1; weight=1; penwidth=0.3; color = 3]
@@ -179,5 +179,5 @@ strict digraph TopBottleneck2 {
 	"MessageDecorator_2681" -> "MessageType_1983" [label=1; weight=1; penwidth=0.3; color = 3]
 	"MessageDecorator_2681" -> "Metadata_2006" [label=1; weight=1; penwidth=0.3; color = 3]
 	"MessageDecorator_2681" -> "TypeReference_27972" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MicrometerSpanFactory_31607" -> "SpanFactory_2683" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MicrometerSpanFactory_31608" -> "SpanFactory_2683" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -14,18 +14,18 @@ strict digraph TopOutlier1 {
 
 	graph   [label="Top Rank #1 Java Package Outlier\norg.axonframework.eventsourcing.snapshot.inmemory\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
 	central [label="🧩 outlier #1\ninmemory"];
-	"api_43535"  [shape = "circle"; height=1.8; label = "api\n(59.88%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "api_43535" [label=13; weight=13; penwidth=0.6; color = 5];
-	"conversion_23897"  [shape = "circle"; height=1.8; label = "conversion\n(7.6%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_23897" [label=10; weight=10; penwidth=0.5; color = 5];
-	"core_63"  [label = "core\n(93.77%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "core_63" [label=4; weight=4; penwidth=0.5; color = 5];
-	"infra_25612"  [label = "infra\n(89.94%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_25612" [label=0; weight=0; penwidth=0.4; color = 5];
-	"store_43533"  [label = "store\n(82.66%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "store_43533" [label=0; weight=0; penwidth=0.4; color = 5];
-	"unitofwork_72"  [label = "unitofwork\n(97.03%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_72" [label=0; weight=0; penwidth=0.4; color = 5];
+	"api_43536"  [shape = "circle"; height=1.8; label = "api\n(63.26%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "api_43536" [label=13; weight=13; penwidth=0.6; color = 5];
+	"conversion_23897"  [shape = "circle"; height=1.8; label = "conversion\n(5.25%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "conversion_23897" [label=10; weight=10; penwidth=0.5; color = 5];
+	"core_63"  [label = "core\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "core_63" [label=4; weight=4; penwidth=0.5; color = 5];
+	"infra_25612"  [label = "infra\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_25612" [label=0; weight=0; penwidth=0.4; color = 5];
+	"store_43534"  [label = "store\n(90.3%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "store_43534" [label=0; weight=0; penwidth=0.4; color = 5];
+	"unitofwork_72"  [label = "unitofwork\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_72" [label=0; weight=0; penwidth=0.4; color = 5];
 	"unitofwork_72" -> "core_63" [label=50; weight=50; penwidth=0.3; color = 3]
 	"core_63" -> "conversion_23897" [label=14; weight=14; penwidth=0.3; color = 3]
 	"core_63" -> "unitofwork_72" [label=5; weight=5; penwidth=0.3; color = 3]
-	"store_43533" -> "api_43535" [label=2; weight=2; penwidth=0.3; color = 3]
-	"store_43533" -> "core_63" [label=2; weight=2; penwidth=0.3; color = 3]
+	"store_43534" -> "core_63" [label=2; weight=2; penwidth=0.3; color = 3]
+	"store_43534" -> "api_43536" [label=2; weight=2; penwidth=0.3; color = 3]
 	"conversion_23897" -> "infra_25612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"store_43533" -> "infra_25612" [label=0; weight=0; penwidth=0.3; color = 3]
-	"store_43533" -> "unitofwork_72" [label=0; weight=0; penwidth=0.3; color = 3]
+	"store_43534" -> "unitofwork_72" [label=0; weight=0; penwidth=0.3; color = 3]
+	"store_43534" -> "infra_25612" [label=0; weight=0; penwidth=0.3; color = 3]
 }

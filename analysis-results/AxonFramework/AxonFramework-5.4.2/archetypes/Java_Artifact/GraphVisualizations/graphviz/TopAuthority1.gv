@@ -15,30 +15,30 @@ strict digraph TopAuthority1 {
 	graph   [label="Top Rank #1 Java Artifact Authority\n/axon-common-5.4.2.jar\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #1\naxon-common-5.4.2.jar"];
 	"axon-messaging-5.4.2.jar_1"  [label = "axon-messaging-5.4.2.jar\n(41.6%)"; penwidth = 2; ]; "axon-messaging-5.4.2.jar_1" -> central [label=1204; weight=1204; penwidth=2.9];
-	"axon-eventsourcing-5.4.2.jar_43510"  [label = "axon-eventsourcing-5.4.2.jar\n(3.0%)"; penwidth = 2; ]; "axon-eventsourcing-5.4.2.jar_43510" -> central [label=304; weight=304; penwidth=1.0];
-	"axon-modelling-5.4.2.jar_32400"  [label = "axon-modelling-5.4.2.jar\n(1.25%)"; penwidth = 2; ]; "axon-modelling-5.4.2.jar_32400" -> central [label=266; weight=266; penwidth=1.0];
-	"axon-server-connector-5.4.2.jar_37148"  [label = "axon-server-connector-5.4.2.jar\n(2.19%)"; penwidth = 2; ]; "axon-server-connector-5.4.2.jar_37148" -> central [label=160; weight=160; penwidth=0.7];
-	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52269"  [label = "axoniq-spring-boot-autoconfigure-5.4.2.jar\n(0.0%)"; penwidth = 5; ]; "axoniq-spring-boot-autoconfigure-5.4.2.jar_52269" -> central [label=98; weight=98; penwidth=0.6];
-	"axon-test-5.4.2.jar_49551"  [label = "axon-test-5.4.2.jar\n(0.0%)"; penwidth = 5; ]; "axon-test-5.4.2.jar_49551" -> central [label=86; weight=86; penwidth=0.6];
-	"axon-update-5.4.2.jar_42530"  [label = "axon-update-5.4.2.jar\n(0.0%)"; penwidth = 5; ]; "axon-update-5.4.2.jar_42530" -> central [label=58; weight=58; penwidth=0.5];
+	"axon-eventsourcing-5.4.2.jar_43511"  [label = "axon-eventsourcing-5.4.2.jar\n(3.0%)"; penwidth = 2; ]; "axon-eventsourcing-5.4.2.jar_43511" -> central [label=304; weight=304; penwidth=1.0];
+	"axon-modelling-5.4.2.jar_32401"  [label = "axon-modelling-5.4.2.jar\n(1.25%)"; penwidth = 2; ]; "axon-modelling-5.4.2.jar_32401" -> central [label=266; weight=266; penwidth=1.0];
+	"axon-server-connector-5.4.2.jar_37149"  [label = "axon-server-connector-5.4.2.jar\n(2.19%)"; penwidth = 2; ]; "axon-server-connector-5.4.2.jar_37149" -> central [label=160; weight=160; penwidth=0.7];
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52270"  [label = "axoniq-spring-boot-autoconfigure-5.4.2.jar\n(0.0%)"; penwidth = 5; ]; "axoniq-spring-boot-autoconfigure-5.4.2.jar_52270" -> central [label=98; weight=98; penwidth=0.6];
+	"axon-test-5.4.2.jar_49552"  [label = "axon-test-5.4.2.jar\n(0.0%)"; penwidth = 5; ]; "axon-test-5.4.2.jar_49552" -> central [label=86; weight=86; penwidth=0.6];
+	"axon-update-5.4.2.jar_42531"  [label = "axon-update-5.4.2.jar\n(0.0%)"; penwidth = 5; ]; "axon-update-5.4.2.jar_42531" -> central [label=58; weight=58; penwidth=0.5];
 	"axon-conversion-5.4.2.jar_23879"  [label = "axon-conversion-5.4.2.jar\n(4.54%)"; penwidth = 2; ]; "axon-conversion-5.4.2.jar_23879" -> central [label=34; weight=34; penwidth=0.5];
-	"axoniq-tracing-micrometer-5.4.2.jar_31582"  [label = "axoniq-tracing-micrometer-5.4.2.jar\n(0.44%)"; penwidth = 2; ]; "axoniq-tracing-micrometer-5.4.2.jar_31582" -> central [label=30; weight=30; penwidth=0.5];
-	"axon-eventsourcing-5.4.2.jar_43510" -> "axon-messaging-5.4.2.jar_1" [label=568; weight=568; penwidth=0.3; color = 3]
-	"axon-modelling-5.4.2.jar_32400" -> "axon-messaging-5.4.2.jar_1" [label=386; weight=386; penwidth=0.3; color = 3]
-	"axon-server-connector-5.4.2.jar_37148" -> "axon-messaging-5.4.2.jar_1" [label=370; weight=370; penwidth=0.3; color = 3]
-	"axon-test-5.4.2.jar_49551" -> "axon-messaging-5.4.2.jar_1" [label=206; weight=206; penwidth=0.3; color = 3]
-	"axon-server-connector-5.4.2.jar_37148" -> "axon-eventsourcing-5.4.2.jar_43510" [label=128; weight=128; penwidth=0.3; color = 3]
+	"axoniq-tracing-micrometer-5.4.2.jar_31583"  [label = "axoniq-tracing-micrometer-5.4.2.jar\n(0.44%)"; penwidth = 2; ]; "axoniq-tracing-micrometer-5.4.2.jar_31583" -> central [label=30; weight=30; penwidth=0.5];
+	"axon-eventsourcing-5.4.2.jar_43511" -> "axon-messaging-5.4.2.jar_1" [label=568; weight=568; penwidth=0.3; color = 3]
+	"axon-modelling-5.4.2.jar_32401" -> "axon-messaging-5.4.2.jar_1" [label=386; weight=386; penwidth=0.3; color = 3]
+	"axon-server-connector-5.4.2.jar_37149" -> "axon-messaging-5.4.2.jar_1" [label=370; weight=370; penwidth=0.3; color = 3]
+	"axon-test-5.4.2.jar_49552" -> "axon-messaging-5.4.2.jar_1" [label=206; weight=206; penwidth=0.3; color = 3]
+	"axon-server-connector-5.4.2.jar_37149" -> "axon-eventsourcing-5.4.2.jar_43511" [label=128; weight=128; penwidth=0.3; color = 3]
 	"axon-messaging-5.4.2.jar_1" -> "axon-conversion-5.4.2.jar_23879" [label=100; weight=100; penwidth=0.3; color = 3]
-	"axon-eventsourcing-5.4.2.jar_43510" -> "axon-modelling-5.4.2.jar_32400" [label=80; weight=80; penwidth=0.3; color = 3]
-	"axoniq-tracing-micrometer-5.4.2.jar_31582" -> "axon-messaging-5.4.2.jar_1" [label=50; weight=50; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52269" -> "axon-server-connector-5.4.2.jar_37148" [label=30; weight=30; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52269" -> "axon-messaging-5.4.2.jar_1" [label=24; weight=24; penwidth=0.3; color = 3]
-	"axon-server-connector-5.4.2.jar_37148" -> "axon-conversion-5.4.2.jar_23879" [label=18; weight=18; penwidth=0.3; color = 3]
-	"axon-eventsourcing-5.4.2.jar_43510" -> "axon-conversion-5.4.2.jar_23879" [label=14; weight=14; penwidth=0.3; color = 3]
-	"axon-test-5.4.2.jar_49551" -> "axon-eventsourcing-5.4.2.jar_43510" [label=6; weight=6; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52269" -> "axoniq-tracing-micrometer-5.4.2.jar_31582" [label=6; weight=6; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52269" -> "axon-conversion-5.4.2.jar_23879" [label=4; weight=4; penwidth=0.3; color = 3]
-	"axon-modelling-5.4.2.jar_32400" -> "axon-conversion-5.4.2.jar_23879" [label=2; weight=2; penwidth=0.3; color = 3]
-	"axon-server-connector-5.4.2.jar_37148" -> "axon-modelling-5.4.2.jar_32400" [label=2; weight=2; penwidth=0.3; color = 3]
-	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52269" -> "axon-eventsourcing-5.4.2.jar_43510" [label=2; weight=2; penwidth=0.3; color = 3]
+	"axon-eventsourcing-5.4.2.jar_43511" -> "axon-modelling-5.4.2.jar_32401" [label=80; weight=80; penwidth=0.3; color = 3]
+	"axoniq-tracing-micrometer-5.4.2.jar_31583" -> "axon-messaging-5.4.2.jar_1" [label=50; weight=50; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52270" -> "axon-server-connector-5.4.2.jar_37149" [label=30; weight=30; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52270" -> "axon-messaging-5.4.2.jar_1" [label=24; weight=24; penwidth=0.3; color = 3]
+	"axon-server-connector-5.4.2.jar_37149" -> "axon-conversion-5.4.2.jar_23879" [label=18; weight=18; penwidth=0.3; color = 3]
+	"axon-eventsourcing-5.4.2.jar_43511" -> "axon-conversion-5.4.2.jar_23879" [label=14; weight=14; penwidth=0.3; color = 3]
+	"axon-test-5.4.2.jar_49552" -> "axon-eventsourcing-5.4.2.jar_43511" [label=6; weight=6; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52270" -> "axoniq-tracing-micrometer-5.4.2.jar_31583" [label=6; weight=6; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52270" -> "axon-conversion-5.4.2.jar_23879" [label=4; weight=4; penwidth=0.3; color = 3]
+	"axon-modelling-5.4.2.jar_32401" -> "axon-conversion-5.4.2.jar_23879" [label=2; weight=2; penwidth=0.3; color = 3]
+	"axon-server-connector-5.4.2.jar_37149" -> "axon-modelling-5.4.2.jar_32401" [label=2; weight=2; penwidth=0.3; color = 3]
+	"axoniq-spring-boot-autoconfigure-5.4.2.jar_52270" -> "axon-eventsourcing-5.4.2.jar_43511" [label=2; weight=2; penwidth=0.3; color = 3]
 }
