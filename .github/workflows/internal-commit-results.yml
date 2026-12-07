@@ -81,7 +81,7 @@ jobs:
           git config --global user.name '${{ inputs.commit-author-name }}'
           git config --global user.email '${{ inputs.commit-author-email }}'
           git config --local http.postBuffer 524288000
-          git fetch origin
+          git fetch origin main --depth=1
           git status
           git add ${{ env.GIT_ADD_PATH }} ${{ env.SECOND_GIT_ADD_PATH }}
           git status

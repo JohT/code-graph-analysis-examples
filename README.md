@@ -4,7 +4,7 @@ This repository provides examples of how to analyze code across multiple languag
 
 The process involves three steps:
 
-1. **Extract**: Prepare your code as either TypeScript/JavaScript source, Java artifacts, or a [SCIP](https://github.com/scip-code/scip) index (for Python, TypeScript, and other languages), then upload it using [actions/upload-artifact](https://github.com/actions/upload-artifact). Optionally include Git history.
+1. **Extract**: Prepare your code as either TypeScript/JavaScript source, Java artifacts, or a [SCIP](https://github.com/scip-code/scip) index (for Python, Rust, TypeScript, and other languages), then upload it using [actions/upload-artifact](https://github.com/actions/upload-artifact). Optionally include Git history.
 
 1. **Analyze**: Use the shared workflow [JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml](https://github.com/JohT/code-graph-analysis-pipeline/blob/main/.github/workflows/public-analyze-code-graph.yml) to analyze the uploaded sources, then upload the results.
 
@@ -112,7 +112,9 @@ The workflow [python-code-analysis.yml](.github/workflows/python-code-analysis.y
 
 **TypeScript via SCIP**: TypeScript can also be indexed with [scip-typescript](https://github.com/sourcegraph/scip-typescript) instead of being scanned directly by jQAssistant. The workflow [typescript-scip-code-analysis.yml](.github/workflows/typescript-scip-code-analysis.yml) demonstrates this for [remix-run/react-router](https://github.com/remix-run/react-router) using pnpm workspaces. It adds an extra `add-analysis-info` job between the analysis and commit steps to inject an `analysis-info.txt` file into the results artifact before committing. The key difference from the [jQAssistant-based TypeScript analysis](#rocket-typescript-code-pipeline) is that jQAssistant scans TypeScript source code at analysis time, while the SCIP approach pre-generates a language-neutral index and skips jQAssistant entirely (`--skip-jqassistant`). Results are written to [analysis-results/react-router-scip/latest](./analysis-results/react-router-scip/latest).
 
-**Other languages**: Any language with a SCIP indexer (Go, Rust, etc.) follows the same pattern—generate the index, upload it, and analysis proceeds identically to Python.
+**Rust via SCIP**: Rust code is indexed with `rust-analyzer scip`, which ships as a standard [rustup](https://rustup.rs) component. The workflow [rust-scip-code-analysis.yml](.github/workflows/rust-scip-code-analysis.yml) demonstrates this for [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine). It clones the repository, installs the stable Rust toolchain with the `rust-analyzer` component, runs `cargo fetch` to download dependencies, and then runs `rust-analyzer scip .` to generate the SCIP index. No third-party action or separate binary download is required. Results are written to [analysis-results/hyperfine/latest](./analysis-results/hyperfine/latest).
+
+**Other languages**: Any language with a SCIP indexer (Go, Java, C++, and more) follows the same pattern—generate the index, upload it, and analysis proceeds identically.
 
 ## :bookmark_tabs: CSV Report Reference
 
