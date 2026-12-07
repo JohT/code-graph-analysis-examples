@@ -23,6 +23,11 @@ The process involves three steps:
 - [:rocket: TypeScript Code Pipeline](#rocket-typescript-code-pipeline)
 - [:coffee: Java Artifacts Pipeline](#coffee-java-artifacts-pipeline)
 - [:globe_with_meridians: SCIP Index Pipeline](#globe_with_meridians-scip-index-pipeline)
+    - [Python via SCIP](#python-via-scip)
+    - [TypeScript via SCIP](#typescript-via-scip)
+    - [Rust via SCIP](#rust-via-scip)
+    - [Go via SCIP](#go-via-scip)
+    - [Other Languages](#other-languages)
 - [:bookmark_tabs: CSV Report Reference](#bookmark_tabs-csv-report-reference)
 - [:notebook: Jupyter Notebook Report Reference](#notebook-jupyter-notebook-report-reference)
 - [:framed_picture: Image Reference](#framed_picture-image-reference)
@@ -39,7 +44,7 @@ The process involves three steps:
     - [Cyclomatic Complexity Distribution for Java Methods](#cyclomatic-complexity-distribution-for-java-methods)
     - [Visibility of Java Types](#visibility-of-java-types)
     - [Communities and Node Embeddings of Java Packages](#communities-and-node-embeddings-of-java-packages)
-    - [Word Cloud of Git Authors](#word-cloud-of-git-authors)
+    - [Word Cloud of Code Names](#word-cloud-of-code-names)
     - [Number of distinct commit authors](#number-of-distinct-commit-authors)
     - [Main Authors with highest number of commits](#main-authors-with-highest-number-of-commits)
     - [Clustering coefficient vs. Page Rank](#clustering-coefficient-vs-page-rank)
@@ -204,9 +209,9 @@ Shows how to resolve cyclic dependencies in a strongly connected component of Ja
 
 <img src="./analysis-results/AxonFramework/latest/node-embeddings/Package_Embeddings_FastRP_UMAP2D_Scatter.svg" width="600" alt="Communities and node embeddings of Java packages">
 
-### Word Cloud of Git Authors
+### Word Cloud of Code Names
 
-<img src="./analysis-results/AxonFramework/latest/git-history/GitAuthorWordcloud.svg" width="600" alt="Word cloud of Git authors">
+<img src="./analysis-results/AxonFramework/latest/internal-dependencies/CodeNamesWordcloud.svg" width="600" alt="Word cloud of code names">
 
 ### Number of distinct commit authors
 
