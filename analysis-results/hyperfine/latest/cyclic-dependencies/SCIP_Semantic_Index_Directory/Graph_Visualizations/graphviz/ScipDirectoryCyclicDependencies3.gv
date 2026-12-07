@@ -1,0 +1,50 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "src/output";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"progress_bar.rs" [label="progress_bar.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"warnings.rs" [label="warnings.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"mod.rs" [label="mod.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"report.rs" [label="report.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "src";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"metric.rs" [label="metric.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"options.rs" [label="options.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"main.rs" [label="main.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"report.rs" -> "metric.rs" [color="#90CAF9"; penwidth="0.7"];
+"report.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"warnings.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"warnings.rs" -> "metric.rs" [color="#90CAF9"; penwidth="0.7"];
+"progress_bar.rs" -> "options.rs" [color="#90CAF9"; penwidth="0.7"];
+"progress_bar.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"main.rs" -> "mod.rs" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

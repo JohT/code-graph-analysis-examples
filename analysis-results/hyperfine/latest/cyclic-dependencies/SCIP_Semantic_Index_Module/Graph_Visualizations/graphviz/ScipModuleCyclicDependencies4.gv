@@ -1,0 +1,80 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "src/timer";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"execute_and_measure" [label="execute_and_measure"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"impl#[CounterGroup]read()" [label="impl#[CounterGroup]read()"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"linux_counters" [label="linux_counters"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"timer" [label="timer"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "src/benchmark";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"cpu_cycles" [label="cpu_cycles"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"time_wall_clock" [label="time_wall_clock"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"cache_misses" [label="cache_misses"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Measurement" [label="Measurement"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"benchmark" [label="benchmark"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"memory_peak_resident" [label="memory_peak_resident"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"branch_misses" [label="branch_misses"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"time_user" [label="time_user"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"time_cpu" [label="time_cpu"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"instructions" [label="instructions"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"HardwareCounters" [label="HardwareCounters"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"executor" [label="executor"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"cache_references" [label="cache_references"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"run_command_and_measure_common" [label="run_command_and_measure_common"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"hardware_counters" [label="hardware_counters"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"time_system" [label="time_system"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"measurement" [label="measurement"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"exit_status" [label="exit_status"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"timer" -> "Measurement" [color="#90CAF9"; penwidth="0.7"];
+"execute_and_measure" -> "time_user" [color="#90CAF9"; penwidth="0.7"];
+"execute_and_measure" -> "time_wall_clock" [color="#90CAF9"; penwidth="0.7"];
+"execute_and_measure" -> "hardware_counters" [color="#90CAF9"; penwidth="0.7"];
+"impl#[CounterGroup]read()" -> "instructions" [color="#90CAF9"; penwidth="0.7"];
+"execute_and_measure" -> "Measurement" [color="#90CAF9"; penwidth="0.7"];
+"linux_counters" -> "benchmark" [color="#90CAF9"; penwidth="0.7"];
+"timer" -> "measurement" [color="#90CAF9"; penwidth="0.7"];
+"linux_counters" -> "measurement" [color="#90CAF9"; penwidth="0.7"];
+"impl#[CounterGroup]read()" -> "branch_misses" [color="#90CAF9"; penwidth="0.7"];
+"execute_and_measure" -> "time_cpu" [color="#90CAF9"; penwidth="0.7"];
+"execute_and_measure" -> "memory_peak_resident" [color="#90CAF9"; penwidth="0.7"];
+"impl#[CounterGroup]read()" -> "HardwareCounters" [color="#90CAF9"; penwidth="0.7"];
+"timer" -> "benchmark" [color="#90CAF9"; penwidth="0.7"];
+"impl#[CounterGroup]read()" -> "cpu_cycles" [color="#90CAF9"; penwidth="0.7"];
+"impl#[CounterGroup]read()" -> "cache_misses" [color="#90CAF9"; penwidth="0.7"];
+"execute_and_measure" -> "time_system" [color="#90CAF9"; penwidth="0.7"];
+"linux_counters" -> "HardwareCounters" [color="#90CAF9"; penwidth="0.7"];
+"impl#[CounterGroup]read()" -> "cache_references" [color="#90CAF9"; penwidth="0.7"];
+"execute_and_measure" -> "exit_status" [color="#90CAF9"; penwidth="0.7"];
+"executor" -> "timer" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"executor" -> "execute_and_measure" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"run_command_and_measure_common" -> "execute_and_measure" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

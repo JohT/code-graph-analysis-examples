@@ -1,0 +1,8 @@
+"componentId","componentName","memberName","shortMemberName","memberNodeType","Source Cypher File: domains/cyclic-dependencies/queries/Cyclic_Dependencies_SCC_Members.cypher"
+0,"Cycle group src","src/benchmark","benchmark","SCIP",""
+0,"Cycle group src","src/export","export","SCIP",""
+0,"Cycle group src","src/export/json","json","SCIP",""
+0,"Cycle group src","src/output","output","SCIP",""
+0,"Cycle group src","src/parameter","parameter","SCIP",""
+0,"Cycle group src","src","src","SCIP",""
+0,"Cycle group src","src/timer","timer","SCIP",""

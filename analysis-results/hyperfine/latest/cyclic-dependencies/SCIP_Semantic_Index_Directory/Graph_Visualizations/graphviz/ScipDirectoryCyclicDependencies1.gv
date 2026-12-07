@@ -1,0 +1,57 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "src/export";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"json.rs" [label="json.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"markup.rs" [label="markup.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"tests.rs" [label="tests.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"mod.rs_pkg" [label="mod.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"csv.rs" [label="csv.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "src/benchmark";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"scheduler.rs" [label="scheduler.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"benchmark_result.rs" [label="benchmark_result.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"mod.rs_dep" [label="mod.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"measurement.rs" [label="measurement.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"csv.rs" -> "mod.rs_dep" [color="#90CAF9"; penwidth="0.7"];
+"tests.rs" -> "mod.rs_dep" [color="#90CAF9"; penwidth="0.7"];
+"csv.rs" -> "measurement.rs" [color="#90CAF9"; penwidth="0.7"];
+"tests.rs" -> "measurement.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs_pkg" -> "benchmark_result.rs" [color="#90CAF9"; penwidth="0.7"];
+"markup.rs" -> "mod.rs_dep" [color="#90CAF9"; penwidth="0.7"];
+"json.rs" -> "benchmark_result.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs_pkg" -> "mod.rs_dep" [color="#90CAF9"; penwidth="0.7"];
+"tests.rs" -> "benchmark_result.rs" [color="#90CAF9"; penwidth="0.7"];
+"json.rs" -> "mod.rs_dep" [color="#90CAF9"; penwidth="0.7"];
+"markup.rs" -> "benchmark_result.rs" [color="#90CAF9"; penwidth="0.7"];
+"csv.rs" -> "benchmark_result.rs" [color="#90CAF9"; penwidth="0.7"];
+"scheduler.rs" -> "mod.rs_pkg" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

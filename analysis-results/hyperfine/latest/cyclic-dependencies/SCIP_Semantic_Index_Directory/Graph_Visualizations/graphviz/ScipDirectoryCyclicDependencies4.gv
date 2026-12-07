@@ -1,0 +1,45 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "src/timer";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"linux_counters.rs" [label="linux_counters.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"mod.rs_pkg" [label="mod.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "src/benchmark";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"executor.rs" [label="executor.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"mod.rs_dep" [label="mod.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"measurement.rs" [label="measurement.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"mod.rs_pkg" -> "measurement.rs" [color="#90CAF9"; penwidth="0.7"];
+"linux_counters.rs" -> "mod.rs_dep" [color="#90CAF9"; penwidth="0.7"];
+"linux_counters.rs" -> "measurement.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs_pkg" -> "mod.rs_dep" [color="#90CAF9"; penwidth="0.7"];
+"executor.rs" -> "mod.rs_pkg" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

@@ -1,0 +1,6 @@
+"localClusteringCoefficient","memberCount","memberNameExamples","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_10d_LocalClusteringCoefficient_Stream_Aggregated.cypher"
+1,4,"src/output,src/parameter,src/timer,src/util",""
+0.8,1,"src/quantity",""
+0.6,1,"src/export",""
+0.52,2,"src/benchmark,src",""
+0,1,"src/export/json",""

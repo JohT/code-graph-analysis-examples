@@ -1,0 +1,6 @@
+"codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionUnexpectedCentralNodes.cypher"
+"metadata","metadata","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",230,5,1,4,19.294117647058826,""
+"impl#[Scheduler<'a>]final_export()","impl#[Scheduler<'a>]final_export()","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",78.8363636363636,5,1,4,5.956149732620319,""
+"JsonExporter","JsonExporter","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",634.6666666666667,6,3,3,55.00000000000001,""
+"outlier_detection","outlier_detection","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",58,7,3,4,4.11764705882353,""
+"ParameterNameAndValue","ParameterNameAndValue","hyperfine","Light outlier",20.119047619047617,7,6,1,0.7752100840336135,""

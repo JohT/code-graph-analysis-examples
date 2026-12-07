@@ -1,0 +1,4 @@
+"propertyName","propertyValue","codeUnits","codeUnitNames","shortCodeUnitNames","Source Cypher File: scripts/../cypher/Dependencies_Projection/Dependencies_8_Stream_Mutated_Grouped.cypher"
+"communityStronglyConnectedComponentId",0,7,"src/benchmark,src,src/export,src/export/json,src/output,src/parameter,src/timer","benchmark,src,export,json,output,parameter,timer",""
+"communityStronglyConnectedComponentId",1,1,"src/quantity","quantity",""
+"communityStronglyConnectedComponentId",2,1,"src/util","util",""

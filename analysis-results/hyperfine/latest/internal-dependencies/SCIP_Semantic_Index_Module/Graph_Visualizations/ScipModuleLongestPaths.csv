@@ -1,0 +1,4 @@
+"graphVizDotNotationLine","Source Cypher File: domains/internal-dependencies/graphs/../queries/path-finding/SCC_Longest_paths_contributors_for_graphviz.cypher"
+"""Cycle (7)\naround Cycle group src\n(level 0/1)"" -> ""quantity\n(level 1/1)"" [label=44; penwidth=6.0; color=""red""; ];",""
+"""Cycle (7)\naround Cycle group src\n(level 0/1)"" -> ""util\n(level 1/1)"" [label=22; penwidth=1.0; ];",""
+"""Cycle (7)\naround Cycle group src\n(level 0/1)"" -> ""util\n(level 1/1)"" [label=22; penwidth=1.0; color=""darkorange""; ];",""

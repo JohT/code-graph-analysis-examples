@@ -1,0 +1,7 @@
+"codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","localClusteringCoefficient","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionFragileStructuralBridges.cypher"
+"impl#[ExportManager]add_exporter()","impl#[ExportManager]add_exporter()","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",287.6666666666667,0,19,1,18,24.382352941176478,""
+"impl#[CounterGroup]read()","impl#[CounterGroup]read()","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",270,0,14,1,13,22.82352941176471,""
+"metadata","metadata","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",230,0,5,1,4,19.294117647058826,""
+"impl#[Scheduler<'a>]final_export()","impl#[Scheduler<'a>]final_export()","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",78.8363636363636,0,5,1,4,5.956149732620319,""
+"impl#[ExportManager]from_cli_arguments()","impl#[ExportManager]from_cli_arguments()","hyperfine","Strong outlier (betweenness ≥ 1.5 IQRs)",78.5,0,13,2,11,5.926470588235295,""
+"hardware_counters","hardware_counters","hyperfine","Moderate outlier (betweenness ≥ 0.9 IQRs)",26.775,0,11,9,2,1.3625,""

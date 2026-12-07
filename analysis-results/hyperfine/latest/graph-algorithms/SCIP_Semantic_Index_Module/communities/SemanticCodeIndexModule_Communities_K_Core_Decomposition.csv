@@ -1,0 +1,4 @@
+"propertyName","propertyValue","codeUnits","codeUnitNames","shortCodeUnitNames","Source Cypher File: scripts/../cypher/Dependencies_Projection/Dependencies_8_Stream_Mutated_Grouped.cypher"
+"communityKCoreDecompositionValue",5,6,"src/benchmark,src,src/export,src/output,src/quantity,src/timer","benchmark,src,export,output,quantity,timer",""
+"communityKCoreDecompositionValue",2,1,"src/export/json","json",""
+"communityKCoreDecompositionValue",3,2,"src/parameter,src/util","parameter,util",""

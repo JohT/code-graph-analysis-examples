@@ -1,0 +1,101 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "src/output";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"warnings" [label="warnings"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"impl#[Warnings][Display]fmt()" [label="impl#[Warnings][Display]fmt()"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"get_progress_bar" [label="get_progress_bar"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"report" [label="report"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"progress_bar" [label="progress_bar"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"print" [label="print"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"output" [label="output"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"Warnings#InitialRunOutlier" [label="Warnings#InitialRunOutlier"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "src";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"impl#[Stats]format_factor_from()" [label="impl#[Stats]format_factor_from()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"impl#[Unit]format_value()" [label="impl#[Unit]format_value()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"options" [label="options"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"impl#[Metric]summarize()" [label="impl#[Metric]summarize()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"OutputStyleOption#Basic" [label="OutputStyleOption#Basic"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Metric#TimeWallClock" [label="Metric#TimeWallClock"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"impl#[Stats]format_change_from()" [label="impl#[Stats]format_change_from()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"OutputStyleOption" [label="OutputStyleOption"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"min" [label="min"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"impl#[Metric]name()" [label="impl#[Metric]name()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"symbol" [label="symbol"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"max" [label="max"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"stddev" [label="stddev"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"mean" [label="mean"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"MetricSelection" [label="MetricSelection"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"crate" [label="crate"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Metric" [label="Metric"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"OutputStyleOption#Color" [label="OutputStyleOption#Color"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"metric" [label="metric"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"impl#[Unit]format()" [label="impl#[Unit]format()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"impl#[MetricSelection]display_unit()" [label="impl#[MetricSelection]display_unit()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"impl#[Metric]label()" [label="impl#[Metric]label()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"print" -> "MetricSelection" [color="#90CAF9"; penwidth="0.7"];
+"impl#[Warnings][Display]fmt()" -> "impl#[MetricSelection]display_unit()" [color="#90CAF9"; penwidth="0.7"];
+"progress_bar" -> "crate" [color="#90CAF9"; penwidth="0.7"];
+"impl#[Warnings][Display]fmt()" -> "impl#[Metric]name()" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "impl#[Stats]format_change_from()" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "impl#[MetricSelection]display_unit()" [color="#90CAF9"; penwidth="0.7"];
+"get_progress_bar" -> "OutputStyleOption#Basic" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "impl#[Metric]name()" [color="#90CAF9"; penwidth="0.7"];
+"Warnings#InitialRunOutlier" -> "MetricSelection" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "impl#[Metric]label()" [color="#90CAF9"; penwidth="0.7"];
+"get_progress_bar" -> "OutputStyleOption#Color" [color="#90CAF9"; penwidth="0.7"];
+"impl#[Warnings][Display]fmt()" -> "Metric#TimeWallClock" [color="#90CAF9"; penwidth="0.7"];
+"warnings" -> "crate" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "mean" [color="#90CAF9"; penwidth="0.7"];
+"impl#[Warnings][Display]fmt()" -> "impl#[Unit]format()" [color="#90CAF9"; penwidth="0.7"];
+"report" -> "crate" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "symbol" [color="#90CAF9"; penwidth="0.7"];
+"report" -> "metric" [color="#90CAF9"; penwidth="0.7"];
+"output" -> "crate" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "stddev" [color="#90CAF9"; penwidth="0.7"];
+"impl#[Warnings][Display]fmt()" -> "metric" [color="#90CAF9"; penwidth="0.7"];
+"impl#[Warnings][Display]fmt()" -> "Metric" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "impl#[Stats]format_factor_from()" [color="#90CAF9"; penwidth="0.7"];
+"progress_bar" -> "OutputStyleOption" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "impl#[Unit]format_value()" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "metric" [color="#90CAF9"; penwidth="0.7"];
+"warnings" -> "Metric" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "min" [color="#90CAF9"; penwidth="0.7"];
+"report" -> "MetricSelection" [color="#90CAF9"; penwidth="0.7"];
+"warnings" -> "metric" [color="#90CAF9"; penwidth="0.7"];
+"warnings" -> "MetricSelection" [color="#90CAF9"; penwidth="0.7"];
+"progress_bar" -> "options" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "impl#[Metric]summarize()" [color="#90CAF9"; penwidth="0.7"];
+"print" -> "max" [color="#90CAF9"; penwidth="0.7"];
+"get_progress_bar" -> "OutputStyleOption" [color="#90CAF9"; penwidth="0.7"];
+"crate" -> "output" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

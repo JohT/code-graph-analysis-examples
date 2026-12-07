@@ -1,0 +1,66 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "src/benchmark";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"executor.rs" [label="executor.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"scheduler.rs" [label="scheduler.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"benchmark_result.rs" [label="benchmark_result.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"mod.rs" [label="mod.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"measurement.rs" [label="measurement.rs"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "src";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"options.rs" [label="options.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"metric.rs" [label="metric.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"command.rs" [label="command.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"outlier_detection.rs" [label="outlier_detection.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"main.rs" [label="main.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"cli.rs" [label="cli.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"executor.rs" -> "options.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"executor.rs" -> "command.rs" [color="#90CAF9"; penwidth="0.7"];
+"benchmark_result.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"scheduler.rs" -> "cli.rs" [color="#90CAF9"; penwidth="0.7"];
+"measurement.rs" -> "metric.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs" -> "outlier_detection.rs" [color="#90CAF9"; penwidth="0.7"];
+"measurement.rs" -> "outlier_detection.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs" -> "options.rs" [color="#90CAF9"; penwidth="0.7"];
+"scheduler.rs" -> "options.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs" -> "command.rs" [color="#90CAF9"; penwidth="0.7"];
+"measurement.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"scheduler.rs" -> "command.rs" [color="#90CAF9"; penwidth="0.7"];
+"mod.rs" -> "metric.rs" [color="#90CAF9"; penwidth="0.7"];
+"executor.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"scheduler.rs" -> "main.rs" [color="#90CAF9"; penwidth="0.7"];
+"main.rs" -> "scheduler.rs" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"metric.rs" -> "mod.rs" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"metric.rs" -> "measurement.rs" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"main.rs" -> "mod.rs" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

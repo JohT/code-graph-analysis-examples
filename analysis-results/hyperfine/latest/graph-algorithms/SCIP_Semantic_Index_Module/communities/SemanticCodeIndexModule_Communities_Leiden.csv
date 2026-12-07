@@ -1,0 +1,4 @@
+"firstCommunityId","communityId","intermediateCommunityIds","memberCount","memberNames","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_1d_Stream_Intermediate_Mutated.cypher"
+2,2,"2,2",5,"src/benchmark,src,src/export,src/export/json,src/output",""
+8,0,"8,0",2,"src/parameter,src/util",""
+7,2,"7,2",2,"src/quantity,src/timer",""

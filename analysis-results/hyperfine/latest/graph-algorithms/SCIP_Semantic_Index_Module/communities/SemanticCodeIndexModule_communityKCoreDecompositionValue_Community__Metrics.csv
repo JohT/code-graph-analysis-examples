@@ -1,0 +1,4 @@
+"communityId","conductance","modularity","memberCount","someMemberNamesShort","someMemberNames","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_9_Community_Metrics.cypher"
+2,1,-1.0679653124866506e-05,1,"json","src/export/json",""
+3,0.7804878048780488,0.006937851393280624,2,"parameter,util","src/parameter,src/util",""
+5,0.0345835362883585,0.006676962724087384,6,"benchmark,src,export,output,quantity,timer","src/benchmark,src,src/export,src/output,src/quantity,src/timer",""
