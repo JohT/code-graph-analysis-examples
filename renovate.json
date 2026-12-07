@@ -137,6 +137,34 @@
       ],
       "depNameTemplate": "scip-code/scip",
       "datasourceTemplate": "github-releases"
+    },
+    {
+      "description": "Update COREDNS_VERSION environment variable in GitHub Actions (Go Analysis Example)",
+      "customType": "regex",
+      "fileMatch": [
+        "(^|/)(workflow-templates|\\.(?:github|gitea|forgejo)/(?:workflows|actions))/.+\\.ya?ml$",
+        "(^|/)action\\.ya?ml$"
+      ],
+      "matchStrings": [
+        "COREDNS_VERSION:\\s+?(?<currentValue>.*?)\\s+"
+      ],
+      "depNameTemplate": "coredns/coredns",
+      "datasourceTemplate": "github-releases",
+      "extractVersionTemplate": "^v?(?<version>.*?)$"
+    },
+    {
+      "description": "Update SCIP_GO_VERSION environment variable in GitHub Actions (Go Analysis Example)",
+      "customType": "regex",
+      "fileMatch": [
+        "(^|/)(workflow-templates|\\.(?:github|gitea|forgejo)/(?:workflows|actions))/.+\\.ya?ml$",
+        "(^|/)action\\.ya?ml$"
+      ],
+      "matchStrings": [
+        "SCIP_GO_VERSION:\\s+?(?<currentValue>.*?)\\s+"
+      ],
+      "depNameTemplate": "scip-code/scip-go",
+      "datasourceTemplate": "github-releases",
+      "extractVersionTemplate": "^v?(?<version>.*?)$"
     }
   ]
 }
