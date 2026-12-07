@@ -10,6 +10,24 @@ The process involves three steps:
 
 1. **Use**: Download the analysis results with [actions/download-artifact](https://github.com/actions/download-artifact) and consume them as needed.
 
+<!-- TOC ignore:true -->
+## Included Analysis Examples
+
+| | | |
+|---|---|---|
+| ☕ **Java**<br>[AxonFramework](analysis-results/AxonFramework/latest/)<br>[:gear: workflow](.github/workflows/java-code-analysis.yml) [:book: how-to](#coffee-java-artifacts-pipeline) | 🐭 **Go**<br>[CoreDNS](analysis-results/coredns/latest/)<br>[:gear: workflow](.github/workflows/go-scip-code-analysis.yml) [:book: how-to](#go-via-scip) | ⚡ **Rust**<br>[Hyperfine](analysis-results/hyperfine/latest/)<br>[:gear: workflow](.github/workflows/rust-scip-code-analysis.yml) [:book: how-to](#rust-via-scip) |
+| 🔵 **TypeScript**<br>[React Router](analysis-results/react-router/latest/)<br>[:gear: workflow](.github/workflows/typescript-code-analysis.yml) [:book: how-to](#rocket-typescript-code-pipeline) | 🔵 **TypeScript (SCIP)**<br>[React Router via SCIP](analysis-results/react-router-scip/latest/)<br>[:gear: workflow](.github/workflows/typescript-scip-code-analysis.yml) [:book: how-to](#typescript-via-scip) | 🐍 **Python**<br>[Requests](analysis-results/requests/latest/)<br>[:gear: workflow](.github/workflows/python-code-analysis.yml) [:book: how-to](#python-via-scip) |
+
+<!-- TOC ignore:true -->
+## Analysis Types
+
+Explore different types of code analysis available. Click on any image to learn more. Find even more examples in the included [analysis results](#bar_chart-analysis-results) section.
+
+| | | |
+|---|---|---|
+| [![External Dependencies](./analysis-results/AxonFramework/latest/external-dependencies/Java_Top_external_packages_by_packages_above_threshold.svg)](#external-dependencies-of-java-packages) | [![Node Embeddings](./analysis-results/AxonFramework/latest/node-embeddings/Package_Embeddings_FastRP_UMAP2D_Scatter.svg)](#communities-and-node-embeddings-of-java-packages) | [![Design Metrics](./analysis-results/AxonFramework/latest/internal-dependencies/Java_Package/Java_Package_IncludingSubpackages_MainSequence.svg)](#object-oriented-design-metrics-for-java-packages) |
+| [![Path Finding](./analysis-results/AxonFramework/latest/internal-dependencies/Java_Artifact/Graph_Visualizations/JavaArtifactLongestPaths.svg)](#java-artifact-dependencies-including-longest-paths) | [![Visibility Metrics](./analysis-results/AxonFramework/latest/internal-dependencies/Java_Package/Java_Package_RelativeVisibility.svg)](#visibility-of-java-types) | [![Word Cloud](./analysis-results/AxonFramework/latest/internal-dependencies/CodeNamesWordcloud.svg)](#word-cloud-of-code-names) |
+
 > [!NOTE]
 > Since this repository is quite large, clone only the parts you need by, for example, limiting the history depth:
 > ```bash
