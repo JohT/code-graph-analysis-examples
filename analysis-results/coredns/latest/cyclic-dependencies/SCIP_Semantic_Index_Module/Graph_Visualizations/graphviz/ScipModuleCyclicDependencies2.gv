@@ -1,0 +1,51 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "plugin/bind";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"bind" [label="bind"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"TestSetup" [label="TestSetup"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"setup" [label="setup"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "core/dnsserver";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"stopEmbeddedInstance" [label="stopEmbeddedInstance"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Example_embedding" [label="Example_embedding"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"GetConfig" [label="GetConfig"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"dnsserver" [label="dnsserver"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"ListenHosts" [label="ListenHosts"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"TestSetup" -> "GetConfig" [color="#90CAF9"; penwidth="0.7"];
+"TestSetup" -> "dnsserver" [color="#90CAF9"; penwidth="0.7"];
+"TestSetup" -> "ListenHosts" [color="#90CAF9"; penwidth="0.7"];
+"setup" -> "ListenHosts" [color="#90CAF9"; penwidth="0.7"];
+"setup" -> "GetConfig" [color="#90CAF9"; penwidth="0.7"];
+"setup" -> "dnsserver" [color="#90CAF9"; penwidth="0.7"];
+"stopEmbeddedInstance" -> "bind" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"Example_embedding" -> "bind" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

@@ -1,0 +1,64 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "plugin/forward";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"forward" [label="forward"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"TestSplitZone" [label="TestSplitZone"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"mockResponseWriter#WriteMsg()" [label="mockResponseWriter#WriteMsg()"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"splitZone" [label="splitZone"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "core/dnsserver";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"NewServer" [label="NewServer"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Config" [label="Config"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"stopEmbeddedInstance" [label="stopEmbeddedInstance"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Root" [label="Root"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"GetConfig" [label="GetConfig"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Config#Handlers()" [label="Config#Handlers()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Config#AddPlugin()" [label="Config#AddPlugin()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"dnsserver" [label="dnsserver"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"Config#Handler()" [label="Config#Handler()"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"mockResponseWriter#WriteMsg()" -> "NewServer" [color="#90CAF9"; penwidth="0.7"];
+"TestSplitZone" -> "GetConfig" [color="#90CAF9"; penwidth="0.7"];
+"TestSplitZone" -> "dnsserver" [color="#90CAF9"; penwidth="0.7"];
+"mockResponseWriter#WriteMsg()" -> "Config" [color="#90CAF9"; penwidth="0.7"];
+"mockResponseWriter#WriteMsg()" -> "GetConfig" [color="#90CAF9"; penwidth="0.7"];
+"splitZone" -> "GetConfig" [color="#90CAF9"; penwidth="0.7"];
+"TestSplitZone" -> "Config" [color="#90CAF9"; penwidth="0.7"];
+"splitZone" -> "Config#Handler()" [color="#90CAF9"; penwidth="0.7"];
+"splitZone" -> "Config#AddPlugin()" [color="#90CAF9"; penwidth="0.7"];
+"mockResponseWriter#WriteMsg()" -> "dnsserver" [color="#90CAF9"; penwidth="0.7"];
+"splitZone" -> "dnsserver" [color="#90CAF9"; penwidth="0.7"];
+"mockResponseWriter#WriteMsg()" -> "Config#Handler()" [color="#90CAF9"; penwidth="0.7"];
+"TestSplitZone" -> "NewServer" [color="#90CAF9"; penwidth="0.7"];
+"TestSplitZone" -> "Config#Handlers()" [color="#90CAF9"; penwidth="0.7"];
+"splitZone" -> "Root" [color="#90CAF9"; penwidth="0.7"];
+"stopEmbeddedInstance" -> "forward" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

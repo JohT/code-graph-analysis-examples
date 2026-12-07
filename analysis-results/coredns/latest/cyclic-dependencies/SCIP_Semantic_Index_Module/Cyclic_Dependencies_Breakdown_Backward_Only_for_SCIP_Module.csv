@@ -1,0 +1,6 @@
+"projectName","moduleName","dependentProjectName","dependentModuleName","dependency","parentChildCycle","forwardToBackwardBalance","numberForward","numberBackward","Source Cypher File: domains/cyclic-dependencies/queries/Cyclic_Dependencies_Breakdown_Backward_Only_for_SCIP_Module.cypher"
+"coredns-1.15.0","plugin/forward","coredns-1.15.0","core/dnsserver","forward<-stopEmbeddedInstance",false,0.875,15,1,""
+"coredns-1.15.0","plugin/bind","coredns-1.15.0","core/dnsserver","bind<-stopEmbeddedInstance",false,0.5,6,2,""
+"coredns-1.15.0","plugin/bind","coredns-1.15.0","core/dnsserver","bind<-Example_embedding",false,0.5,6,2,""
+"coredns-1.15.0","plugin/whoami","coredns-1.15.0","core/dnsserver","whoami<-stopEmbeddedInstance",false,0.2,3,2,""
+"coredns-1.15.0","plugin/whoami","coredns-1.15.0","core/dnsserver","whoami<-Example_embedding",false,0.2,3,2,""

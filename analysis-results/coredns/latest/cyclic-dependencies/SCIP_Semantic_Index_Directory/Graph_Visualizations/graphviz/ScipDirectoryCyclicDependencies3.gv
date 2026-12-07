@@ -1,0 +1,47 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "plugin/whoami";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"setup.go" [label="setup.go"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"whoami_test.go" [label="whoami_test.go"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "core/dnsserver";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"register.go" [label="register.go"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"tsig_test.go" [label="tsig_test.go"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"config.go" [label="config.go"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"example_test.go" [label="example_test.go"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"embedding_test.go" [label="embedding_test.go"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"setup.go" -> "tsig_test.go" [color="#90CAF9"; penwidth="0.7"];
+"setup.go" -> "register.go" [color="#90CAF9"; penwidth="0.7"];
+"setup.go" -> "config.go" [color="#90CAF9"; penwidth="0.7"];
+"embedding_test.go" -> "whoami_test.go" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"example_test.go" -> "whoami_test.go" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

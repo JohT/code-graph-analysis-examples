@@ -1,0 +1,6 @@
+"directoryName","dependentDirectoryName","dependency","parentChildCycle","forwardToBackwardBalance","numberForward","numberBackward","Source Cypher File: domains/cyclic-dependencies/queries/Cyclic_Dependencies_Breakdown_Backward_Only_for_SCIP_Directory.cypher"
+"plugin/forward","core/dnsserver","setup_test.go<-embedding_test.go",false,0.8333333333333334,11,1,""
+"plugin/bind","core/dnsserver","setup_test.go<-embedding_test.go",false,0.3333333333333333,4,2,""
+"plugin/bind","core/dnsserver","setup_test.go<-example_test.go",false,0.3333333333333333,4,2,""
+"plugin/whoami","core/dnsserver","whoami_test.go<-embedding_test.go",false,0.2,3,2,""
+"plugin/whoami","core/dnsserver","whoami_test.go<-example_test.go",false,0.2,3,2,""

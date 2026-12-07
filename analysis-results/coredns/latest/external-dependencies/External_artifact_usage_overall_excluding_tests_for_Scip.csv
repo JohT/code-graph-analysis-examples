@@ -1,0 +1,8 @@
+"externalArtifactName","numberOfInternalCallerModules","numberOfInternalCallerSymbols","numberOfSymbolCalls","totalReferenceCount","allInternalModules","allInternalSymbols","tenExternalTypeNames","Source Cypher File: domains/external-dependencies/queries/External_artifact_usage_overall_excluding_tests_for_Scip.cypher"
+"github.com/golang/go/src",5,6,29,59,"pb,deprecated,fuzz,reuseport,upstream","","Context,context,reflect,PkgPath,TypeOf,sync,Once,Once#Do(),New",""
+"github.com/miekg/dns",3,3,10,18,"rrutil,fuzz,upstream","","TypeCovered,RRSIG,RR,dns,Msg#Unpack(),Question,Msg",""
+"github.com/coredns/caddy",2,2,5,6,"plugin,deprecated","","onevent,Controller,caddy,Dispenser#Val(),Dispenser#Next()",""
+"github.com/opentracing/opentracing-go",1,1,2,4,"trace","","Tracer,opentracing-go",""
+"golang.org/x/sys",1,1,4,7,"reuseport","","SetsockoptInt,SO_REUSEPORT,SOL_SOCKET,unix",""
+"google.golang.org/grpc",1,1,25,43,"pb","","UnaryServerInterceptor,Server,FullMethod,UnaryServerInfo,SupportPackageIsVersion7,StreamDesc,RegisterService,ServiceRegistrar,Streams",""
+"google.golang.org/protobuf",1,1,35,67,"pb","","GoPackagePath,NumEnums,NumExtensions,NumMessages,NumServices,RawDescriptor,Builder#Build(),DependencyIndexes,File",""
