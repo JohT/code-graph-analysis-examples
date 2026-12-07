@@ -10,8 +10,26 @@ The process involves three steps:
 
 1. **Use**: Download the analysis results with [actions/download-artifact](https://github.com/actions/download-artifact) and consume them as needed.
 
+<!-- TOC ignore:true -->
+## Included Analysis Examples
+
+| | | |
+|---|---|---|
+| ☕ **Java**<br>[AxonFramework](analysis-results/AxonFramework/latest/)<br>[:gear: workflow](.github/workflows/java-code-analysis.yml) [:book: how-to](#coffee-java-artifacts-pipeline) | 🐭 **Go**<br>[CoreDNS](analysis-results/coredns/latest/)<br>[:gear: workflow](.github/workflows/go-scip-code-analysis.yml) [:book: how-to](#go-via-scip) | ⚡ **Rust**<br>[Hyperfine](analysis-results/hyperfine/latest/)<br>[:gear: workflow](.github/workflows/rust-scip-code-analysis.yml) [:book: how-to](#rust-via-scip) |
+| 🔵 **TypeScript**<br>[React Router](analysis-results/react-router/latest/)<br>[:gear: workflow](.github/workflows/typescript-code-analysis.yml) [:book: how-to](#rocket-typescript-code-pipeline) | 🔵 **TypeScript (SCIP)**<br>[React Router via SCIP](analysis-results/react-router-scip/latest/)<br>[:gear: workflow](.github/workflows/typescript-scip-code-analysis.yml) [:book: how-to](#typescript-via-scip) | 🐍 **Python**<br>[Requests](analysis-results/requests/latest/)<br>[:gear: workflow](.github/workflows/python-code-analysis.yml) [:book: how-to](#python-via-scip) |
+
+<!-- TOC ignore:true -->
+## Analysis Types
+
+Explore different types of code analysis available. Click on any image to learn more. Find even more examples in the included [analysis results](#bar_chart-analysis-results) section.
+
+| | | |
+|---|---|---|
+| [![External Dependencies](./analysis-results/AxonFramework/latest/external-dependencies/Java_Top_external_packages_by_packages_above_threshold.svg)](#external-dependencies-of-java-packages) | [![Node Embeddings](./analysis-results/AxonFramework/latest/node-embeddings/Package_Embeddings_FastRP_UMAP2D_Scatter.svg)](#communities-and-node-embeddings-of-java-packages) | [![Design Metrics](./analysis-results/AxonFramework/latest/internal-dependencies/Java_Package/Java_Package_IncludingSubpackages_MainSequence.svg)](#object-oriented-design-metrics-for-java-packages) |
+| [![Path Finding](./analysis-results/AxonFramework/latest/internal-dependencies/Java_Artifact/Graph_Visualizations/JavaArtifactLongestPaths.svg)](#java-artifact-dependencies-including-longest-paths) | [![Visibility Metrics](./analysis-results/AxonFramework/latest/internal-dependencies/Java_Package/Java_Package_RelativeVisibility.svg)](#visibility-of-java-types) | [![Word Cloud](./analysis-results/AxonFramework/latest/internal-dependencies/CodeNamesWordcloud.svg)](#word-cloud-of-code-names) |
+
 > [!NOTE]
-> Since this repository is quite large, clone only the parts you need by for example limiting the history depth:
+> Since this repository is quite large, clone only the parts you need by, for example, limiting the history depth:
 > ```bash
 > git clone --depth 1 https://github.com/JohT/code-graph-analysis-examples.git
 > ```
@@ -77,13 +95,13 @@ This example demonstrates how to analyze TypeScript code in a GitHub Actions wor
     sources-upload-name: ${{ needs.prepare-code-to-analyze.outputs.sources-upload-name }}
   ```
 
-3. The third job, [analyze-code-graph](https://github.com/JohT/code-graph-analysis-examples/blob/23143b34d8fc6e0ab7d80102d8de0b6e6a4ec98e/.github/workflows/typescript-code-analysis.yml#L99), demonstrates how to download the analysis results and commit them back to the repository.
+3. The third job, [commit-analysis-results](https://github.com/JohT/code-graph-analysis-examples/blob/23143b34d8fc6e0ab7d80102d8de0b6e6a4ec98e/.github/workflows/typescript-code-analysis.yml#L99), demonstrates how to download the analysis results and commit them back to the repository.
 
 ## :coffee: Java Artifacts Pipeline
 
 Java artifacts are analyzed similarly to TypeScript code. The main difference is that Java artifacts are downloaded from a Maven repository instead of being part of the repository.
 
-To include Git history in the analysis, checkout the corresponding source repository and upload it as the source artifact, as in the TypeScript example. The Java source code isn't used in the analysis, so a bare git clone is sufficient.
+To include Git history in the analysis, check out the corresponding source repository and upload it as the source artifact, as in the TypeScript example. The Java source code isn't used in the analysis, so a bare Git clone is sufficient.
 
 The first job, [prepare-code-to-analyze](https://github.com/JohT/code-graph-analysis-examples/blob/23143b34d8fc6e0ab7d80102d8de0b6e6a4ec98e/.github/workflows/java-code-analysis.yml#L40), in the workflow [java-code-analysis.yml](https://github.com/JohT/code-graph-analysis-examples/blob/23143b34d8fc6e0ab7d80102d8de0b6e6a4ec98e/.github/workflows/java-code-analysis.yml), shows how to prepare the Java artifacts and Git history for analysis.
 
@@ -102,7 +120,7 @@ This example uses [scip-python](https://github.com/sourcegraph/scip-python) with
 The workflow [python-code-analysis.yml](.github/workflows/python-code-analysis.yml) has three jobs:
 
 1. **`generate-scip-index`**: 
-   - Clones the repository and installs dependencies (so external package symbols are resolved).
+   - Clones the repository and installs dependencies so external package symbols are resolved.
    - Generates a binary SCIP index with the language-specific indexer (e.g., `scip-python`).
    - Converts the binary to JSON and uploads it.
 
@@ -171,7 +189,7 @@ Below are examples drawn from more than a hundred reports produced by the analys
 
 <img src="./analysis-results/AxonFramework/latest/external-dependencies/Java_Top_external_packages_by_packages_above_threshold.svg" width="600" alt="External dependencies of Java packages">
 
-### Java Artifact Dependencies including Longest Path(s)
+### Java Artifact Dependencies including Longest Paths
 
 <img src="./analysis-results/AxonFramework/latest/internal-dependencies/Java_Artifact/Graph_Visualizations/JavaArtifactLongestPaths.svg" width="600" alt="Longest path of Java artifacts">
 
@@ -261,7 +279,7 @@ An "Authority" is a code unit many important parts depend on: it has high global
 
 ### Java Type Top 1 Bottleneck
 
-A "Bottleneck" is a code unit with exceptionally high Betweenness centrality — it lies on many shortest paths between other nodes, so it mediates a large fraction of dependency flows and is a potential single point of failure or architectural hotspot. Potentially an unintended dependency concentration: if removed, communication between modules breaks.
+A "Bottleneck" is a code unit with exceptionally high Betweenness centrality — it lies on many shortest paths between other nodes, so it mediates a large fraction of dependency flows and is a potential single point of failure or architectural hotspot. This potentially indicates an unintended dependency concentration: if removed, communication between modules breaks.
 
 <img src="./analysis-results/AxonFramework/latest/archetypes/Java_Type/GraphVisualizations/TopBottleneck1.svg" width="600" alt="Top 1 Java Type Bottleneck Graph Visualization">
 
