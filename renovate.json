@@ -10,6 +10,13 @@
   ],
   "packageRules": [
     {
+      "description": "Group all GitHub Actions updates into a single pull request, except JohT/code-graph-analysis-pipeline",
+      "groupName": "GitHub Actions",
+      "matchManagers": ["github-actions"],
+      "excludePackageNames": ["JohT/code-graph-analysis-pipeline"],
+      "groupSlug": "github-actions"
+    },
+    {
       "matchManagers": ["github-actions"],
       "matchPackageNames": ["JohT/code-graph-analysis-pipeline"],
       "pinDigests": false
