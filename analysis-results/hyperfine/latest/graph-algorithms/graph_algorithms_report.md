@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-07"
-model_version: "v6.0.4"
+generated: "2026-12-14"
+model_version: "v6.0.5"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -66,15 +66,15 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | crate | 9180.533658008655 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | run | 5288.054978354978 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | benchmark | 3388.637770562772 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | run | 5288.054978354977 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | benchmark | 3388.6377705627715 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | impl#[Scheduler<'a>]run_benchmarks() | 3263.82683982684 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | scheduler | 3189.648593073593 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | impl#[Benchmark<'a>]run() | 2974.877380952382 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | executor | 2434.399999999999 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | json | 2156 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | impl#[Options]from_cli_arguments() | 1740.8369047619046 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Metadata | 1628.1666666666665 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Metadata | 1628.1666666666667 |
 
 ---
 
@@ -86,15 +86,15 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 4 | 68 |
-| 2 | 66 |
-| 0 | 63 |
-| 3 | 49 |
-| 1 | 33 |
+| 3 | 54 |
+| 6 | 53 |
+| 2 | 45 |
+| 4 | 41 |
+| 0 | 40 |
+| 1 | 35 |
+| 9 | 32 |
 | 5 | 20 |
-| 9 | 12 |
-| 6 | 11 |
-| 8 | 11 |
+| 8 | 13 |
 | 7 | 8 |
 
 ### 3.2 Strongly Connected Components (SCC)

@@ -14,73 +14,73 @@ strict digraph TopAuthority1 {
 
 	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Authority\nCommand\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #1\nCommand"];
-	"command_106"  [label = "command\n(7.36%)"; penwidth = 2; ]; "command_106" -> central [label=2; weight=2; penwidth=0.6];
-	"impl#[Benchmark<'a>]run()_78"  [label = "impl#[Benchmark<'a>]run()\n(0.33%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run()_78" -> central [label=2; weight=2; penwidth=0.6];
-	"impl#[Command<'a>]new()_115"  [label = "impl#[Command<'a>]new()\n(1.28%)"; penwidth = 2; ]; "impl#[Command<'a>]new()_115" -> central [label=2; weight=2; penwidth=0.6];
-	"impl#[Command<'a>]new_parametrized()_116"  [label = "impl#[Command<'a>]new_parametrized()\n(7.95%)"; penwidth = 2; ]; "impl#[Command<'a>]new_parametrized()_116" -> central [label=2; weight=2; penwidth=0.6];
-	"impl#[Commands<'a>]build_from_cli_arguments()_118"  [label = "impl#[Commands<'a>]build_from_cli_arguments()\n(4.33%)"; penwidth = 5; ]; "impl#[Commands<'a>]build_from_cli_arguments()_118" -> central [label=2; weight=2; penwidth=0.6];
-	"impl#[Commands<'a>]build_parameter_scan_commands()_119"  [label = "impl#[Commands<'a>]build_parameter_scan_commands()\n(7.07%)"; penwidth = 2; ]; "impl#[Commands<'a>]build_parameter_scan_commands()_119" -> central [label=2; weight=2; penwidth=0.6];
-	"Benchmark_73"  [label = "Benchmark\n(3.62%)"; penwidth = 2; ]; "Benchmark_73" -> central [label=1; weight=1; penwidth=0.5];
-	"Commands_104"  [label = "Commands\n(30.61%)"; penwidth = 2; ]; "Commands_104" -> central [label=1; weight=1; penwidth=0.5];
-	"Executor#run_command_and_measure()_20"  [label = "Executor#run_command_and_measure()\n(1.78%)"; penwidth = 2; ]; "Executor#run_command_and_measure()_20" -> central [label=1; weight=1; penwidth=0.5];
-	"Executor#run_intermediate_command_and_measure()_21"  [label = "Executor#run_intermediate_command_and_measure()\n(2.81%)"; penwidth = 2; ]; "Executor#run_intermediate_command_and_measure()_21" -> central [label=1; weight=1; penwidth=0.5];
-	"benchmark_76"  [label = "benchmark\n(23.89%)"; penwidth = 2; ]; "benchmark_76" -> central [label=1; weight=1; penwidth=0.5];
-	"executor_29"  [label = "executor\n(6.97%)"; penwidth = 2; ]; "executor_29" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Benchmark<'a>]new()_77"  [label = "impl#[Benchmark<'a>]new()\n(0.33%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]new()_77" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Benchmark<'a>]run_cleanup_command()_79"  [label = "impl#[Benchmark<'a>]run_cleanup_command()\n(0.07%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_cleanup_command()_79" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Benchmark<'a>]run_conclusion_command()_80"  [label = "impl#[Benchmark<'a>]run_conclusion_command()\n(0.07%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_conclusion_command()_80" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Benchmark<'a>]run_intermediate_command()_81"  [label = "impl#[Benchmark<'a>]run_intermediate_command()\n(4.87%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_intermediate_command()_81" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Benchmark<'a>]run_preparation_command()_82"  [label = "impl#[Benchmark<'a>]run_preparation_command()\n(0.07%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_preparation_command()_82" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Benchmark<'a>]run_setup_command()_83"  [label = "impl#[Benchmark<'a>]run_setup_command()\n(0.07%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_setup_command()_83" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Command<'a>]with_environment_from()_117"  [label = "impl#[Command<'a>]with_environment_from()\n(1.84%)"; penwidth = 2; ]; "impl#[Command<'a>]with_environment_from()_117" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Commands<'a>]get_parameter_scan_commands()_121"  [label = "impl#[Commands<'a>]get_parameter_scan_commands()\n(0.95%)"; penwidth = 2; ]; "impl#[Commands<'a>]get_parameter_scan_commands()_121" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Commands<'a>]iter()_122"  [label = "impl#[Commands<'a>]iter()\n(0.85%)"; penwidth = 2; ]; "impl#[Commands<'a>]iter()_122" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[MockExecutor][Executor]run_command_and_measure()_31"  [label = "impl#[MockExecutor][Executor]run_command_and_measure()\n(0.0%)"; penwidth = 5; ]; "impl#[MockExecutor][Executor]run_command_and_measure()_31" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[RawExecutor<'_>][Executor]run_command_and_measure()_33"  [label = "impl#[RawExecutor<'_>][Executor]run_command_and_measure()\n(0.0%)"; penwidth = 5; ]; "impl#[RawExecutor<'_>][Executor]run_command_and_measure()_33" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[RawExecutor<'_>][Executor]run_intermediate_command_and_measure()_34"  [label = "impl#[RawExecutor<'_>][Executor]run_intermediate_command_and_measure()\n(0.0%)"; penwidth = 5; ]; "impl#[RawExecutor<'_>][Executor]run_intermediate_command_and_measure()_34" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[ShellExecutor<'_>][Executor]calibrate()_36"  [label = "impl#[ShellExecutor<'_>][Executor]calibrate()\n(0.0%)"; penwidth = 5; ]; "impl#[ShellExecutor<'_>][Executor]calibrate()_36" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[ShellExecutor<'_>][Executor]run_command_and_measure()_37"  [label = "impl#[ShellExecutor<'_>][Executor]run_command_and_measure()\n(0.32%)"; penwidth = 2; ]; "impl#[ShellExecutor<'_>][Executor]run_command_and_measure()_37" -> central [label=1; weight=1; penwidth=0.5];
-	"test_build_commands_cross_product_125"  [label = "test_build_commands_cross_product\n(0.0%)"; penwidth = 5; ]; "test_build_commands_cross_product_125" -> central [label=1; weight=1; penwidth=0.5];
-	"test_get_command_line_nonoverlapping_130"  [label = "test_get_command_line_nonoverlapping\n(0.0%)"; penwidth = 5; ]; "test_get_command_line_nonoverlapping_130" -> central [label=1; weight=1; penwidth=0.5];
-	"test_get_parameterized_command_name_131"  [label = "test_get_parameterized_command_name\n(0.0%)"; penwidth = 5; ]; "test_get_parameterized_command_name_131" -> central [label=1; weight=1; penwidth=0.5];
-	"command_106" -> "Commands_104" [label=5; weight=5; penwidth=0.3; color = 3]
-	"command_106" -> "impl#[Commands<'a>]build_parameter_scan_commands()_119" [label=4; weight=4; penwidth=0.3; color = 3]
-	"benchmark_76" -> "executor_29" [label=3; weight=3; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_78" -> "Executor#run_command_and_measure()_20" [label=3; weight=3; penwidth=0.3; color = 3]
-	"executor_29" -> "benchmark_76" [label=2; weight=2; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_78" -> "impl#[Command<'a>]new_parametrized()_116" [label=2; weight=2; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_78" -> "executor_29" [label=2; weight=2; penwidth=0.3; color = 3]
-	"impl#[Commands<'a>]get_parameter_scan_commands()_121" -> "impl#[Commands<'a>]build_parameter_scan_commands()_119" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Executor#run_intermediate_command_and_measure()_21" -> "Executor#run_command_and_measure()_20" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_76" -> "command_106" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_76" -> "Benchmark_73" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_29" -> "command_106" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]new()_77" -> "Benchmark_73" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_78" -> "impl#[Benchmark<'a>]run_setup_command()_83" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_78" -> "impl#[Benchmark<'a>]run_preparation_command()_82" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_78" -> "impl#[Benchmark<'a>]run_conclusion_command()_80" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_78" -> "impl#[Benchmark<'a>]run_cleanup_command()_79" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_cleanup_command()_79" -> "impl#[Command<'a>]new_parametrized()_116" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_cleanup_command()_79" -> "impl#[Benchmark<'a>]run_intermediate_command()_81" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_conclusion_command()_80" -> "impl#[Benchmark<'a>]run_intermediate_command()_81" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_conclusion_command()_80" -> "executor_29" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_intermediate_command()_81" -> "impl#[Command<'a>]with_environment_from()_117" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_intermediate_command()_81" -> "Executor#run_intermediate_command_and_measure()_21" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_intermediate_command()_81" -> "executor_29" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_preparation_command()_82" -> "impl#[Benchmark<'a>]run_intermediate_command()_81" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_preparation_command()_82" -> "executor_29" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_setup_command()_83" -> "impl#[Command<'a>]new_parametrized()_116" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run_setup_command()_83" -> "impl#[Benchmark<'a>]run_intermediate_command()_81" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Commands<'a>]build_from_cli_arguments()_118" -> "impl#[Commands<'a>]get_parameter_scan_commands()_121" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Commands<'a>]build_from_cli_arguments()_118" -> "impl#[Command<'a>]new_parametrized()_116" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Commands<'a>]build_from_cli_arguments()_118" -> "impl#[Command<'a>]new()_115" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Commands<'a>]build_from_cli_arguments()_118" -> "Commands_104" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Commands<'a>]build_parameter_scan_commands()_119" -> "impl#[Command<'a>]new_parametrized()_116" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[RawExecutor<'_>][Executor]run_intermediate_command_and_measure()_34" -> "Executor#run_intermediate_command_and_measure()_21" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[ShellExecutor<'_>][Executor]calibrate()_36" -> "impl#[ShellExecutor<'_>][Executor]run_command_and_measure()_37" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[ShellExecutor<'_>][Executor]calibrate()_36" -> "impl#[Command<'a>]new()_115" [label=1; weight=1; penwidth=0.3; color = 3]
-	"test_build_commands_cross_product_125" -> "impl#[Command<'a>]new_parametrized()_116" [label=1; weight=1; penwidth=0.3; color = 3]
-	"test_build_commands_cross_product_125" -> "Commands_104" [label=1; weight=1; penwidth=0.3; color = 3]
-	"test_get_command_line_nonoverlapping_130" -> "impl#[Command<'a>]new_parametrized()_116" [label=1; weight=1; penwidth=0.3; color = 3]
-	"test_get_parameterized_command_name_131" -> "impl#[Command<'a>]new_parametrized()_116" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_652"  [label = "command\n(7.36%)"; penwidth = 2; ]; "command_652" -> central [label=2; weight=2; penwidth=0.6];
+	"impl#[Benchmark<'a>]run()_624"  [label = "impl#[Benchmark<'a>]run()\n(0.33%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run()_624" -> central [label=2; weight=2; penwidth=0.6];
+	"impl#[Command<'a>]new()_661"  [label = "impl#[Command<'a>]new()\n(1.28%)"; penwidth = 2; ]; "impl#[Command<'a>]new()_661" -> central [label=2; weight=2; penwidth=0.6];
+	"impl#[Command<'a>]new_parametrized()_662"  [label = "impl#[Command<'a>]new_parametrized()\n(7.95%)"; penwidth = 2; ]; "impl#[Command<'a>]new_parametrized()_662" -> central [label=2; weight=2; penwidth=0.6];
+	"impl#[Commands<'a>]build_from_cli_arguments()_664"  [label = "impl#[Commands<'a>]build_from_cli_arguments()\n(4.33%)"; penwidth = 5; ]; "impl#[Commands<'a>]build_from_cli_arguments()_664" -> central [label=2; weight=2; penwidth=0.6];
+	"impl#[Commands<'a>]build_parameter_scan_commands()_665"  [label = "impl#[Commands<'a>]build_parameter_scan_commands()\n(7.07%)"; penwidth = 2; ]; "impl#[Commands<'a>]build_parameter_scan_commands()_665" -> central [label=2; weight=2; penwidth=0.6];
+	"Benchmark_619"  [label = "Benchmark\n(3.62%)"; penwidth = 2; ]; "Benchmark_619" -> central [label=1; weight=1; penwidth=0.5];
+	"Commands_650"  [label = "Commands\n(30.61%)"; penwidth = 2; ]; "Commands_650" -> central [label=1; weight=1; penwidth=0.5];
+	"Executor#run_command_and_measure()_566"  [label = "Executor#run_command_and_measure()\n(1.78%)"; penwidth = 2; ]; "Executor#run_command_and_measure()_566" -> central [label=1; weight=1; penwidth=0.5];
+	"Executor#run_intermediate_command_and_measure()_567"  [label = "Executor#run_intermediate_command_and_measure()\n(2.81%)"; penwidth = 2; ]; "Executor#run_intermediate_command_and_measure()_567" -> central [label=1; weight=1; penwidth=0.5];
+	"benchmark_622"  [label = "benchmark\n(23.89%)"; penwidth = 2; ]; "benchmark_622" -> central [label=1; weight=1; penwidth=0.5];
+	"executor_575"  [label = "executor\n(6.97%)"; penwidth = 2; ]; "executor_575" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Benchmark<'a>]new()_623"  [label = "impl#[Benchmark<'a>]new()\n(0.33%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]new()_623" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Benchmark<'a>]run_cleanup_command()_625"  [label = "impl#[Benchmark<'a>]run_cleanup_command()\n(0.07%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_cleanup_command()_625" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Benchmark<'a>]run_conclusion_command()_626"  [label = "impl#[Benchmark<'a>]run_conclusion_command()\n(0.07%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_conclusion_command()_626" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Benchmark<'a>]run_intermediate_command()_627"  [label = "impl#[Benchmark<'a>]run_intermediate_command()\n(4.87%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_intermediate_command()_627" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Benchmark<'a>]run_preparation_command()_628"  [label = "impl#[Benchmark<'a>]run_preparation_command()\n(0.07%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_preparation_command()_628" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Benchmark<'a>]run_setup_command()_629"  [label = "impl#[Benchmark<'a>]run_setup_command()\n(0.07%)"; penwidth = 2; ]; "impl#[Benchmark<'a>]run_setup_command()_629" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Command<'a>]with_environment_from()_663"  [label = "impl#[Command<'a>]with_environment_from()\n(1.84%)"; penwidth = 2; ]; "impl#[Command<'a>]with_environment_from()_663" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Commands<'a>]get_parameter_scan_commands()_667"  [label = "impl#[Commands<'a>]get_parameter_scan_commands()\n(0.95%)"; penwidth = 2; ]; "impl#[Commands<'a>]get_parameter_scan_commands()_667" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Commands<'a>]iter()_668"  [label = "impl#[Commands<'a>]iter()\n(0.85%)"; penwidth = 2; ]; "impl#[Commands<'a>]iter()_668" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[MockExecutor][Executor]run_command_and_measure()_577"  [label = "impl#[MockExecutor][Executor]run_command_and_measure()\n(0.0%)"; penwidth = 5; ]; "impl#[MockExecutor][Executor]run_command_and_measure()_577" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[RawExecutor<'_>][Executor]run_command_and_measure()_579"  [label = "impl#[RawExecutor<'_>][Executor]run_command_and_measure()\n(0.0%)"; penwidth = 5; ]; "impl#[RawExecutor<'_>][Executor]run_command_and_measure()_579" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[RawExecutor<'_>][Executor]run_intermediate_command_and_measure()_580"  [label = "impl#[RawExecutor<'_>][Executor]run_intermediate_command_and_measure()\n(0.0%)"; penwidth = 5; ]; "impl#[RawExecutor<'_>][Executor]run_intermediate_command_and_measure()_580" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[ShellExecutor<'_>][Executor]calibrate()_582"  [label = "impl#[ShellExecutor<'_>][Executor]calibrate()\n(0.0%)"; penwidth = 5; ]; "impl#[ShellExecutor<'_>][Executor]calibrate()_582" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[ShellExecutor<'_>][Executor]run_command_and_measure()_583"  [label = "impl#[ShellExecutor<'_>][Executor]run_command_and_measure()\n(0.32%)"; penwidth = 2; ]; "impl#[ShellExecutor<'_>][Executor]run_command_and_measure()_583" -> central [label=1; weight=1; penwidth=0.5];
+	"test_build_commands_cross_product_671"  [label = "test_build_commands_cross_product\n(0.0%)"; penwidth = 5; ]; "test_build_commands_cross_product_671" -> central [label=1; weight=1; penwidth=0.5];
+	"test_get_command_line_nonoverlapping_676"  [label = "test_get_command_line_nonoverlapping\n(0.0%)"; penwidth = 5; ]; "test_get_command_line_nonoverlapping_676" -> central [label=1; weight=1; penwidth=0.5];
+	"test_get_parameterized_command_name_677"  [label = "test_get_parameterized_command_name\n(0.0%)"; penwidth = 5; ]; "test_get_parameterized_command_name_677" -> central [label=1; weight=1; penwidth=0.5];
+	"command_652" -> "Commands_650" [label=5; weight=5; penwidth=0.3; color = 3]
+	"command_652" -> "impl#[Commands<'a>]build_parameter_scan_commands()_665" [label=4; weight=4; penwidth=0.3; color = 3]
+	"benchmark_622" -> "executor_575" [label=3; weight=3; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_624" -> "Executor#run_command_and_measure()_566" [label=3; weight=3; penwidth=0.3; color = 3]
+	"executor_575" -> "benchmark_622" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_624" -> "impl#[Command<'a>]new_parametrized()_662" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_624" -> "executor_575" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]get_parameter_scan_commands()_667" -> "impl#[Commands<'a>]build_parameter_scan_commands()_665" [label=2; weight=2; penwidth=0.3; color = 3]
+	"Executor#run_intermediate_command_and_measure()_567" -> "Executor#run_command_and_measure()_566" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_622" -> "command_652" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_622" -> "Benchmark_619" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_575" -> "command_652" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]new()_623" -> "Benchmark_619" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_624" -> "impl#[Benchmark<'a>]run_setup_command()_629" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_624" -> "impl#[Benchmark<'a>]run_preparation_command()_628" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_624" -> "impl#[Benchmark<'a>]run_conclusion_command()_626" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_624" -> "impl#[Benchmark<'a>]run_cleanup_command()_625" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_cleanup_command()_625" -> "impl#[Command<'a>]new_parametrized()_662" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_cleanup_command()_625" -> "impl#[Benchmark<'a>]run_intermediate_command()_627" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_conclusion_command()_626" -> "impl#[Benchmark<'a>]run_intermediate_command()_627" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_conclusion_command()_626" -> "executor_575" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_intermediate_command()_627" -> "impl#[Command<'a>]with_environment_from()_663" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_intermediate_command()_627" -> "Executor#run_intermediate_command_and_measure()_567" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_intermediate_command()_627" -> "executor_575" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_preparation_command()_628" -> "impl#[Benchmark<'a>]run_intermediate_command()_627" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_preparation_command()_628" -> "executor_575" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_setup_command()_629" -> "impl#[Command<'a>]new_parametrized()_662" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run_setup_command()_629" -> "impl#[Benchmark<'a>]run_intermediate_command()_627" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_from_cli_arguments()_664" -> "impl#[Commands<'a>]get_parameter_scan_commands()_667" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_from_cli_arguments()_664" -> "impl#[Command<'a>]new_parametrized()_662" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_from_cli_arguments()_664" -> "impl#[Command<'a>]new()_661" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_from_cli_arguments()_664" -> "Commands_650" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_parameter_scan_commands()_665" -> "impl#[Command<'a>]new_parametrized()_662" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[RawExecutor<'_>][Executor]run_intermediate_command_and_measure()_580" -> "Executor#run_intermediate_command_and_measure()_567" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[ShellExecutor<'_>][Executor]calibrate()_582" -> "impl#[ShellExecutor<'_>][Executor]run_command_and_measure()_583" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[ShellExecutor<'_>][Executor]calibrate()_582" -> "impl#[Command<'a>]new()_661" [label=1; weight=1; penwidth=0.3; color = 3]
+	"test_build_commands_cross_product_671" -> "impl#[Command<'a>]new_parametrized()_662" [label=1; weight=1; penwidth=0.3; color = 3]
+	"test_build_commands_cross_product_671" -> "Commands_650" [label=1; weight=1; penwidth=0.3; color = 3]
+	"test_get_command_line_nonoverlapping_676" -> "impl#[Command<'a>]new_parametrized()_662" [label=1; weight=1; penwidth=0.3; color = 3]
+	"test_get_parameterized_command_name_677" -> "impl#[Command<'a>]new_parametrized()_662" [label=1; weight=1; penwidth=0.3; color = 3]
 }
