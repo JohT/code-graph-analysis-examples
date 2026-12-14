@@ -4,7 +4,7 @@
 "integration",false,1,16,12,16,1,1,1,"Component integration -> Component rsc","integration",""
 "integration-rsc-vite",false,1,16,12,16,2,1,2,"Component src -> Component routes,Component src -> Component config","integration-rsc-vite",""
 "integration-vite-plugin-cloudflare-template",false,1,16,12,16,1,1,1,"Component workers -> Component app","integration-vite-plugin-cloudflare-template",""
-"middleware",false,1,16,12,16,1,1,1,"Component middleware -> Component app","middleware",""
+"middleware",false,1,16,12,16,1,1,1,"Component routes -> Component app","middleware",""
 "node",false,1,16,12,16,1,1,1,"Component react-router-node -> Component sessions","node",""
 "react-router-scripts",false,1,16,12,16,1,1,1,"Component previews -> Component utils","react-router-scripts",""
 "rsc-vite",false,1,16,12,16,4,1,4,"Cycle group src -> Component child,Cycle group src -> Component parent,Cycle group src -> Component parent-index,Cycle group src -> Component routes","rsc-vite",""

@@ -1,7 +1,7 @@
 ---
 title: "Node Embeddings Report"
 generated: "2026-12-14"
-model_version: "v6.0.5"
+model_version: "v6.0.4"
 dataset: "react-router-scip-8.5.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -58,11 +58,11 @@ Useful to verify that the embedding pipeline ran end-to-end and that the propert
 | nodeLabels | nodeName | embeddingDimensions | communityLeidenId | pageRankScore |
 | --- | --- | --- | --- | --- |
 | ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/router | 32 | 7 | 3.941336007333326 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouteManifestEntry | 64 | 128 | 2.7908616251074556 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexTypeAlias","_SemanticCodeIndexTypeAlias"] | RouteObject | 64 | 144 | 2.629718493361339 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | invariant | 64 | 128 | 2.6001661670378193 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouteManifestEntry | 64 | 127 | 2.7908616251074556 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexTypeAlias","_SemanticCodeIndexTypeAlias"] | RouteObject | 64 | 145 | 2.629718493361339 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | invariant | 64 | 127 | 2.6001661670378193 |
 | ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/types | 32 | 7 | 2.3445512237337027 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Path | 64 | 143 | 2.2567636039893317 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Path | 64 | 144 | 2.2567636039893313 |
 | ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/config | 32 | 5 | 2.1761653451660323 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouterContext | 64 | 141 | 2.078713898446621 |
 | ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/vite | 32 | 5 | 1.9852863176251963 |
