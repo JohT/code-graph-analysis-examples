@@ -1,6 +1,6 @@
 ---
 title: "Anomaly Detection Report"
-generated: "2026-12-14"
+generated: "2026-12-06"
 model_version: "v6.0.4"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -34,8 +34,8 @@ The goal is to detect potential **software quality, design, and architecture iss
 
 | Abstraction Level | Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- | --- |
-| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | 282 | 11 | 9 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass | 41 | 5 | 1 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | 282 | 10 | 7 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexClass | 41 | 6 | 3 | 0 |
 | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 310 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalFile | 19 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexFile | 18 | 0 | 0 | 0 |
@@ -74,44 +74,44 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 | Feature | Mean absolute SHAP value |
 | --- | --- |
-| *Node embeddings aggregated* | 0.034249 |
-| pageToArticleRankDifference | 0.022819 |
-| pageRank | 0.016775 |
-| articleRank | 0.012107 |
-| incomingDependencies | 0.005552 |
-| topologicalComponentLayer | 0.004167 |
-| nodeEmbeddingPCA_14 | 0.003901 |
-| betweenness | 0.003523 |
-| nodeEmbeddingPCA_18 | 0.003252 |
-| degree | 0.003005 |
-| nodeEmbeddingPCA_22 | 0.002856 |
+| *Node embeddings aggregated* | 0.032000 |
+| pageToArticleRankDifference | 0.023255 |
+| pageRank | 0.017891 |
+| articleRank | 0.012652 |
+| incomingDependencies | 0.005987 |
+| topologicalComponentLayer | 0.003283 |
+| betweenness | 0.003277 |
+| nodeEmbeddingPCA_12 | 0.003080 |
+| nodeEmbeddingPCA_20 | 0.002183 |
+| degree | 0.002150 |
+| nodeEmbeddingPCA_22 | 0.002094 |
 
 #### Archetype Distribution
 
 | Archetype | Count | Max. Score | Model Status | Examples |
 | --- | --- | --- | --- | --- |
-| Bridge | 10 | 0.0903 | Anomalous | Response, chardet, InvalidURL |
+| Bridge | 10 | 0.0694 | Anomalous | chardet, bytes, HookType.HookType |
 
 #### Top anomalies with their local contributing features (via SHAP)
 
 | Name | Contained in | Anomaly Score | Archetypes | Top Feature 1 | Top Feature 1 SHAP | Top Feature 2 | Top Feature 2 SHAP | Top Feature 3 | Top Feature 3 SHAP | Model Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Response | requests | 0.0903 | Bridge, Outlier | pageToArticleRankDifference | -0.3084 | pageRank | -0.2324 | articleRank | -0.1746 | Anomalous |
-| RequestException | requests | 0.0621 | Bridge, Outlier | pageToArticleRankDifference | -0.3122 | pageRank | -0.2328 | articleRank | -0.1688 | Anomalous |
-| chardet | requests | 0.062 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.0937 | nodeEmbeddingPCA_12 | -0.0908 | nodeEmbeddingPCA_17 | -0.0766 | Anomalous |
-| PreparedRequest | requests | 0.0477 | Bridge, Outlier | pageToArticleRankDifference | -0.3161 | pageRank | -0.2365 | articleRank | -0.1999 | Anomalous |
-| InvalidURL | requests | 0.0303 | Bridge, Outlier | nodeEmbeddingPCA_7 | -0.096 | nodeEmbeddingPCA_14 | -0.0607 | nodeEmbeddingPCA_9 | -0.0563 | Anomalous |
-| SupportsItems | requests | 0.0226 | Bridge, Outlier | pageToArticleRankDifference | -0.3198 | pageRank | -0.2458 | topologicalComponentLayer | -0.0623 | Anomalous |
-| PreparedRequest#prepare_url() | requests | 0.0199 | Bridge, Outlier | nodeEmbeddingPCA_18 | -0.0905 | nodeEmbeddingPCA_22 | -0.0776 | nodeEmbeddingPCA_14 | -0.0756 | Anomalous |
-| HookType.HookType | requests | 0.018 | Bridge, Outlier | pageToArticleRankDifference | -0.3116 | pageRank | -0.2432 | articleRank | -0.1818 | Anomalous |
-| CaseInsensitiveDict | requests | 0.0177 | Bridge, Outlier | pageToArticleRankDifference | -0.3084 | pageRank | -0.2396 | articleRank | -0.1919 | Anomalous |
-| Request | requests | 0.0149 | Bridge, Outlier | pageToArticleRankDifference | -0.3242 | pageRank | -0.2548 | betweenness | -0.1031 | Anomalous |
-| str | requests | 0.0137 | Bridge, Outlier | pageToArticleRankDifference | -0.326 | pageRank | -0.2367 | articleRank | -0.1928 | Anomalous |
-| LookupDict#__init__().(name) | requests | 0.0077 | Bridge, Outlier | pageToArticleRankDifference | -0.2737 | nodeEmbeddingPCA_6 | -0.0813 | nodeEmbeddingPCA_9 | -0.0634 | Anomalous |
-| SupportsRead | requests | 0.0063 | Bridge, Outlier | pageToArticleRankDifference | -0.3526 | pageRank | -0.253 | articleRank | -0.0664 | Anomalous |
-| bytes | requests | 0.0056 | Bridge, Outlier | pageToArticleRankDifference | -0.2457 | pageRank | -0.2049 | articleRank | -0.1828 | Anomalous |
-| to_native_string().(encoding) | requests | 0.0016 | Bridge, Outlier | nodeEmbeddingPCA_8 | -0.0999 | nodeEmbeddingPCA_24 | -0.0812 | nodeEmbeddingPCA_22 | -0.0663 | Anomalous |
-| RequestsCookieJar | requests | 0.0005 | Bridge, Outlier | pageToArticleRankDifference | -0.3194 | pageRank | -0.2422 | articleRank | -0.1887 | Anomalous |
+| Response | requests | 0.0879 | Bridge, Outlier | pageToArticleRankDifference | -0.2991 | pageRank | -0.241 | articleRank | -0.1718 | Anomalous |
+| RequestException | requests | 0.0755 | Bridge, Outlier | pageToArticleRankDifference | -0.3164 | pageRank | -0.2376 | articleRank | -0.1697 | Anomalous |
+| chardet | requests | 0.0694 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.1139 | nodeEmbeddingPCA_12 | -0.1089 | nodeEmbeddingPCA_17 | -0.0731 | Anomalous |
+| PreparedRequest | requests | 0.0589 | Bridge, Outlier | pageToArticleRankDifference | -0.3078 | pageRank | -0.2445 | articleRank | -0.1824 | Anomalous |
+| bytes | requests | 0.0202 | Bridge, Outlier | pageToArticleRankDifference | -0.2579 | pageRank | -0.2289 | articleRank | -0.1681 | Anomalous |
+| HookType.HookType | requests | 0.0192 | Bridge, Outlier | pageToArticleRankDifference | -0.3099 | pageRank | -0.2419 | articleRank | -0.1718 | Anomalous |
+| Request | requests | 0.0173 | Bridge, Outlier | pageToArticleRankDifference | -0.33 | pageRank | -0.2539 | betweenness | -0.0991 | Anomalous |
+| SupportsItems | requests | 0.0155 | Bridge, Outlier | pageToArticleRankDifference | -0.3293 | pageRank | -0.2444 | topologicalComponentLayer | -0.0743 | Anomalous |
+| CaseInsensitiveDict | requests | 0.0152 | Bridge, Outlier | pageToArticleRankDifference | -0.3207 | pageRank | -0.2411 | articleRank | -0.1827 | Anomalous |
+| RequestsCookieJar | requests | 0.0114 | Bridge, Outlier | pageToArticleRankDifference | -0.3257 | pageRank | -0.254 | articleRank | -0.1785 | Anomalous |
+| Session | requests | 0.0107 | Bridge, Outlier | nodeEmbeddingPCA_16 | -0.1545 | nodeEmbeddingPCA_20 | -0.0799 | nodeEmbeddingPCA_22 | -0.0662 | Anomalous |
+| LookupDict#__init__().(name) | requests | 0.0102 | Bridge, Outlier | pageToArticleRankDifference | -0.2961 | nodeEmbeddingPCA_9 | -0.0956 | nodeEmbeddingPCA_6 | -0.0646 | Anomalous |
+| InvalidURL | requests | 0.0083 | Bridge, Outlier | nodeEmbeddingPCA_7 | -0.1295 | betweenness | -0.054 | articleRank | -0.0486 | Anomalous |
+| SupportsRead | requests | 0.002 | Bridge, Outlier | pageToArticleRankDifference | -0.3483 | pageRank | -0.2588 | articleRank | -0.0648 | Anomalous |
+| str | requests | 0.0005 | Bridge, Outlier | pageToArticleRankDifference | -0.3222 | pageRank | -0.2448 | articleRank | -0.1844 | Anomalous |
+| __version__ | requests | 0.0004 | Bridge, Outlier | nodeEmbeddingPCA_25 | -0.1334 | nodeEmbeddingPCA_20 | -0.0794 | nodeEmbeddingPCA_21 | -0.0577 | Anomalous |
 
 #### Visualizations
 
