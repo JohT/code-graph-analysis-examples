@@ -69,7 +69,7 @@ jobs:
 
       - name: (Generate SCIP Index) Install Rust stable with rust-analyzer component
         # rust-analyzer is bundled as a rustup component; no separate binary download is needed
-        uses: dtolnay/rust-toolchain@stable
+        uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
         with:
           components: rust-analyzer
 
@@ -107,7 +107,7 @@ jobs:
 
       - name: (Generate SCIP Index) Upload SCIP JSON index as artifact
         if: success()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: ${{ steps.set-indices-upload-name.outputs.indices-upload-name }}
           path: ${{ env.SOURCE_PATH }}/index.scip.json
@@ -135,7 +135,7 @@ jobs:
 
     steps:
       - name: (Add Analysis Info) Download analysis results artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: ${{ needs.analyze-code-graph.outputs.uploaded-analysis-results }}
           path: results
@@ -159,7 +159,7 @@ jobs:
         run: echo "augmented-artifact-name=${{ needs.generate-scip-index.outputs.analysis-name }}-results-${{ env.AUGMENTED_ARTIFACT_ID }}" >> "$GITHUB_OUTPUT"
 
       - name: (Add Analysis Info) Upload augmented analysis results as artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: ${{ steps.set-augmented-artifact-name.outputs.augmented-artifact-name }}
           path: results
