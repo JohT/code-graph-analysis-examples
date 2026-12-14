@@ -10,7 +10,7 @@
 "Vite","Vite","@react-router/dev","Strong outlier (betweenness ≥ 1.5 IQRs)",35.16666666666667,0,11,1,10,6.033333333333334,""
 "routes.ts","routes.ts","@playground/rsc-vite","Strong outlier (betweenness ≥ 1.5 IQRs)",32,0,9,1,8,5.4,""
 "ClientDataFunctionArgs","ClientDataFunctionArgs","react-router","Strong outlier (betweenness ≥ 1.5 IQRs)",25.5,0,11,5,6,4.1,""
-"createEntryRouteModules","createEntryRouteModules","react-router","Strong outlier (betweenness ≥ 1.5 IQRs)",25.433333333333334,0,10,2,8,4.086666666666667,""
+"createEntryRouteModules","createEntryRouteModules","react-router","Strong outlier (betweenness ≥ 1.5 IQRs)",25.433333333333337,0,10,2,8,4.086666666666668,""
 "MatchData","MatchData","react-router","Strong outlier (betweenness ≥ 1.5 IQRs)",18,0,4,2,2,2.6,""
 "OptionalCriticalCss","OptionalCriticalCss","react-router","Strong outlier (betweenness ≥ 1.5 IQRs)",14,0,2,1,1,1.8,""
 "routeManifestToRouteConfig","routeManifestToRouteConfig","@react-router/fs-routes","Strong outlier (betweenness ≥ 1.5 IQRs)",12.5,0,12,2,10,1.5,""

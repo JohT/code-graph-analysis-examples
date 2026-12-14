@@ -12,20 +12,9 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nxfr\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nxfr"];
-	"validateAXFRResponse_6831" [label = "validateAXFRResponse"; ]; "validateAXFRResponse_6831" -> central [label=11; weight=11; penwidth=0.5];
-	"to_6823" [label = "to"; ]; "to_6823" -> central [label=5; weight=5; penwidth=0.5];
-	"TestNotifyMultipleFailures_6804" [label = "TestNotifyMultipleFailures"; ]; "TestNotifyMultipleFailures_6804" -> central [label=3; weight=3; penwidth=0.4];
-	"sameIP_6811" [label = "sameIP"; ]; "sameIP_6811" -> central [label=2; weight=2; penwidth=0.4];
-	"sendNotify_6803" [label = "sendNotify"; ]; "sendNotify_6803" -> central [label=1; weight=1; penwidth=0.4];
-	"setup_6809" [label = "setup"; ]; "setup_6809" -> central [label=1; weight=1; penwidth=0.4];
-	"t2#Transfer()_6807" [label = "t2#Transfer()"; ]; "t2#Transfer()_6807" -> central [label=1; weight=1; penwidth=0.4];
-	"sameIP_6811" -> "to_6823" [label=10; weight=10; penwidth=0.3; color = 3]
-	"validateAXFRResponse_6831" -> "to_6823" [label=7; weight=7; penwidth=0.3; color = 3]
-	"setup_6809" -> "to_6823" [label=5; weight=5; penwidth=0.3; color = 3]
-	"sameIP_6811" -> "setup_6809" [label=2; weight=2; penwidth=0.3; color = 3]
-	"sendNotify_6803" -> "to_6823" [label=2; weight=2; penwidth=0.3; color = 3]
-	"t2#Transfer()_6807" -> "to_6823" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TestNotifyMultipleFailures_6804" -> "to_6823" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\njsonLogger#log()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\njsonLogger#log()"];
+	"plugin_4702" [label = "plugin"; ]; "plugin_4702" -> central [label=2; weight=2; penwidth=0.4];
+	"warning_4686" [label = "warning"; ]; "warning_4686" -> central [label=2; weight=2; penwidth=0.4];
+	"plugin_4702" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
 }

@@ -10,7 +10,7 @@
 """middleware\n(level 0/1)"" -> ""app\n(level 1/1)"" [label=6; penwidth=1.15; ];",""
 """mdx-glob._index\n(level 0/1)"" -> ""posts\n(level 1/1)"" [label=5; penwidth=1.12; ];",""
 """mdx-glob._index\n(level 0/1)"" -> ""posts\n(level 1/1)"" [label=5; penwidth=1.12; ];",""
-"""routes\n(level 0/1)"" -> ""app\n(level 1/1)"" [label=3; penwidth=1.06; ];",""
+"""workers\n(level 0/1)"" -> ""app\n(level 1/1)"" [label=4; penwidth=1.09; ];",""
 """integration\n(level 0/1)"" -> ""rsc\n(level 1/1)"" [label=25; penwidth=1.7; ];",""
 """workers\n(level 0/1)"" -> ""app\n(level 1/1)"" [label=4; penwidth=1.09; ];",""
 """react-router-cloudflare\n(level 0/1)"" -> ""sessions\n(level 1/1)"" [label=2; penwidth=1.03; ];",""
