@@ -12,15 +12,25 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nMetaMatches\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nMetaMatches"];
-	"MetaArgs_2049" [label = "MetaArgs"; ]; "MetaArgs_2049" -> central [label=1; weight=1; penwidth=0.4];
-	"ClientLoaderFunction_2043" [label = "ClientLoaderFunction"; color = 5; fillcolor = 1; ]; central -> "ClientLoaderFunction_2043" [label=1; weight=1; penwidth=0.4; color = 5];
-	"LoaderFunction_2904" [label = "LoaderFunction"; color = 5; fillcolor = 1; ]; central -> "LoaderFunction_2904" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MetaMatch_2052" [label = "MetaMatch"; color = 5; fillcolor = 1; ]; central -> "MetaMatch_2052" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MetaArgs_2049" -> "LoaderFunction_2904" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MetaArgs_2049" -> "ClientLoaderFunction_2043" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MetaMatch_2052" -> "LoaderFunction_2904" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MetaMatch_2052" -> "ClientLoaderFunction_2043" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ClientLoaderFunction_2043" -> "LoaderFunction_2904" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nThisDecode\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nThisDecode"];
+	"decode_4443" [label = "decode"; ]; "decode_4443" -> central [label=1; weight=1; penwidth=0.4];
+	"decodeDeferred_4444" [label = "decodeDeferred"; ]; "decodeDeferred_4444" -> central [label=1; weight=1; penwidth=0.4];
+	"decodeInitial_4445" [label = "decodeInitial"; ]; "decodeInitial_4445" -> central [label=1; weight=1; penwidth=0.4];
+	"hydrate_4450" [label = "hydrate"; ]; "hydrate_4450" -> central [label=1; weight=1; penwidth=0.4];
+	"turbo-stream.ts_4448" [label = "turbo-stream.ts"; ]; "turbo-stream.ts_4448" -> central [label=1; weight=1; penwidth=0.4];
+	"unflatten_4451" [label = "unflatten"; ]; "unflatten_4451" -> central [label=1; weight=1; penwidth=0.4];
+	"unflatten.ts_4453" [label = "unflatten.ts"; ]; "unflatten.ts_4453" -> central [label=1; weight=1; penwidth=0.4];
+	"DecodePlugin_4454" [label = "DecodePlugin"; color = 5; fillcolor = 1; ]; central -> "DecodePlugin_4454" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Deferred_4455" [label = "Deferred"; color = 5; fillcolor = 1; ]; central -> "Deferred_4455" [label=1; weight=1; penwidth=0.4; color = 5];
+	"decodeDeferred_4444" -> "unflatten_4451" [label=2; weight=2; penwidth=0.3; color = 3]
+	"turbo-stream.ts_4448" -> "DecodePlugin_4454" [label=2; weight=2; penwidth=0.3; color = 3]
+	"unflatten_4451" -> "hydrate_4450" [label=2; weight=2; penwidth=0.3; color = 3]
+	"decode_4443" -> "DecodePlugin_4454" [label=1; weight=1; penwidth=0.3; color = 3]
+	"decode_4443" -> "decodeInitial_4445" [label=1; weight=1; penwidth=0.3; color = 3]
+	"decode_4443" -> "decodeDeferred_4444" [label=1; weight=1; penwidth=0.3; color = 3]
+	"decodeInitial_4445" -> "unflatten_4451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"turbo-stream.ts_4448" -> "unflatten_4451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"turbo-stream.ts_4448" -> "unflatten.ts_4453" [label=1; weight=1; penwidth=0.3; color = 3]
+	"unflatten.ts_4453" -> "Deferred_4455" [label=1; weight=1; penwidth=0.3; color = 3]
 }

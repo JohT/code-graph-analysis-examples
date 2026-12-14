@@ -12,13 +12,15 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nrsc-nojs-test.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nrsc-nojs-test.ts"];
-	"js_114" [label = "js"; color = 5; fillcolor = 1; ]; central -> "js_114" [label=7; weight=7; penwidth=0.6; color = 5];
-	"validateRSCHtml_119" [label = "validateRSCHtml"; color = 5; fillcolor = 1; ]; central -> "validateRSCHtml_119" [label=3; weight=3; penwidth=0.5; color = 5];
-	"implementations_113" [label = "implementations"; color = 5; fillcolor = 1; ]; central -> "implementations_113" [label=2; weight=2; penwidth=0.5; color = 5];
-	"setupRscTest_115" [label = "setupRscTest"; color = 5; fillcolor = 1; ]; central -> "setupRscTest_115" [label=2; weight=2; penwidth=0.5; color = 5];
-	"typeLiteral0:name_116" [label = "typeLiteral0:name"; color = 5; fillcolor = 1; ]; central -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.4; color = 5];
-	"utils.ts_118" [label = "utils.ts"; color = 5; fillcolor = 1; ]; central -> "utils.ts_118" [label=1; weight=1; penwidth=0.4; color = 5];
-	"utils.ts_118" -> "typeLiteral0:name_116" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nMetaMatches\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nMetaMatches"];
+	"MetaArgs_2595" [label = "MetaArgs"; ]; "MetaArgs_2595" -> central [label=1; weight=1; penwidth=0.4];
+	"ClientLoaderFunction_2589" [label = "ClientLoaderFunction"; color = 5; fillcolor = 1; ]; central -> "ClientLoaderFunction_2589" [label=1; weight=1; penwidth=0.4; color = 5];
+	"LoaderFunction_3450" [label = "LoaderFunction"; color = 5; fillcolor = 1; ]; central -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MetaMatch_2598" [label = "MetaMatch"; color = 5; fillcolor = 1; ]; central -> "MetaMatch_2598" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MetaArgs_2595" -> "LoaderFunction_3450" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MetaArgs_2595" -> "ClientLoaderFunction_2589" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MetaMatch_2598" -> "LoaderFunction_3450" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MetaMatch_2598" -> "ClientLoaderFunction_2589" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ClientLoaderFunction_2589" -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.3; color = 3]
 }
