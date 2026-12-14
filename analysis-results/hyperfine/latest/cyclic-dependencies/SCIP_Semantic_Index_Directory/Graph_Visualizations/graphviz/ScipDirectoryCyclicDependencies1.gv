@@ -36,8 +36,8 @@ strict digraph cycle {
         labelfontname = "Arial";
         labelfontsize = 16;
 "scheduler.rs" [label="scheduler.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
-"benchmark_result.rs" [label="benchmark_result.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "mod.rs_dep" [label="mod.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"benchmark_result.rs" [label="benchmark_result.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "measurement.rs" [label="measurement.rs"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
     }
 
