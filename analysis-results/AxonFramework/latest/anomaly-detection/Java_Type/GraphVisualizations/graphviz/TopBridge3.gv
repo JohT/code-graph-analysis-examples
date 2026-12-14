@@ -12,31 +12,51 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Type Bridge\norg.axonframework.test.util.MessageMonitorReport\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nMessageMonitorReport"];
-	"RecordingMessageMonitor$1_51080" [label = "RecordingMessageMonitor$\n1"; ]; "RecordingMessageMonitor$1_51080" -> central [label=6; weight=6; penwidth=0.5];
-	"RecordingMessageMonitor_51090" [label = "RecordingMessageMonitor"; ]; "RecordingMessageMonitor_51090" -> central [label=5; weight=5; penwidth=0.5];
-	"MessageMonitorReport$Report_51428" [label = "MessageMonitorReport$\nReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report_51428" [label=8; weight=8; penwidth=0.5; color = 5];
-	"MessageMonitorReport$Report$Failure_51453" [label = "MessageMonitorReport$\nReport$\nFailure"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Failure_51453" [label=7; weight=7; penwidth=0.5; color = 5];
-	"MessageMonitorReport$Report$Ignored_51452" [label = "MessageMonitorReport$\nReport$\nIgnored"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Ignored_51452" [label=7; weight=7; penwidth=0.5; color = 5];
-	"MessageMonitorReport$Report$Success_51451" [label = "MessageMonitorReport$\nReport$\nSuccess"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Success_51451" [label=7; weight=7; penwidth=0.5; color = 5];
-	"Message_99" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_99" [label=3; weight=3; penwidth=0.4; color = 5];
-	"RecordingMessageMonitor$1_51080" -> "RecordingMessageMonitor_51090" [label=8; weight=8; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_51090" -> "Message_99" [label=5; weight=5; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_51453" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_51452" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_51451" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_51453" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_51452" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_51451" -> "MessageMonitorReport$Report_51428" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_51090" -> "RecordingMessageMonitor$1_51080" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_51428" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_51428" -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51080" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51080" -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51080" -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51080" -> "MessageMonitorReport$Report_51428" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51080" -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 Java Type Bridge\nio.axoniq.framework.axonserver.connector.event.PersistentStreamConnection$SegmentConnection\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nPersistentStreamConnection$SegmentConnection"];
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label = "PersistentStreamConnection$\nSegmentConnection$\nProcessingState"; ]; "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> central [label=27; weight=27; penwidth=0.8];
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" [label = "PersistentStreamConnection$\nSegmentConnection$\nRetryState"; ]; "PersistentStreamConnection$SegmentConnection$RetryState_39629" -> central [label=12; weight=12; penwidth=0.6];
+	"PersistentStreamConnection_39630" [label = "PersistentStreamConnection"; ]; "PersistentStreamConnection_39630" -> central [label=8; weight=8; penwidth=0.5];
+	"ProcessingContext_109" [label = "ProcessingContext"; color = 5; fillcolor = 1; ]; central -> "ProcessingContext_109" [label=11; weight=11; penwidth=0.5; color = 5];
+	"PersistentStreamConnection_39630" [label = "PersistentStreamConnection"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection_39630" [label=10; weight=10; penwidth=0.5; color = 5];
+	"GlobalSequenceTrackingToken_4854" [label = "GlobalSequenceTrackingToken"; color = 5; fillcolor = 1; ]; central -> "GlobalSequenceTrackingToken_4854" [label=6; weight=6; penwidth=0.5; color = 5];
+	"PersistentStreamConnection$SegmentState_39627" [label = "PersistentStreamConnection$\nSegmentState"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentState_39627" [label=4; weight=4; penwidth=0.5; color = 5];
+	"TrackingToken_4052" [label = "TrackingToken"; color = 5; fillcolor = 1; ]; central -> "TrackingToken_4052" [label=4; weight=4; penwidth=0.5; color = 5];
+	"EventMessage_106" [label = "EventMessage"; color = 5; fillcolor = 1; ]; central -> "EventMessage_106" [label=3; weight=3; penwidth=0.4; color = 5];
+	"GenericEventMessage_4026" [label = "GenericEventMessage"; color = 5; fillcolor = 1; ]; central -> "GenericEventMessage_4026" [label=3; weight=3; penwidth=0.4; color = 5];
+	"LegacyResources_2711" [label = "LegacyResources"; color = 5; fillcolor = 1; ]; central -> "LegacyResources_2711" [label=3; weight=3; penwidth=0.4; color = 5];
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label = "PersistentStreamConnection$\nSegmentConnection$\nProcessingState"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=3; weight=3; penwidth=0.4; color = 5];
+	"Metadata_2006" [label = "Metadata"; color = 5; fillcolor = 1; ]; central -> "Metadata_2006" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Context$ResourceKey_2710" [label = "Context$\nResourceKey"; color = 5; fillcolor = 1; ]; central -> "Context$ResourceKey_2710" [label=1; weight=1; penwidth=0.4; color = 5];
+	"EventTypeResolver_47231" [label = "EventTypeResolver"; color = 5; fillcolor = 1; ]; central -> "EventTypeResolver_47231" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MetadataConverter_37189" [label = "MetadataConverter"; color = 5; fillcolor = 1; ]; central -> "MetadataConverter_37189" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" [label = "PersistentStreamConnection$\nSegmentConnection$\nRetryState"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PersistentStreamContextCustomizer_39878" [label = "PersistentStreamContextCustomizer"; color = 5; fillcolor = 1; ]; central -> "PersistentStreamContextCustomizer_39878" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ReplayToken_4053" [label = "ReplayToken"; color = 5; fillcolor = 1; ]; central -> "ReplayToken_4053" [label=1; weight=1; penwidth=0.4; color = 5];
+	"UnitOfWork_2672" [label = "UnitOfWork"; color = 5; fillcolor = 1; ]; central -> "UnitOfWork_2672" [label=1; weight=1; penwidth=0.4; color = 5];
+	"UnitOfWorkFactory_2671" [label = "UnitOfWorkFactory"; color = 5; fillcolor = 1; ]; central -> "UnitOfWorkFactory_2671" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ReplayToken_4053" -> "TrackingToken_4052" [label=50; weight=50; penwidth=0.3; color = 3]
+	"GlobalSequenceTrackingToken_4854" -> "TrackingToken_4052" [label=14; weight=14; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection_39630" [label=11; weight=11; penwidth=0.3; color = 3]
+	"ProcessingContext_109" -> "Context$ResourceKey_2710" [label=9; weight=9; penwidth=0.3; color = 3]
+	"LegacyResources_2711" -> "Context$ResourceKey_2710" [label=7; weight=7; penwidth=0.3; color = 3]
+	"PersistentStreamContextCustomizer_39878" -> "ProcessingContext_109" [label=7; weight=7; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection_39630" [label=5; weight=5; penwidth=0.3; color = 3]
+	"TrackingToken_4052" -> "Context$ResourceKey_2710" [label=5; weight=5; penwidth=0.3; color = 3]
+	"UnitOfWork_2672" -> "ProcessingContext_109" [label=5; weight=5; penwidth=0.3; color = 3]
+	"GenericEventMessage_4026" -> "EventMessage_106" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39630" -> "EventTypeResolver_47231" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39630" -> "UnitOfWorkFactory_2671" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39630" -> "ProcessingContext_109" [label=4; weight=4; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39630" -> "PersistentStreamContextCustomizer_39878" [label=4; weight=4; penwidth=0.3; color = 3]
+	"UnitOfWorkFactory_2671" -> "UnitOfWork_2672" [label=4; weight=4; penwidth=0.3; color = 3]
+	"GenericEventMessage_4026" -> "Metadata_2006" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39630" -> "EventMessage_106" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=3; weight=3; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection$SegmentState_39627" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection$SegmentState_39627" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39630" -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39630" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PersistentStreamConnection_39630" -> "PersistentStreamConnection$SegmentState_39627" [label=1; weight=1; penwidth=0.3; color = 3]
 }
