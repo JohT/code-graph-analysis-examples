@@ -35,13 +35,13 @@ strict digraph TopBottleneck5 {
 	"headers.ts_3724"  [label = "headers.ts\n(471.43)"; penwidth = 2; ]; "headers.ts_3724" -> central [label=1; weight=1; penwidth=0.4];
 	"href.ts_2626"  [label = "href.ts\n(32.76)"; penwidth = 2; ]; "href.ts_2626" -> central [label=1; weight=1; penwidth=0.4];
 	"links.ts_2562"  [label = "links.ts\n(0.0)"; penwidth = 2; ]; "links.ts_2562" -> central [label=1; weight=1; penwidth=0.4];
-	"route-data.ts_3849"  [label = "route-data.ts\n(2261.6)"; penwidth = 5; ]; "route-data.ts_3849" -> central [label=1; weight=1; penwidth=0.4];
-	"route-module-annotations.ts_3869"  [label = "route-module-annotations.ts\n(33.03)"; penwidth = 2; ]; "route-module-annotations.ts_3869" -> central [label=1; weight=1; penwidth=0.4];
+	"route-data.ts_4395"  [label = "route-data.ts\n(2261.6)"; penwidth = 5; ]; "route-data.ts_4395" -> central [label=1; weight=1; penwidth=0.4];
+	"route-module-annotations.ts_4415"  [label = "route-module-annotations.ts\n(33.03)"; penwidth = 2; ]; "route-module-annotations.ts_4415" -> central [label=1; weight=1; penwidth=0.4];
 	"routeMatching.ts_3740"  [label = "routeMatching.ts\n(0.0)"; penwidth = 2; ]; "routeMatching.ts_3740" -> central [label=1; weight=1; penwidth=0.4];
 	"routeModules.ts_2612"  [label = "routeModules.ts\n(2025.29)"; penwidth = 5; ]; "routeModules.ts_2612" -> central [label=1; weight=1; penwidth=0.4];
 	"server.rsc.ts_3649"  [label = "server.rsc.ts\n(1056.59)"; penwidth = 5; ]; "server.rsc.ts_3649" -> central [label=1; weight=1; penwidth=0.4];
-	"turbo-stream.ts_3902"  [label = "turbo-stream.ts\n(1617.91)"; penwidth = 5; ]; "turbo-stream.ts_3902" -> central [label=1; weight=1; penwidth=0.4];
-	"unflatten.ts_3907"  [label = "unflatten.ts\n(292.5)"; penwidth = 2; ]; "unflatten.ts_3907" -> central [label=1; weight=1; penwidth=0.4];
+	"turbo-stream.ts_4448"  [label = "turbo-stream.ts\n(1617.91)"; penwidth = 5; ]; "turbo-stream.ts_4448" -> central [label=1; weight=1; penwidth=0.4];
+	"unflatten.ts_4453"  [label = "unflatten.ts\n(292.5)"; penwidth = 2; ]; "unflatten.ts_4453" -> central [label=1; weight=1; penwidth=0.4];
 	"typeLiteral11:lazy_3587"  [label = "typeLiteral11:lazy\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "typeLiteral11:lazy_3587" [label=6; weight=6; penwidth=0.6; color = 5];
 	"DataRouteObject_3431"  [label = "DataRouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteObject_3431" [label=5; weight=5; penwidth=0.5; color = 5];
 	"Params_3459"  [label = "Params\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Params_3459" [label=4; weight=4; penwidth=0.5; color = 5];
@@ -63,8 +63,8 @@ strict digraph TopBottleneck5 {
 	"matchPath_3533"  [label = "matchPath\n(67.75)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "matchPath_3533" [label=2; weight=2; penwidth=0.5; color = 5];
 	"relativePath_3554"  [label = "relativePath\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "relativePath_3554" [label=2; weight=2; penwidth=0.5; color = 5];
 	"route_3565"  [label = "route\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "route_3565" [label=2; weight=2; penwidth=0.5; color = 5];
-	"Equal_3881"  [label = "Equal\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Equal_3881" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Expect_3882"  [label = "Expect\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Expect_3882" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Equal_4427"  [label = "Equal\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Equal_4427" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Expect_4428"  [label = "Expect\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Expect_4428" [label=1; weight=1; penwidth=0.4; color = 5];
 	"FormMethod_3445"  [label = "FormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FormMethod_3445" [label=1; weight=1; penwidth=0.4; color = 5];
 	"LazyRouteFunction_3448"  [label = "LazyRouteFunction\n(4.37)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "LazyRouteFunction_3448" [label=1; weight=1; penwidth=0.4; color = 5];
 	"LazyRouteObject_3449"  [label = "LazyRouteObject\n(6.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "LazyRouteObject_3449" [label=1; weight=1; penwidth=0.4; color = 5];
@@ -107,7 +107,7 @@ strict digraph TopBottleneck5 {
 	"instrumentation.ts_2688" -> "MaybePromise_3453" [label=2; weight=2; penwidth=0.3; color = 3]
 	"links.ts_2562" -> "routeModules.ts_2612" [label=2; weight=2; penwidth=0.3; color = 3]
 	"matcher-route-pattern.ts_2727" -> "history.ts_2656" [label=2; weight=2; penwidth=0.3; color = 3]
-	"route-data.ts_3849" -> "Equal_3881" [label=2; weight=2; penwidth=0.3; color = 3]
+	"route-data.ts_4395" -> "Equal_4427" [label=2; weight=2; penwidth=0.3; color = 3]
 	"router.ts_3411" -> "matcher.ts_3286" [label=2; weight=2; penwidth=0.3; color = 3]
 	"router.ts_3411" -> "instrumentation.ts_2688" [label=2; weight=2; penwidth=0.3; color = 3]
 	"router.ts_3411" -> "Action_2627" [label=2; weight=2; penwidth=0.3; color = 3]
@@ -154,7 +154,7 @@ strict digraph TopBottleneck5 {
 	"headers.ts_3724" -> "routeModules.ts_2612" [label=1; weight=1; penwidth=0.3; color = 3]
 	"history.ts_2656" -> "PROTOCOL_RELATIVE_URL_REGEX_3422" [label=1; weight=1; penwidth=0.3; color = 3]
 	"history.ts_2656" -> "Action_2627" [label=1; weight=1; penwidth=0.3; color = 3]
-	"href.ts_2626" -> "Equal_3881" [label=1; weight=1; penwidth=0.3; color = 3]
+	"href.ts_2626" -> "Equal_4427" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index-react-server.ts_2459" -> "RouterContextProvider_3476" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index-react-server.ts_2459" -> "router.ts_3411" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index-react-server.ts_2459" -> "href.ts_2626" [label=1; weight=1; penwidth=0.3; color = 3]
