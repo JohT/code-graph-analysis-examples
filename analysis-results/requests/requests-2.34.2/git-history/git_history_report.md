@@ -1,7 +1,7 @@
 ---
 title: "Git History Report"
-generated: "2026-12-06"
-model_version: "v6.0.4"
+generated: "2026-12-14"
+model_version: "v6.0.5"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
