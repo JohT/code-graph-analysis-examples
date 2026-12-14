@@ -12,13 +12,25 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\nfatal\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nfatal"];
-	"plugin_4702" [label = "plugin"; ]; "plugin_4702" -> central [label=2; weight=2; penwidth=0.4];
-	"testListenersCalled_4664" [label = "testListenersCalled"; ]; "testListenersCalled_4664" -> central [label=2; weight=2; penwidth=0.4];
-	"warning_4686" [label = "warning"; ]; "warning_4686" -> central [label=2; weight=2; penwidth=0.4];
-	"logger_4643" [label = "logger"; ]; "logger_4643" -> central [label=1; weight=1; penwidth=0.4];
-	"plugin_4702" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
-	"testListenersCalled_4664" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
-	"logger_4643" -> "warning_4686" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\ntimeFmt\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\ntimeFmt"];
+	"signAndLog_6549" [label = "signAndLog"; ]; "signAndLog_6549" -> central [label=7; weight=7; penwidth=0.5];
+	"TestResignInception_6518" [label = "TestResignInception"; ]; "TestResignInception_6518" -> central [label=5; weight=5; penwidth=0.5];
+	"P#Infof()_5790" [label = "P#Infof()"; color = 5; fillcolor = 1; ]; central -> "P#Infof()_5790" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Sign_6525" [label = "Sign"; color = 5; fillcolor = 1; ]; central -> "Sign_6525" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Signer_6537" [label = "Signer"; color = 5; fillcolor = 1; ]; central -> "Signer_6537" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Signer#resign()_6540" [label = "Signer#resign()"; color = 5; fillcolor = 1; ]; central -> "Signer#resign()_6540" [label=1; weight=1; penwidth=0.4; color = 5];
+	"directory_6542" [label = "directory"; color = 5; fillcolor = 1; ]; central -> "directory_6542" [label=1; weight=1; penwidth=0.4; color = 5];
+	"log_6546" [label = "log"; color = 5; fillcolor = 1; ]; central -> "log_6546" [label=1; weight=1; penwidth=0.4; color = 5];
+	"origin_6547" [label = "origin"; color = 5; fillcolor = 1; ]; central -> "origin_6547" [label=1; weight=1; penwidth=0.4; color = 5];
+	"signAndLog_6549" [label = "signAndLog"; color = 5; fillcolor = 1; ]; central -> "signAndLog_6549" [label=1; weight=1; penwidth=0.4; color = 5];
+	"signedfile_6550" [label = "signedfile"; color = 5; fillcolor = 1; ]; central -> "signedfile_6550" [label=1; weight=1; penwidth=0.4; color = 5];
+	"signers_6535" [label = "signers"; color = 5; fillcolor = 1; ]; central -> "signers_6535" [label=1; weight=1; penwidth=0.4; color = 5];
+	"signAndLog_6549" -> "origin_6547" [label=10; weight=10; penwidth=0.3; color = 3]
+	"signAndLog_6549" -> "log_6546" [label=4; weight=4; penwidth=0.3; color = 3]
+	"signAndLog_6549" -> "Signer_6537" [label=4; weight=4; penwidth=0.3; color = 3]
+	"signAndLog_6549" -> "signedfile_6550" [label=2; weight=2; penwidth=0.3; color = 3]
+	"signAndLog_6549" -> "directory_6542" [label=2; weight=2; penwidth=0.3; color = 3]
+	"signAndLog_6549" -> "P#Infof()_5790" [label=2; weight=2; penwidth=0.3; color = 3]
+	"signAndLog_6549" -> "Signer#resign()_6540" [label=1; weight=1; penwidth=0.3; color = 3]
 }

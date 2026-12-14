@@ -12,9 +12,14 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\njsonLogger#log()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\njsonLogger#log()"];
-	"plugin_4702" [label = "plugin"; ]; "plugin_4702" -> central [label=2; weight=2; penwidth=0.4];
-	"warning_4686" [label = "warning"; ]; "warning_4686" -> central [label=2; weight=2; penwidth=0.4];
-	"plugin_4702" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nSigner\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nSigner"];
+	"signAndLog_6549" [label = "signAndLog"; ]; "signAndLog_6549" -> central [label=4; weight=4; penwidth=0.4];
+	"TestParseRejectsInvalidDbfileToken_6523" [label = "TestParseRejectsInvalidDbfileToken"; ]; "TestParseRejectsInvalidDbfileToken_6523" -> central [label=3; weight=3; penwidth=0.4];
+	"setup_6521" [label = "setup"; ]; "setup_6521" -> central [label=2; weight=2; penwidth=0.4];
+	"TestParseSyntaxErrorBeforeSOA_6501" [label = "TestParseSyntaxErrorBeforeSOA"; ]; "TestParseSyntaxErrorBeforeSOA_6501" -> central [label=1; weight=1; penwidth=0.4];
+	"timeFmt_6536" [label = "timeFmt"; ]; "timeFmt_6536" -> central [label=1; weight=1; penwidth=0.4];
+	"write_6500" [label = "write"; ]; "write_6500" -> central [label=1; weight=1; penwidth=0.4];
+	"signAndLog_6549" -> "timeFmt_6536" [label=7; weight=7; penwidth=0.3; color = 3]
+	"timeFmt_6536" -> "signAndLog_6549" [label=1; weight=1; penwidth=0.3; color = 3]
 }
