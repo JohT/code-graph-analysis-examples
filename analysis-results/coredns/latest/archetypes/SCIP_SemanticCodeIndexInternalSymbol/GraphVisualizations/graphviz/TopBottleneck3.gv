@@ -18,33 +18,33 @@ strict digraph TopBottleneck3 {
 	"validPrerequisiteType_2107"  [label = "validPrerequisiteType\n(0.0)"; penwidth = 2; ]; "validPrerequisiteType_2107" -> central [label=1; weight=1; penwidth=0.4];
 	"DynUpdate_2038"  [label = "DynUpdate\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DynUpdate_2038" [label=9; weight=9; penwidth=0.5; color = 5];
 	"Zone_2046"  [label = "Zone\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zone_2046" [label=8; weight=8; penwidth=0.5; color = 5];
-	"File_3385"  [label = "File\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "File_3385" [label=5; weight=5; penwidth=0.5; color = 5];
+	"File_2839"  [label = "File\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "File_2839" [label=5; weight=5; penwidth=0.5; color = 5];
 	"store_2059"  [label = "store\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "store_2059" [label=4; weight=4; penwidth=0.4; color = 5];
 	"Next_2044"  [label = "Next\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Next_2044" [label=3; weight=3; penwidth=0.4; color = 5];
 	"DynUpdate#snapshot()_2043"  [label = "DynUpdate#snapshot()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DynUpdate#snapshot()_2043" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Handler_6129"  [label = "Handler\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Handler_6129" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Next_3389"  [label = "Next\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Next_3389" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Handler_5583"  [label = "Handler\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Handler_5583" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Next_2843"  [label = "Next\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Next_2843" [label=2; weight=2; penwidth=0.4; color = 5];
 	"mu_2052"  [label = "mu\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "mu_2052" [label=2; weight=2; penwidth=0.4; color = 5];
 	"mu_2089"  [label = "mu\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "mu_2089" [label=2; weight=2; penwidth=0.4; color = 5];
-	"upstream_6124"  [label = "upstream\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "upstream_6124" [label=2; weight=2; penwidth=0.4; color = 5];
+	"upstream_5578"  [label = "upstream\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "upstream_5578" [label=2; weight=2; penwidth=0.4; color = 5];
 	"view_2060"  [label = "view\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "view_2060" [label=2; weight=2; penwidth=0.4; color = 5];
 	"DynUpdate#ensureStore()_2085"  [label = "DynUpdate#ensureStore()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DynUpdate#ensureStore()_2085" [label=1; weight=1; penwidth=0.4; color = 5];
 	"DynUpdate#serveUpdate()_2104"  [label = "DynUpdate#serveUpdate()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DynUpdate#serveUpdate()_2104" [label=1; weight=1; penwidth=0.4; color = 5];
 	"ErrNotAuthoritative_6813"  [label = "ErrNotAuthoritative\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrNotAuthoritative_6813" [label=1; weight=1; penwidth=0.4; color = 5];
-	"File#ServeDNS()_3386"  [label = "File#ServeDNS()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "File#ServeDNS()_3386" [label=1; weight=1; penwidth=0.4; color = 5];
-	"File#Transfer()_3507"  [label = "File#Transfer()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "File#Transfer()_3507" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Names_3388"  [label = "Names\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Names_3388" [label=1; weight=1; penwidth=0.4; color = 5];
-	"New_6121"  [label = "New\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "New_6121" [label=1; weight=1; penwidth=0.4; color = 5];
-	"NewZone_3518"  [label = "NewZone\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NewZone_3518" [label=1; weight=1; penwidth=0.4; color = 5];
-	"NextOrFailure_6134"  [label = "NextOrFailure\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NextOrFailure_6134" [label=1; weight=1; penwidth=0.4; color = 5];
+	"File#ServeDNS()_2840"  [label = "File#ServeDNS()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "File#ServeDNS()_2840" [label=1; weight=1; penwidth=0.4; color = 5];
+	"File#Transfer()_2961"  [label = "File#Transfer()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "File#Transfer()_2961" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Names_2842"  [label = "Names\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Names_2842" [label=1; weight=1; penwidth=0.4; color = 5];
+	"New_5575"  [label = "New\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "New_5575" [label=1; weight=1; penwidth=0.4; color = 5];
+	"NewZone_2972"  [label = "NewZone\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NewZone_2972" [label=1; weight=1; penwidth=0.4; color = 5];
+	"NextOrFailure_5588"  [label = "NextOrFailure\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NextOrFailure_5588" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Transfer_6815"  [label = "Transfer\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Transfer_6815" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Transferer_6817"  [label = "Transferer\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Transferer_6817" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Upstream_3527"  [label = "Upstream\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Upstream_3527" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Z_3393"  [label = "Z\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Z_3393" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Zone_3528"  [label = "Zone\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zone_3528" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Zone#Insert()_3532"  [label = "Zone#Insert()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zone#Insert()_3532" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Zones_3396"  [label = "Zones\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zones_3396" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Zones_3395"  [label = "Zones\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zones_3395" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Upstream_2981"  [label = "Upstream\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Upstream_2981" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Z_2847"  [label = "Z\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Z_2847" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Zone_2982"  [label = "Zone\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zone_2982" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Zone#Insert()_2986"  [label = "Zone#Insert()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zone#Insert()_2986" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Zones_2850"  [label = "Zones\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zones_2850" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Zones_2849"  [label = "Zones\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Zones_2849" [label=1; weight=1; penwidth=0.4; color = 5];
 	"canonicalName_2117"  [label = "canonicalName\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "canonicalName_2117" [label=1; weight=1; penwidth=0.4; color = 5];
 	"inZone_2124"  [label = "inZone\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "inZone_2124" [label=1; weight=1; penwidth=0.4; color = 5];
 	"limits_2072"  [label = "limits\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "limits_2072" [label=1; weight=1; penwidth=0.4; color = 5];
@@ -54,7 +54,7 @@ strict digraph TopBottleneck3 {
 	"records_2057"  [label = "records\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "records_2057" [label=1; weight=1; penwidth=0.4; color = 5];
 	"validateRecords_2137"  [label = "validateRecords\n(24.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "validateRecords_2137" [label=1; weight=1; penwidth=0.4; color = 5];
 	"validateRecords_2137" -> "canonicalName_2117" [label=17; weight=17; penwidth=0.3; color = 3]
-	"validPolicyType_2082" -> "plugin_6152" [label=9; weight=9; penwidth=0.3; color = 3]
+	"validPolicyType_2082" -> "plugin_5606" [label=9; weight=9; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "permission_2129" [label=9; weight=9; penwidth=0.3; color = 3]
 	"validPrerequisiteType_2107" -> "DynUpdate_2038" [label=9; weight=9; penwidth=0.3; color = 3]
 	"validPrerequisiteType_2107" -> "canonicalName_2117" [label=8; weight=8; penwidth=0.3; color = 3]
@@ -67,9 +67,9 @@ strict digraph TopBottleneck3 {
 	"validPolicyType_2082" -> "limits_2072" [label=3; weight=3; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "canonicalName_2117" [label=3; weight=3; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "records_2057" [label=3; weight=3; penwidth=0.3; color = 3]
-	"validPolicyType_2082" -> "Handler_6129" [label=2; weight=2; penwidth=0.3; color = 3]
+	"validPolicyType_2082" -> "Handler_5583" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "transfer_6829" [label=2; weight=2; penwidth=0.3; color = 3]
-	"validPolicyType_2082" -> "file_3545" [label=2; weight=2; penwidth=0.3; color = 3]
+	"validPolicyType_2082" -> "file_2999" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "mu_2089" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "limits_2051" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "DynUpdate_2038" [label=2; weight=2; penwidth=0.3; color = 3]
@@ -79,9 +79,9 @@ strict digraph TopBottleneck3 {
 	"validPrerequisiteType_2107" -> "limits_2051" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validateRecords_2137" -> "records_2057" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "Transfer_6815" [label=1; weight=1; penwidth=0.3; color = 3]
-	"validPolicyType_2082" -> "Zone#Insert()_3532" [label=1; weight=1; penwidth=0.3; color = 3]
-	"validPolicyType_2082" -> "NewZone_3518" [label=1; weight=1; penwidth=0.3; color = 3]
-	"validPolicyType_2082" -> "Next_3389" [label=1; weight=1; penwidth=0.3; color = 3]
+	"validPolicyType_2082" -> "Zone#Insert()_2986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"validPolicyType_2082" -> "NewZone_2972" [label=1; weight=1; penwidth=0.3; color = 3]
+	"validPolicyType_2082" -> "Next_2843" [label=1; weight=1; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "validateRecords_2137" [label=1; weight=1; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "inZone_2124" [label=1; weight=1; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "Zone_2046" [label=1; weight=1; penwidth=0.3; color = 3]

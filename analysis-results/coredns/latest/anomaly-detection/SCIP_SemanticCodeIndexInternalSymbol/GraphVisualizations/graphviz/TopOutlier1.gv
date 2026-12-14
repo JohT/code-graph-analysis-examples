@@ -12,10 +12,10 @@ strict digraph TopOutlier1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Outlier\nMaxQUICStreams\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #1\nMaxQUICStreams"];
-	"setup_6187"  [shape = "circle"; height=1.8; label = "setup\n(0.0%)"; penwidth = 2; ]; "setup_6187" -> central [label=2; weight=2; penwidth=0.4];
-	"validRequest_254"  [shape = "circle"; height=1.8; label = "validRequest\n(0.0%)"; penwidth = 2; ]; "validRequest_254" -> central [label=2; weight=2; penwidth=0.4];
-	"formatNilableInt_6189" -> "setup_6187" [label=1; weight=1; penwidth=0.3; color = 3]
-	"mustMakeQUICServerTLSConfig_257" -> "validRequest_254" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Outlier\npermissions\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #1\npermissions"];
+	"validateRecords_2137"  [shape = "circle"; height=1.8; label = "validateRecords\n(0.0%)"; penwidth = 5; ]; "validateRecords_2137" -> central [label=2; weight=2; penwidth=0.4];
+	"validPolicyType_2082"  [shape = "circle"; height=1.8; label = "validPolicyType\n(0.0%)"; penwidth = 2; ]; "validPolicyType_2082" -> central [label=1; weight=1; penwidth=0.4];
+	"validPolicyType_2082" -> "validateRecords_2137" [label=1; weight=1; penwidth=0.3; color = 3]
+	"withClass_2069" -> "validateRecords_2137" [label=1; weight=1; penwidth=0.3; color = 3]
 }

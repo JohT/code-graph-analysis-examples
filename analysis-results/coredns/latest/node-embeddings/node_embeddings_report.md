@@ -1,6 +1,6 @@
 ---
 title: "Node Embeddings Report"
-generated: "2026-12-14"
+generated: "2026-12-07"
 model_version: "v6.0.4"
 dataset: "coredns-1.15.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -58,15 +58,15 @@ Useful to verify that the embedding pipeline ran end-to-end and that the propert
 
 | nodeLabels | nodeName | embeddingDimensions | communityLeidenId | pageRankScore |
 | --- | --- | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexVariable","_SemanticCodeIndexVariable"] | Namespace | 64 | 52 | 1.9595276087469085 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexVariable","_SemanticCodeIndexVariable"] | Namespace | 64 | 52 | 1.959527608746908 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexInterface"] | Handler | 64 | 3 | 1.172728435237956 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Error | 64 | 3 | 1.1163824615751128 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Error | 64 | 3 | 1.1163824615751126 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexStruct"] | Request | 64 | 47 | 1.106713733598976 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | GetConfig | 64 | 3 | 0.7497824751849287 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | GetConfig | 64 | 3 | 0.7497824751849288 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Register | 64 | 3 | 0.6253420798785334 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Req | 64 | 47 | 0.5955001319811943 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | NextOrFailure | 64 | 3 | 0.5161508299344671 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexPackage"] | transport | 64 | 1 | 0.4710096049311103 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexPackage"] | transport | 64 | 1 | 0.4710096049311104 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexStruct"] | Zone | 64 | 17 | 0.46126801221303354 |
 
 ---

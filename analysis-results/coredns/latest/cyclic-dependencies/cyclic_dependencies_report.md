@@ -1,6 +1,6 @@
 ---
 title: "Cyclic Dependencies Report"
-generated: "2026-12-14"
+generated: "2026-12-07"
 model_version: "v6.0.4"
 dataset: "coredns-1.15.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -174,9 +174,9 @@ SCIP Semantic Index directory cycles — cyclic dependencies between directories
 
 | directoryName | dependentDirectoryName | parentChildCycle | forwardToBackwardBalance | numberForward | numberBackward | someForwardDependencies | backwardDependencies |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| plugin/forward | core/dnsserver | false | 0.8333333333333334 | 11 | 1 | ["forward_test.go->config.go","forward_test.go->register.go","forward_test.go->tsig_test.go","forward_test.go->server.go","setup.go->tsig_test.go","setup.go->register.go","setup.go->config.go","setup_test.go->server.go","setup_test.go->config.go"] | ["setup_test.go<-embedding_test.go"] |
+| plugin/forward | core/dnsserver | false | 0.8333333333333334 | 11 | 1 | ["forward_test.go->register.go","forward_test.go->config.go","forward_test.go->tsig_test.go","forward_test.go->server.go","setup.go->tsig_test.go","setup.go->config.go","setup.go->register.go","setup_test.go->config.go","setup_test.go->server.go"] | ["setup_test.go<-embedding_test.go"] |
 | plugin/bind | core/dnsserver | false | 0.3333333333333333 | 4 | 2 | ["setup.go->tsig_test.go","setup.go->config.go","setup_test.go->config.go","setup_test.go->tsig_test.go"] | ["setup_test.go<-embedding_test.go","setup_test.go<-example_test.go"] |
-| plugin/whoami | core/dnsserver | false | 0.2 | 3 | 2 | ["setup.go->register.go","setup.go->tsig_test.go","setup.go->config.go"] | ["whoami_test.go<-embedding_test.go","whoami_test.go<-example_test.go"] |
+| plugin/whoami | core/dnsserver | false | 0.2 | 3 | 2 | ["setup.go->config.go","setup.go->register.go","setup.go->tsig_test.go"] | ["whoami_test.go<-embedding_test.go","whoami_test.go<-example_test.go"] |
 
 [Full data](./SCIP_Semantic_Index_Directory/Cyclic_Dependencies_for_SCIP_Directory.csv)
 
@@ -187,15 +187,15 @@ Individual SCIP directory dependency pairs per cycle group: concrete files invol
 | directoryName | dependentDirectoryName | dependency | parentChildCycle | forwardToBackwardBalance | numberForward | numberBackward |
 | --- | --- | --- | --- | --- | --- | --- |
 | plugin/forward | core/dnsserver | setup_test.go<-embedding_test.go | false | 0.8333333333333334 | 11 | 1 |
-| plugin/forward | core/dnsserver | forward_test.go->config.go | false | 0.8333333333333334 | 11 | 1 |
 | plugin/forward | core/dnsserver | forward_test.go->register.go | false | 0.8333333333333334 | 11 | 1 |
+| plugin/forward | core/dnsserver | forward_test.go->config.go | false | 0.8333333333333334 | 11 | 1 |
 | plugin/forward | core/dnsserver | forward_test.go->tsig_test.go | false | 0.8333333333333334 | 11 | 1 |
 | plugin/forward | core/dnsserver | forward_test.go->server.go | false | 0.8333333333333334 | 11 | 1 |
 | plugin/forward | core/dnsserver | setup.go->tsig_test.go | false | 0.8333333333333334 | 11 | 1 |
-| plugin/forward | core/dnsserver | setup.go->register.go | false | 0.8333333333333334 | 11 | 1 |
 | plugin/forward | core/dnsserver | setup.go->config.go | false | 0.8333333333333334 | 11 | 1 |
-| plugin/forward | core/dnsserver | setup_test.go->server.go | false | 0.8333333333333334 | 11 | 1 |
+| plugin/forward | core/dnsserver | setup.go->register.go | false | 0.8333333333333334 | 11 | 1 |
 | plugin/forward | core/dnsserver | setup_test.go->config.go | false | 0.8333333333333334 | 11 | 1 |
+| plugin/forward | core/dnsserver | setup_test.go->server.go | false | 0.8333333333333334 | 11 | 1 |
 
 [Full data](./SCIP_Semantic_Index_Directory/Cyclic_Dependencies_Breakdown_for_SCIP_Directory.csv)
 
