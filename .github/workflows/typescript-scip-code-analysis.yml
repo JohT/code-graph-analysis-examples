@@ -72,19 +72,19 @@ jobs:
 
       - name: (Generate SCIP Index) Setup Node.js with version in .nvmrc for react-router
         if: env.NODE_VERSION_FILE_DETECTED == 'true'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version-file: ${{ env.SOURCE_PATH }}/.nvmrc
 
       - name: (Generate SCIP Index) Setup Node.js (long-term support version fallback, no .nvmrc) for react-router
         if: env.NODE_VERSION_FILE_DETECTED != 'true'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 'lts/*'
 
       - name: (Generate SCIP Index) Setup pnpm for react-router
         # Uses the pnpm version from the packageManager field in react-router's package.json
-        uses: pnpm/action-setup@v6.1.1
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
           package_json_file: ${{ env.SOURCE_PATH }}/package.json
           run_install: false
@@ -123,7 +123,7 @@ jobs:
 
       - name: (Generate SCIP Index) Upload SCIP JSON index as artifact
         if: success()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: ${{ steps.set-indices-upload-name.outputs.indices-upload-name }}
           path: ${{ env.SOURCE_PATH }}/index.scip.json
@@ -151,7 +151,7 @@ jobs:
 
     steps:
       - name: (Add Analysis Info) Download analysis results artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: ${{ needs.analyze-code-graph.outputs.uploaded-analysis-results }}
           path: results
@@ -175,7 +175,7 @@ jobs:
         run: echo "augmented-artifact-name=${{ needs.generate-scip-index.outputs.analysis-name }}-results-${{ env.AUGMENTED_ARTIFACT_ID }}" >> "$GITHUB_OUTPUT"
 
       - name: (Add Analysis Info) Upload augmented analysis results as artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: ${{ steps.set-augmented-artifact-name.outputs.augmented-artifact-name }}
           path: results
