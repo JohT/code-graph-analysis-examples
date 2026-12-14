@@ -16,6 +16,6 @@ strict digraph TopHub5 {
 	central [label="🎡 hub #5\nNewRecorder\n(in-degree=97)"];
 	"Type_6775"  [label = "Type\n(0.0)"; penwidth = 5; ]; "Type_6775" -> central [label=2; weight=2; penwidth=0.4];
 	"TestTrace_DataDog_6795" -> "Type_6775" [label=6; weight=6; penwidth=0.3; color = 3]
-	"wildcardTestCases_2959" -> "testzone1_2875" [label=3; weight=3; penwidth=0.3; color = 3]
-	"top_5722" -> "rulesSink_5761" [label=1; weight=1; penwidth=0.3; color = 3]
+	"wildcardTestCases_3505" -> "testzone1_3421" [label=3; weight=3; penwidth=0.3; color = 3]
+	"top_6268" -> "rulesSink_6307" [label=1; weight=1; penwidth=0.3; color = 3]
 }

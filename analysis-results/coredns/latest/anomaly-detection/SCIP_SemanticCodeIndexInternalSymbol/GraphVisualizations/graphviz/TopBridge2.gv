@@ -12,15 +12,9 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nerr\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nerr"];
-	"TestLevels_4687" [label = "TestLevels"; ]; "TestLevels_4687" -> central [label=2; weight=2; penwidth=0.4];
-	"plugin_4702" [label = "plugin"; ]; "plugin_4702" -> central [label=2; weight=2; penwidth=0.4];
-	"testListenersCalled_4664" [label = "testListenersCalled"; ]; "testListenersCalled_4664" -> central [label=2; weight=2; penwidth=0.4];
-	"warning_4686" [label = "warning"; ]; "warning_4686" -> central [label=2; weight=2; penwidth=0.4];
-	"logger_4643" [label = "logger"; ]; "logger_4643" -> central [label=1; weight=1; penwidth=0.4];
-	"TestLevels_4687" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
-	"plugin_4702" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
-	"testListenersCalled_4664" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
-	"logger_4643" -> "warning_4686" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nlog\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nlog"];
+	"to_6823" [label = "to"; ]; "to_6823" -> central [label=2; weight=2; penwidth=0.4];
+	"sendNotify_6803" [label = "sendNotify"; ]; "sendNotify_6803" -> central [label=1; weight=1; penwidth=0.4];
+	"sendNotify_6803" -> "to_6823" [label=2; weight=2; penwidth=0.3; color = 3]
 }

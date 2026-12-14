@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-07"
-model_version: "v6.0.4"
+generated: "2026-12-14"
+model_version: "v6.0.5"
 dataset: "coredns-1.15.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
