@@ -1,1 +1,827 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="6547pt" height="992" viewBox="0 0 6547 744"><g class="graph" transform="translate(4 739.54)"><title>TypeScriptModuleLongestPathsIsolated</title><path fill="#fff" d="M-4 4v-743.54h6547.13V4z"/><g class="node"><title>create-react-router\nreact-router-8.5.3\n(level 0/8)</title><ellipse cx="414.54" cy="-694.25" fill="#98dafe" stroke="#1178b2" rx="84.39" ry="41.3"/><text xml:space="preserve" x="414.54" y="-706.85" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">create-react-router</text><text xml:space="preserve" x="414.54" y="-690.05" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="414.54" y="-673.25" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 0/8)</text></g><g class="node"><title>prompt\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="288.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="288.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">prompt</text><text xml:space="preserve" x="288.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="288.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>create-react-router\nreact-router-8.5.3\n(level 0/8)-&gt;prompt\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.12" d="M378.77-656.74c-14.62 14.92-31.66 32.32-46.98 47.94"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.12" d="m334.65-606.71-9.5 4.69 4.5-9.59z"/><text xml:space="preserve" x="360.32" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">88</text></g><g class="node"><title>loading-indicator\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="467.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="467.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">loading-indicator</text><text xml:space="preserve" x="467.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="467.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>create-react-router\nreact-router-8.5.3\n(level 0/8)-&gt;loading-indicator\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.02" d="M431.02-653.26c5.03 12.21 10.63 25.79 15.9 38.58"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.02" d="m450.09-616.18.58 10.58-7.05-7.91z"/><text xml:space="preserve" x="447.63" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">11</text></g><g class="node"><title>prompts-multi-select\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="96.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="93.79" ry="41.3"/><text xml:space="preserve" x="96.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">prompts-multi-select</text><text xml:space="preserve" x="96.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="96.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>prompt\nreact-router-8.5.3\n(level 1/8)-&gt;prompts-multi-select\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.05" d="M240.09-530.21c-25.34 16.97-56.59 37.91-83.46 55.9"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.05" d="m158.9-471.62-10.25 2.66 6.36-8.47z"/><text xml:space="preserve" x="203.3" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">33</text></g><g class="node"><title>prompts-confirm\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="288.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="288.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">prompts-confirm</text><text xml:space="preserve" x="288.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="288.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>prompt\nreact-router-8.5.3\n(level 1/8)-&gt;prompts-confirm\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.06" d="M288.54-521.97v36.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.06" d="m292.04-486.09-3.5 10-3.5-10z"/><text xml:space="preserve" x="293.54" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">44</text></g><g class="node"><title>prompts-text\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="467.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="467.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">prompts-text</text><text xml:space="preserve" x="467.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="467.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>prompt\nreact-router-8.5.3\n(level 1/8)-&gt;prompts-text\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.06" d="M334.64-529.54c23.61 16.96 52.53 37.73 77.35 55.57"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.06" d="m413.91-476.9 6.08 8.67-10.17-2.99z"/><text xml:space="preserve" x="388.41" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">44</text></g><g class="node"><title>prompts-select\nreact-router-8.5.3\n(level 3/8)</title><ellipse cx="96.54" cy="-302.48" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="96.54" y="-315.08" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">prompts-select</text><text xml:space="preserve" x="96.54" y="-298.28" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="96.54" y="-281.48" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 3/8)</text></g><g class="edge"><title>prompts-multi-select\nreact-router-8.5.3\n(level 2/8)-&gt;prompts-select\nreact-router-8.5.3\n(level 3/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M96.54-391.38v36.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m100.04-355.43-3.5 10-3.5-10z"/><text xml:space="preserve" x="99.04" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">5</text></g><g class="node"><title>prompts-prompt-base\nreact-router-8.5.3\n(level 4/8)</title><ellipse cx="96.54" cy="-171.89" fill="#98dafe" stroke="#1178b2" rx="96.54" ry="41.3"/><text xml:space="preserve" x="96.54" y="-184.49" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">prompts-prompt-base</text><text xml:space="preserve" x="96.54" y="-167.69" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="96.54" y="-150.89" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 4/8)</text></g><g class="edge"><title>prompts-select\nreact-router-8.5.3\n(level 3/8)-&gt;prompts-prompt-base\nreact-router-8.5.3\n(level 4/8)</title><path fill="none" stroke="#1178b2" stroke-width="2.03" d="M96.54-260.79v34.69"/><path fill="#1178b2" stroke="#1178b2" stroke-width="2.03" d="m100.04-226.38-3.5 10-3.5-10z"/><text xml:space="preserve" x="104.04" y="-234.18" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">740</text></g><g class="node"><title>utils\nreact-router-8.5.3\n(level 5/8)</title><ellipse cx="96.54" cy="-41.3" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="96.54" y="-53.9" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">utils</text><text xml:space="preserve" x="96.54" y="-37.1" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="96.54" y="-20.3" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 5/8)</text></g><g class="edge"><title>prompts-prompt-base\nreact-router-8.5.3\n(level 4/8)-&gt;utils\nreact-router-8.5.3\n(level 5/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.18" d="M96.54-130.2v35.81"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.18" d="m100.04-94.5-3.5 10-3.5-10z"/><text xml:space="preserve" x="104.04" y="-103.59" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">132</text></g><g class="node"><title>run\nreact-router-8.5.3\n(level 0/8)</title><ellipse cx="1183.54" cy="-694.25" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="1183.54" y="-706.85" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">run</text><text xml:space="preserve" x="1183.54" y="-690.05" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1183.54" y="-673.25" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 0/8)</text></g><g class="node"><title>commands\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="1183.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="1183.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">commands</text><text xml:space="preserve" x="1183.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1183.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>run\nreact-router-8.5.3\n(level 0/8)-&gt;commands\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.03" d="M1183.54-652.56v36.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.03" d="m1187.04-616.64-3.5 10-3.5-10z"/><text xml:space="preserve" x="1188.54" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">24</text></g><g class="node"><title>format\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="1541.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="1541.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">format</text><text xml:space="preserve" x="1541.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1541.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>commands\nreact-router-8.5.3\n(level 1/8)-&gt;format\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1252.82-542.18c54.76 16.73 132.85 41.79 199.72 67.82 6.54 2.54 13.28 5.32 20 8.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m1473.85-469.43 7.79 7.19-10.57-.77z"/><text xml:space="preserve" x="1404.28" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>dev\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="1362.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="1362.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">dev</text><text xml:space="preserve" x="1362.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1362.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>commands\nreact-router-8.5.3\n(level 1/8)-&gt;dev\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1229.64-529.54c23.61 16.96 52.53 37.73 77.35 55.57"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m1308.97-476.86 6.08 8.68-10.16-3z"/><text xml:space="preserve" x="1280.91" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">5</text></g><g class="node"><title>has-rsc-plugin\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="825.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="825.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">has-rsc-plugin</text><text xml:space="preserve" x="825.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="825.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>commands\nreact-router-8.5.3\n(level 1/8)-&gt;has-rsc-plugin\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1114.27-542.18c-54.76 16.73-132.85 41.79-199.73 67.82-6.53 2.54-13.28 5.32-20 8.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m896.02-463.01-10.57.77 7.78-7.19z"/><text xml:space="preserve" x="997.46" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">8</text></g><g class="node"><title>restart-with-conditions\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="1741.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="101.49" ry="41.3"/><text xml:space="preserve" x="1741.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">restart-with-conditions</text><text xml:space="preserve" x="1741.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1741.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>commands\nreact-router-8.5.3\n(level 1/8)-&gt;restart-with-conditions\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1260.9-551.19c89.99 14.21 242.58 40.99 370.64 76.83 8.77 2.45 17.84 5.28 26.84 8.28"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m1659.51-469.39 8.33 6.54-10.59.08z"/><text xml:space="preserve" x="1561.75" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>config\nreact-router-8.5.3\n(level 5/8)</title><ellipse cx="646.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="646.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">config</text><text xml:space="preserve" x="646.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="646.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 5/8)</text></g><g class="edge"><title>commands\nreact-router-8.5.3\n(level 1/8)-&gt;config\nreact-router-8.5.3\n(level 5/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.02" d="M1105.28-552.81c-90.51 12.66-243.28 37.96-369.74 78.45-7.05 2.26-14.29 4.92-21.44 7.78"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.02" d="m715.71-463.46-10.58.6 7.9-7.07z"/><text xml:space="preserve" x="836.74" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">12</text></g><g class="node"><title>typegen\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="1004.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="1004.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">typegen</text><text xml:space="preserve" x="1004.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1004.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>commands\nreact-router-8.5.3\n(level 1/8)-&gt;typegen\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1137.45-529.54c-23.61 16.96-52.53 37.73-77.36 55.57"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m1062.2-471.18-10.16 3 6.07-8.68z"/><text xml:space="preserve" x="1101.91" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">8</text></g><g class="node"><title>build\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="1183.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="1183.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">build</text><text xml:space="preserve" x="1183.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1183.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>commands\nreact-router-8.5.3\n(level 1/8)-&gt;build\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1183.54-521.97v36.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m1187.04-486.02-3.5 10-3.5-10z"/><text xml:space="preserve" x="1186.04" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">5</text></g><g class="node"><title>routes\nreact-router-8.5.3\n(level 6/8)</title><ellipse cx="2048.54" cy="-302.48" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="2048.54" y="-315.08" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">routes</text><text xml:space="preserve" x="2048.54" y="-298.28" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="2048.54" y="-281.48" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 6/8)</text></g><g class="edge"><title>format\nreact-router-8.5.3\n(level 2/8)-&gt;routes\nreact-router-8.5.3\n(level 6/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.08" d="M1599.41-404c10.54 4.49 21.55 8.78 32.13 12.23 110.66 36.04 242.74 61.12 328.15 75.11"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.08" d="m1960.24-320.12 9.31 5.05-10.43 1.86z"/><text xml:space="preserve" x="1737.62" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">59</text></g><g class="node"><title>profiler\nreact-router-8.5.3\n(level 3/8)</title><ellipse cx="1362.54" cy="-302.48" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="1362.54" y="-315.08" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">profiler</text><text xml:space="preserve" x="1362.54" y="-298.28" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1362.54" y="-281.48" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 3/8)</text></g><g class="edge"><title>dev\nreact-router-8.5.3\n(level 2/8)-&gt;profiler\nreact-router-8.5.3\n(level 3/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.02" d="M1362.54-391.38v36.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.02" d="m1366.04-355.44-3.5 10-3.5-10z"/><text xml:space="preserve" x="1367.54" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">12</text></g><g class="node"><title>vite\nreact-router-8.5.3\n(level 7/8)</title><ellipse cx="825.54" cy="-302.48" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="825.54" y="-315.08" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">vite</text><text xml:space="preserve" x="825.54" y="-298.28" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="825.54" y="-281.48" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 7/8)</text></g><g class="edge"><title>has-rsc-plugin\nreact-router-8.5.3\n(level 2/8)-&gt;vite\nreact-router-8.5.3\n(level 7/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M825.54-391.38v36.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m829.04-355.43-3.5 10-3.5-10z"/><text xml:space="preserve" x="828.04" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">8</text></g><g class="node"><title>plugin\nreact-router-8.5.3\n(level 0/8)</title><ellipse cx="3063.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="3063.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">plugin</text><text xml:space="preserve" x="3063.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="3063.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 0/8)</text></g><g class="node"><title>virtual-route-config\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="2883.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="89.38" ry="41.3"/><text xml:space="preserve" x="2883.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">virtual-route-config</text><text xml:space="preserve" x="2883.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="2883.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;virtual-route-config\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3017.19-529.54a370541 370541 0 0 0-76.62 54.74"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m2942.72-472.04-10.17 2.96 6.1-8.66z"/><text xml:space="preserve" x="2981.44" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>virtual-route-modules\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="4204.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="97.63" ry="41.3"/><text xml:space="preserve" x="4204.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">virtual-route-modules</text><text xml:space="preserve" x="4204.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4204.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;virtual-route-modules\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3144.48-563.25c175.78.35 604.7 10.01 953.06 88.89 9.19 2.08 18.64 4.77 27.95 7.78"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m4126.52-469.93 8.36 6.52-10.6.12z"/><text xml:space="preserve" x="3989.87" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">8</text></g><g class="node"><title>has-dependency\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="1941.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="1941.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">has-dependency</text><text xml:space="preserve" x="1941.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="1941.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;has-dependency\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2983.44-557.64c-140.33 9.01-439.68 29.27-691.9 53.28-116.24 11.06-148.46-1.12-261 30-7.25 2-14.66 4.52-21.95 7.32"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m2010.02-463.84-10.59.49 7.97-6.98z"/><text xml:space="preserve" x="2294.04" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">8</text></g><g class="node"><title>load-dotenv\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="2120.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="2120.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">load-dotenv</text><text xml:space="preserve" x="2120.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="2120.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;load-dotenv\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2982.63-562.76c-153.34 1.65-495.65 14.21-772.09 88.4-7.53 2.02-15.23 4.6-22.8 7.47"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m2189.16-463.69-10.58.46 7.99-6.96z"/><text xml:space="preserve" x="2326.38" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>optimize-deps-entries\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="2316.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="97.08" ry="41.3"/><text xml:space="preserve" x="2316.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">optimize-deps-entries</text><text xml:space="preserve" x="2316.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="2316.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;optimize-deps-entries\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2983.48-557.47c-122.43 9.23-362.85 32.51-560.94 83.11-8.74 2.23-17.76 4.96-26.66 7.93"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m2397.13-463.16-10.59-.04 8.3-6.58z"/><text xml:space="preserve" x="2545.77" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>plugin\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="2512.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="2512.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">plugin</text><text xml:space="preserve" x="2512.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="2512.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;plugin\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2985.32-553.44c-93.02 12.25-252.22 37.38-383.78 79.08-7.06 2.24-14.3 4.89-21.46 7.74"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m2581.68-463.5-10.58.59 7.91-7.06z"/><text xml:space="preserve" x="2703.23" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>prerender-redirect\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="2693.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="82.76" ry="41.3"/><text xml:space="preserve" x="2693.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">prerender-redirect</text><text xml:space="preserve" x="2693.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="2693.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;prerender-redirect\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2993.73-542.7c-56.65 16.71-138.29 42.01-208.19 68.34-6.91 2.6-14.04 5.44-21.15 8.38"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m2766.02-462.87-10.57.64 7.87-7.1z"/><text xml:space="preserve" x="2871.2" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>resolve-relative-route-file-path\nreact-router-8.5.3\n(level 3/8)</title><ellipse cx="3124.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="133.34" ry="41.3"/><text xml:space="preserve" x="3124.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">resolve-relative-route-file-path</text><text xml:space="preserve" x="3124.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="3124.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 3/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;resolve-relative-route-file-path\nreact-router-8.5.3\n(level 3/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3082.34-523.02c5.8 12.22 12.27 25.85 18.36 38.7"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m3103.71-486.15 1.12 10.54-7.44-7.54z"/><text xml:space="preserve" x="3098.37" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>virtual-module\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="3356.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="3356.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">virtual-module</text><text xml:space="preserve" x="3356.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="3356.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;virtual-module\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.04" d="M3124.46-536.36c40.36 17.47 94.44 40.97 142.08 62 6.37 2.81 13 5.75 19.62 8.7"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.04" d="m3287.41-468.94 7.7 7.27-10.55-.88z"/><text xml:space="preserve" x="3227.13" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">28</text></g><g class="node"><title>prerender\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="3535.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="3535.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">prerender</text><text xml:space="preserve" x="3535.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="3535.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;prerender\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.02" d="M3139.63-549.73c78.18 14.34 202.83 40.2 306.91 75.37 6.91 2.33 14.01 5.02 21.04 7.88"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.02" d="m3468.51-469.89 7.87 7.09-10.58-.63z"/><text xml:space="preserve" x="3390.18" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">16</text></g><g class="node"><title>validate-plugin-order\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="3729.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="95.43" ry="41.3"/><text xml:space="preserve" x="3729.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">validate-plugin-order</text><text xml:space="preserve" x="3729.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="3729.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;validate-plugin-order\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3142.84-555.59c109.85 11 313.89 35.83 482.7 81.23 8.42 2.26 17.09 4.98 25.66 7.91"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m3652.29-469.78 8.26 6.64-10.6-.04z"/><text xml:space="preserve" x="3552.97" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>warn-on-client-source-maps\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="3965.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="122.91" ry="41.3"/><text xml:space="preserve" x="3965.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">warn-on-client-source-maps</text><text xml:space="preserve" x="3965.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="3965.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>plugin\nreact-router-8.5.3\n(level 0/8)-&gt;warn-on-client-source-maps\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3143.84-558.27c140.88 8.75 441.22 32.19 689.7 83.91 11.29 2.35 23 5.24 34.57 8.38"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m3868.98-469.37 8.69 6.07-10.57.68z"/><text xml:space="preserve" x="3732.53" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="edge"><title>virtual-route-config\nreact-router-8.5.3\n(level 1/8)-&gt;routes\nreact-router-8.5.3\n(level 6/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.05" d="M2820.61-403.27c-11.48 4.41-23.5 8.49-35.07 11.5-226.98 59.09-503.74 78.79-644.77 85.24"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.05" d="m2140.94-303.04-10.15-3.05 9.84-3.94z"/><text xml:space="preserve" x="2712.29" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">37</text></g><g class="node"><title>babel\nreact-router-8.5.3\n(level 4/8)</title><ellipse cx="3935.54" cy="-302.48" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="3935.54" y="-315.08" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">babel</text><text xml:space="preserve" x="3935.54" y="-298.28" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="3935.54" y="-281.48" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 4/8)</text></g><g class="edge"><title>virtual-route-modules\nreact-router-8.5.3\n(level 1/8)-&gt;babel\nreact-router-8.5.3\n(level 4/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M4140.45-401.43c-41.2 19.7-94.68 45.26-136.67 65.34"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m4005.55-333.06-10.53 1.15 7.51-7.47z"/><text xml:space="preserve" x="4080.61" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">8</text></g><g class="node"><title>cache\nreact-router-8.5.3\n(level 4/8)</title><ellipse cx="4114.54" cy="-302.48" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="4114.54" y="-315.08" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">cache</text><text xml:space="preserve" x="4114.54" y="-298.28" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4114.54" y="-281.48" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 4/8)</text></g><g class="edge"><title>virtual-route-modules\nreact-router-8.5.3\n(level 1/8)-&gt;cache\nreact-router-8.5.3\n(level 4/8)</title><path fill="none" stroke="#1178b2" d="M4177.29-393.14c-9.24 13.22-19.68 28.13-29.35 41.95"/><path fill="#1178b2" stroke="#1178b2" d="m4150.86-349.26-8.61 6.19 2.87-10.2z"/><text xml:space="preserve" x="4164.74" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">1</text></g><g class="node"><title>remove-exports\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="4293.54" cy="-302.48" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="4293.54" y="-315.08" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">remove-exports</text><text xml:space="preserve" x="4293.54" y="-298.28" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4293.54" y="-281.48" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>virtual-route-modules\nreact-router-8.5.3\n(level 1/8)-&gt;remove-exports\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.02" d="M4231.49-393.14c9.14 13.22 19.47 28.13 29.03 41.95"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.02" d="m4263.3-353.31 2.82 10.21-8.57-6.23z"/><text xml:space="preserve" x="4256.71" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">16</text></g><g class="node"><title>route-chunks\nreact-router-8.5.3\n(level 3/8)</title><ellipse cx="4472.54" cy="-302.48" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="4472.54" y="-315.08" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">route-chunks</text><text xml:space="preserve" x="4472.54" y="-298.28" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4472.54" y="-281.48" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 3/8)</text></g><g class="edge"><title>virtual-route-modules\nreact-router-8.5.3\n(level 1/8)-&gt;route-chunks\nreact-router-8.5.3\n(level 3/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.02" d="M4268.39-401.43c40.82 19.59 93.74 44.98 135.47 65"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.02" d="m4405.32-339.61 7.5 7.48-10.53-1.17z"/><text xml:space="preserve" x="4351.58" y="-364.77" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">12</text></g><g class="node"><title>react-router-fs-routes\nreact-router-8.5.3\n(level 0/8)</title><ellipse cx="4489.54" cy="-694.25" fill="#98dafe" stroke="#1178b2" rx="95.41" ry="41.3"/><text xml:space="preserve" x="4489.54" y="-706.85" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-fs-routes</text><text xml:space="preserve" x="4489.54" y="-690.05" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4489.54" y="-673.25" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 0/8)</text></g><g class="node"><title>flatRoutes\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="4489.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="4489.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">flatRoutes</text><text xml:space="preserve" x="4489.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4489.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>react-router-fs-routes\nreact-router-8.5.3\n(level 0/8)-&gt;flatRoutes\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" d="M4489.54-652.56v36.18"/><path fill="#1178b2" stroke="#1178b2" d="m4493.04-616.59-3.5 10-3.5-10z"/><text xml:space="preserve" x="4492.04" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">3</text></g><g class="node"><title>manifest\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="4400.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="4400.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">manifest</text><text xml:space="preserve" x="4400.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4400.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>flatRoutes\nreact-router-8.5.3\n(level 1/8)-&gt;manifest\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.06" d="M4463.08-524.42c-9.24 13.35-19.73 28.51-29.45 42.55"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.06" d="m4436.54-479.92-8.57 6.23 2.81-10.22z"/><text xml:space="preserve" x="4452.71" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">44</text></g><g class="node"><title>normalizeSlashes\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="4579.54" cy="-433.07" fill="#98dafe" stroke="#1178b2" rx="80.59" ry="41.3"/><text xml:space="preserve" x="4579.54" y="-445.67" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">normalizeSlashes</text><text xml:space="preserve" x="4579.54" y="-428.87" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4579.54" y="-412.07" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>flatRoutes\nreact-router-8.5.3\n(level 1/8)-&gt;normalizeSlashes\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.02" d="M4516.3-524.42c9.44 13.48 20.16 28.8 30.06 42.95"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.02" d="m4548.98-483.84 2.87 10.2-8.61-6.18z"/><text xml:space="preserve" x="4542.24" y="-495.36" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">12</text></g><g class="node"><title>route-module-annotations\nreact-router-8.5.3\n(level 0/8)</title><ellipse cx="5205.54" cy="-694.25" fill="#98dafe" stroke="#1178b2" rx="113.58" ry="41.3"/><text xml:space="preserve" x="5205.54" y="-706.85" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">route-module-annotations</text><text xml:space="preserve" x="5205.54" y="-690.05" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="5205.54" y="-673.25" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 0/8)</text></g><g class="node"><title>react-router\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="4668.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="4668.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router</text><text xml:space="preserve" x="4668.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4668.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>route-module-annotations\nreact-router-8.5.3\n(level 0/8)-&gt;react-router\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M5099.26-679.36c-91.89 13.67-227.53 37.85-341.72 74.41-7.05 2.26-14.29 4.92-21.44 7.78"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m4737.7-594.05-10.58.6 7.9-7.06z"/><text xml:space="preserve" x="4856.24" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">9</text></g><g class="node"><title>routeModules\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="4847.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="4847.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">routeModules</text><text xml:space="preserve" x="4847.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="4847.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>route-module-annotations\nreact-router-8.5.3\n(level 0/8)-&gt;routeModules\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M5118.69-667.35c-53.11 16.47-122.14 39.05-182.15 62.4-6.53 2.54-13.28 5.32-20 8.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m4918.02-593.6-10.57.77 7.78-7.19z"/><text xml:space="preserve" x="5019.46" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>history\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="5026.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="5026.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">history</text><text xml:space="preserve" x="5026.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="5026.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>route-module-annotations\nreact-router-8.5.3\n(level 0/8)-&gt;history\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" d="M5155.2-657.08c-22.82 16.39-49.87 35.83-73.27 52.63"/><path fill="#1178b2" stroke="#1178b2" d="m5084.22-601.78-10.16 2.99 6.08-8.68z"/><text xml:space="preserve" x="5123.91" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">1</text></g><g class="node"><title>links\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="5205.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="5205.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">links</text><text xml:space="preserve" x="5205.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="5205.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>route-module-annotations\nreact-router-8.5.3\n(level 0/8)-&gt;links\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" d="M5205.54-652.56v36.18"/><path fill="#1178b2" stroke="#1178b2" d="m5209.04-616.59-3.5 10-3.5-10z"/><text xml:space="preserve" x="5208.04" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">3</text></g><g class="node"><title>utils\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="5384.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="5384.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">utils</text><text xml:space="preserve" x="5384.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="5384.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>route-module-annotations\nreact-router-8.5.3\n(level 0/8)-&gt;utils\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" d="M5255.88-657.08c22.82 16.39 49.88 35.83 73.27 52.63"/><path fill="#1178b2" stroke="#1178b2" d="m5330.95-607.47 6.08 8.68-10.16-2.99z"/><text xml:space="preserve" x="5302.91" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">3</text></g><g class="node"><title>route-data\nreact-router-8.5.3\n(level 2/8)</title><ellipse cx="5563.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="5563.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">route-data</text><text xml:space="preserve" x="5563.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="5563.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 2/8)</text></g><g class="edge"><title>route-module-annotations\nreact-router-8.5.3\n(level 0/8)-&gt;route-data\nreact-router-8.5.3\n(level 2/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M5292.39-667.35c53.11 16.47 122.15 39.05 182.15 62.4 6.54 2.54 13.28 5.32 20 8.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m5495.85-600.02 7.79 7.19-10.57-.77z"/><text xml:space="preserve" x="5426.28" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">9</text></g><g class="node"><title>route-module\nreact-router-8.5.3\n(level 3/8)</title><ellipse cx="5742.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="5742.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">route-module</text><text xml:space="preserve" x="5742.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="5742.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 3/8)</text></g><g class="edge"><title>route-module-annotations\nreact-router-8.5.3\n(level 0/8)-&gt;route-module\nreact-router-8.5.3\n(level 3/8)</title><path fill="none" stroke="#1178b2" d="M5311.83-679.36c91.88 13.67 227.52 37.85 341.71 74.41 7.06 2.26 14.29 4.92 21.45 7.78"/><path fill="#1178b2" stroke="#1178b2" d="m5676.08-600.51 7.9 7.07-10.58-.6z"/><text xml:space="preserve" x="5584.35" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">3</text></g><g class="node"><title>links\nreact-router-8.5.3\n(level 0/8)</title><ellipse cx="5921.54" cy="-694.25" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="5921.54" y="-706.85" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">links</text><text xml:space="preserve" x="5921.54" y="-690.05" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="5921.54" y="-673.25" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 0/8)</text></g><g class="node"><title>entry\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="5921.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="5921.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">entry</text><text xml:space="preserve" x="5921.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="5921.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>links\nreact-router-8.5.3\n(level 0/8)-&gt;entry\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.06" d="M5921.54-652.56v36.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.06" d="m5925.04-616.68-3.5 10-3.5-10z"/><text xml:space="preserve" x="5926.54" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">42</text></g><g class="node"><title>tsdown\nreact-router-8.5.3\n(level 0/8)</title><ellipse cx="6100.54" cy="-694.25" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="6100.54" y="-706.85" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">tsdown</text><text xml:space="preserve" x="6100.54" y="-690.05" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="6100.54" y="-673.25" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 0/8)</text></g><g class="node"><title>useJavascript\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="6100.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="6100.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">useJavascript</text><text xml:space="preserve" x="6100.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="6100.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>tsdown\nreact-router-8.5.3\n(level 0/8)-&gt;useJavascript\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" stroke-width="1.01" d="M6100.54-652.56v36.18"/><path fill="#1178b2" stroke="#1178b2" stroke-width="1.01" d="m6104.04-616.61-3.5 10-3.5-10z"/><text xml:space="preserve" x="6103.04" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">4</text></g><g class="node"><title>defineRoutes\nreact-router-8.5.3\n(level 0/8)</title><ellipse cx="6368.54" cy="-694.25" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="6368.54" y="-706.85" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">defineRoutes</text><text xml:space="preserve" x="6368.54" y="-690.05" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="6368.54" y="-673.25" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 0/8)</text></g><g class="node"><title>manifest\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="6279.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.57" ry="41.3"/><text xml:space="preserve" x="6279.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">manifest</text><text xml:space="preserve" x="6279.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="6279.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>defineRoutes\nreact-router-8.5.3\n(level 0/8)-&gt;manifest\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" d="M6342.08-655.01c-9.33 13.48-19.94 28.8-29.73 42.95"/><path fill="#1178b2" stroke="#1178b2" d="m6315.49-610.44-8.57 6.23 2.81-10.21z"/><text xml:space="preserve" x="6329.21" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">1</text></g><g class="node"><title>normalizeSlashes\nreact-router-8.5.3\n(level 1/8)</title><ellipse cx="6458.54" cy="-563.66" fill="#98dafe" stroke="#1178b2" rx="80.59" ry="41.3"/><text xml:space="preserve" x="6458.54" y="-576.26" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">normalizeSlashes</text><text xml:space="preserve" x="6458.54" y="-559.46" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">react-router-8.5.3</text><text xml:space="preserve" x="6458.54" y="-542.66" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">(level 1/8)</text></g><g class="edge"><title>defineRoutes\nreact-router-8.5.3\n(level 0/8)-&gt;normalizeSlashes\nreact-router-8.5.3\n(level 1/8)</title><path fill="none" stroke="#1178b2" d="M6395.3-655.01c9.44 13.48 20.16 28.8 30.06 42.95"/><path fill="#1178b2" stroke="#1178b2" d="m6428-614.4 2.86 10.2-8.6-6.19z"/><text xml:space="preserve" x="6418.74" y="-625.95" font-family="Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle">1</text></g></g></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 16.1.2 (0)
+ -->
+<!-- Title: TypeScriptModuleLongestPathsIsolated Pages: 1 -->
+<svg width="6547pt" height="744pt"
+ viewBox="0.00 0.00 6547.00 744.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 739.54)">
+<title>TypeScriptModuleLongestPathsIsolated</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-739.54 6543.13,-739.54 6543.13,4 -4,4"/>
+<!-- create&#45;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 0/8) -->
+<g id="node1" class="node">
+<title>create&#45;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 0/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="414.54" cy="-694.25" rx="84.39" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="414.54" y="-706.85" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">create&#45;react&#45;router</text>
+<text xml:space="preserve" text-anchor="middle" x="414.54" y="-690.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="414.54" y="-673.25" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 0/8)</text>
+</g>
+<!-- prompt\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node2" class="node">
+<title>prompt\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="288.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="288.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">prompt</text>
+<text xml:space="preserve" text-anchor="middle" x="288.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="288.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- create&#45;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;prompt\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge1" class="edge">
+<title>create&#45;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;prompt\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.12" d="M378.77,-656.74C364.15,-641.82 347.11,-624.42 331.79,-608.8"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.12" points="334.65,-606.71 325.15,-602.02 329.65,-611.61 334.65,-606.71"/>
+<text xml:space="preserve" text-anchor="middle" x="360.32" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">88</text>
+</g>
+<!-- loading&#45;indicator\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node32" class="node">
+<title>loading&#45;indicator\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="467.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="467.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">loading&#45;indicator</text>
+<text xml:space="preserve" text-anchor="middle" x="467.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="467.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- create&#45;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;loading&#45;indicator\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge29" class="edge">
+<title>create&#45;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;loading&#45;indicator\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.02" d="M431.02,-653.26C436.05,-641.05 441.65,-627.47 446.92,-614.68"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.02" points="450.09,-616.18 450.67,-605.6 443.62,-613.51 450.09,-616.18"/>
+<text xml:space="preserve" text-anchor="middle" x="447.63" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">11</text>
+</g>
+<!-- prompts&#45;multi&#45;select\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node3" class="node">
+<title>prompts&#45;multi&#45;select\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="96.54" cy="-433.07" rx="93.79" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">prompts&#45;multi&#45;select</text>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- prompt\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;prompts&#45;multi&#45;select\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge2" class="edge">
+<title>prompt\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;prompts&#45;multi&#45;select\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.05" d="M240.09,-530.21C214.75,-513.24 183.5,-492.3 156.63,-474.31"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.05" points="158.9,-471.62 148.65,-468.96 155.01,-477.43 158.9,-471.62"/>
+<text xml:space="preserve" text-anchor="middle" x="203.3" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">33</text>
+</g>
+<!-- prompts&#45;confirm\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node15" class="node">
+<title>prompts&#45;confirm\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="288.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="288.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">prompts&#45;confirm</text>
+<text xml:space="preserve" text-anchor="middle" x="288.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="288.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- prompt\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;prompts&#45;confirm\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge13" class="edge">
+<title>prompt\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;prompts&#45;confirm\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.06" d="M288.54,-521.97C288.54,-510.48 288.54,-497.83 288.54,-485.79"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.06" points="292.04,-486.09 288.54,-476.09 285.04,-486.09 292.04,-486.09"/>
+<text xml:space="preserve" text-anchor="middle" x="293.54" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">44</text>
+</g>
+<!-- prompts&#45;text\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node16" class="node">
+<title>prompts&#45;text\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="467.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="467.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">prompts&#45;text</text>
+<text xml:space="preserve" text-anchor="middle" x="467.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="467.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- prompt\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;prompts&#45;text\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge14" class="edge">
+<title>prompt\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;prompts&#45;text\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.06" d="M334.64,-529.54C358.25,-512.58 387.17,-491.81 411.99,-473.97"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.06" points="413.91,-476.9 419.99,-468.23 409.82,-471.22 413.91,-476.9"/>
+<text xml:space="preserve" text-anchor="middle" x="388.41" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">44</text>
+</g>
+<!-- prompts&#45;select\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="node4" class="node">
+<title>prompts&#45;select\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="96.54" cy="-302.48" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-315.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">prompts&#45;select</text>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-298.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-281.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 3/8)</text>
+</g>
+<!-- prompts&#45;multi&#45;select\nreact&#45;router&#45;8.5.3\n(level 2/8)&#45;&gt;prompts&#45;select\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="edge3" class="edge">
+<title>prompts&#45;multi&#45;select\nreact&#45;router&#45;8.5.3\n(level 2/8)&#45;&gt;prompts&#45;select\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M96.54,-391.38C96.54,-379.89 96.54,-367.24 96.54,-355.2"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="100.04,-355.43 96.54,-345.43 93.04,-355.43 100.04,-355.43"/>
+<text xml:space="preserve" text-anchor="middle" x="99.04" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">5</text>
+</g>
+<!-- prompts&#45;prompt&#45;base\nreact&#45;router&#45;8.5.3\n(level 4/8) -->
+<g id="node5" class="node">
+<title>prompts&#45;prompt&#45;base\nreact&#45;router&#45;8.5.3\n(level 4/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="96.54" cy="-171.89" rx="96.54" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-184.49" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">prompts&#45;prompt&#45;base</text>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-167.69" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-150.89" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 4/8)</text>
+</g>
+<!-- prompts&#45;select\nreact&#45;router&#45;8.5.3\n(level 3/8)&#45;&gt;prompts&#45;prompt&#45;base\nreact&#45;router&#45;8.5.3\n(level 4/8) -->
+<g id="edge4" class="edge">
+<title>prompts&#45;select\nreact&#45;router&#45;8.5.3\n(level 3/8)&#45;&gt;prompts&#45;prompt&#45;base\nreact&#45;router&#45;8.5.3\n(level 4/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="2.03" d="M96.54,-260.79C96.54,-249.78 96.54,-237.69 96.54,-226.1"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="2.03" points="100.04,-226.38 96.54,-216.38 93.04,-226.38 100.04,-226.38"/>
+<text xml:space="preserve" text-anchor="middle" x="104.04" y="-234.18" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">740</text>
+</g>
+<!-- utils\nreact&#45;router&#45;8.5.3\n(level 5/8) -->
+<g id="node6" class="node">
+<title>utils\nreact&#45;router&#45;8.5.3\n(level 5/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="96.54" cy="-41.3" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-53.9" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">utils</text>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-37.1" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="96.54" y="-20.3" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 5/8)</text>
+</g>
+<!-- prompts&#45;prompt&#45;base\nreact&#45;router&#45;8.5.3\n(level 4/8)&#45;&gt;utils\nreact&#45;router&#45;8.5.3\n(level 5/8) -->
+<g id="edge5" class="edge">
+<title>prompts&#45;prompt&#45;base\nreact&#45;router&#45;8.5.3\n(level 4/8)&#45;&gt;utils\nreact&#45;router&#45;8.5.3\n(level 5/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.18" d="M96.54,-130.2C96.54,-118.83 96.54,-106.32 96.54,-94.39"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.18" points="100.04,-94.5 96.54,-84.5 93.04,-94.5 100.04,-94.5"/>
+<text xml:space="preserve" text-anchor="middle" x="104.04" y="-103.59" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">132</text>
+</g>
+<!-- run\nreact&#45;router&#45;8.5.3\n(level 0/8) -->
+<g id="node7" class="node">
+<title>run\nreact&#45;router&#45;8.5.3\n(level 0/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1183.54" cy="-694.25" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-706.85" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">run</text>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-690.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-673.25" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 0/8)</text>
+</g>
+<!-- commands\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node8" class="node">
+<title>commands\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1183.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">commands</text>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- run\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;commands\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge6" class="edge">
+<title>run\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;commands\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.03" d="M1183.54,-652.56C1183.54,-641.07 1183.54,-628.42 1183.54,-616.38"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.03" points="1187.04,-616.64 1183.54,-606.64 1180.04,-616.64 1187.04,-616.64"/>
+<text xml:space="preserve" text-anchor="middle" x="1188.54" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">24</text>
+</g>
+<!-- format\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node9" class="node">
+<title>format\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1541.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1541.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">format</text>
+<text xml:space="preserve" text-anchor="middle" x="1541.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1541.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;format\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge7" class="edge">
+<title>commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;format\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1252.82,-542.18C1307.58,-525.45 1385.67,-500.39 1452.54,-474.36 1459.08,-471.82 1465.82,-469.04 1472.54,-466.18"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="1473.85,-469.43 1481.64,-462.24 1471.07,-463.01 1473.85,-469.43"/>
+<text xml:space="preserve" text-anchor="middle" x="1404.28" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- dev\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node11" class="node">
+<title>dev\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1362.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1362.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">dev</text>
+<text xml:space="preserve" text-anchor="middle" x="1362.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1362.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;dev\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge9" class="edge">
+<title>commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;dev\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1229.64,-529.54C1253.25,-512.58 1282.17,-491.81 1306.99,-473.97"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="1308.97,-476.86 1315.05,-468.18 1304.89,-471.18 1308.97,-476.86"/>
+<text xml:space="preserve" text-anchor="middle" x="1280.91" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">5</text>
+</g>
+<!-- has&#45;rsc&#45;plugin\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node13" class="node">
+<title>has&#45;rsc&#45;plugin\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="825.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="825.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">has&#45;rsc&#45;plugin</text>
+<text xml:space="preserve" text-anchor="middle" x="825.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="825.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;has&#45;rsc&#45;plugin\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge11" class="edge">
+<title>commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;has&#45;rsc&#45;plugin\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1114.27,-542.18C1059.51,-525.45 981.42,-500.39 914.54,-474.36 908.01,-471.82 901.26,-469.04 894.54,-466.18"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="896.02,-463.01 885.45,-462.24 893.23,-469.43 896.02,-463.01"/>
+<text xml:space="preserve" text-anchor="middle" x="997.46" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">8</text>
+</g>
+<!-- restart&#45;with&#45;conditions\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node17" class="node">
+<title>restart&#45;with&#45;conditions\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1741.54" cy="-433.07" rx="101.49" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1741.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">restart&#45;with&#45;conditions</text>
+<text xml:space="preserve" text-anchor="middle" x="1741.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1741.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;restart&#45;with&#45;conditions\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge15" class="edge">
+<title>commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;restart&#45;with&#45;conditions\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1260.9,-551.19C1350.89,-536.98 1503.48,-510.2 1631.54,-474.36 1640.31,-471.91 1649.38,-469.08 1658.38,-466.08"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="1659.51,-469.39 1667.84,-462.85 1657.25,-462.77 1659.51,-469.39"/>
+<text xml:space="preserve" text-anchor="middle" x="1561.75" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- config\nreact&#45;router&#45;8.5.3\n(level 5/8) -->
+<g id="node20" class="node">
+<title>config\nreact&#45;router&#45;8.5.3\n(level 5/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="646.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="646.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">config</text>
+<text xml:space="preserve" text-anchor="middle" x="646.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="646.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 5/8)</text>
+</g>
+<!-- commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;config\nreact&#45;router&#45;8.5.3\n(level 5/8) -->
+<g id="edge18" class="edge">
+<title>commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;config\nreact&#45;router&#45;8.5.3\n(level 5/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.02" d="M1105.28,-552.81C1014.77,-540.15 862,-514.85 735.54,-474.36 728.49,-472.1 721.25,-469.44 714.1,-466.58"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.02" points="715.71,-463.46 705.13,-462.86 713.03,-469.93 715.71,-463.46"/>
+<text xml:space="preserve" text-anchor="middle" x="836.74" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">12</text>
+</g>
+<!-- typegen\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node21" class="node">
+<title>typegen\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1004.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1004.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">typegen</text>
+<text xml:space="preserve" text-anchor="middle" x="1004.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1004.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;typegen\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge19" class="edge">
+<title>commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;typegen\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1137.45,-529.54C1113.84,-512.58 1084.92,-491.81 1060.09,-473.97"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="1062.2,-471.18 1052.04,-468.18 1058.11,-476.86 1062.2,-471.18"/>
+<text xml:space="preserve" text-anchor="middle" x="1101.91" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">8</text>
+</g>
+<!-- build\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node24" class="node">
+<title>build\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1183.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">build</text>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1183.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;build\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge22" class="edge">
+<title>commands\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;build\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M1183.54,-521.97C1183.54,-510.48 1183.54,-497.83 1183.54,-485.79"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="1187.04,-486.02 1183.54,-476.02 1180.04,-486.02 1187.04,-486.02"/>
+<text xml:space="preserve" text-anchor="middle" x="1186.04" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">5</text>
+</g>
+<!-- routes\nreact&#45;router&#45;8.5.3\n(level 6/8) -->
+<g id="node10" class="node">
+<title>routes\nreact&#45;router&#45;8.5.3\n(level 6/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="2211.54" cy="-302.48" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2211.54" y="-315.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">routes</text>
+<text xml:space="preserve" text-anchor="middle" x="2211.54" y="-298.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="2211.54" y="-281.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 6/8)</text>
+</g>
+<!-- format\nreact&#45;router&#45;8.5.3\n(level 2/8)&#45;&gt;routes\nreact&#45;router&#45;8.5.3\n(level 6/8) -->
+<g id="edge8" class="edge">
+<title>format\nreact&#45;router&#45;8.5.3\n(level 2/8)&#45;&gt;routes\nreact&#45;router&#45;8.5.3\n(level 6/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.08" d="M1598.77,-403.69C1609.47,-399.18 1620.7,-394.96 1631.54,-391.77 1800.11,-342.2 2004.86,-319.34 2120.49,-309.71"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.08" points="2120.43,-313.22 2130.11,-308.92 2119.86,-306.25 2120.43,-313.22"/>
+<text xml:space="preserve" text-anchor="middle" x="1745.17" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">59</text>
+</g>
+<!-- profiler\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="node12" class="node">
+<title>profiler\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1362.54" cy="-302.48" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1362.54" y="-315.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">profiler</text>
+<text xml:space="preserve" text-anchor="middle" x="1362.54" y="-298.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1362.54" y="-281.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 3/8)</text>
+</g>
+<!-- dev\nreact&#45;router&#45;8.5.3\n(level 2/8)&#45;&gt;profiler\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="edge10" class="edge">
+<title>dev\nreact&#45;router&#45;8.5.3\n(level 2/8)&#45;&gt;profiler\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.02" d="M1362.54,-391.38C1362.54,-379.89 1362.54,-367.24 1362.54,-355.2"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.02" points="1366.04,-355.44 1362.54,-345.44 1359.04,-355.44 1366.04,-355.44"/>
+<text xml:space="preserve" text-anchor="middle" x="1367.54" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">12</text>
+</g>
+<!-- vite\nreact&#45;router&#45;8.5.3\n(level 7/8) -->
+<g id="node14" class="node">
+<title>vite\nreact&#45;router&#45;8.5.3\n(level 7/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="825.54" cy="-302.48" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="825.54" y="-315.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">vite</text>
+<text xml:space="preserve" text-anchor="middle" x="825.54" y="-298.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="825.54" y="-281.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 7/8)</text>
+</g>
+<!-- has&#45;rsc&#45;plugin\nreact&#45;router&#45;8.5.3\n(level 2/8)&#45;&gt;vite\nreact&#45;router&#45;8.5.3\n(level 7/8) -->
+<g id="edge12" class="edge">
+<title>has&#45;rsc&#45;plugin\nreact&#45;router&#45;8.5.3\n(level 2/8)&#45;&gt;vite\nreact&#45;router&#45;8.5.3\n(level 7/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M825.54,-391.38C825.54,-379.89 825.54,-367.24 825.54,-355.2"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="829.04,-355.43 825.54,-345.43 822.04,-355.43 829.04,-355.43"/>
+<text xml:space="preserve" text-anchor="middle" x="828.04" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">8</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8) -->
+<g id="node18" class="node">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="3063.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3063.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">plugin</text>
+<text xml:space="preserve" text-anchor="middle" x="3063.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="3063.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 0/8)</text>
+</g>
+<!-- virtual&#45;route&#45;config\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node19" class="node">
+<title>virtual&#45;route&#45;config\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="2883.54" cy="-433.07" rx="89.38" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2883.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">virtual&#45;route&#45;config</text>
+<text xml:space="preserve" text-anchor="middle" x="2883.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="2883.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;virtual&#45;route&#45;config\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge16" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;virtual&#45;route&#45;config\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3017.19,-529.54C2993.82,-512.85 2965.27,-492.45 2940.57,-474.8"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="2942.72,-472.04 2932.55,-469.08 2938.65,-477.74 2942.72,-472.04"/>
+<text xml:space="preserve" text-anchor="middle" x="2981.44" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node22" class="node">
+<title>virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4204.54" cy="-433.07" rx="97.63" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4204.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">virtual&#45;route&#45;modules</text>
+<text xml:space="preserve" text-anchor="middle" x="4204.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4204.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge20" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3144.48,-563.25C3320.26,-562.9 3749.18,-553.24 4097.54,-474.36 4106.73,-472.28 4116.18,-469.59 4125.49,-466.58"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="4126.52,-469.93 4134.88,-463.41 4124.28,-463.29 4126.52,-469.93"/>
+<text xml:space="preserve" text-anchor="middle" x="3989.87" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">8</text>
+</g>
+<!-- has&#45;dependency\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node45" class="node">
+<title>has&#45;dependency\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="1941.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1941.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">has&#45;dependency</text>
+<text xml:space="preserve" text-anchor="middle" x="1941.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="1941.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;has&#45;dependency\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge40" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;has&#45;dependency\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2983.44,-557.64C2843.11,-548.63 2543.76,-528.37 2291.54,-504.36 2175.3,-493.3 2143.08,-505.48 2030.54,-474.36 2023.29,-472.36 2015.88,-469.84 2008.59,-467.04"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="2010.02,-463.84 1999.43,-463.35 2007.4,-470.33 2010.02,-463.84"/>
+<text xml:space="preserve" text-anchor="middle" x="2294.04" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">8</text>
+</g>
+<!-- load&#45;dotenv\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node46" class="node">
+<title>load&#45;dotenv\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="2120.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2120.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">load&#45;dotenv</text>
+<text xml:space="preserve" text-anchor="middle" x="2120.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="2120.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;load&#45;dotenv\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge41" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;load&#45;dotenv\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2982.63,-562.76C2829.29,-561.11 2486.98,-548.55 2210.54,-474.36 2203.01,-472.34 2195.31,-469.76 2187.74,-466.89"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="2189.16,-463.69 2178.58,-463.23 2186.57,-470.19 2189.16,-463.69"/>
+<text xml:space="preserve" text-anchor="middle" x="2326.38" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- optimize&#45;deps&#45;entries\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node47" class="node">
+<title>optimize&#45;deps&#45;entries\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="2316.54" cy="-433.07" rx="97.08" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2316.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">optimize&#45;deps&#45;entries</text>
+<text xml:space="preserve" text-anchor="middle" x="2316.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="2316.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;optimize&#45;deps&#45;entries\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge42" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;optimize&#45;deps&#45;entries\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2983.48,-557.47C2861.05,-548.24 2620.63,-524.96 2422.54,-474.36 2413.8,-472.13 2404.78,-469.4 2395.88,-466.43"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="2397.13,-463.16 2386.54,-463.2 2394.84,-469.78 2397.13,-463.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2545.77" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node48" class="node">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="2512.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2512.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">plugin</text>
+<text xml:space="preserve" text-anchor="middle" x="2512.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="2512.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;plugin\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge43" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;plugin\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2985.32,-553.44C2892.3,-541.19 2733.1,-516.06 2601.54,-474.36 2594.48,-472.12 2587.24,-469.47 2580.08,-466.62"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="2581.68,-463.5 2571.1,-462.91 2579.01,-469.97 2581.68,-463.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2703.23" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- prerender&#45;redirect\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node49" class="node">
+<title>prerender&#45;redirect\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="2693.54" cy="-433.07" rx="82.76" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2693.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">prerender&#45;redirect</text>
+<text xml:space="preserve" text-anchor="middle" x="2693.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="2693.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;prerender&#45;redirect\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge44" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;prerender&#45;redirect\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M2993.73,-542.7C2937.08,-525.99 2855.44,-500.69 2785.54,-474.36 2778.63,-471.76 2771.5,-468.92 2764.39,-465.98"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="2766.02,-462.87 2755.45,-462.23 2763.32,-469.33 2766.02,-462.87"/>
+<text xml:space="preserve" text-anchor="middle" x="2871.2" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- resolve&#45;relative&#45;route&#45;file&#45;path\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="node50" class="node">
+<title>resolve&#45;relative&#45;route&#45;file&#45;path\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="3124.54" cy="-433.07" rx="133.34" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3124.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">resolve&#45;relative&#45;route&#45;file&#45;path</text>
+<text xml:space="preserve" text-anchor="middle" x="3124.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="3124.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 3/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;resolve&#45;relative&#45;route&#45;file&#45;path\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="edge45" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;resolve&#45;relative&#45;route&#45;file&#45;path\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3082.34,-523.02C3088.14,-510.8 3094.61,-497.17 3100.7,-484.32"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="3103.71,-486.15 3104.83,-475.61 3097.39,-483.15 3103.71,-486.15"/>
+<text xml:space="preserve" text-anchor="middle" x="3098.37" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- virtual&#45;module\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node51" class="node">
+<title>virtual&#45;module\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="3356.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3356.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">virtual&#45;module</text>
+<text xml:space="preserve" text-anchor="middle" x="3356.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="3356.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;virtual&#45;module\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge46" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;virtual&#45;module\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.04" d="M3124.46,-536.36C3164.82,-518.89 3218.9,-495.39 3266.54,-474.36 3272.91,-471.55 3279.54,-468.61 3286.16,-465.66"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.04" points="3287.41,-468.94 3295.11,-461.67 3284.56,-462.55 3287.41,-468.94"/>
+<text xml:space="preserve" text-anchor="middle" x="3227.13" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">28</text>
+</g>
+<!-- prerender\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node52" class="node">
+<title>prerender\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="3535.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3535.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">prerender</text>
+<text xml:space="preserve" text-anchor="middle" x="3535.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="3535.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;prerender\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge47" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;prerender\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.02" d="M3139.63,-549.73C3217.81,-535.39 3342.46,-509.53 3446.54,-474.36 3453.45,-472.03 3460.55,-469.34 3467.58,-466.48"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.02" points="3468.51,-469.89 3476.38,-462.8 3465.8,-463.43 3468.51,-469.89"/>
+<text xml:space="preserve" text-anchor="middle" x="3390.18" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">16</text>
+</g>
+<!-- validate&#45;plugin&#45;order\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node53" class="node">
+<title>validate&#45;plugin&#45;order\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="3729.54" cy="-433.07" rx="95.43" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3729.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">validate&#45;plugin&#45;order</text>
+<text xml:space="preserve" text-anchor="middle" x="3729.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="3729.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;validate&#45;plugin&#45;order\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge48" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;validate&#45;plugin&#45;order\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3142.84,-555.59C3252.69,-544.59 3456.73,-519.76 3625.54,-474.36 3633.96,-472.1 3642.63,-469.38 3651.2,-466.45"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="3652.29,-469.78 3660.55,-463.14 3649.95,-463.18 3652.29,-469.78"/>
+<text xml:space="preserve" text-anchor="middle" x="3552.97" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- warn&#45;on&#45;client&#45;source&#45;maps\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node54" class="node">
+<title>warn&#45;on&#45;client&#45;source&#45;maps\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="3965.54" cy="-433.07" rx="122.91" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3965.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">warn&#45;on&#45;client&#45;source&#45;maps</text>
+<text xml:space="preserve" text-anchor="middle" x="3965.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="3965.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;warn&#45;on&#45;client&#45;source&#45;maps\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge49" class="edge">
+<title>plugin\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;warn&#45;on&#45;client&#45;source&#45;maps\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M3143.84,-558.27C3284.72,-549.52 3585.06,-526.08 3833.54,-474.36 3844.83,-472.01 3856.54,-469.12 3868.11,-465.98"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="3868.98,-469.37 3877.67,-463.3 3867.1,-462.62 3868.98,-469.37"/>
+<text xml:space="preserve" text-anchor="middle" x="3732.53" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- virtual&#45;route&#45;config\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;routes\nreact&#45;router&#45;8.5.3\n(level 6/8) -->
+<g id="edge17" class="edge">
+<title>virtual&#45;route&#45;config\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;routes\nreact&#45;router&#45;8.5.3\n(level 6/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.05" d="M2820.26,-403.49C2808.87,-399.09 2796.97,-394.95 2785.54,-391.77 2618.62,-345.33 2417.14,-321.45 2302.73,-310.77"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.05" points="2303.11,-307.29 2292.83,-309.86 2302.47,-314.26 2303.11,-307.29"/>
+<text xml:space="preserve" text-anchor="middle" x="2714.04" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">37</text>
+</g>
+<!-- babel\nreact&#45;router&#45;8.5.3\n(level 4/8) -->
+<g id="node23" class="node">
+<title>babel\nreact&#45;router&#45;8.5.3\n(level 4/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="3935.54" cy="-302.48" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3935.54" y="-315.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">babel</text>
+<text xml:space="preserve" text-anchor="middle" x="3935.54" y="-298.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="3935.54" y="-281.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 4/8)</text>
+</g>
+<!-- virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;babel\nreact&#45;router&#45;8.5.3\n(level 4/8) -->
+<g id="edge21" class="edge">
+<title>virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;babel\nreact&#45;router&#45;8.5.3\n(level 4/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M4140.45,-401.43C4099.25,-381.73 4045.77,-356.17 4003.78,-336.09"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="4005.55,-333.06 3995.02,-331.91 4002.53,-339.38 4005.55,-333.06"/>
+<text xml:space="preserve" text-anchor="middle" x="4080.61" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">8</text>
+</g>
+<!-- cache\nreact&#45;router&#45;8.5.3\n(level 4/8) -->
+<g id="node25" class="node">
+<title>cache\nreact&#45;router&#45;8.5.3\n(level 4/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4114.54" cy="-302.48" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4114.54" y="-315.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">cache</text>
+<text xml:space="preserve" text-anchor="middle" x="4114.54" y="-298.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4114.54" y="-281.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 4/8)</text>
+</g>
+<!-- virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;cache\nreact&#45;router&#45;8.5.3\n(level 4/8) -->
+<g id="edge23" class="edge">
+<title>virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;cache\nreact&#45;router&#45;8.5.3\n(level 4/8)</title>
+<path fill="none" stroke="#1178b2" d="M4177.29,-393.14C4168.05,-379.92 4157.61,-365.01 4147.94,-351.19"/>
+<polygon fill="#1178b2" stroke="#1178b2" points="4150.86,-349.26 4142.25,-343.07 4145.12,-353.27 4150.86,-349.26"/>
+<text xml:space="preserve" text-anchor="middle" x="4164.74" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">1</text>
+</g>
+<!-- remove&#45;exports\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node26" class="node">
+<title>remove&#45;exports\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4293.54" cy="-302.48" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4293.54" y="-315.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">remove&#45;exports</text>
+<text xml:space="preserve" text-anchor="middle" x="4293.54" y="-298.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4293.54" y="-281.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;remove&#45;exports\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge24" class="edge">
+<title>virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;remove&#45;exports\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.02" d="M4231.49,-393.14C4240.63,-379.92 4250.96,-365.01 4260.52,-351.19"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.02" points="4263.3,-353.31 4266.12,-343.1 4257.55,-349.33 4263.3,-353.31"/>
+<text xml:space="preserve" text-anchor="middle" x="4256.71" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">16</text>
+</g>
+<!-- route&#45;chunks\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="node27" class="node">
+<title>route&#45;chunks\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4472.54" cy="-302.48" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4472.54" y="-315.08" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">route&#45;chunks</text>
+<text xml:space="preserve" text-anchor="middle" x="4472.54" y="-298.28" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4472.54" y="-281.48" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 3/8)</text>
+</g>
+<!-- virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;route&#45;chunks\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="edge25" class="edge">
+<title>virtual&#45;route&#45;modules\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;route&#45;chunks\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.02" d="M4268.39,-401.43C4309.21,-381.84 4362.13,-356.45 4403.86,-336.43"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.02" points="4405.32,-339.61 4412.82,-332.13 4402.29,-333.3 4405.32,-339.61"/>
+<text xml:space="preserve" text-anchor="middle" x="4351.58" y="-364.77" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">12</text>
+</g>
+<!-- react&#45;router&#45;fs&#45;routes\nreact&#45;router&#45;8.5.3\n(level 0/8) -->
+<g id="node28" class="node">
+<title>react&#45;router&#45;fs&#45;routes\nreact&#45;router&#45;8.5.3\n(level 0/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4489.54" cy="-694.25" rx="95.41" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4489.54" y="-706.85" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;fs&#45;routes</text>
+<text xml:space="preserve" text-anchor="middle" x="4489.54" y="-690.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4489.54" y="-673.25" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 0/8)</text>
+</g>
+<!-- flatRoutes\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node29" class="node">
+<title>flatRoutes\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4489.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4489.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">flatRoutes</text>
+<text xml:space="preserve" text-anchor="middle" x="4489.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4489.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- react&#45;router&#45;fs&#45;routes\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;flatRoutes\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge26" class="edge">
+<title>react&#45;router&#45;fs&#45;routes\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;flatRoutes\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" d="M4489.54,-652.56C4489.54,-641.07 4489.54,-628.42 4489.54,-616.38"/>
+<polygon fill="#1178b2" stroke="#1178b2" points="4493.04,-616.59 4489.54,-606.59 4486.04,-616.59 4493.04,-616.59"/>
+<text xml:space="preserve" text-anchor="middle" x="4492.04" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">3</text>
+</g>
+<!-- manifest\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node30" class="node">
+<title>manifest\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4400.54" cy="-433.07" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4400.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">manifest</text>
+<text xml:space="preserve" text-anchor="middle" x="4400.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4400.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- flatRoutes\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;manifest\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge27" class="edge">
+<title>flatRoutes\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;manifest\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.06" d="M4463.08,-524.42C4453.84,-511.07 4443.35,-495.91 4433.63,-481.87"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.06" points="4436.54,-479.92 4427.97,-473.69 4430.78,-483.91 4436.54,-479.92"/>
+<text xml:space="preserve" text-anchor="middle" x="4452.71" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">44</text>
+</g>
+<!-- normalizeSlashes\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node31" class="node">
+<title>normalizeSlashes\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4579.54" cy="-433.07" rx="80.59" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4579.54" y="-445.67" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">normalizeSlashes</text>
+<text xml:space="preserve" text-anchor="middle" x="4579.54" y="-428.87" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4579.54" y="-412.07" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- flatRoutes\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;normalizeSlashes\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge28" class="edge">
+<title>flatRoutes\nreact&#45;router&#45;8.5.3\n(level 1/8)&#45;&gt;normalizeSlashes\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.02" d="M4516.3,-524.42C4525.74,-510.94 4536.46,-495.62 4546.36,-481.47"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.02" points="4548.98,-483.84 4551.85,-473.64 4543.24,-479.82 4548.98,-483.84"/>
+<text xml:space="preserve" text-anchor="middle" x="4542.24" y="-495.36" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">12</text>
+</g>
+<!-- route&#45;module&#45;annotations\nreact&#45;router&#45;8.5.3\n(level 0/8) -->
+<g id="node33" class="node">
+<title>route&#45;module&#45;annotations\nreact&#45;router&#45;8.5.3\n(level 0/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4847.54" cy="-694.25" rx="113.58" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4847.54" y="-706.85" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">route&#45;module&#45;annotations</text>
+<text xml:space="preserve" text-anchor="middle" x="4847.54" y="-690.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4847.54" y="-673.25" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 0/8)</text>
+</g>
+<!-- react&#45;router\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node34" class="node">
+<title>react&#45;router\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="5026.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="5026.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router</text>
+<text xml:space="preserve" text-anchor="middle" x="5026.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="5026.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- route&#45;module&#45;annotations\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge30" class="edge">
+<title>route&#45;module&#45;annotations\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" d="M4897.88,-657.08C4920.7,-640.69 4947.76,-621.25 4971.15,-604.45"/>
+<polygon fill="#1178b2" stroke="#1178b2" points="4972.95,-607.47 4979.03,-598.79 4968.87,-601.78 4972.95,-607.47"/>
+<text xml:space="preserve" text-anchor="middle" x="4944.91" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">3</text>
+</g>
+<!-- route&#45;data\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="node41" class="node">
+<title>route&#45;data\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4668.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4668.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">route&#45;data</text>
+<text xml:space="preserve" text-anchor="middle" x="4668.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4668.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 2/8)</text>
+</g>
+<!-- route&#45;module&#45;annotations\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;route&#45;data\nreact&#45;router&#45;8.5.3\n(level 2/8) -->
+<g id="edge37" class="edge">
+<title>route&#45;module&#45;annotations\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;route&#45;data\nreact&#45;router&#45;8.5.3\n(level 2/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M4797.2,-657.08C4774.38,-640.69 4747.33,-621.25 4723.93,-604.45"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="4726.23,-601.79 4716.07,-598.8 4722.15,-607.47 4726.23,-601.79"/>
+<text xml:space="preserve" text-anchor="middle" x="4765.91" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">9</text>
+</g>
+<!-- route&#45;module\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="node42" class="node">
+<title>route&#45;module\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="4847.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4847.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">route&#45;module</text>
+<text xml:space="preserve" text-anchor="middle" x="4847.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="4847.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 3/8)</text>
+</g>
+<!-- route&#45;module&#45;annotations\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;route&#45;module\nreact&#45;router&#45;8.5.3\n(level 3/8) -->
+<g id="edge38" class="edge">
+<title>route&#45;module&#45;annotations\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;route&#45;module\nreact&#45;router&#45;8.5.3\n(level 3/8)</title>
+<path fill="none" stroke="#1178b2" d="M4847.54,-652.56C4847.54,-641.07 4847.54,-628.42 4847.54,-616.38"/>
+<polygon fill="#1178b2" stroke="#1178b2" points="4851.04,-616.59 4847.54,-606.59 4844.04,-616.59 4851.04,-616.59"/>
+<text xml:space="preserve" text-anchor="middle" x="4850.04" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">3</text>
+</g>
+<!-- links\nreact&#45;router&#45;8.5.3\n(level 0/8) -->
+<g id="node35" class="node">
+<title>links\nreact&#45;router&#45;8.5.3\n(level 0/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="5474.54" cy="-694.25" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="5474.54" y="-706.85" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">links</text>
+<text xml:space="preserve" text-anchor="middle" x="5474.54" y="-690.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="5474.54" y="-673.25" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 0/8)</text>
+</g>
+<!-- links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge31" class="edge">
+<title>links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;react&#45;router\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.09" d="M5399.12,-678.91C5325.67,-663.97 5211.38,-638.11 5115.54,-604.95 5108.81,-602.62 5101.89,-599.97 5095.03,-597.17"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.09" points="5096.42,-593.96 5085.85,-593.3 5093.7,-600.41 5096.42,-593.96"/>
+<text xml:space="preserve" text-anchor="middle" x="5217.5" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">67</text>
+</g>
+<!-- entry\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node36" class="node">
+<title>entry\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="5742.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="5742.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">entry</text>
+<text xml:space="preserve" text-anchor="middle" x="5742.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="5742.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;entry\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge32" class="edge">
+<title>links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;entry\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.06" d="M5532.69,-665.34C5574.31,-645.38 5630.48,-618.42 5674.23,-597.43"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.06" points="5675.56,-600.68 5683.06,-593.2 5672.53,-594.37 5675.56,-600.68"/>
+<text xml:space="preserve" text-anchor="middle" x="5621.58" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">42</text>
+</g>
+<!-- routeModules\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node37" class="node">
+<title>routeModules\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="5921.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="5921.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">routeModules</text>
+<text xml:space="preserve" text-anchor="middle" x="5921.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="5921.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;routeModules\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge33" class="edge">
+<title>links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;routeModules\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.08" d="M5549.75,-678.89C5623,-663.93 5736.97,-638.06 5832.54,-604.95 5839.27,-602.62 5846.19,-599.97 5853.05,-597.16"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.08" points="5854.39,-600.4 5862.25,-593.29 5851.68,-593.95 5854.39,-600.4"/>
+<text xml:space="preserve" text-anchor="middle" x="5780.14" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">55</text>
+</g>
+<!-- history\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node38" class="node">
+<title>history\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="5205.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="5205.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">history</text>
+<text xml:space="preserve" text-anchor="middle" x="5205.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="5205.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;history\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge34" class="edge">
+<title>links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;history\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" d="M5416.17,-665.34C5374.4,-645.38 5318.02,-618.42 5274.11,-597.43"/>
+<polygon fill="#1178b2" stroke="#1178b2" points="5275.69,-594.31 5265.16,-593.16 5272.68,-600.63 5275.69,-594.31"/>
+<text xml:space="preserve" text-anchor="middle" x="5350.61" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">1</text>
+</g>
+<!-- links\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node39" class="node">
+<title>links\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="5384.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="5384.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">links</text>
+<text xml:space="preserve" text-anchor="middle" x="5384.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="5384.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;links\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge35" class="edge">
+<title>links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;links\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.02" d="M5447.78,-655.01C5438.35,-641.53 5427.62,-626.21 5417.72,-612.06"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.02" points="5420.84,-610.41 5412.24,-604.23 5415.11,-614.43 5420.84,-610.41"/>
+<text xml:space="preserve" text-anchor="middle" x="5437.24" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">12</text>
+</g>
+<!-- utils\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node40" class="node">
+<title>utils\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="5563.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="5563.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">utils</text>
+<text xml:space="preserve" text-anchor="middle" x="5563.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="5563.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;utils\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge36" class="edge">
+<title>links\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;utils\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M5501,-655.01C5510.34,-641.53 5520.94,-626.21 5530.73,-612.06"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="5533.35,-614.43 5536.16,-604.22 5527.59,-610.45 5533.35,-614.43"/>
+<text xml:space="preserve" text-anchor="middle" x="5524.21" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">9</text>
+</g>
+<!-- tsdown\nreact&#45;router&#45;8.5.3\n(level 0/8) -->
+<g id="node43" class="node">
+<title>tsdown\nreact&#45;router&#45;8.5.3\n(level 0/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="6100.54" cy="-694.25" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="6100.54" y="-706.85" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">tsdown</text>
+<text xml:space="preserve" text-anchor="middle" x="6100.54" y="-690.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="6100.54" y="-673.25" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 0/8)</text>
+</g>
+<!-- useJavascript\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node44" class="node">
+<title>useJavascript\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="6100.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="6100.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">useJavascript</text>
+<text xml:space="preserve" text-anchor="middle" x="6100.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="6100.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- tsdown\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;useJavascript\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge39" class="edge">
+<title>tsdown\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;useJavascript\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" stroke-width="1.01" d="M6100.54,-652.56C6100.54,-641.07 6100.54,-628.42 6100.54,-616.38"/>
+<polygon fill="#1178b2" stroke="#1178b2" stroke-width="1.01" points="6104.04,-616.61 6100.54,-606.61 6097.04,-616.61 6104.04,-616.61"/>
+<text xml:space="preserve" text-anchor="middle" x="6103.04" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">4</text>
+</g>
+<!-- defineRoutes\nreact&#45;router&#45;8.5.3\n(level 0/8) -->
+<g id="node55" class="node">
+<title>defineRoutes\nreact&#45;router&#45;8.5.3\n(level 0/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="6369.54" cy="-694.25" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="6369.54" y="-706.85" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">defineRoutes</text>
+<text xml:space="preserve" text-anchor="middle" x="6369.54" y="-690.05" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="6369.54" y="-673.25" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 0/8)</text>
+</g>
+<!-- manifest\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node56" class="node">
+<title>manifest\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="6279.54" cy="-563.66" rx="80.57" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="6279.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">manifest</text>
+<text xml:space="preserve" text-anchor="middle" x="6279.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="6279.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- defineRoutes\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;manifest\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge50" class="edge">
+<title>defineRoutes\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;manifest\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" d="M6342.78,-655.01C6333.35,-641.53 6322.62,-626.21 6312.72,-612.06"/>
+<polygon fill="#1178b2" stroke="#1178b2" points="6315.82,-610.39 6307.22,-604.2 6310.09,-614.4 6315.82,-610.39"/>
+<text xml:space="preserve" text-anchor="middle" x="6329.74" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">1</text>
+</g>
+<!-- normalizeSlashes\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="node57" class="node">
+<title>normalizeSlashes\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<ellipse fill="#98dafe" stroke="#1178b2" cx="6458.54" cy="-563.66" rx="80.59" ry="41.3"/>
+<text xml:space="preserve" text-anchor="middle" x="6458.54" y="-576.26" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">normalizeSlashes</text>
+<text xml:space="preserve" text-anchor="middle" x="6458.54" y="-559.46" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">react&#45;router&#45;8.5.3</text>
+<text xml:space="preserve" text-anchor="middle" x="6458.54" y="-542.66" font-family="Helvetica,Arial,sans&#45;serif" font-size="14.00">(level 1/8)</text>
+</g>
+<!-- defineRoutes\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;normalizeSlashes\nreact&#45;router&#45;8.5.3\n(level 1/8) -->
+<g id="edge51" class="edge">
+<title>defineRoutes\nreact&#45;router&#45;8.5.3\n(level 0/8)&#45;&gt;normalizeSlashes\nreact&#45;router&#45;8.5.3\n(level 1/8)</title>
+<path fill="none" stroke="#1178b2" d="M6396,-655.01C6405.34,-641.53 6415.94,-626.21 6425.73,-612.06"/>
+<polygon fill="#1178b2" stroke="#1178b2" points="6428.35,-614.42 6431.17,-604.21 6422.6,-610.44 6428.35,-614.42"/>
+<text xml:space="preserve" text-anchor="middle" x="6419.21" y="-625.95" font-family="Helvetica,Arial,sans&#45;serif" font-size="10.00">1</text>
+</g>
+</g>
+</svg>
+

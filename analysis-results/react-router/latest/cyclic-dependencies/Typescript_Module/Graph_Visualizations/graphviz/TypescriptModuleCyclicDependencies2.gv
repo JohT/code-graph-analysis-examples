@@ -32,8 +32,8 @@ strict digraph cycle {
         fontcolor = "#6A1B9A";
         labelfontname = "Arial";
         labelfontsize = 16;
-"MiddlewareFunction" [label="MiddlewareFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "replace" [label="replace"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"MiddlewareFunction" [label="MiddlewareFunction"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "decodeViaTurboStream" [label="decodeViaTurboStream"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "redirect" [label="redirect"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
 "ServerBuild" [label="ServerBuild"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
