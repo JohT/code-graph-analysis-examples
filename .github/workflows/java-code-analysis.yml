@@ -20,6 +20,7 @@ on:
       - '**.code-workspace'
       - '.github/workflows/**'
       - '!.github/workflows/java-code-analysis.yml'
+      - '!.github/workflows/internal-commit-results.yml'
   pull_request:
     branches:
       - main
