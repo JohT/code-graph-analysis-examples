@@ -1,7 +1,7 @@
 ---
 title: "Node Embeddings Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-07"
+model_version: "v6.0.4"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -63,9 +63,9 @@ Useful to verify that the embedding pipeline ran end-to-end and that the propert
 | ["SCIP","SemanticCodeIndexModule"] | src | 32 | 0 | 1.3021275000256278 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Metric | 64 | 3 | 1.259041185828191 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Measurement | 64 | 1 | 1.1610241304497981 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Alignment | 64 | 7 | 1.1471162264786687 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Alignment | 64 | 9 | 1.1471162264786687 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | MetricSelection | 64 | 3 | 1.1406284007648202 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Unit | 64 | 6 | 1.080263891594503 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Unit | 64 | 8 | 1.080263891594503 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | ParameterValue | 64 | 0 | 1.0356342696198786 |
 | ["SCIP","SemanticCodeIndexModule"] | src/benchmark | 32 | 0 | 0.9780282625205661 |
 
