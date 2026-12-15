@@ -56,7 +56,7 @@ jobs:
           path: ${{ inputs.commit-directory }}
       
       - name: Copy artifacts into the second directory
-        if: inputs.second-commit-directory != ''
+        if: inputs.second-commit-directory != '' && inputs.second-commit-directory != inputs.commit-directory
         run: rm -rf ${{ inputs.second-commit-directory }} && cp -r ${{ inputs.commit-directory }} ${{ inputs.second-commit-directory }}
       
       - name: Display environment variable "github.event_name"
