@@ -90,13 +90,26 @@ jobs:
         # Only run when a pull request gets merged or a commit is pushed to the main branch
         if: github.event_name == 'push'
         run: |
-            set -x # Print commands and their arguments as they are executed
+          set -ex # Print commands and fail on error
+          
+          # Check if there are any staged changes to commit
+          if ! git diff --cached --quiet; then
             git commit --message "${{ inputs.commit-message }}"
             git status
-            git rebase --strategy-option=theirs origin/main --verbose # Resolve conflicts by taking the current branch's changes
-            git add ${{ env.GIT_ADD_PATH }} ${{ env.SECOND_GIT_ADD_PATH }} # Add the files again after the rebase
-            GIT_EDITOR=true git rebase --continue || true # Continue the rebase or ignore if it fails
-            git status
-            git commit --amend --no-edit # Amend the commit to include the changes from the rebase
-            git status
+            
+            # Attempt to rebase in case there were changes pushed to origin between git fetch and now
+            if git rebase --strategy-option=theirs origin/main --verbose; then
+              # Rebase succeeded without conflicts
+              git status
+            else
+              # Rebase encountered conflicts, resolve them and continue
+              git add ${{ env.GIT_ADD_PATH }} ${{ env.SECOND_GIT_ADD_PATH }}
+              GIT_EDITOR=true git rebase --continue
+              git status
+            fi
+            
             git push --verbose
+          else
+            echo "No changes to commit"
+            git status
+          fi
