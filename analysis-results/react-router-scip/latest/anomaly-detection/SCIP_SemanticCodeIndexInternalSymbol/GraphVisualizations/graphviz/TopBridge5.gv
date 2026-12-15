@@ -12,20 +12,11 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\ncodeToAst\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\ncodeToAst"];
-	"getChunkedExport_1760" [label = "getChunkedExport"; ]; "getChunkedExport_1760" -> central [label=1; weight=1; penwidth=0.4];
-	"getExportDependencies_1761" [label = "getExportDependencies"; ]; "getExportDependencies_1761" -> central [label=1; weight=1; penwidth=0.4];
-	"omitChunkedExports_1767" [label = "omitChunkedExports"; ]; "omitChunkedExports_1767" -> central [label=1; weight=1; penwidth=0.4];
-	"Cache_544" [label = "Cache"; color = 5; fillcolor = 1; ]; central -> "Cache_544" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getOrSetFromCache_1639" [label = "getOrSetFromCache"; color = 5; fillcolor = 1; ]; central -> "getOrSetFromCache_1639" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getChunkedExport_1760" -> "getExportDependencies_1761" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getChunkedExport_1760" -> "getOrSetFromCache_1639" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getChunkedExport_1760" -> "Cache_544" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getExportDependencies_1761" -> "getOrSetFromCache_1639" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getExportDependencies_1761" -> "Cache_544" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getOrSetFromCache_1639" -> "Cache_544" [label=1; weight=1; penwidth=0.3; color = 3]
-	"omitChunkedExports_1767" -> "getExportDependencies_1761" [label=1; weight=1; penwidth=0.3; color = 3]
-	"omitChunkedExports_1767" -> "getOrSetFromCache_1639" [label=1; weight=1; penwidth=0.3; color = 3]
-	"omitChunkedExports_1767" -> "Cache_544" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nDecodePlugin\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nDecodePlugin"];
+	"turbo-stream.ts_4448" [label = "turbo-stream.ts"; ]; "turbo-stream.ts_4448" -> central [label=2; weight=2; penwidth=0.5];
+	"ThisDecode_4475" [label = "ThisDecode"; ]; "ThisDecode_4475" -> central [label=1; weight=1; penwidth=0.4];
+	"decode_4443" [label = "decode"; ]; "decode_4443" -> central [label=1; weight=1; penwidth=0.4];
+	"decode_4443" -> "ThisDecode_4475" [label=1; weight=1; penwidth=0.3; color = 3]
+	"turbo-stream.ts_4448" -> "ThisDecode_4475" [label=1; weight=1; penwidth=0.3; color = 3]
 }
