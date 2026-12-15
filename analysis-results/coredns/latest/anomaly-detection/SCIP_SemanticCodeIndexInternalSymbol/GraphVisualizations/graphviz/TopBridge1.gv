@@ -12,10 +12,15 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nAddr\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nAddr"];
-	"init_6211" [label = "init"; ]; "init_6211" -> central [label=3; weight=3; penwidth=0.4];
-	"uniqAddr_6210" [label = "uniqAddr"; ]; "uniqAddr_6210" -> central [label=2; weight=2; penwidth=0.4];
-	"setup_6217" [label = "setup"; ]; "setup_6217" -> central [label=1; weight=1; penwidth=0.4];
-	"setup_6217" -> "uniqAddr_6210" [label=5; weight=5; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\ndebug\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\ndebug"];
+	"TestLevels_4687" [label = "TestLevels"; ]; "TestLevels_4687" -> central [label=6; weight=6; penwidth=0.5];
+	"plugin_4702" [label = "plugin"; ]; "plugin_4702" -> central [label=2; weight=2; penwidth=0.4];
+	"testListenersCalled_4664" [label = "testListenersCalled"; ]; "testListenersCalled_4664" -> central [label=2; weight=2; penwidth=0.4];
+	"warning_4686" [label = "warning"; ]; "warning_4686" -> central [label=2; weight=2; penwidth=0.4];
+	"logger_4643" [label = "logger"; ]; "logger_4643" -> central [label=1; weight=1; penwidth=0.4];
+	"TestLevels_4687" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
+	"plugin_4702" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
+	"testListenersCalled_4664" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
+	"logger_4643" -> "warning_4686" [label=1; weight=1; penwidth=0.3; color = 3]
 }
