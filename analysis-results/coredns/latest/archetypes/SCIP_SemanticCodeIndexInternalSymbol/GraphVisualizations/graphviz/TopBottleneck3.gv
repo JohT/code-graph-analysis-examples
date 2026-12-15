@@ -22,11 +22,11 @@ strict digraph TopBottleneck3 {
 	"store_2059"  [label = "store\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "store_2059" [label=4; weight=4; penwidth=0.4; color = 5];
 	"Next_2044"  [label = "Next\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Next_2044" [label=3; weight=3; penwidth=0.4; color = 5];
 	"DynUpdate#snapshot()_2043"  [label = "DynUpdate#snapshot()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DynUpdate#snapshot()_2043" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Handler_5583"  [label = "Handler\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Handler_5583" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Handler_6129"  [label = "Handler\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Handler_6129" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Next_2843"  [label = "Next\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Next_2843" [label=2; weight=2; penwidth=0.4; color = 5];
 	"mu_2052"  [label = "mu\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "mu_2052" [label=2; weight=2; penwidth=0.4; color = 5];
 	"mu_2089"  [label = "mu\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "mu_2089" [label=2; weight=2; penwidth=0.4; color = 5];
-	"upstream_5578"  [label = "upstream\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "upstream_5578" [label=2; weight=2; penwidth=0.4; color = 5];
+	"upstream_6124"  [label = "upstream\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "upstream_6124" [label=2; weight=2; penwidth=0.4; color = 5];
 	"view_2060"  [label = "view\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "view_2060" [label=2; weight=2; penwidth=0.4; color = 5];
 	"DynUpdate#ensureStore()_2085"  [label = "DynUpdate#ensureStore()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DynUpdate#ensureStore()_2085" [label=1; weight=1; penwidth=0.4; color = 5];
 	"DynUpdate#serveUpdate()_2104"  [label = "DynUpdate#serveUpdate()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DynUpdate#serveUpdate()_2104" [label=1; weight=1; penwidth=0.4; color = 5];
@@ -34,9 +34,9 @@ strict digraph TopBottleneck3 {
 	"File#ServeDNS()_2840"  [label = "File#ServeDNS()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "File#ServeDNS()_2840" [label=1; weight=1; penwidth=0.4; color = 5];
 	"File#Transfer()_2961"  [label = "File#Transfer()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "File#Transfer()_2961" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Names_2842"  [label = "Names\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Names_2842" [label=1; weight=1; penwidth=0.4; color = 5];
-	"New_5575"  [label = "New\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "New_5575" [label=1; weight=1; penwidth=0.4; color = 5];
+	"New_6121"  [label = "New\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "New_6121" [label=1; weight=1; penwidth=0.4; color = 5];
 	"NewZone_2972"  [label = "NewZone\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NewZone_2972" [label=1; weight=1; penwidth=0.4; color = 5];
-	"NextOrFailure_5588"  [label = "NextOrFailure\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NextOrFailure_5588" [label=1; weight=1; penwidth=0.4; color = 5];
+	"NextOrFailure_6134"  [label = "NextOrFailure\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NextOrFailure_6134" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Transfer_6815"  [label = "Transfer\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Transfer_6815" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Transferer_6817"  [label = "Transferer\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Transferer_6817" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Upstream_2981"  [label = "Upstream\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Upstream_2981" [label=1; weight=1; penwidth=0.4; color = 5];
@@ -54,7 +54,7 @@ strict digraph TopBottleneck3 {
 	"records_2057"  [label = "records\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "records_2057" [label=1; weight=1; penwidth=0.4; color = 5];
 	"validateRecords_2137"  [label = "validateRecords\n(24.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "validateRecords_2137" [label=1; weight=1; penwidth=0.4; color = 5];
 	"validateRecords_2137" -> "canonicalName_2117" [label=17; weight=17; penwidth=0.3; color = 3]
-	"validPolicyType_2082" -> "plugin_5606" [label=9; weight=9; penwidth=0.3; color = 3]
+	"validPolicyType_2082" -> "plugin_6152" [label=9; weight=9; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "permission_2129" [label=9; weight=9; penwidth=0.3; color = 3]
 	"validPrerequisiteType_2107" -> "DynUpdate_2038" [label=9; weight=9; penwidth=0.3; color = 3]
 	"validPrerequisiteType_2107" -> "canonicalName_2117" [label=8; weight=8; penwidth=0.3; color = 3]
@@ -67,7 +67,7 @@ strict digraph TopBottleneck3 {
 	"validPolicyType_2082" -> "limits_2072" [label=3; weight=3; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "canonicalName_2117" [label=3; weight=3; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "records_2057" [label=3; weight=3; penwidth=0.3; color = 3]
-	"validPolicyType_2082" -> "Handler_5583" [label=2; weight=2; penwidth=0.3; color = 3]
+	"validPolicyType_2082" -> "Handler_6129" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "transfer_6829" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "file_2999" [label=2; weight=2; penwidth=0.3; color = 3]
 	"validPolicyType_2082" -> "mu_2089" [label=2; weight=2; penwidth=0.3; color = 3]
