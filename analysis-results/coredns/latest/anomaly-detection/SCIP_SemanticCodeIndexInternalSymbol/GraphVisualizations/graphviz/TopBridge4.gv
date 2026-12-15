@@ -12,15 +12,14 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nFormat\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nFormat"];
-	"TestLogParseUnknownProperty_4285" [label = "TestLogParseUnknownProperty"; ]; "TestLogParseUnknownProperty_4285" -> central [label=27; weight=27; penwidth=0.7];
-	"init_4280" [label = "init"; ]; "init_4280" -> central [label=15; weight=15; penwidth=0.6];
-	"jsonQueryOutput_4265" [label = "jsonQueryOutput"; ]; "jsonQueryOutput_4265" -> central [label=3; weight=3; penwidth=0.4];
-	"setup_4283" [label = "setup"; ]; "setup_4283" -> central [label=3; weight=3; penwidth=0.4];
-	"NameScope_4274" [label = "NameScope"; ]; "NameScope_4274" -> central [label=1; weight=1; penwidth=0.4];
-	"TestLogParseUnknownProperty_4285" -> "NameScope_4274" [label=27; weight=27; penwidth=0.3; color = 3]
-	"init_4280" -> "NameScope_4274" [label=15; weight=15; penwidth=0.3; color = 3]
-	"jsonQueryOutput_4265" -> "NameScope_4274" [label=3; weight=3; penwidth=0.3; color = 3]
-	"setup_4283" -> "NameScope_4274" [label=3; weight=3; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\ninfo\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\ninfo"];
+	"testListenersCalled_4664" [label = "testListenersCalled"; ]; "testListenersCalled_4664" -> central [label=5; weight=5; penwidth=0.5];
+	"TestLevels_4687" [label = "TestLevels"; ]; "TestLevels_4687" -> central [label=2; weight=2; penwidth=0.4];
+	"plugin_4702" [label = "plugin"; ]; "plugin_4702" -> central [label=2; weight=2; penwidth=0.4];
+	"warning_4686" [label = "warning"; ]; "warning_4686" -> central [label=2; weight=2; penwidth=0.4];
+	"TestPlugins_4704" [label = "TestPlugins"; ]; "TestPlugins_4704" -> central [label=1; weight=1; penwidth=0.4];
+	"TestLevels_4687" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
+	"plugin_4702" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
+	"testListenersCalled_4664" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
 }

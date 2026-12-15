@@ -14,11 +14,11 @@ strict digraph TopAuthority3 {
 
 	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Authority\nWarningf\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #3\nWarningf"];
-	"control_6070"  [label = "control\n(0.0%)"; penwidth = 5; ]; "control_6070" -> central [label=2; weight=2; penwidth=0.4];
-	"recvErr_5958"  [label = "recvErr\n(0.15%)"; penwidth = 2; ]; "recvErr_5958" -> central [label=2; weight=2; penwidth=0.4];
+	"control_5524"  [label = "control\n(0.0%)"; penwidth = 5; ]; "control_5524" -> central [label=2; weight=2; penwidth=0.4];
+	"recvErr_4866"  [label = "recvErr\n(0.15%)"; penwidth = 2; ]; "recvErr_4866" -> central [label=2; weight=2; penwidth=0.4];
 	"EndpointLatencyRecorder#record()_4096"  [label = "EndpointLatencyRecorder#record()\n(1.57%)"; penwidth = 2; ]; "EndpointLatencyRecorder#record()_4096" -> central [label=1; weight=1; penwidth=0.4];
-	"rawTLVs_5986"  [label = "rawTLVs\n(0.29%)"; penwidth = 2; ]; "rawTLVs_5986" -> central [label=1; weight=1; penwidth=0.4];
-	"setDefaultTimeout_5883"  [label = "setDefaultTimeout\n(0.0%)"; penwidth = 5; ]; "setDefaultTimeout_5883" -> central [label=1; weight=1; penwidth=0.4];
+	"rawTLVs_4894"  [label = "rawTLVs\n(0.29%)"; penwidth = 2; ]; "rawTLVs_4894" -> central [label=1; weight=1; penwidth=0.4];
+	"setDefaultTimeout_4791"  [label = "setDefaultTimeout\n(0.0%)"; penwidth = 5; ]; "setDefaultTimeout_4791" -> central [label=1; weight=1; penwidth=0.4];
 	"versionString_306"  [label = "versionString\n(0.0%)"; penwidth = 5; ]; "versionString_306" -> central [label=1; weight=1; penwidth=0.4];
-	"setDefaultTimeout_5883" -> "recvErr_5958" [label=1; weight=1; penwidth=0.3; color = 3]
+	"setDefaultTimeout_4791" -> "recvErr_4866" [label=1; weight=1; penwidth=0.3; color = 3]
 }

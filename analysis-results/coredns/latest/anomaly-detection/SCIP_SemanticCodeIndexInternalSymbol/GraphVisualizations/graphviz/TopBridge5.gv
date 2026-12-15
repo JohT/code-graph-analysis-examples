@@ -12,13 +12,9 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nLogger\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nLogger"];
-	"init_4280" [label = "init"; ]; "init_4280" -> central [label=8; weight=8; penwidth=0.5];
-	"jsonQueryOutput_4265" [label = "jsonQueryOutput"; ]; "jsonQueryOutput_4265" -> central [label=3; weight=3; penwidth=0.4];
-	"NameScope_4274" [label = "NameScope"; ]; "NameScope_4274" -> central [label=2; weight=2; penwidth=0.4];
-	"setup_4283" [label = "setup"; ]; "setup_4283" -> central [label=1; weight=1; penwidth=0.4];
-	"init_4280" -> "NameScope_4274" [label=15; weight=15; penwidth=0.3; color = 3]
-	"jsonQueryOutput_4265" -> "NameScope_4274" [label=3; weight=3; penwidth=0.3; color = 3]
-	"setup_4283" -> "NameScope_4274" [label=3; weight=3; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\njsonLogger#log()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\njsonLogger#log()"];
+	"plugin_4702" [label = "plugin"; ]; "plugin_4702" -> central [label=2; weight=2; penwidth=0.4];
+	"warning_4686" [label = "warning"; ]; "warning_4686" -> central [label=2; weight=2; penwidth=0.4];
+	"plugin_4702" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
 }

@@ -1,7 +1,7 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-07"
+model_version: "v6.0.4"
 dataset: "coredns-1.15.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
