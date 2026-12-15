@@ -14,127 +14,127 @@ strict digraph TopBottleneck3 {
 
 	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bottleneck\nResponse\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #3\nResponse"];
-	"SessionRedirectMixin#resolve_redirects()_274"  [label = "SessionRedirectMixin#resolve_redirects()\n(425.17)"; penwidth = 2; ]; "SessionRedirectMixin#resolve_redirects()_274" -> central [label=3; weight=3; penwidth=1.3];
-	"HTTPAdapter#build_response()_62"  [label = "HTTPAdapter#build_response()\n(25.53)"; penwidth = 2; ]; "HTTPAdapter#build_response()_62" -> central [label=2; weight=2; penwidth=1.0];
-	"HTTPDigestAuth#handle_401()_95"  [label = "HTTPDigestAuth#handle_401()\n(102.13)"; penwidth = 2; ]; "HTTPDigestAuth#handle_401()_95" -> central [label=2; weight=2; penwidth=1.0];
-	"dispatch_hook_160"  [label = "dispatch_hook\n(2.0)"; penwidth = 2; ]; "dispatch_hook_160" -> central [label=2; weight=2; penwidth=1.0];
-	"BaseAdapter#send()_58"  [label = "BaseAdapter#send()\n(3.0)"; penwidth = 2; ]; "BaseAdapter#send()_58" -> central [label=1; weight=1; penwidth=0.7];
-	"HTTPAdapter#send()_69"  [label = "HTTPAdapter#send()\n(195.4)"; penwidth = 2; ]; "HTTPAdapter#send()_69" -> central [label=1; weight=1; penwidth=0.7];
-	"HTTPDigestAuth#handle_redirect()_96"  [label = "HTTPDigestAuth#handle_redirect()\n(36.28)"; penwidth = 2; ]; "HTTPDigestAuth#handle_redirect()_96" -> central [label=1; weight=1; penwidth=0.7];
-	"RequestException_143"  [label = "RequestException\n(5742.62)"; penwidth = 5; ]; "RequestException_143" -> central [label=1; weight=1; penwidth=0.7];
-	"RequestException#__init__()_144"  [label = "RequestException#__init__()\n(48.5)"; penwidth = 2; ]; "RequestException#__init__()_144" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#delete()_254"  [label = "Session#delete()\n(0.0)"; penwidth = 2; ]; "Session#delete()_254" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#get()_255"  [label = "Session#get()\n(0.0)"; penwidth = 2; ]; "Session#get()_255" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#head()_257"  [label = "Session#head()\n(0.0)"; penwidth = 2; ]; "Session#head()_257" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#options()_260"  [label = "Session#options()\n(0.0)"; penwidth = 2; ]; "Session#options()_260" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#patch()_261"  [label = "Session#patch()\n(0.0)"; penwidth = 2; ]; "Session#patch()_261" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#post()_262"  [label = "Session#post()\n(0.0)"; penwidth = 2; ]; "Session#post()_262" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#put()_264"  [label = "Session#put()\n(0.0)"; penwidth = 2; ]; "Session#put()_264" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#request()_265"  [label = "Session#request()\n(2216.27)"; penwidth = 5; ]; "Session#request()_265" -> central [label=1; weight=1; penwidth=0.7];
-	"Session#send()_268"  [label = "Session#send()\n(702.93)"; penwidth = 2; ]; "Session#send()_268" -> central [label=1; weight=1; penwidth=0.7];
-	"SessionRedirectMixin_269"  [label = "SessionRedirectMixin\n(221.07)"; penwidth = 2; ]; "SessionRedirectMixin_269" -> central [label=1; weight=1; penwidth=0.7];
-	"SessionRedirectMixin#get_redirect_target()_270"  [label = "SessionRedirectMixin#get_redirect_target()\n(60.0)"; penwidth = 2; ]; "SessionRedirectMixin#get_redirect_target()_270" -> central [label=1; weight=1; penwidth=0.7];
-	"SessionRedirectMixin#rebuild_auth()_271"  [label = "SessionRedirectMixin#rebuild_auth()\n(62.85)"; penwidth = 2; ]; "SessionRedirectMixin#rebuild_auth()_271" -> central [label=1; weight=1; penwidth=0.7];
-	"SessionRedirectMixin#rebuild_method()_272"  [label = "SessionRedirectMixin#rebuild_method()\n(8.2)"; penwidth = 2; ]; "SessionRedirectMixin#rebuild_method()_272" -> central [label=1; weight=1; penwidth=0.7];
-	"SupportsItems#items()_45"  [label = "SupportsItems#items()\n(217.0)"; penwidth = 2; ]; "SupportsItems#items()_45" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_102"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_102" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_153"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_153" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_158"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_158" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_276"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_276" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_72"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_72" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_75"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_75" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_291"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_291" -> central [label=1; weight=1; penwidth=0.7];
-	"_check_cryptography().(cryptography_version)_4"  [label = "_check_cryptography().(cryptography_version)\n(213.0)"; penwidth = 2; ]; "_check_cryptography().(cryptography_version)_4" -> central [label=1; weight=1; penwidth=0.7];
-	"delete_77"  [label = "delete\n(0.97)"; penwidth = 2; ]; "delete_77" -> central [label=1; weight=1; penwidth=0.7];
-	"get_78"  [label = "get\n(4.47)"; penwidth = 2; ]; "get_78" -> central [label=1; weight=1; penwidth=0.7];
-	"get_unicode_from_response_311"  [label = "get_unicode_from_response\n(0.0)"; penwidth = 2; ]; "get_unicode_from_response_311" -> central [label=1; weight=1; penwidth=0.7];
-	"head_79"  [label = "head\n(0.97)"; penwidth = 2; ]; "head_79" -> central [label=1; weight=1; penwidth=0.7];
-	"is_prepared().(request)_55"  [label = "is_prepared().(request)\n(392.33)"; penwidth = 2; ]; "is_prepared().(request)_55" -> central [label=1; weight=1; penwidth=0.7];
-	"options_80"  [label = "options\n(0.97)"; penwidth = 2; ]; "options_80" -> central [label=1; weight=1; penwidth=0.7];
-	"patch_81"  [label = "patch\n(2.77)"; penwidth = 2; ]; "patch_81" -> central [label=1; weight=1; penwidth=0.7];
-	"post_82"  [label = "post\n(4.77)"; penwidth = 2; ]; "post_82" -> central [label=1; weight=1; penwidth=0.7];
-	"put_83"  [label = "put\n(2.77)"; penwidth = 2; ]; "put_83" -> central [label=1; weight=1; penwidth=0.7];
-	"Response#content()_208"  [label = "Response#content()\n(48.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#content()_208" [label=4; weight=4; penwidth=1.7; color = 5];
-	"PreparedRequest_163"  [label = "PreparedRequest\n(1186.86)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PreparedRequest_163" [label=3; weight=3; penwidth=1.3; color = 5];
-	"Response#ok()_214"  [label = "Response#ok()\n(345.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#ok()_214" [label=2; weight=2; penwidth=1.0; color = 5];
-	"encoding_227"  [label = "encoding\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "encoding_227" [label=2; weight=2; penwidth=1.0; color = 5];
-	"CaseInsensitiveDict_284"  [label = "CaseInsensitiveDict\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.7; color = 5];
-	"HTTPAdapter_59"  [label = "HTTPAdapter\n(81.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HTTPAdapter_59" [label=1; weight=1; penwidth=0.7; color = 5];
-	"RequestsCookieJar_120"  [label = "RequestsCookieJar\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Response#apparent_encoding()_206"  [label = "Response#apparent_encoding()\n(215.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#apparent_encoding()_206" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Response#close()_207"  [label = "Response#close()\n(40.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#close()_207" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Response#generate()_209"  [label = "Response#generate()\n(262.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#generate()_209" [label=1; weight=1; penwidth=0.7; color = 5];
-	"StreamConsumedError_148"  [label = "StreamConsumedError\n(1872.09)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StreamConsumedError_148" [label=1; weight=1; penwidth=0.7; color = 5];
-	"_next_219"  [label = "_next\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "_next_219" [label=1; weight=1; penwidth=0.7; color = 5];
-	"iter_slices_316"  [label = "iter_slices\n(23.08)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "iter_slices_316" [label=1; weight=1; penwidth=0.7; color = 5];
-	"status_code_243"  [label = "status_code\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "status_code_243" [label=1; weight=1; penwidth=0.7; color = 5];
-	"stream_decode_response_unicode_333"  [label = "stream_decode_response_unicode\n(96.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "stream_decode_response_unicode_333" [label=1; weight=1; penwidth=0.7; color = 5];
-	"get_unicode_from_response_311" -> "Response#content()_208" [label=4; weight=4; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#rebuild_method()_272" -> "status_code_243" [label=3; weight=3; penwidth=0.3; color = 3]
-	"Session#send()_268" -> "SessionRedirectMixin#resolve_redirects()_274" [label=2; weight=2; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_274" -> "SessionRedirectMixin#get_redirect_target()_270" [label=2; weight=2; penwidth=0.3; color = 3]
-	"stream_decode_response_unicode_333" -> "encoding_227" [label=2; weight=2; penwidth=0.3; color = 3]
-	"BaseAdapter#send()_58" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPAdapter#build_response()_62" -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPAdapter#build_response()_62" -> "status_code_243" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPAdapter#build_response()_62" -> "encoding_227" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPAdapter#build_response()_62" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPAdapter#send()_69" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPAdapter#send()_69" -> "HTTPAdapter#build_response()_62" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_95" -> "status_code_243" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_95" -> "Response#content()_208" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_95" -> "Response#close()_207" [label=1; weight=1; penwidth=0.3; color = 3]
-	"HTTPDigestAuth#handle_401()_95" -> "HTTPAdapter#send()_69" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PreparedRequest_163" -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PreparedRequest_163" -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RequestException_143" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Response#apparent_encoding()_206" -> "Response#content()_208" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Response#content()_208" -> "status_code_243" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#delete()_254" -> "Session#request()_265" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#get()_255" -> "Session#request()_265" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#head()_257" -> "Session#request()_265" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#options()_260" -> "Session#request()_265" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#patch()_261" -> "Session#request()_265" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#post()_262" -> "Session#request()_265" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#put()_264" -> "Session#request()_265" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#request()_265" -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#request()_265" -> "Session#send()_268" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_268" -> "Response#content()_208" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_268" -> "_next_219" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_268" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_268" -> "dispatch_hook_160" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Session#send()_268" -> "BaseAdapter#send()_58" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin_269" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin_269" -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#rebuild_auth()_271" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#rebuild_method()_272" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_274" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_274" -> "Response#close()_207" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_274" -> "Response#content()_208" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_274" -> "status_code_243" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_274" -> "SessionRedirectMixin#rebuild_auth()_271" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SessionRedirectMixin#resolve_redirects()_274" -> "SessionRedirectMixin#rebuild_method()_272" [label=1; weight=1; penwidth=0.3; color = 3]
-	"StreamConsumedError_148" -> "RequestException_143" [label=1; weight=1; penwidth=0.3; color = 3]
-	"SupportsItems#items()_45" -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_102" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_153" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_276" -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_276" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_276" -> "dispatch_hook_160" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_276" -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_276" -> "HTTPAdapter_59" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_72" -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_291" -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.3; color = 3]
-	"__init__:_291" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "RequestException_143" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "put_83" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "post_82" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "patch_81" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "options_80" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "head_79" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "get_78" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_4" -> "delete_77" [label=1; weight=1; penwidth=0.3; color = 3]
-	"is_prepared().(request)_55" -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.3; color = 3]
-	"is_prepared().(request)_55" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#resolve_redirects()_820"  [label = "SessionRedirectMixin#resolve_redirects()\n(425.17)"; penwidth = 2; ]; "SessionRedirectMixin#resolve_redirects()_820" -> central [label=3; weight=3; penwidth=1.3];
+	"HTTPAdapter#build_response()_608"  [label = "HTTPAdapter#build_response()\n(25.53)"; penwidth = 2; ]; "HTTPAdapter#build_response()_608" -> central [label=2; weight=2; penwidth=1.0];
+	"HTTPDigestAuth#handle_401()_641"  [label = "HTTPDigestAuth#handle_401()\n(102.13)"; penwidth = 2; ]; "HTTPDigestAuth#handle_401()_641" -> central [label=2; weight=2; penwidth=1.0];
+	"dispatch_hook_706"  [label = "dispatch_hook\n(2.0)"; penwidth = 2; ]; "dispatch_hook_706" -> central [label=2; weight=2; penwidth=1.0];
+	"BaseAdapter#send()_604"  [label = "BaseAdapter#send()\n(3.0)"; penwidth = 2; ]; "BaseAdapter#send()_604" -> central [label=1; weight=1; penwidth=0.7];
+	"HTTPAdapter#send()_615"  [label = "HTTPAdapter#send()\n(195.4)"; penwidth = 2; ]; "HTTPAdapter#send()_615" -> central [label=1; weight=1; penwidth=0.7];
+	"HTTPDigestAuth#handle_redirect()_642"  [label = "HTTPDigestAuth#handle_redirect()\n(36.28)"; penwidth = 2; ]; "HTTPDigestAuth#handle_redirect()_642" -> central [label=1; weight=1; penwidth=0.7];
+	"RequestException_689"  [label = "RequestException\n(5742.62)"; penwidth = 5; ]; "RequestException_689" -> central [label=1; weight=1; penwidth=0.7];
+	"RequestException#__init__()_690"  [label = "RequestException#__init__()\n(48.5)"; penwidth = 2; ]; "RequestException#__init__()_690" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#delete()_800"  [label = "Session#delete()\n(0.0)"; penwidth = 2; ]; "Session#delete()_800" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#get()_801"  [label = "Session#get()\n(0.0)"; penwidth = 2; ]; "Session#get()_801" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#head()_803"  [label = "Session#head()\n(0.0)"; penwidth = 2; ]; "Session#head()_803" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#options()_806"  [label = "Session#options()\n(0.0)"; penwidth = 2; ]; "Session#options()_806" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#patch()_807"  [label = "Session#patch()\n(0.0)"; penwidth = 2; ]; "Session#patch()_807" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#post()_808"  [label = "Session#post()\n(0.0)"; penwidth = 2; ]; "Session#post()_808" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#put()_810"  [label = "Session#put()\n(0.0)"; penwidth = 2; ]; "Session#put()_810" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#request()_811"  [label = "Session#request()\n(2216.27)"; penwidth = 5; ]; "Session#request()_811" -> central [label=1; weight=1; penwidth=0.7];
+	"Session#send()_814"  [label = "Session#send()\n(702.93)"; penwidth = 2; ]; "Session#send()_814" -> central [label=1; weight=1; penwidth=0.7];
+	"SessionRedirectMixin_815"  [label = "SessionRedirectMixin\n(221.07)"; penwidth = 2; ]; "SessionRedirectMixin_815" -> central [label=1; weight=1; penwidth=0.7];
+	"SessionRedirectMixin#get_redirect_target()_816"  [label = "SessionRedirectMixin#get_redirect_target()\n(60.0)"; penwidth = 2; ]; "SessionRedirectMixin#get_redirect_target()_816" -> central [label=1; weight=1; penwidth=0.7];
+	"SessionRedirectMixin#rebuild_auth()_817"  [label = "SessionRedirectMixin#rebuild_auth()\n(62.85)"; penwidth = 2; ]; "SessionRedirectMixin#rebuild_auth()_817" -> central [label=1; weight=1; penwidth=0.7];
+	"SessionRedirectMixin#rebuild_method()_818"  [label = "SessionRedirectMixin#rebuild_method()\n(8.2)"; penwidth = 2; ]; "SessionRedirectMixin#rebuild_method()_818" -> central [label=1; weight=1; penwidth=0.7];
+	"SupportsItems#items()_591"  [label = "SupportsItems#items()\n(217.0)"; penwidth = 2; ]; "SupportsItems#items()_591" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_648"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_648" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_699"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_699" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_704"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_704" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_822"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_822" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_618"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_618" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_621"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_621" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_837"  [label = "__init__:\n(0.0)"; penwidth = 2; ]; "__init__:_837" -> central [label=1; weight=1; penwidth=0.7];
+	"_check_cryptography().(cryptography_version)_550"  [label = "_check_cryptography().(cryptography_version)\n(213.0)"; penwidth = 2; ]; "_check_cryptography().(cryptography_version)_550" -> central [label=1; weight=1; penwidth=0.7];
+	"delete_623"  [label = "delete\n(0.97)"; penwidth = 2; ]; "delete_623" -> central [label=1; weight=1; penwidth=0.7];
+	"get_624"  [label = "get\n(4.47)"; penwidth = 2; ]; "get_624" -> central [label=1; weight=1; penwidth=0.7];
+	"get_unicode_from_response_857"  [label = "get_unicode_from_response\n(0.0)"; penwidth = 2; ]; "get_unicode_from_response_857" -> central [label=1; weight=1; penwidth=0.7];
+	"head_625"  [label = "head\n(0.97)"; penwidth = 2; ]; "head_625" -> central [label=1; weight=1; penwidth=0.7];
+	"is_prepared().(request)_601"  [label = "is_prepared().(request)\n(392.33)"; penwidth = 2; ]; "is_prepared().(request)_601" -> central [label=1; weight=1; penwidth=0.7];
+	"options_626"  [label = "options\n(0.97)"; penwidth = 2; ]; "options_626" -> central [label=1; weight=1; penwidth=0.7];
+	"patch_627"  [label = "patch\n(2.77)"; penwidth = 2; ]; "patch_627" -> central [label=1; weight=1; penwidth=0.7];
+	"post_628"  [label = "post\n(4.77)"; penwidth = 2; ]; "post_628" -> central [label=1; weight=1; penwidth=0.7];
+	"put_629"  [label = "put\n(2.77)"; penwidth = 2; ]; "put_629" -> central [label=1; weight=1; penwidth=0.7];
+	"Response#content()_754"  [label = "Response#content()\n(48.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#content()_754" [label=4; weight=4; penwidth=1.7; color = 5];
+	"PreparedRequest_709"  [label = "PreparedRequest\n(1186.86)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PreparedRequest_709" [label=3; weight=3; penwidth=1.3; color = 5];
+	"Response#ok()_760"  [label = "Response#ok()\n(345.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#ok()_760" [label=2; weight=2; penwidth=1.0; color = 5];
+	"encoding_773"  [label = "encoding\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "encoding_773" [label=2; weight=2; penwidth=1.0; color = 5];
+	"CaseInsensitiveDict_830"  [label = "CaseInsensitiveDict\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "CaseInsensitiveDict_830" [label=1; weight=1; penwidth=0.7; color = 5];
+	"HTTPAdapter_605"  [label = "HTTPAdapter\n(81.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HTTPAdapter_605" [label=1; weight=1; penwidth=0.7; color = 5];
+	"RequestsCookieJar_666"  [label = "RequestsCookieJar\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Response#apparent_encoding()_752"  [label = "Response#apparent_encoding()\n(215.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#apparent_encoding()_752" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Response#close()_753"  [label = "Response#close()\n(40.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#close()_753" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Response#generate()_755"  [label = "Response#generate()\n(262.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Response#generate()_755" [label=1; weight=1; penwidth=0.7; color = 5];
+	"StreamConsumedError_694"  [label = "StreamConsumedError\n(1872.09)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StreamConsumedError_694" [label=1; weight=1; penwidth=0.7; color = 5];
+	"_next_765"  [label = "_next\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "_next_765" [label=1; weight=1; penwidth=0.7; color = 5];
+	"iter_slices_862"  [label = "iter_slices\n(23.08)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "iter_slices_862" [label=1; weight=1; penwidth=0.7; color = 5];
+	"status_code_789"  [label = "status_code\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "status_code_789" [label=1; weight=1; penwidth=0.7; color = 5];
+	"stream_decode_response_unicode_879"  [label = "stream_decode_response_unicode\n(96.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "stream_decode_response_unicode_879" [label=1; weight=1; penwidth=0.7; color = 5];
+	"get_unicode_from_response_857" -> "Response#content()_754" [label=4; weight=4; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#rebuild_method()_818" -> "status_code_789" [label=3; weight=3; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "SessionRedirectMixin#resolve_redirects()_820" [label=2; weight=2; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#resolve_redirects()_820" -> "SessionRedirectMixin#get_redirect_target()_816" [label=2; weight=2; penwidth=0.3; color = 3]
+	"stream_decode_response_unicode_879" -> "encoding_773" [label=2; weight=2; penwidth=0.3; color = 3]
+	"BaseAdapter#send()_604" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPAdapter#build_response()_608" -> "CaseInsensitiveDict_830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPAdapter#build_response()_608" -> "status_code_789" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPAdapter#build_response()_608" -> "encoding_773" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPAdapter#build_response()_608" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPAdapter#send()_615" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPAdapter#send()_615" -> "HTTPAdapter#build_response()_608" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPDigestAuth#handle_401()_641" -> "status_code_789" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPDigestAuth#handle_401()_641" -> "Response#content()_754" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPDigestAuth#handle_401()_641" -> "Response#close()_753" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPDigestAuth#handle_401()_641" -> "HTTPAdapter#send()_615" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest_709" -> "CaseInsensitiveDict_830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PreparedRequest_709" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RequestException_689" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Response#apparent_encoding()_752" -> "Response#content()_754" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Response#content()_754" -> "status_code_789" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#delete()_800" -> "Session#request()_811" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#get()_801" -> "Session#request()_811" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#head()_803" -> "Session#request()_811" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#options()_806" -> "Session#request()_811" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#patch()_807" -> "Session#request()_811" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#post()_808" -> "Session#request()_811" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#put()_810" -> "Session#request()_811" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#request()_811" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#request()_811" -> "Session#send()_814" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "Response#content()_754" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "_next_765" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "dispatch_hook_706" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Session#send()_814" -> "BaseAdapter#send()_604" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin_815" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin_815" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#rebuild_auth()_817" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#rebuild_method()_818" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#resolve_redirects()_820" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#resolve_redirects()_820" -> "Response#close()_753" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#resolve_redirects()_820" -> "Response#content()_754" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#resolve_redirects()_820" -> "status_code_789" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#resolve_redirects()_820" -> "SessionRedirectMixin#rebuild_auth()_817" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SessionRedirectMixin#resolve_redirects()_820" -> "SessionRedirectMixin#rebuild_method()_818" [label=1; weight=1; penwidth=0.3; color = 3]
+	"StreamConsumedError_694" -> "RequestException_689" [label=1; weight=1; penwidth=0.3; color = 3]
+	"SupportsItems#items()_591" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_648" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_699" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_822" -> "CaseInsensitiveDict_830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_822" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_822" -> "dispatch_hook_706" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_822" -> "RequestsCookieJar_666" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_822" -> "HTTPAdapter_605" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_618" -> "CaseInsensitiveDict_830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_837" -> "CaseInsensitiveDict_830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"__init__:_837" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "RequestException_689" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "put_629" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "post_628" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "patch_627" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "options_626" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "head_625" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "get_624" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "delete_623" [label=1; weight=1; penwidth=0.3; color = 3]
+	"is_prepared().(request)_601" -> "CaseInsensitiveDict_830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"is_prepared().(request)_601" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
 }
