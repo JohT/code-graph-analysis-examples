@@ -5,7 +5,7 @@ on:
     branches:
       - main
     # Ignore changes in documentation, general configuration and analysis-results for push events
-    paths-ignore: 
+    paths-ignore: &ignore_paths
       - 'analysis-results/**'
       - 'documentation/**'
       - '**/*.md'
@@ -25,21 +25,7 @@ on:
     branches:
       - main
     # Ignore changes in documentation, general configuration and analysis-results for pull request events
-    paths-ignore:
-      - 'analysis-results/**'
-      - 'documentation/**'
-      - '**/*.md'
-      - '**/*.txt'
-      - '**/*.css'
-      - '**/*.html'
-      - '**/*.js'
-      - '.gitignore'
-      - '.gitattributes'
-      - 'renovate.json'
-      - '**.code-workspace'
-      - '.github/workflows/**'
-      - '!.github/workflows/python-code-analysis.yml'
-      - '!.github/workflows/internal-commit-results.yml'
+    paths-ignore: *ignore_paths
 
 jobs:
   generate-scip-index:
