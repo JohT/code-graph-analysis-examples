@@ -20,6 +20,7 @@ on:
       - '**.code-workspace'
       - '.github/workflows/**'
       - '!.github/workflows/typescript-scip-code-analysis.yml'
+      - '!.github/workflows/internal-commit-results.yml'
   pull_request:
     branches:
       - main
@@ -38,6 +39,7 @@ on:
       - '**.code-workspace'
       - '.github/workflows/**'
       - '!.github/workflows/typescript-scip-code-analysis.yml'
+      - '!.github/workflows/internal-commit-results.yml'
 
 jobs:
   generate-scip-index:
