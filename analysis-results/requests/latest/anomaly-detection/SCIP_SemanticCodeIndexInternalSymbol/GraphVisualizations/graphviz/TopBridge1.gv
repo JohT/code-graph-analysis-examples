@@ -12,10 +12,13 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\n__version__\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\n__version__"];
-	"__init__:_837" [label = "__init__:"; ]; "__init__:_837" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_701" [label = "__init__:"; ]; "__init__:_701" -> central [label=1; weight=1; penwidth=0.7];
-	"default_user_agent_845" [label = "default_user_agent"; ]; "default_user_agent_845" -> central [label=1; weight=1; penwidth=0.7];
-	"info_703" [label = "info"; ]; "info_703" -> central [label=1; weight=1; penwidth=0.7];
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nHTTPError\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nHTTPError"];
+	"Response#ok()_760" [label = "Response#ok()"; ]; "Response#ok()_760" -> central [label=1; weight=1; penwidth=0.7];
+	"Response#raise_for_status()_761" [label = "Response#raise_for_status()"; ]; "Response#raise_for_status()_761" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_762" [label = "__init__:"; ]; "__init__:_762" -> central [label=1; weight=1; penwidth=0.7];
+	"_check_cryptography().(cryptography_version)_550" [label = "_check_cryptography().(cryptography_version)"; ]; "_check_cryptography().(cryptography_version)_550" -> central [label=1; weight=1; penwidth=0.7];
+	"RequestException_689" [label = "RequestException"; color = 5; fillcolor = 1; ]; central -> "RequestException_689" [label=2; weight=2; penwidth=1.0; color = 5];
+	"Response#ok()_760" -> "Response#raise_for_status()_761" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_550" -> "RequestException_689" [label=1; weight=1; penwidth=0.3; color = 3]
 }
