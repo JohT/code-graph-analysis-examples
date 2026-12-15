@@ -1,7 +1,7 @@
 "codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionUnexpectedCentralNodes.cypher"
 "EncodableDataType","EncodableDataType","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",104.60000000000001,3,1,2,2.421095666394113,""
 "PreparedRequest#prepare_hooks()","PreparedRequest#prepare_hooks()","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",92.66666666666666,3,1,2,2.0307985827200867,""
-"StreamConsumedError","StreamConsumedError","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",1872.0928571428574,4,2,2,60.2295292606004,""
+"StreamConsumedError","StreamConsumedError","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",1872.0928571428572,4,2,2,60.229529260600394,""
 "is_prepared().(request)","is_prepared().(request)","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",392.3333333333333,4,1,3,11.831834287271734,""
 "InvalidJSONError","InvalidJSONError","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",310.4761904761905,4,3,1,9.154576957520538,""
 "Timeout","Timeout","requests","Strong outlier (betweenness ≥ 1.5 IQRs)",222,4,3,1,6.260834014717907,""
