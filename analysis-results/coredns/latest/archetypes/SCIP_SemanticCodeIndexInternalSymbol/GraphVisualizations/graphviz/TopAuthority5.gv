@@ -14,8 +14,8 @@ strict digraph TopAuthority5 {
 
 	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Authority\nGroup\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #5\nGroup"];
-	"twoDays_1903"  [label = "twoDays\n(2.42%)"; penwidth = 2; ]; "twoDays_1903" -> central [label=2; weight=2; penwidth=0.4];
-	"Group#Do()_5528"  [label = "Group#Do()\n(0.16%)"; penwidth = 2; ]; "Group#Do()_5528" -> central [label=1; weight=1; penwidth=0.4];
-	"TestDoErr_5530" -> "Group#Do()_5528" [label=3; weight=3; penwidth=0.3; color = 3]
-	"twoDays_1903" -> "Group#Do()_5528" [label=1; weight=1; penwidth=0.3; color = 3]
+	"twoDays_2449"  [label = "twoDays\n(2.42%)"; penwidth = 2; ]; "twoDays_2449" -> central [label=2; weight=2; penwidth=0.4];
+	"Group#Do()_6074"  [label = "Group#Do()\n(0.16%)"; penwidth = 2; ]; "Group#Do()_6074" -> central [label=1; weight=1; penwidth=0.4];
+	"TestDoErr_6076" -> "Group#Do()_6074" [label=3; weight=3; penwidth=0.3; color = 3]
+	"twoDays_2449" -> "Group#Do()_6074" [label=1; weight=1; penwidth=0.3; color = 3]
 }

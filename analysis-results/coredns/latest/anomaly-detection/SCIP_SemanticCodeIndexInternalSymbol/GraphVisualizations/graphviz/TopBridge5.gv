@@ -12,9 +12,11 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\njsonLogger#log()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\njsonLogger#log()"];
-	"plugin_4702" [label = "plugin"; ]; "plugin_4702" -> central [label=2; weight=2; penwidth=0.4];
-	"warning_4686" [label = "warning"; ]; "warning_4686" -> central [label=2; weight=2; penwidth=0.4];
-	"plugin_4702" -> "warning_4686" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\ncertFile\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\ncertFile"];
+	"newListener_2546" [label = "newListener"; ]; "newListener_2546" -> central [label=2; weight=2; penwidth=0.4];
+	"setup_2566" [label = "setup"; ]; "setup_2566" -> central [label=1; weight=1; penwidth=0.4];
+	"version_2570" [label = "version"; ]; "version_2570" -> central [label=1; weight=1; penwidth=0.4];
+	"setup_2566" -> "newListener_2546" [label=3; weight=3; penwidth=0.3; color = 3]
+	"version_2570" -> "setup_2566" [label=1; weight=1; penwidth=0.3; color = 3]
 }
