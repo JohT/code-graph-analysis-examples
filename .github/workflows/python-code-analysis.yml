@@ -4,7 +4,8 @@ on:
   push:
     branches:
       - main
-    # Ignore changes in documentation, general configuration and analysis-results for push events
+    # Workflows are not triggered by changes to other workflows; exceptions below ensure
+    # that shared workflows affecting this analysis are included
     paths-ignore: &ignore_paths
       - 'analysis-results/**'
       - 'documentation/**'
