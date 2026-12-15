@@ -1,7 +1,7 @@
 ---
 title: "Cyclic Dependencies Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-07"
+model_version: "v6.0.4"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -211,10 +211,10 @@ SCIP Semantic Index directory cycles — cyclic dependencies between directories
 
 | directoryName | dependentDirectoryName | parentChildCycle | forwardToBackwardBalance | numberForward | numberBackward | someForwardDependencies | backwardDependencies |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| src/export | src/benchmark | false | 0.8461538461538461 | 12 | 1 | ["csv.rs->measurement.rs","csv.rs->benchmark_result.rs","csv.rs->mod.rs","json.rs->benchmark_result.rs","json.rs->mod.rs","markup.rs->mod.rs","markup.rs->benchmark_result.rs","mod.rs->benchmark_result.rs","mod.rs->mod.rs"] | ["mod.rs<-scheduler.rs"] |
+| src/export | src/benchmark | false | 0.8461538461538461 | 12 | 1 | ["csv.rs->measurement.rs","csv.rs->mod.rs","csv.rs->benchmark_result.rs","json.rs->benchmark_result.rs","json.rs->mod.rs","markup.rs->mod.rs","markup.rs->benchmark_result.rs","mod.rs->benchmark_result.rs","mod.rs->mod.rs"] | ["mod.rs<-scheduler.rs"] |
 | src/export | src | true | 0.8571428571428571 | 13 | 1 | ["asciidoc.rs->main.rs","csv.rs->main.rs","csv.rs->metric.rs","json.rs->main.rs","json.rs->metric.rs","markdown.rs->main.rs","markup.rs->main.rs","markup.rs->metric.rs","mod.rs->metric.rs"] | ["mod.rs<-main.rs"] |
 | src/output | src | true | 0.75 | 7 | 1 | ["mod.rs->main.rs","progress_bar.rs->main.rs","progress_bar.rs->options.rs","report.rs->main.rs","report.rs->metric.rs","warnings.rs->metric.rs","warnings.rs->main.rs"] | ["mod.rs<-main.rs"] |
-| src/timer | src/benchmark | false | 0.6 | 4 | 1 | ["linux_counters.rs->measurement.rs","linux_counters.rs->mod.rs","mod.rs->measurement.rs","mod.rs->mod.rs"] | ["mod.rs<-executor.rs"] |
+| src/timer | src/benchmark | false | 0.6 | 4 | 1 | ["linux_counters.rs->mod.rs","linux_counters.rs->measurement.rs","mod.rs->measurement.rs","mod.rs->mod.rs"] | ["mod.rs<-executor.rs"] |
 | src/benchmark | src | true | 0.6 | 16 | 4 | ["benchmark_result.rs->main.rs","executor.rs->main.rs","executor.rs->options.rs","executor.rs->command.rs","measurement.rs->metric.rs","measurement.rs->main.rs","measurement.rs->outlier_detection.rs","mod.rs->options.rs","mod.rs->command.rs"] | ["scheduler.rs<-main.rs","mod.rs<-main.rs","measurement.rs<-metric.rs","mod.rs<-metric.rs"] |
 | src/timer | src | true | 0.6 | 4 | 1 | ["linux_counters.rs->main.rs","mod.rs->main.rs","unix_timer.rs->main.rs","wall_clock_timer.rs->main.rs"] | ["mod.rs<-main.rs"] |
 | src/benchmark | src/output | false | 0.2 | 6 | 4 | ["executor.rs->progress_bar.rs","executor.rs->mod.rs","mod.rs->warnings.rs","mod.rs->mod.rs","mod.rs->report.rs","mod.rs->progress_bar.rs"] | ["benchmark_result.rs<-report.rs","measurement.rs<-report.rs","mod.rs<-report.rs","mod.rs<-warnings.rs"] |
@@ -231,8 +231,8 @@ Individual SCIP directory dependency pairs per cycle group: concrete files invol
 | --- | --- | --- | --- | --- | --- | --- |
 | src/export | src/benchmark | mod.rs<-scheduler.rs | false | 0.8461538461538461 | 12 | 1 |
 | src/export | src/benchmark | csv.rs->measurement.rs | false | 0.8461538461538461 | 12 | 1 |
-| src/export | src/benchmark | csv.rs->benchmark_result.rs | false | 0.8461538461538461 | 12 | 1 |
 | src/export | src/benchmark | csv.rs->mod.rs | false | 0.8461538461538461 | 12 | 1 |
+| src/export | src/benchmark | csv.rs->benchmark_result.rs | false | 0.8461538461538461 | 12 | 1 |
 | src/export | src/benchmark | json.rs->benchmark_result.rs | false | 0.8461538461538461 | 12 | 1 |
 | src/export | src/benchmark | json.rs->mod.rs | false | 0.8461538461538461 | 12 | 1 |
 | src/export | src/benchmark | markup.rs->mod.rs | false | 0.8461538461538461 | 12 | 1 |

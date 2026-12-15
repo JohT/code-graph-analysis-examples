@@ -14,14 +14,14 @@ strict digraph TopBridge3 {
 
 	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\nMetadata\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
 	central [label="🌉 bridge #3\nMetadata"];
-	"JsonExporter_713" [label = "JsonExporter"; ]; "JsonExporter_713" -> central [label=1; weight=1; penwidth=0.5];
-	"json_717" [label = "json"; ]; "json_717" -> central [label=1; weight=1; penwidth=0.5];
-	"metadata_726" [label = "metadata"; ]; "metadata_726" -> central [label=1; weight=1; penwidth=0.5];
-	"metadata_719" [label = "metadata"; ]; "metadata_719" -> central [label=1; weight=1; penwidth=0.5];
-	"Platform_723" [label = "Platform"; color = 5; fillcolor = 1; ]; central -> "Platform_723" [label=1; weight=1; penwidth=0.5; color = 5];
-	"json_717" [label = "json"; color = 5; fillcolor = 1; ]; central -> "json_717" [label=1; weight=1; penwidth=0.5; color = 5];
-	"json_717" -> "metadata_726" [label=2; weight=2; penwidth=0.3; color = 3]
-	"metadata_726" -> "Platform_723" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Platform_723" -> "json_717" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_717" -> "JsonExporter_713" [label=1; weight=1; penwidth=0.3; color = 3]
+	"JsonExporter_167" [label = "JsonExporter"; ]; "JsonExporter_167" -> central [label=1; weight=1; penwidth=0.5];
+	"json_171" [label = "json"; ]; "json_171" -> central [label=1; weight=1; penwidth=0.5];
+	"metadata_180" [label = "metadata"; ]; "metadata_180" -> central [label=1; weight=1; penwidth=0.5];
+	"metadata_173" [label = "metadata"; ]; "metadata_173" -> central [label=1; weight=1; penwidth=0.5];
+	"Platform_177" [label = "Platform"; color = 5; fillcolor = 1; ]; central -> "Platform_177" [label=1; weight=1; penwidth=0.5; color = 5];
+	"json_171" [label = "json"; color = 5; fillcolor = 1; ]; central -> "json_171" [label=1; weight=1; penwidth=0.5; color = 5];
+	"json_171" -> "metadata_180" [label=2; weight=2; penwidth=0.3; color = 3]
+	"metadata_180" -> "Platform_177" [label=2; weight=2; penwidth=0.3; color = 3]
+	"Platform_177" -> "json_171" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_171" -> "JsonExporter_167" [label=1; weight=1; penwidth=0.3; color = 3]
 }
