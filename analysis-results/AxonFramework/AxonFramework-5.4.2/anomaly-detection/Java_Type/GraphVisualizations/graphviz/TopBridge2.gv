@@ -12,22 +12,21 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Type Bridge\nio.axoniq.framework.axonserver.connector.event.PersistentStreamConnection$SegmentState\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nPersistentStreamConnection$SegmentState"];
-	"PersistentStreamConnection$SegmentConnection_39628" [label = "PersistentStreamConnection$\nSegmentConnection"; ]; "PersistentStreamConnection$SegmentConnection_39628" -> central [label=4; weight=4; penwidth=0.5];
-	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label = "PersistentStreamConnection$\nSegmentConnection$\nProcessingState"; ]; "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> central [label=2; weight=2; penwidth=0.4];
-	"PersistentStreamConnection$SegmentConnection$RetryState_39629" [label = "PersistentStreamConnection$\nSegmentConnection$\nRetryState"; ]; "PersistentStreamConnection$SegmentConnection$RetryState_39629" -> central [label=2; weight=2; penwidth=0.4];
-	"PersistentStreamConnection_39630" [label = "PersistentStreamConnection"; ]; "PersistentStreamConnection_39630" -> central [label=1; weight=1; penwidth=0.4];
-	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection$SegmentConnection_39628" [label=27; weight=27; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection$SegmentConnection_39628" [label=12; weight=12; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection_39630" [label=11; weight=11; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection_39628" -> "PersistentStreamConnection_39630" [label=10; weight=10; penwidth=0.3; color = 3]
-	"PersistentStreamConnection_39630" -> "PersistentStreamConnection$SegmentConnection_39628" [label=8; weight=8; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection_39630" [label=5; weight=5; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection_39628" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=3; weight=3; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$ProcessingState_39886" -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=3; weight=3; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection$RetryState_39629" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=3; weight=3; penwidth=0.3; color = 3]
-	"PersistentStreamConnection_39630" -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PersistentStreamConnection_39630" -> "PersistentStreamConnection$SegmentConnection$ProcessingState_39886" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PersistentStreamConnection$SegmentConnection_39628" -> "PersistentStreamConnection$SegmentConnection$RetryState_39629" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Type Bridge\norg.axonframework.messaging.eventstreaming.EventTypeRestrictableOrEventCriteria\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nEventTypeRestrictableOrEventCriteria"];
+	"OrEventCriteriaBuilder_10367" [label = "OrEventCriteriaBuilder"; ]; "OrEventCriteriaBuilder_10367" -> central [label=2; weight=2; penwidth=0.4];
+	"EventCriteria_7225" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_7225" [label=4; weight=4; penwidth=0.5; color = 5];
+	"EventTypeRestrictableEventCriteria_7235" [label = "EventTypeRestrictableEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableEventCriteria_7235" [label=4; weight=4; penwidth=0.5; color = 5];
+	"OrEventCriteria_10458" [label = "OrEventCriteria"; color = 5; fillcolor = 1; ]; central -> "OrEventCriteria_10458" [label=2; weight=2; penwidth=0.4; color = 5];
+	"QualifiedName_1979" [label = "QualifiedName"; color = 5; fillcolor = 1; ]; central -> "QualifiedName_1979" [label=1; weight=1; penwidth=0.4; color = 5];
+	"OrEventCriteria_10458" -> "EventCriteria_7225" [label=12; weight=12; penwidth=0.3; color = 3]
+	"EventTypeRestrictableEventCriteria_7235" -> "EventCriteria_7225" [label=6; weight=6; penwidth=0.3; color = 3]
+	"OrEventCriteriaBuilder_10367" -> "EventCriteria_7225" [label=6; weight=6; penwidth=0.3; color = 3]
+	"OrEventCriteriaBuilder_10367" -> "EventTypeRestrictableEventCriteria_7235" [label=6; weight=6; penwidth=0.3; color = 3]
+	"EventCriteria_7225" -> "OrEventCriteria_10458" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventCriteria_7225" -> "EventTypeRestrictableEventCriteria_7235" [label=4; weight=4; penwidth=0.3; color = 3]
+	"EventCriteria_7225" -> "OrEventCriteriaBuilder_10367" [label=3; weight=3; penwidth=0.3; color = 3]
+	"EventTypeRestrictableEventCriteria_7235" -> "QualifiedName_1979" [label=3; weight=3; penwidth=0.3; color = 3]
+	"OrEventCriteria_10458" -> "QualifiedName_1979" [label=2; weight=2; penwidth=0.3; color = 3]
+	"EventCriteria_7225" -> "QualifiedName_1979" [label=1; weight=1; penwidth=0.3; color = 3]
 }
