@@ -12,61 +12,9 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\n__init__:\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\n__init__:"];
-	"BaseAdapter_56" [label = "BaseAdapter"; color = 5; fillcolor = 1; ]; central -> "BaseAdapter_56" [label=1; weight=1; penwidth=0.7; color = 5];
-	"CaseInsensitiveDict_284" [label = "CaseInsensitiveDict"; color = 5; fillcolor = 1; ]; central -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.7; color = 5];
-	"ChunkedEncodingError_129" [label = "ChunkedEncodingError"; color = 5; fillcolor = 1; ]; central -> "ChunkedEncodingError_129" [label=1; weight=1; penwidth=0.7; color = 5];
-	"ContentDecodingError_131" [label = "ContentDecodingError"; color = 5; fillcolor = 1; ]; central -> "ContentDecodingError_131" [label=1; weight=1; penwidth=0.7; color = 5];
-	"DEFAULT_PORTS.DEFAULT_PORTS_290" [label = "DEFAULT_PORTS.DEFAULT_PORTS"; color = 5; fillcolor = 1; ]; central -> "DEFAULT_PORTS.DEFAULT_PORTS_290" [label=1; weight=1; penwidth=0.7; color = 5];
-	"DEFAULT_REDIRECT_LIMIT.DEFAULT_REDIRECT_LIMIT_162" [label = "DEFAULT_REDIRECT_LIMIT.DEFAULT_REDIRECT_LIMIT"; color = 5; fillcolor = 1; ]; central -> "DEFAULT_REDIRECT_LIMIT.DEFAULT_REDIRECT_LIMIT_162" [label=1; weight=1; penwidth=0.7; color = 5];
-	"HTTPAdapter_59" [label = "HTTPAdapter"; color = 5; fillcolor = 1; ]; central -> "HTTPAdapter_59" [label=1; weight=1; penwidth=0.7; color = 5];
-	"InvalidSchema_137" [label = "InvalidSchema"; color = 5; fillcolor = 1; ]; central -> "InvalidSchema_137" [label=1; weight=1; penwidth=0.7; color = 5];
-	"PreparedRequest_163" [label = "PreparedRequest"; color = 5; fillcolor = 1; ]; central -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.7; color = 5];
-	"REDIRECT_STATI.REDIRECT_STATI_185" [label = "REDIRECT_STATI.REDIRECT_STATI"; color = 5; fillcolor = 1; ]; central -> "REDIRECT_STATI.REDIRECT_STATI_185" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request_186" [label = "Request"; color = 5; fillcolor = 1; ]; central -> "Request_186" [label=1; weight=1; penwidth=0.7; color = 5];
-	"RequestsCookieJar_120" [label = "RequestsCookieJar"; color = 5; fillcolor = 1; ]; central -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Response_204" [label = "Response"; color = 5; fillcolor = 1; ]; central -> "Response_204" [label=1; weight=1; penwidth=0.7; color = 5];
-	"TooManyRedirects_150" [label = "TooManyRedirects"; color = 5; fillcolor = 1; ]; central -> "TooManyRedirects_150" [label=1; weight=1; penwidth=0.7; color = 5];
-	"_basic_auth_str_103" [label = "_basic_auth_str"; color = 5; fillcolor = 1; ]; central -> "_basic_auth_str_103" [label=1; weight=1; penwidth=0.7; color = 5];
-	"codes.codes_282" [label = "codes.codes"; color = 5; fillcolor = 1; ]; central -> "codes.codes_282" [label=1; weight=1; penwidth=0.7; color = 5];
-	"cookiejar_from_dict_123" [label = "cookiejar_from_dict"; color = 5; fillcolor = 1; ]; central -> "cookiejar_from_dict_123" [label=1; weight=1; penwidth=0.7; color = 5];
-	"default_headers_298" [label = "default_headers"; color = 5; fillcolor = 1; ]; central -> "default_headers_298" [label=1; weight=1; penwidth=0.7; color = 5];
-	"default_hooks_159" [label = "default_hooks"; color = 5; fillcolor = 1; ]; central -> "default_hooks_159" [label=1; weight=1; penwidth=0.7; color = 5];
-	"dispatch_hook_160" [label = "dispatch_hook"; color = 5; fillcolor = 1; ]; central -> "dispatch_hook_160" [label=1; weight=1; penwidth=0.7; color = 5];
-	"extract_cookies_to_jar_125" [label = "extract_cookies_to_jar"; color = 5; fillcolor = 1; ]; central -> "extract_cookies_to_jar_125" [label=1; weight=1; penwidth=0.7; color = 5];
-	"get_auth_from_url_305" [label = "get_auth_from_url"; color = 5; fillcolor = 1; ]; central -> "get_auth_from_url_305" [label=1; weight=1; penwidth=0.7; color = 5];
-	"get_environ_proxies_308" [label = "get_environ_proxies"; color = 5; fillcolor = 1; ]; central -> "get_environ_proxies_308" [label=1; weight=1; penwidth=0.7; color = 5];
-	"get_netrc_auth_310" [label = "get_netrc_auth"; color = 5; fillcolor = 1; ]; central -> "get_netrc_auth_310" [label=1; weight=1; penwidth=0.7; color = 5];
-	"is_prepared_54" [label = "is_prepared"; color = 5; fillcolor = 1; ]; central -> "is_prepared_54" [label=1; weight=1; penwidth=0.7; color = 5];
-	"merge_cookies_127" [label = "merge_cookies"; color = 5; fillcolor = 1; ]; central -> "merge_cookies_127" [label=1; weight=1; penwidth=0.7; color = 5];
-	"requote_uri_326" [label = "requote_uri"; color = 5; fillcolor = 1; ]; central -> "requote_uri_326" [label=1; weight=1; penwidth=0.7; color = 5];
-	"resolve_proxies_327" [label = "resolve_proxies"; color = 5; fillcolor = 1; ]; central -> "resolve_proxies_327" [label=1; weight=1; penwidth=0.7; color = 5];
-	"rewind_body_328" [label = "rewind_body"; color = 5; fillcolor = 1; ]; central -> "rewind_body_328" [label=1; weight=1; penwidth=0.7; color = 5];
-	"should_bypass_proxies_331" [label = "should_bypass_proxies"; color = 5; fillcolor = 1; ]; central -> "should_bypass_proxies_331" [label=1; weight=1; penwidth=0.7; color = 5];
-	"to_key_val_list_335" [label = "to_key_val_list"; color = 5; fillcolor = 1; ]; central -> "to_key_val_list_335" [label=1; weight=1; penwidth=0.7; color = 5];
-	"to_native_string_21" [label = "to_native_string"; color = 5; fillcolor = 1; ]; central -> "to_native_string_21" [label=1; weight=1; penwidth=0.7; color = 5];
-	"REDIRECT_STATI.REDIRECT_STATI_185" -> "codes.codes_282" [label=5; weight=5; penwidth=0.3; color = 3]
-	"Response_204" -> "PreparedRequest_163" [label=3; weight=3; penwidth=0.3; color = 3]
-	"Request_186" -> "PreparedRequest_163" [label=2; weight=2; penwidth=0.3; color = 3]
-	"cookiejar_from_dict_123" -> "RequestsCookieJar_120" [label=2; weight=2; penwidth=0.3; color = 3]
-	"default_headers_298" -> "CaseInsensitiveDict_284" [label=2; weight=2; penwidth=0.3; color = 3]
-	"dispatch_hook_160" -> "Response_204" [label=2; weight=2; penwidth=0.3; color = 3]
-	"HTTPAdapter_59" -> "BaseAdapter_56" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PreparedRequest_163" -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PreparedRequest_163" -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Request_186" -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Response_204" -> "CaseInsensitiveDict_284" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Response_204" -> "RequestsCookieJar_120" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Response_204" -> "HTTPAdapter_59" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_basic_auth_str_103" -> "to_native_string_21" [label=1; weight=1; penwidth=0.3; color = 3]
-	"extract_cookies_to_jar_125" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"get_environ_proxies_308" -> "should_bypass_proxies_331" [label=1; weight=1; penwidth=0.3; color = 3]
-	"is_prepared_54" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"merge_cookies_127" -> "cookiejar_from_dict_123" [label=1; weight=1; penwidth=0.3; color = 3]
-	"resolve_proxies_327" -> "should_bypass_proxies_331" [label=1; weight=1; penwidth=0.3; color = 3]
-	"resolve_proxies_327" -> "get_environ_proxies_308" [label=1; weight=1; penwidth=0.3; color = 3]
-	"resolve_proxies_327" -> "Request_186" [label=1; weight=1; penwidth=0.3; color = 3]
-	"resolve_proxies_327" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
-	"rewind_body_328" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nLookupDict#__init__().(name)\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nLookupDict#__init__().(name)"];
+	"LookupDict_832" [label = "LookupDict"; ]; "LookupDict_832" -> central [label=1; weight=1; penwidth=0.7];
+	"codes.codes_828" [label = "codes.codes"; ]; "codes.codes_828" -> central [label=1; weight=1; penwidth=0.7];
+	"codes.codes_828" -> "LookupDict_832" [label=2; weight=2; penwidth=0.3; color = 3]
 }

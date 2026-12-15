@@ -12,7 +12,10 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\n__init__:\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\n__init__:"];
-	"__version___15" [label = "__version__"; color = 5; fillcolor = 1; ]; central -> "__version___15" [label=1; weight=1; penwidth=0.7; color = 5];
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\n__version__\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\n__version__"];
+	"__init__:_837" [label = "__init__:"; ]; "__init__:_837" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_701" [label = "__init__:"; ]; "__init__:_701" -> central [label=1; weight=1; penwidth=0.7];
+	"default_user_agent_845" [label = "default_user_agent"; ]; "default_user_agent_845" -> central [label=1; weight=1; penwidth=0.7];
+	"info_703" [label = "info"; ]; "info_703" -> central [label=1; weight=1; penwidth=0.7];
 }
