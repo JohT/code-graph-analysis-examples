@@ -14,21 +14,21 @@ strict digraph TopAuthority1 {
 
 	graph   [label="Top Rank #1 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/config/routes.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #1\nroutes"];
-	"plugin_98378"  [label = "plugin\n(0.22%)"; penwidth = 2; ]; "plugin_98378" -> central [label=240; weight=240; penwidth=0.6];
-	"generate_98362"  [label = "generate\n(1.11%)"; penwidth = 2; ]; "generate_98362" -> central [label=46; weight=46; penwidth=0.4];
-	"virtual-route-config_98397"  [label = "virtual-route-config\n(0.04%)"; penwidth = 2; ]; "virtual-route-config_98397" -> central [label=37; weight=37; penwidth=0.4];
-	"styles_98386"  [label = "styles\n(0.05%)"; penwidth = 2; ]; "styles_98386" -> central [label=20; weight=20; penwidth=0.4];
-	"config_98355"  [label = "config\n(10.73%)"; penwidth = 5; ]; "config_98355" -> central [label=17; weight=17; penwidth=0.4];
-	"resolve-relative-route-file-path_98383"  [label = "resolve-relative-route-file-path\n(0.21%)"; penwidth = 2; ]; "resolve-relative-route-file-path_98383" -> central [label=5; weight=5; penwidth=0.4];
-	"plugin_98395"  [label = "plugin\n(0.0%)"; penwidth = 2; ]; "plugin_98395" -> central [label=4; weight=4; penwidth=0.4];
-	"routes_98345"  [shape = "circle"; height=2; label = "routes\n(41.93%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "routes_98345" [label=786; weight=786; penwidth=0.9; color = 5];
-	"virtual-route-config_98397" -> "routes_98345" [label=37; weight=37; penwidth=0.3; color = 3]
-	"plugin_98378" -> "resolve-relative-route-file-path_98383" [label=20; weight=20; penwidth=0.3; color = 3]
-	"plugin_98378" -> "styles_98386" [label=20; weight=20; penwidth=0.3; color = 3]
-	"plugin_98378" -> "config_98355" [label=19; weight=19; penwidth=0.3; color = 3]
-	"plugin_98395" -> "config_98355" [label=9; weight=9; penwidth=0.3; color = 3]
-	"plugin_98395" -> "virtual-route-config_98397" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_98395" -> "resolve-relative-route-file-path_98383" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_98395" -> "plugin_98378" [label=4; weight=4; penwidth=0.3; color = 3]
-	"styles_98386" -> "plugin_98378" [label=4; weight=4; penwidth=0.3; color = 3]
+	"plugin_98667"  [label = "plugin\n(0.29%)"; penwidth = 2; ]; "plugin_98667" -> central [label=62; weight=62; penwidth=0.4];
+	"generate_98651"  [label = "generate\n(1.17%)"; penwidth = 2; ]; "generate_98651" -> central [label=12; weight=12; penwidth=0.4];
+	"virtual-route-config_98686"  [label = "virtual-route-config\n(0.04%)"; penwidth = 2; ]; "virtual-route-config_98686" -> central [label=9; weight=9; penwidth=0.4];
+	"config_98644"  [label = "config\n(7.47%)"; penwidth = 5; ]; "config_98644" -> central [label=8; weight=8; penwidth=0.4];
+	"styles_98675"  [label = "styles\n(0.06%)"; penwidth = 2; ]; "styles_98675" -> central [label=6; weight=6; penwidth=0.4];
+	"plugin_98684"  [label = "plugin\n(0.0%)"; penwidth = 2; ]; "plugin_98684" -> central [label=1; weight=1; penwidth=0.4];
+	"resolve-relative-route-file-path_98672"  [label = "resolve-relative-route-file-path\n(0.4%)"; penwidth = 2; ]; "resolve-relative-route-file-path_98672" -> central [label=1; weight=1; penwidth=0.4];
+	"routes_98634"  [shape = "circle"; height=2; label = "routes\n(42.24%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "routes_98634" [label=119; weight=119; penwidth=0.4; color = 5];
+	"plugin_98667" -> "styles_98675" [label=10; weight=10; penwidth=0.3; color = 3]
+	"plugin_98667" -> "resolve-relative-route-file-path_98672" [label=10; weight=10; penwidth=0.3; color = 3]
+	"plugin_98667" -> "config_98644" [label=9; weight=9; penwidth=0.3; color = 3]
+	"virtual-route-config_98686" -> "routes_98634" [label=9; weight=9; penwidth=0.3; color = 3]
+	"plugin_98684" -> "config_98644" [label=4; weight=4; penwidth=0.3; color = 3]
+	"plugin_98684" -> "plugin_98667" [label=2; weight=2; penwidth=0.3; color = 3]
+	"plugin_98684" -> "virtual-route-config_98686" [label=2; weight=2; penwidth=0.3; color = 3]
+	"plugin_98684" -> "resolve-relative-route-file-path_98672" [label=2; weight=2; penwidth=0.3; color = 3]
+	"styles_98675" -> "plugin_98667" [label=2; weight=2; penwidth=0.3; color = 3]
 }

@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-06"
-model_version: "v6.0.4"
+generated: "2026-12-15"
+model_version: "v6.0.5"
 dataset: "react-router-8.5.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -30,16 +30,16 @@ Shows how many nodes carry each combination of labels and their share of the tot
 
 | nodeLabels | nodesWithThatLabels | nodesWithThatLabelsPercent |
 | --- | --- | --- |
-| ["Git","Update","Change"] | 66130 | 29.93757158443228 |
-| ["Type","TS","NotIdentified"] | 54262 | 24.564834557908128 |
-| ["Git","Change","Create"] | 18710 | 8.4701642876868 |
-| ["Commit","Git"] | 11410 | 5.165396821085322 |
-| ["Git","Change","Delete"] | 11348 | 5.1373289330128165 |
-| ["Type","TS","Declared"] | 11178 | 5.060368594749494 |
-| ["Type","TS","Primitive"] | 10189 | 4.612640509205815 |
-| ["File","Git"] | 6852 | 3.101954339884016 |
-| ["Type","TS","Union"] | 5611 | 2.5401438705617654 |
-| ["Type","TS","Literal"] | 3510 | 1.589004631201532 |
+| ["Git","Update","Change"] | 66130 | 29.93743605530254 |
+| ["Type","TS","NotIdentified"] | 54262 | 24.564723351471745 |
+| ["Git","Change","Create"] | 18710 | 8.470125942759877 |
+| ["Commit","Git"] | 11410 | 5.165373437033147 |
+| ["Git","Change","Delete"] | 11348 | 5.137305676025605 |
+| ["Type","TS","Declared"] | 11178 | 5.060345686166215 |
+| ["Type","TS","Primitive"] | 10189 | 4.6126196275136495 |
+| ["File","Git"] | 6852 | 3.101940297156102 |
+| ["Type","TS","Union"] | 5611 | 2.5401323711825583 |
+| ["Type","TS","Literal"] | 3510 | 1.5889974376850433 |
 
 [Full data](./Node_label_combination_count.csv)
 
@@ -56,16 +56,16 @@ Shows the number of nodes carrying each individual label, sorted by count descen
 
 | nodeLabel | nodesWithThatLabel | nodesWithThatLabelPercent |
 | --- | --- | --- |
-| Git | 120417 | 54.513723839143836 |
-| Change | 99453 | 45.023156007659814 |
-| TS | 96660 | 43.758742920780655 |
-| Type | 90152 | 40.812520088911825 |
-| Update | 66130 | 29.93757158443228 |
-| NotIdentified | 54262 | 24.564834557908128 |
-| Create | 18710 | 8.4701642876868 |
-| Declared | 11455 | 5.185768675331495 |
-| Commit | 11410 | 5.165396821085322 |
-| Delete | 11348 | 5.1373289330128165 |
+| Git | 120417 | 54.513477052341855 |
+| Change | 99453 | 45.022952185211004 |
+| TS | 96660 | 43.75854482240351 |
+| Type | 90152 | 40.81233532825699 |
+| Update | 66130 | 29.93743605530254 |
+| NotIdentified | 54262 | 24.564723351471745 |
+| Create | 18710 | 8.470125942759877 |
+| Declared | 11455 | 5.18574519905475 |
+| Commit | 11410 | 5.165373437033147 |
+| Delete | 11348 | 5.137305676025605 |
 
 [Full data](./Node_label_count.csv)
 
@@ -79,16 +79,16 @@ Shows the number of relationships for each type and their share of the total rel
 
 | relationshipType | nodesWithThatRelationshipType | nodesWithThatRelationshipTypePercent |
 | --- | --- | --- |
-| CONTAINS_CHANGE | 99453 | 20.555062965420174 |
-| MODIFIES | 99453 | 20.555062965420174 |
-| CONTAINS | 74157 | 15.32685594528736 |
-| UPDATES | 66130 | 13.66782614806226 |
-| COMMITTED | 22820 | 4.716464429136258 |
-| CREATES | 21975 | 4.541818835682265 |
-| DELETES | 14532 | 3.003490845057323 |
-| HAS_PARENT | 12518 | 2.5872349572273308 |
-| DEPENDS_ON | 11466 | 2.3698063604065003 |
-| HAS_COMMIT | 11410 | 2.358232214568129 |
+| CONTAINS_CHANGE | 99453 | 20.555402838606202 |
+| MODIFIES | 99453 | 20.555402838606202 |
+| CONTAINS | 74157 | 15.327109371286134 |
+| UPDATES | 66130 | 13.66805214238915 |
+| COMMITTED | 22820 | 4.716542414778775 |
+| CREATES | 21975 | 4.541893933600508 |
+| DELETES | 14532 | 3.0035405070799808 |
+| HAS_PARENT | 12518 | 2.587277736555684 |
+| DEPENDS_ON | 11460 | 2.3686054370449066 |
+| HAS_COMMIT | 11410 | 2.3582712073893877 |
 
 [Full data](./Relationship_type_count.csv)
 
@@ -104,13 +104,13 @@ Shows the number of relationships for each type and their share of the total rel
 Shows which node labels are connected by each relationship type, with count and percentage share.
 | sourceLabels | relationshipType | targetLabels | relationshipCount |
 | --- | --- | --- | --- |
-| ["Git","Update","Change"] | MODIFIES | ["Git"] | 66130 |
-| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 66130 |
 | ["Git","Update","Change"] | UPDATES | ["Git"] | 66130 |
+| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 66130 |
+| ["Git","Update","Change"] | MODIFIES | ["Git"] | 66130 |
 | ["TS","Union"] | CONTAINS | ["TS","NotIdentified"] | 53956 |
 | ["Git","Change","Create"] | MODIFIES | ["Git"] | 18710 |
-| ["Git","Change","Create"] | CREATES | ["Git"] | 18710 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 18710 |
+| ["Git","Change","Create"] | CREATES | ["Git"] | 18710 |
 | ["Commit","Git"] | HAS_PARENT | ["Commit","Git"] | 12518 |
 | ["Author","Person","Git","Committer"] | COMMITTED | ["Commit","Git"] | 11410 |
 | ["Repository","Git"] | HAS_COMMIT | ["Commit","Git"] | 11410 |
@@ -171,7 +171,7 @@ Overview of scanned TypeScript modules: number of exported language elements per
 
 | nodeCount | relationshipCount | projectCount | moduleCount | functionCount | objectCount | typeAliasCount | interfaceCount | classCount | methodCount |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 220893 | 483837 | 10 | 166 | 1429 | 1638 | 367 | 143 | 18 | 144 |
+| 220894 | 483829 | 10 | 166 | 1429 | 1638 | 367 | 143 | 18 | 144 |
 
 [Full data](./Overview_size_for_Typescript.csv)
 

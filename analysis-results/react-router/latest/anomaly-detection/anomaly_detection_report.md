@@ -1,7 +1,7 @@
 ---
 title: "Anomaly Detection Report"
-generated: "2026-12-06"
-model_version: "v6.0.4"
+generated: "2026-12-15"
+model_version: "v6.0.5"
 dataset: "react-router-8.5.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -28,13 +28,13 @@ The goal is to detect potential **software quality, design, and architecture iss
 
 | Analyzed Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- |
-| 202 | 7 | 7 | 8 |
+| 202 | 7 | 7 | 3 |
 
 ### 1.2 Overview of Analyzed Structures
 
 | Abstraction Level | Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- | --- |
-| TS,Local,Module | 164 | 7 | 7 | 8 |
+| TS,Local,Module | 164 | 7 | 7 | 3 |
 | Package,Json,NPM | 29 | 0 | 0 | 0 |
 | Package,Json,NPM,NpmNonDevPackage | 5 | 0 | 0 | 0 |
 | Package,Json,NPM,NpmDevPackage | 2 | 0 | 0 | 0 |
@@ -66,42 +66,43 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 | Anomalies | Bridges | Outliers | CodeUnits | Dependencies | GraphDensity |
 | --- | --- | --- | --- | --- | --- |
-| 7 | 7 | 8 | 139 | 730 | 0.038057 |
+| 7 | 7 | 3 | 138 | 724 | 0.038295 |
 
 ##### Top global contributing features (via SHAP)
 
 | Feature | Mean absolute SHAP value |
 | --- | --- |
-| *Node embeddings aggregated* | 0.051213 |
-| pageToArticleRankDifference | 0.013498 |
-| pageRank | 0.010502 |
-| articleRank | 0.009048 |
-| nodeEmbeddingPCA_9 | 0.008835 |
-| nodeEmbeddingPCA_12 | 0.006614 |
-| nodeEmbeddingPCA_10 | 0.005138 |
-| nodeEmbeddingPCA_11 | 0.004603 |
-| nodeEmbeddingPCA_8 | 0.004095 |
-| degree | 0.003457 |
-| incomingDependencies | 0.003330 |
+| *Node embeddings aggregated* | 0.040945 |
+| pageToArticleRankDifference | 0.018620 |
+| pageRank | 0.013170 |
+| articleRank | 0.006639 |
+| incomingDependencies | 0.006500 |
+| degree | 0.005915 |
+| nodeEmbeddingPCA_13 | 0.005705 |
+| nodeEmbeddingPCA_8 | 0.004286 |
+| nodeEmbeddingPCA_19 | 0.003568 |
+| nodeEmbeddingPCA_2 | 0.003492 |
+| nodeEmbeddingPCA_11 | 0.003231 |
 
 #### Archetype Distribution
 
 | Archetype | Count | Max. Score | Model Status | Examples |
 | --- | --- | --- | --- | --- |
-| Bridge | 7 | 0.0922 | Anomalous | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index-react-server.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/config/routes.ts |
-| Outlier | 8 | -0.0258 | Typical | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/config/is-react-router-repo.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/vite/profiler.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/vite/rsc/virtual-route-modules.ts |
+| Bridge | 7 | 0.0341 | Anomalous | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index-react-server.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-express/server.ts |
+| Outlier | 1 | 0.0032 | Anomalous | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/lib/types/register.ts |
+| Outlier | 2 | -0.0049 | Typical | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/lib/types/route-module.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/lib/dom/ssr/markup.ts |
 
 #### Top anomalies with their local contributing features (via SHAP)
 
 | Name | Contained in | Anomaly Score | Archetypes | Top Feature 1 | Top Feature 1 SHAP | Top Feature 2 | Top Feature 2 SHAP | Top Feature 3 | Top Feature 3 SHAP | Model Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index.ts | react-router | 0.0922 | Bridge, Outlier | pageToArticleRankDifference | -0.2213 | pageRank | -0.1785 | articleRank | -0.1277 | Anomalous |
-| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index-react-server.ts | react-router | 0.0275 | Bridge, Outlier | pageRank | -0.1722 | pageToArticleRankDifference | -0.1515 | articleRank | -0.1292 | Anomalous |
-| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/config/routes.ts | react-router-dev | 0.0219 | Bridge, Outlier | pageToArticleRankDifference | -0.2418 | pageRank | -0.1632 | articleRank | -0.1301 | Anomalous |
-| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/lib/types/utils.ts | react-router | 0.0105 | Bridge, Outlier | nodeEmbeddingPCA_9 | -0.1765 | nodeEmbeddingPCA_12 | -0.1498 | nodeEmbeddingPCA_11 | -0.1255 | Anomalous |
-| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/routes.ts | react-router-dev | 0.01 | Bridge, Outlier | pageToArticleRankDifference | -0.2398 | pageRank | -0.1475 | articleRank | -0.1013 | Anomalous |
-| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/lib/types/route-module.ts | react-router | 0.0018 | Bridge, Outlier | nodeEmbeddingPCA_9 | -0.1691 | nodeEmbeddingPCA_12 | -0.1497 | nodeEmbeddingPCA_11 | -0.1271 | Anomalous |
-| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-remix-routes-option-adapter/defineRoutes.ts | react-router-remix-routes-option-adapter | 0.0002 | Bridge, Outlier | nodeEmbeddingPCA_9 | -0.0969 | nodeEmbeddingPCA_10 | -0.0774 | nodeEmbeddingPCA_8 | -0.0678 | Anomalous |
+| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index-react-server.ts | react-router | 0.0341 | Bridge, Outlier | pageRank | -0.1926 | pageToArticleRankDifference | -0.1795 | articleRank | -0.115 | Anomalous |
+| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index.ts | react-router | 0.0261 | Bridge, Outlier | pageRank | -0.1971 | pageToArticleRankDifference | -0.1741 | incomingDependencies | -0.1442 | Anomalous |
+| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-express/server.ts | react-router-express | 0.0168 | Bridge, Outlier | pageToArticleRankDifference | -0.1681 | nodeEmbeddingPCA_13 | -0.1116 | nodeEmbeddingPCA_2 | -0.1053 | Anomalous |
+| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-express/index.ts | react-router-express | 0.0123 | Bridge, Outlier | pageToArticleRankDifference | -0.1537 | nodeEmbeddingPCA_13 | -0.115 | nodeEmbeddingPCA_2 | -0.1028 | Anomalous |
+| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/lib/router/utils.ts | react-router | 0.0085 | Bridge, Outlier | pageRank | -0.1406 | incomingDependencies | -0.1403 | pageToArticleRankDifference | -0.1385 | Anomalous |
+| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/lib/types/register.ts | react-router | 0.0032 | Bridge, Outlier | nodeEmbeddingPCA_17 | -0.0982 | nodeEmbeddingPCA_13 | -0.0905 | nodeEmbeddingPCA_15 | -0.087 | Anomalous |
+| /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-dev/config/routes.ts | react-router-dev | 0.0019 | Bridge, Outlier | pageToArticleRankDifference | -0.1968 | pageRank | -0.1916 | articleRank | -0.0776 | Anomalous |
 
 #### Visualizations
 
@@ -168,9 +169,17 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 #### Graph Visualizations
 
-##### TopOutlier Graph Visualizations
+##### TopBridge Graph Visualizations
 
-![TopOutlier 1](./Typescript_Module/GraphVisualizations/TopOutlier1.svg)
+![TopBridge 1](./Typescript_Module/GraphVisualizations/TopBridge1.svg)
+
+![TopBridge 2](./Typescript_Module/GraphVisualizations/TopBridge2.svg)
+
+![TopBridge 3](./Typescript_Module/GraphVisualizations/TopBridge3.svg)
+
+![TopBridge 4](./Typescript_Module/GraphVisualizations/TopBridge4.svg)
+
+![TopBridge 5](./Typescript_Module/GraphVisualizations/TopBridge5.svg)
 
 --
 

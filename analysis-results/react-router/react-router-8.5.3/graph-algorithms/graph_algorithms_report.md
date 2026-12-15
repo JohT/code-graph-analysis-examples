@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-06"
-model_version: "v6.0.4"
+generated: "2026-12-15"
+model_version: "v6.0.5"
 dataset: "react-router-8.5.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -35,46 +35,46 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | pageRankScore |
 | --- | --- | --- |
-| ["TS","Local","Module"] | ./index.ts | 9.413456970265463 |
-| ["TS","Local","Module"] | ./index-react-server.ts | 5.164700362498055 |
-| ["TS","Local","Module"] | ./config/routes.ts | 4.493046014998005 |
-| ["TS","Local","Module"] | ./routes.ts | 4.0341530102579215 |
-| ["TS","Local","Module"] | ./lib/router/utils.ts | 4.0082115948123125 |
-| ["TS","Local","Module"] | ./lib/router/history.ts | 2.424810465238798 |
-| ["TS","Local","Module"] | ./lib/rsc/server.rsc.ts | 2.1546471174230217 |
-| ["TS","Local","Module"] | ./lib/router/router.ts | 1.7953358381503115 |
-| ["TS","Local","Module"] | ./utils.ts | 1.2291176427335708 |
-| ["TS","Local","Module"] | ./config/config.ts | 1.1436744943775459 |
+| ["TS","Local","Module"] | ./index.ts | 9.115473380774462 |
+| ["TS","Local","Module"] | ./index-react-server.ts | 5.940641848623558 |
+| ["TS","Local","Module"] | ./config/routes.ts | 4.378716719180805 |
+| ["TS","Local","Module"] | ./routes.ts | 3.9370492853291617 |
+| ["TS","Local","Module"] | ./lib/router/utils.ts | 3.898416778644305 |
+| ["TS","Local","Module"] | ./lib/rsc/server.rsc.ts | 2.624683985652602 |
+| ["TS","Local","Module"] | ./lib/router/router.ts | 1.903414204393109 |
+| ["TS","Local","Module"] | ./lib/router/history.ts | 1.8458581796779332 |
+| ["TS","Local","Module"] | ./utils.ts | 1.2538037408536684 |
+| ["TS","Local","Module"] | ./config/is-react-router-repo.ts | 1.1570457473941609 |
 
 ### 2.2 Top Nodes by ArticleRank
 
 | nodeLabels | nodeName | articleRankScore |
 | --- | --- | --- |
-| ["TS","Local","Module"] | ./index.ts | 7.720533071598315 |
-| ["TS","Local","Module"] | ./index-react-server.ts | 4.240047277999034 |
-| ["TS","Local","Module"] | ./lib/router/utils.ts | 3.3539359200305197 |
-| ["TS","Local","Module"] | ./config/routes.ts | 2.017179398374667 |
-| ["TS","Local","Module"] | ./lib/router/history.ts | 2.0109856321401844 |
-| ["TS","Local","Module"] | ./routes.ts | 1.9219906505929298 |
-| ["TS","Local","Module"] | ./lib/rsc/server.rsc.ts | 1.6947503794136598 |
-| ["TS","Local","Module"] | ./lib/router/router.ts | 1.5022666850338307 |
-| ["TS","Local","Module"] | ./utils.ts | 1.2090839232530504 |
-| ["TS","Local","Module"] | ./lib/context.ts | 0.7600686456174335 |
+| ["TS","Local","Module"] | ./index.ts | 7.660646083535733 |
+| ["TS","Local","Module"] | ./index-react-server.ts | 4.9987314693842855 |
+| ["TS","Local","Module"] | ./lib/router/utils.ts | 3.3431101542263413 |
+| ["TS","Local","Module"] | ./lib/rsc/server.rsc.ts | 2.107608773911579 |
+| ["TS","Local","Module"] | ./config/routes.ts | 1.7126925397323571 |
+| ["TS","Local","Module"] | ./routes.ts | 1.6314299443024864 |
+| ["TS","Local","Module"] | ./lib/router/router.ts | 1.6222860953241018 |
+| ["TS","Local","Module"] | ./lib/router/history.ts | 1.5774465056535756 |
+| ["TS","Local","Module"] | ./utils.ts | 1.1484145163000148 |
+| ["TS","Local","Module"] | ./lib/context.ts | 0.696709595520016 |
 
 ### 2.3 Top Nodes by Betweenness Centrality
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["TS","Local","Module"] | ./index.ts | 1447 |
-| ["TS","Local","Module"] | ./index-react-server.ts | 719 |
-| ["TS","Local","Module"] | ./dom-export.ts | 619 |
-| ["TS","Local","Module"] | ./lib/server-runtime/server.ts | 602 |
-| ["TS","Local","Module"] | ./lib/dom/ssr/routeModules.ts | 323.5 |
-| ["TS","Local","Module"] | ./lib/server-runtime/routes.ts | 281.5 |
-| ["TS","Local","Module"] | ./lib/router/navigation.ts | 275 |
-| ["TS","Local","Module"] | ./lib/router/utils.ts | 256 |
-| ["TS","Local","Module"] | ./lib/router/router.ts | 238 |
-| ["TS","Local","Module"] | ./lib/router/instrumentation.ts | 181.5 |
+| ["TS","Local","Module"] | ./index.ts | 1472.5 |
+| ["TS","Local","Module"] | ./index-react-server.ts | 781.5 |
+| ["TS","Local","Module"] | ./dom-export.ts | 716 |
+| ["TS","Local","Module"] | ./lib/server-runtime/server.ts | 682 |
+| ["TS","Local","Module"] | ./lib/server-runtime/routes.ts | 364 |
+| ["TS","Local","Module"] | ./lib/router/router.ts | 264 |
+| ["TS","Local","Module"] | ./lib/dom/ssr/routeModules.ts | 258 |
+| ["TS","Local","Module"] | ./lib/router/navigation.ts | 254 |
+| ["TS","Local","Module"] | ./lib/router/utils.ts | 238 |
+| ["TS","Local","Module"] | ./lib/router/instrumentation.ts | 198 |
 
 ---
 
@@ -86,16 +86,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 15 | 46 |
-| 5 | 28 |
-| 8 | 11 |
-| 2 | 10 |
-| 10 | 10 |
-| 3 | 4 |
-| 13 | 4 |
-| 17 | 4 |
-| 18 | 4 |
-| 0 | 3 |
+| 19 | 46 |
+| 4 | 20 |
+| 8 | 10 |
+| 18 | 10 |
+| 3 | 8 |
+| 9 | 6 |
+| 2 | 5 |
+| 0 | 4 |
+| 1 | 4 |
+| 12 | 4 |
 
 ### 3.2 Strongly Connected Components (SCC)
 
@@ -103,16 +103,16 @@ Components with more than one member = circular dependencies.
 
 | componentId | componentSize |
 | --- | --- |
-| 17 | 40 |
+| 6 | 40 |
 | 0 | 3 |
-| 16 | 2 |
-| 13 | 2 |
-| 4 | 2 |
-| 3 | 2 |
-| 38 | 2 |
-| 1 | 2 |
-| 88 | 2 |
+| 4 | 3 |
+| 34 | 2 |
 | 2 | 2 |
+| 1 | 2 |
+| 49 | 2 |
+| 3 | 2 |
+| 73 | 2 |
+| 46 | 2 |
 
 ### 3.3 Weakly Connected Components (WCC)
 
@@ -120,16 +120,16 @@ Weakly connected components identify isolated clusters of code units.
 
 | componentId | componentSize |
 | --- | --- |
-| 5 | 57 |
-| 9 | 46 |
-| 2 | 10 |
-| 3 | 4 |
-| 11 | 4 |
-| 12 | 4 |
-| 0 | 3 |
-| 13 | 3 |
-| 4 | 2 |
-| 10 | 2 |
+| 2 | 57 |
+| 11 | 46 |
+| 10 | 10 |
+| 0 | 4 |
+| 1 | 4 |
+| 6 | 4 |
+| 7 | 3 |
+| 8 | 2 |
+| 12 | 2 |
+| 3 | 1 |
 
 ### 3.4 Local Clustering Coefficient
 
@@ -148,13 +148,13 @@ Jaccard similarity: code units sharing common dependencies. High = potential dup
 
 | sourceNodeLabels | sourceNodeName | targetNodeLabels | targetNodeName | similarityScore |
 | --- | --- | --- | --- | --- |
-| ["TS","Local","Module"] | ./vite/has-rsc-plugin.ts | ["TS","Local","Module"] | ./vite/build.ts | 1 |
-| ["TS","Local","Module"] | ./vite/ssr-externals.ts | ["TS","Local","Module"] | ./vite/vite.ts | 1 |
 | ["TS","Local","Module"] | ./vite/vite.ts | ["TS","Local","Module"] | ./vite/ssr-externals.ts | 1 |
+| ["TS","Local","Module"] | ./vite/ssr-externals.ts | ["TS","Local","Module"] | ./vite/vite.ts | 1 |
+| ["TS","Local","Module"] | ./prompts-confirm.ts | ["TS","Local","Module"] | ./prompts-text.ts | 1 |
 | ["TS","Local","Module"] | ./vite/build.ts | ["TS","Local","Module"] | ./vite/has-rsc-plugin.ts | 1 |
 | ["TS","Local","Module"] | ./prompts-text.ts | ["TS","Local","Module"] | ./prompts-confirm.ts | 1 |
-| ["TS","Local","Module"] | ./prompts-confirm.ts | ["TS","Local","Module"] | ./prompts-text.ts | 1 |
-| ["TS","Local","Module"] | ./prompts-multi-select.ts | ["TS","Local","Module"] | ./prompts-select.ts | 0.9517335146159075 |
-| ["TS","Local","Module"] | ./prompts-select.ts | ["TS","Local","Module"] | ./prompts-multi-select.ts | 0.9517335146159075 |
-| ["TS","Local","Module"] | ./prompts-confirm.ts | ["TS","Local","Module"] | ./prompts-select.ts | 0.8585714285714285 |
-| ["TS","Local","Module"] | ./prompts-select.ts | ["TS","Local","Module"] | ./prompts-text.ts | 0.8585714285714285 |
+| ["TS","Local","Module"] | ./vite/has-rsc-plugin.ts | ["TS","Local","Module"] | ./vite/build.ts | 1 |
+| ["TS","Local","Module"] | ./prompts-select.ts | ["TS","Local","Module"] | ./prompts-multi-select.ts | 0.9213483146067416 |
+| ["TS","Local","Module"] | ./prompts-multi-select.ts | ["TS","Local","Module"] | ./prompts-select.ts | 0.9213483146067416 |
+| ["TS","Local","Module"] | ./routes.ts | ["TS","Local","Module"] | ./typegen/route.ts | 0.8571428571428571 |
+| ["TS","Local","Module"] | ./typegen/route.ts | ["TS","Local","Module"] | ./routes.ts | 0.8571428571428571 |

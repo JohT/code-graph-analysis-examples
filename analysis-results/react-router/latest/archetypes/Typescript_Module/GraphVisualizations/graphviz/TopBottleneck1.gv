@@ -14,153 +14,153 @@ strict digraph TopBottleneck1 {
 
 	graph   [label="Top Rank #1 Typescript Module Bottleneck\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/index.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #1\nreact-router"];
-	"router_91763"  [label = "router\n(238.0)"; penwidth = 2; ]; "router_91763" -> central [label=2539; weight=2539; penwidth=2.2];
-	"route-discovery_91753"  [label = "route-discovery\n(0.0)"; penwidth = 2; ]; "route-discovery_91753" -> central [label=580; weight=580; penwidth=0.8];
-	"server_91768"  [label = "server\n(97.5)"; penwidth = 2; ]; "server_91768" -> central [label=505; weight=505; penwidth=0.8];
-	"single-fetch_91788"  [label = "single-fetch\n(158.0)"; penwidth = 2; ]; "single-fetch_91788" -> central [label=387; weight=387; penwidth=0.7];
-	"matcher-route-pattern_91760"  [label = "matcher-route-pattern\n(92.0)"; penwidth = 2; ]; "matcher-route-pattern_91760" -> central [label=183; weight=183; penwidth=0.5];
-	"sessions_91787"  [label = "sessions\n(2.0)"; penwidth = 2; ]; "sessions_91787" -> central [label=171; weight=171; penwidth=0.5];
-	"utils_91765"  [label = "utils\n(256.0)"; penwidth = 2; ]; "utils_91765" -> central [label=165; weight=165; penwidth=0.5];
-	"fog-of-war_91749"  [label = "fog-of-war\n(19.5)"; penwidth = 2; ]; "fog-of-war_91749" -> central [label=156; weight=156; penwidth=0.5];
-	"instrumentation_91757"  [label = "instrumentation\n(181.5)"; penwidth = 2; ]; "instrumentation_91757" -> central [label=114; weight=114; penwidth=0.5];
-	"cookies_91774"  [label = "cookies\n(130.0)"; penwidth = 2; ]; "cookies_91774" -> central [label=90; weight=90; penwidth=0.5];
-	"headers_91780"  [label = "headers\n(22.5)"; penwidth = 2; ]; "headers_91780" -> central [label=88; weight=88; penwidth=0.5];
-	"context_91740"  [label = "context\n(0.0)"; penwidth = 2; ]; "context_91740" -> central [label=83; weight=83; penwidth=0.5];
-	"links_91751"  [label = "links\n(0.0)"; penwidth = 2; ]; "links_91751" -> central [label=67; weight=67; penwidth=0.4];
-	"routeModules_91754"  [label = "routeModules\n(323.5)"; penwidth = 2; ]; "routeModules_91754" -> central [label=47; weight=47; penwidth=0.4];
-	"cookieStorage_91791"  [label = "cookieStorage\n(0.0)"; penwidth = 2; ]; "cookieStorage_91791" -> central [label=45; weight=45; penwidth=0.4];
-	"routes_91784"  [label = "routes\n(281.5)"; penwidth = 2; ]; "routes_91784" -> central [label=33; weight=33; penwidth=0.4];
-	"react-router_91732"  [label = "react-router\n(719.0)"; penwidth = 5; ]; "react-router_91732" -> central [label=19; weight=19; penwidth=0.4];
-	"memoryStorage_91793"  [label = "memoryStorage\n(39.0)"; penwidth = 2; ]; "memoryStorage_91793" -> central [label=6; weight=6; penwidth=0.4];
-	"react-router_91731"  [label = "react-router\n(31.0)"; penwidth = 2; ]; "react-router_91731" -> central [label=5; weight=5; penwidth=0.4];
-	"dom-export_91730"  [label = "dom-export\n(619.0)"; penwidth = 5; ]; "dom-export_91730" -> central [label=1; weight=1; penwidth=0.4];
-	"react-router_91732"  [label = "react-router\n(719.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_91732" [label=31; weight=31; penwidth=0.4; color = 5];
-	"utils_91765"  [label = "utils\n(256.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "utils_91765" [label=22; weight=22; penwidth=0.4; color = 5];
-	"server_91768"  [label = "server\n(97.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server_91768" [label=15; weight=15; penwidth=0.4; color = 5];
-	"context_91740"  [label = "context\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "context_91740" [label=10; weight=10; penwidth=0.4; color = 5];
-	"history_91755"  [label = "history\n(31.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "history_91755" [label=10; weight=10; penwidth=0.4; color = 5];
-	"router_91763"  [label = "router\n(238.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "router_91763" [label=9; weight=9; penwidth=0.4; color = 5];
-	"react-router_91731"  [label = "react-router\n(31.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "react-router_91731" [label=5; weight=5; penwidth=0.4; color = 5];
-	"route-discovery_91753"  [label = "route-discovery\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "route-discovery_91753" [label=5; weight=5; penwidth=0.4; color = 5];
-	"cookies_91774"  [label = "cookies\n(130.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cookies_91774" [label=3; weight=3; penwidth=0.4; color = 5];
-	"routeModules_91754"  [label = "routeModules\n(323.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routeModules_91754" [label=3; weight=3; penwidth=0.4; color = 5];
-	"dom_91743"  [label = "dom\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dom_91743" [label=2; weight=2; penwidth=0.4; color = 5];
-	"fog-of-war_91749"  [label = "fog-of-war\n(19.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "fog-of-war_91749" [label=2; weight=2; penwidth=0.4; color = 5];
-	"instrumentation_91757"  [label = "instrumentation\n(181.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "instrumentation_91757" [label=2; weight=2; penwidth=0.4; color = 5];
-	"build_91772"  [label = "build\n(107.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "build_91772" [label=1; weight=1; penwidth=0.4; color = 5];
-	"cookieStorage_91791"  [label = "cookieStorage\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cookieStorage_91791" [label=1; weight=1; penwidth=0.4; color = 5];
-	"dev_91777"  [label = "dev\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dev_91777" [label=1; weight=1; penwidth=0.4; color = 5];
-	"dom-export_91730"  [label = "dom-export\n(619.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "dom-export_91730" [label=1; weight=1; penwidth=0.4; color = 5];
-	"href_91742"  [label = "href\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "href_91742" [label=1; weight=1; penwidth=0.4; color = 5];
-	"links_91758"  [label = "links\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "links_91758" [label=1; weight=1; penwidth=0.4; color = 5];
-	"memoryStorage_91793"  [label = "memoryStorage\n(39.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "memoryStorage_91793" [label=1; weight=1; penwidth=0.4; color = 5];
-	"mode_91782"  [label = "mode\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "mode_91782" [label=1; weight=1; penwidth=0.4; color = 5];
-	"server_91785"  [label = "server\n(602.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server_91785" [label=1; weight=1; penwidth=0.4; color = 5];
-	"entry_91748"  [label = "entry\n(60.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "entry_91748" [label=0; weight=0; penwidth=0.4; color = 5];
-	"future_91794"  [label = "future\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "future_91794" [label=0; weight=0; penwidth=0.4; color = 5];
-	"register_91798"  [label = "register\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "register_91798" [label=0; weight=0; penwidth=0.4; color = 5];
-	"serializes-to_91802"  [label = "serializes-to\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "serializes-to_91802" [label=0; weight=0; penwidth=0.4; color = 5];
-	"router_91763" -> "utils_91765" [label=3583; weight=3583; penwidth=0.3; color = 3]
-	"router_91763" -> "history_91755" [label=1759; weight=1759; penwidth=0.3; color = 3]
-	"utils_91765" -> "react-router_91732" [label=915; weight=915; penwidth=0.3; color = 3]
-	"matcher-route-pattern_91760" -> "utils_91765" [label=527; weight=527; penwidth=0.3; color = 3]
-	"server_91785" -> "build_91772" [label=495; weight=495; penwidth=0.3; color = 3]
-	"server_91768" -> "router_91763" [label=432; weight=432; penwidth=0.3; color = 3]
-	"route-discovery_91753" -> "entry_91748" [label=370; weight=370; penwidth=0.3; color = 3]
-	"route-discovery_91753" -> "history_91755" [label=357; weight=357; penwidth=0.3; color = 3]
-	"server_91785" -> "mode_91782" [label=306; weight=306; penwidth=0.3; color = 3]
-	"utils_91765" -> "history_91755" [label=303; weight=303; penwidth=0.3; color = 3]
-	"server_91785" -> "router_91763" [label=271; weight=271; penwidth=0.3; color = 3]
-	"single-fetch_91788" -> "router_91763" [label=234; weight=234; penwidth=0.3; color = 3]
-	"route-discovery_91753" -> "fog-of-war_91749" [label=195; weight=195; penwidth=0.3; color = 3]
-	"server_91768" -> "dom-export_91730" [label=195; weight=195; penwidth=0.3; color = 3]
-	"sessions_91787" -> "react-router_91732" [label=171; weight=171; penwidth=0.3; color = 3]
-	"matcher-route-pattern_91760" -> "history_91755" [label=162; weight=162; penwidth=0.3; color = 3]
-	"server_91785" -> "utils_91765" [label=145; weight=145; penwidth=0.3; color = 3]
-	"router_91763" -> "react-router_91732" [label=135; weight=135; penwidth=0.3; color = 3]
-	"route-discovery_91753" -> "router_91763" [label=130; weight=130; penwidth=0.3; color = 3]
-	"server_91768" -> "utils_91765" [label=115; weight=115; penwidth=0.3; color = 3]
-	"server_91785" -> "react-router_91732" [label=96; weight=96; penwidth=0.3; color = 3]
-	"fog-of-war_91749" -> "router_91763" [label=94; weight=94; penwidth=0.3; color = 3]
-	"cookies_91774" -> "react-router_91732" [label=90; weight=90; penwidth=0.3; color = 3]
-	"sessions_91787" -> "cookies_91774" [label=78; weight=78; penwidth=0.3; color = 3]
-	"headers_91780" -> "router_91763" [label=75; weight=75; penwidth=0.3; color = 3]
-	"single-fetch_91788" -> "mode_91782" [label=72; weight=72; penwidth=0.3; color = 3]
-	"instrumentation_91757" -> "router_91763" [label=66; weight=66; penwidth=0.3; color = 3]
-	"server_91768" -> "react-router_91732" [label=61; weight=61; penwidth=0.3; color = 3]
-	"links_91751" -> "routeModules_91754" [label=55; weight=55; penwidth=0.3; color = 3]
-	"route-discovery_91753" -> "utils_91765" [label=52; weight=52; penwidth=0.3; color = 3]
-	"single-fetch_91788" -> "build_91772" [label=51; weight=51; penwidth=0.3; color = 3]
-	"routes_91784" -> "routeModules_91754" [label=50; weight=50; penwidth=0.3; color = 3]
-	"instrumentation_91757" -> "history_91755" [label=48; weight=48; penwidth=0.3; color = 3]
-	"single-fetch_91788" -> "utils_91765" [label=48; weight=48; penwidth=0.3; color = 3]
-	"cookieStorage_91791" -> "react-router_91732" [label=45; weight=45; penwidth=0.3; color = 3]
-	"fog-of-war_91749" -> "entry_91748" [label=43; weight=43; penwidth=0.3; color = 3]
-	"links_91751" -> "entry_91748" [label=42; weight=42; penwidth=0.3; color = 3]
-	"route-discovery_91753" -> "dom-export_91730" [label=42; weight=42; penwidth=0.3; color = 3]
-	"routeModules_91754" -> "utils_91765" [label=42; weight=42; penwidth=0.3; color = 3]
-	"server_91785" -> "single-fetch_91788" [label=42; weight=42; penwidth=0.3; color = 3]
-	"router_91763" -> "instrumentation_91757" [label=41; weight=41; penwidth=0.3; color = 3]
-	"context_91740" -> "history_91755" [label=40; weight=40; penwidth=0.3; color = 3]
-	"cookieStorage_91791" -> "cookies_91774" [label=39; weight=39; penwidth=0.3; color = 3]
-	"href_91742" -> "register_91798" [label=36; weight=36; penwidth=0.3; color = 3]
-	"server_91785" -> "dev_91777" [label=36; weight=36; penwidth=0.3; color = 3]
-	"single-fetch_91788" -> "react-router_91732" [label=30; weight=30; penwidth=0.3; color = 3]
-	"instrumentation_91757" -> "utils_91765" [label=25; weight=25; penwidth=0.3; color = 3]
-	"server_91768" -> "routeModules_91754" [label=25; weight=25; penwidth=0.3; color = 3]
-	"server_91768" -> "react-router_91731" [label=24; weight=24; penwidth=0.3; color = 3]
-	"server_91785" -> "fog-of-war_91749" [label=24; weight=24; penwidth=0.3; color = 3]
-	"context_91740" -> "utils_91765" [label=22; weight=22; penwidth=0.3; color = 3]
-	"entry_91748" -> "route-discovery_91753" [label=21; weight=21; penwidth=0.3; color = 3]
-	"routes_91784" -> "utils_91765" [label=21; weight=21; penwidth=0.3; color = 3]
-	"server_91768" -> "history_91755" [label=19; weight=19; penwidth=0.3; color = 3]
-	"dom_91743" -> "history_91755" [label=18; weight=18; penwidth=0.3; color = 3]
-	"fog-of-war_91749" -> "dom-export_91730" [label=18; weight=18; penwidth=0.3; color = 3]
-	"server_91768" -> "fog-of-war_91749" [label=18; weight=18; penwidth=0.3; color = 3]
-	"server_91785" -> "entry_91748" [label=18; weight=18; penwidth=0.3; color = 3]
-	"entry_91748" -> "utils_91765" [label=16; weight=16; penwidth=0.3; color = 3]
-	"instrumentation_91757" -> "react-router_91732" [label=15; weight=15; penwidth=0.3; color = 3]
-	"server_91785" -> "instrumentation_91757" [label=13; weight=13; penwidth=0.3; color = 3]
-	"context_91740" -> "router_91763" [label=12; weight=12; penwidth=0.3; color = 3]
-	"cookieStorage_91791" -> "sessions_91787" [label=12; weight=12; penwidth=0.3; color = 3]
-	"dom_91743" -> "utils_91765" [label=12; weight=12; penwidth=0.3; color = 3]
-	"href_91742" -> "utils_91765" [label=12; weight=12; penwidth=0.3; color = 3]
-	"links_91751" -> "links_91758" [label=12; weight=12; penwidth=0.3; color = 3]
-	"single-fetch_91788" -> "headers_91780" [label=12; weight=12; penwidth=0.3; color = 3]
-	"build_91772" -> "entry_91748" [label=10; weight=10; penwidth=0.3; color = 3]
-	"headers_91780" -> "routeModules_91754" [label=10; weight=10; penwidth=0.3; color = 3]
-	"headers_91780" -> "build_91772" [label=10; weight=10; penwidth=0.3; color = 3]
-	"routeModules_91754" -> "react-router_91732" [label=10; weight=10; penwidth=0.3; color = 3]
-	"fog-of-war_91749" -> "utils_91765" [label=9; weight=9; penwidth=0.3; color = 3]
-	"links_91751" -> "utils_91765" [label=9; weight=9; penwidth=0.3; color = 3]
-	"react-router_91732" -> "server_91768" [label=9; weight=9; penwidth=0.3; color = 3]
-	"server_91785" -> "history_91755" [label=9; weight=9; penwidth=0.3; color = 3]
-	"fog-of-war_91749" -> "history_91755" [label=6; weight=6; penwidth=0.3; color = 3]
-	"memoryStorage_91793" -> "sessions_91787" [label=6; weight=6; penwidth=0.3; color = 3]
-	"memoryStorage_91793" -> "react-router_91732" [label=6; weight=6; penwidth=0.3; color = 3]
-	"react-router_91732" -> "utils_91765" [label=6; weight=6; penwidth=0.3; color = 3]
-	"routes_91784" -> "dev_91777" [label=6; weight=6; penwidth=0.3; color = 3]
-	"server_91768" -> "headers_91780" [label=6; weight=6; penwidth=0.3; color = 3]
-	"server_91785" -> "headers_91780" [label=6; weight=6; penwidth=0.3; color = 3]
-	"server_91785" -> "routes_91784" [label=6; weight=6; penwidth=0.3; color = 3]
-	"build_91772" -> "instrumentation_91757" [label=5; weight=5; penwidth=0.3; color = 3]
-	"build_91772" -> "routes_91784" [label=5; weight=5; penwidth=0.3; color = 3]
-	"entry_91748" -> "routeModules_91754" [label=5; weight=5; penwidth=0.3; color = 3]
-	"entry_91748" -> "router_91763" [label=5; weight=5; penwidth=0.3; color = 3]
-	"routeModules_91754" -> "history_91755" [label=5; weight=5; penwidth=0.3; color = 3]
-	"fog-of-war_91749" -> "routeModules_91754" [label=4; weight=4; penwidth=0.3; color = 3]
-	"instrumentation_91757" -> "server_91785" [label=3; weight=3; penwidth=0.3; color = 3]
-	"react-router_91732" -> "cookies_91774" [label=3; weight=3; penwidth=0.3; color = 3]
-	"route-discovery_91753" -> "routeModules_91754" [label=3; weight=3; penwidth=0.3; color = 3]
-	"dom-export_91730" -> "react-router_91732" [label=1; weight=1; penwidth=0.3; color = 3]
-	"dom-export_91730" -> "server_91768" [label=1; weight=1; penwidth=0.3; color = 3]
-	"headers_91780" -> "utils_91765" [label=1; weight=1; penwidth=0.3; color = 3]
-	"links_91751" -> "history_91755" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_91732" -> "cookieStorage_91791" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_91732" -> "router_91763" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_91732" -> "dom-export_91730" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_91732" -> "href_91742" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_91732" -> "memoryStorage_91793" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_91731" -> "context_91740" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes_91784" -> "react-router_91732" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router_87711"  [label = "router\n(264.0)"; penwidth = 2; ]; "router_87711" -> central [label=6196; weight=6196; penwidth=2.1];
+	"route-discovery_87701"  [label = "route-discovery\n(0.0)"; penwidth = 2; ]; "route-discovery_87701" -> central [label=2041; weight=2041; penwidth=1.0];
+	"server_87716"  [label = "server\n(99.0)"; penwidth = 2; ]; "server_87716" -> central [label=1202; weight=1202; penwidth=0.7];
+	"single-fetch_87736"  [label = "single-fetch\n(158.0)"; penwidth = 2; ]; "single-fetch_87736" -> central [label=965; weight=965; penwidth=0.7];
+	"matcher-route-pattern_87708"  [label = "matcher-route-pattern\n(92.0)"; penwidth = 2; ]; "matcher-route-pattern_87708" -> central [label=435; weight=435; penwidth=0.5];
+	"sessions_87735"  [label = "sessions\n(2.0)"; penwidth = 2; ]; "sessions_87735" -> central [label=415; weight=415; penwidth=0.5];
+	"fog-of-war_87697"  [label = "fog-of-war\n(0.0)"; penwidth = 2; ]; "fog-of-war_87697" -> central [label=400; weight=400; penwidth=0.5];
+	"utils_87713"  [label = "utils\n(238.0)"; penwidth = 2; ]; "utils_87713" -> central [label=355; weight=355; penwidth=0.5];
+	"cookies_87722"  [label = "cookies\n(79.0)"; penwidth = 2; ]; "cookies_87722" -> central [label=270; weight=270; penwidth=0.5];
+	"instrumentation_87705"  [label = "instrumentation\n(198.0)"; penwidth = 2; ]; "instrumentation_87705" -> central [label=250; weight=250; penwidth=0.5];
+	"headers_87728"  [label = "headers\n(11.0)"; penwidth = 2; ]; "headers_87728" -> central [label=237; weight=237; penwidth=0.5];
+	"context_87688"  [label = "context\n(0.0)"; penwidth = 2; ]; "context_87688" -> central [label=214; weight=214; penwidth=0.5];
+	"links_87699"  [label = "links\n(0.0)"; penwidth = 2; ]; "links_87699" -> central [label=152; weight=152; penwidth=0.4];
+	"routeModules_87702"  [label = "routeModules\n(258.0)"; penwidth = 2; ]; "routeModules_87702" -> central [label=114; weight=114; penwidth=0.4];
+	"cookieStorage_87739"  [label = "cookieStorage\n(0.0)"; penwidth = 2; ]; "cookieStorage_87739" -> central [label=105; weight=105; penwidth=0.4];
+	"routes_87732"  [label = "routes\n(364.0)"; penwidth = 2; ]; "routes_87732" -> central [label=55; weight=55; penwidth=0.4];
+	"react-router_87680"  [label = "react-router\n(781.5)"; penwidth = 5; ]; "react-router_87680" -> central [label=19; weight=19; penwidth=0.4];
+	"memoryStorage_87741"  [label = "memoryStorage\n(39.0)"; penwidth = 2; ]; "memoryStorage_87741" -> central [label=10; weight=10; penwidth=0.4];
+	"react-router_87679"  [label = "react-router\n(34.0)"; penwidth = 2; ]; "react-router_87679" -> central [label=5; weight=5; penwidth=0.4];
+	"dom-export_87678"  [label = "dom-export\n(716.0)"; penwidth = 5; ]; "dom-export_87678" -> central [label=1; weight=1; penwidth=0.4];
+	"react-router_87680"  [label = "react-router\n(781.5)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_87680" [label=39; weight=39; penwidth=0.4; color = 5];
+	"server_87716"  [label = "server\n(99.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server_87716" [label=23; weight=23; penwidth=0.4; color = 5];
+	"utils_87713"  [label = "utils\n(238.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "utils_87713" [label=22; weight=22; penwidth=0.4; color = 5];
+	"context_87688"  [label = "context\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "context_87688" [label=10; weight=10; penwidth=0.4; color = 5];
+	"history_87703"  [label = "history\n(31.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "history_87703" [label=10; weight=10; penwidth=0.4; color = 5];
+	"router_87711"  [label = "router\n(264.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "router_87711" [label=9; weight=9; penwidth=0.4; color = 5];
+	"react-router_87679"  [label = "react-router\n(34.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "react-router_87679" [label=5; weight=5; penwidth=0.4; color = 5];
+	"route-discovery_87701"  [label = "route-discovery\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "route-discovery_87701" [label=5; weight=5; penwidth=0.4; color = 5];
+	"cookies_87722"  [label = "cookies\n(79.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cookies_87722" [label=3; weight=3; penwidth=0.4; color = 5];
+	"routeModules_87702"  [label = "routeModules\n(258.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routeModules_87702" [label=3; weight=3; penwidth=0.4; color = 5];
+	"dom_87691"  [label = "dom\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dom_87691" [label=2; weight=2; penwidth=0.4; color = 5];
+	"fog-of-war_87697"  [label = "fog-of-war\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "fog-of-war_87697" [label=2; weight=2; penwidth=0.4; color = 5];
+	"instrumentation_87705"  [label = "instrumentation\n(198.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "instrumentation_87705" [label=2; weight=2; penwidth=0.4; color = 5];
+	"build_87720"  [label = "build\n(45.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "build_87720" [label=1; weight=1; penwidth=0.4; color = 5];
+	"cookieStorage_87739"  [label = "cookieStorage\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cookieStorage_87739" [label=1; weight=1; penwidth=0.4; color = 5];
+	"dev_87725"  [label = "dev\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dev_87725" [label=1; weight=1; penwidth=0.4; color = 5];
+	"dom-export_87678"  [label = "dom-export\n(716.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "dom-export_87678" [label=1; weight=1; penwidth=0.4; color = 5];
+	"href_87690"  [label = "href\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "href_87690" [label=1; weight=1; penwidth=0.4; color = 5];
+	"links_87706"  [label = "links\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "links_87706" [label=1; weight=1; penwidth=0.4; color = 5];
+	"memoryStorage_87741"  [label = "memoryStorage\n(39.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "memoryStorage_87741" [label=1; weight=1; penwidth=0.4; color = 5];
+	"mode_87730"  [label = "mode\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "mode_87730" [label=1; weight=1; penwidth=0.4; color = 5];
+	"server_87733"  [label = "server\n(682.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server_87733" [label=1; weight=1; penwidth=0.4; color = 5];
+	"entry_87696"  [label = "entry\n(52.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "entry_87696" [label=0; weight=0; penwidth=0.4; color = 5];
+	"future_87742"  [label = "future\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "future_87742" [label=0; weight=0; penwidth=0.4; color = 5];
+	"register_87746"  [label = "register\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "register_87746" [label=0; weight=0; penwidth=0.4; color = 5];
+	"serializes-to_87750"  [label = "serializes-to\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "serializes-to_87750" [label=0; weight=0; penwidth=0.4; color = 5];
+	"router_87711" -> "utils_87713" [label=9002; weight=9002; penwidth=0.3; color = 3]
+	"utils_87713" -> "react-router_87680" [label=5175; weight=5175; penwidth=0.3; color = 3]
+	"router_87711" -> "history_87703" [label=4052; weight=4052; penwidth=0.3; color = 3]
+	"matcher-route-pattern_87708" -> "utils_87713" [label=1609; weight=1609; penwidth=0.3; color = 3]
+	"route-discovery_87701" -> "entry_87696" [label=1372; weight=1372; penwidth=0.3; color = 3]
+	"server_87733" -> "build_87720" [label=1355; weight=1355; penwidth=0.3; color = 3]
+	"server_87716" -> "router_87711" [label=1080; weight=1080; penwidth=0.3; color = 3]
+	"route-discovery_87701" -> "history_87703" [label=895; weight=895; penwidth=0.3; color = 3]
+	"server_87733" -> "mode_87730" [label=750; weight=750; penwidth=0.3; color = 3]
+	"server_87733" -> "router_87711" [label=672; weight=672; penwidth=0.3; color = 3]
+	"single-fetch_87736" -> "router_87711" [label=620; weight=620; penwidth=0.3; color = 3]
+	"server_87716" -> "dom-export_87678" [label=585; weight=585; penwidth=0.3; color = 3]
+	"utils_87713" -> "history_87703" [label=585; weight=585; penwidth=0.3; color = 3]
+	"route-discovery_87701" -> "router_87711" [label=506; weight=506; penwidth=0.3; color = 3]
+	"route-discovery_87701" -> "fog-of-war_87697" [label=505; weight=505; penwidth=0.3; color = 3]
+	"sessions_87735" -> "react-router_87680" [label=415; weight=415; penwidth=0.3; color = 3]
+	"matcher-route-pattern_87708" -> "history_87703" [label=350; weight=350; penwidth=0.3; color = 3]
+	"server_87733" -> "utils_87713" [label=282; weight=282; penwidth=0.3; color = 3]
+	"cookies_87722" -> "react-router_87680" [label=270; weight=270; penwidth=0.3; color = 3]
+	"fog-of-war_87697" -> "router_87711" [label=257; weight=257; penwidth=0.3; color = 3]
+	"router_87711" -> "react-router_87680" [label=225; weight=225; penwidth=0.3; color = 3]
+	"headers_87728" -> "router_87711" [label=205; weight=205; penwidth=0.3; color = 3]
+	"server_87733" -> "react-router_87680" [label=200; weight=200; penwidth=0.3; color = 3]
+	"sessions_87735" -> "cookies_87722" [label=200; weight=200; penwidth=0.3; color = 3]
+	"server_87716" -> "utils_87713" [label=192; weight=192; penwidth=0.3; color = 3]
+	"instrumentation_87705" -> "router_87711" [label=170; weight=170; penwidth=0.3; color = 3]
+	"single-fetch_87736" -> "mode_87730" [label=160; weight=160; penwidth=0.3; color = 3]
+	"links_87699" -> "routeModules_87702" [label=142; weight=142; penwidth=0.3; color = 3]
+	"routes_87732" -> "routeModules_87702" [label=139; weight=139; penwidth=0.3; color = 3]
+	"single-fetch_87736" -> "build_87720" [label=135; weight=135; penwidth=0.3; color = 3]
+	"route-discovery_87701" -> "utils_87713" [label=127; weight=127; penwidth=0.3; color = 3]
+	"fog-of-war_87697" -> "entry_87696" [label=112; weight=112; penwidth=0.3; color = 3]
+	"links_87699" -> "entry_87696" [label=110; weight=110; penwidth=0.3; color = 3]
+	"route-discovery_87701" -> "dom-export_87678" [label=110; weight=110; penwidth=0.3; color = 3]
+	"cookieStorage_87739" -> "react-router_87680" [label=105; weight=105; penwidth=0.3; color = 3]
+	"server_87716" -> "react-router_87680" [label=102; weight=102; penwidth=0.3; color = 3]
+	"context_87688" -> "history_87703" [label=101; weight=101; penwidth=0.3; color = 3]
+	"href_87690" -> "register_87746" [label=100; weight=100; penwidth=0.3; color = 3]
+	"routeModules_87702" -> "utils_87713" [label=100; weight=100; penwidth=0.3; color = 3]
+	"cookieStorage_87739" -> "cookies_87722" [label=95; weight=95; penwidth=0.3; color = 3]
+	"instrumentation_87705" -> "history_87703" [label=80; weight=80; penwidth=0.3; color = 3]
+	"single-fetch_87736" -> "utils_87713" [label=80; weight=80; penwidth=0.3; color = 3]
+	"router_87711" -> "instrumentation_87705" [label=74; weight=74; penwidth=0.3; color = 3]
+	"server_87733" -> "single-fetch_87736" [label=70; weight=70; penwidth=0.3; color = 3]
+	"server_87733" -> "dev_87725" [label=60; weight=60; penwidth=0.3; color = 3]
+	"entry_87696" -> "route-discovery_87701" [label=55; weight=55; penwidth=0.3; color = 3]
+	"server_87733" -> "entry_87696" [label=50; weight=50; penwidth=0.3; color = 3]
+	"single-fetch_87736" -> "react-router_87680" [label=50; weight=50; penwidth=0.3; color = 3]
+	"context_87688" -> "utils_87713" [label=47; weight=47; penwidth=0.3; color = 3]
+	"instrumentation_87705" -> "utils_87713" [label=42; weight=42; penwidth=0.3; color = 3]
+	"server_87716" -> "routeModules_87702" [label=42; weight=42; penwidth=0.3; color = 3]
+	"entry_87696" -> "utils_87713" [label=41; weight=41; penwidth=0.3; color = 3]
+	"server_87716" -> "react-router_87679" [label=40; weight=40; penwidth=0.3; color = 3]
+	"server_87733" -> "fog-of-war_87697" [label=40; weight=40; penwidth=0.3; color = 3]
+	"routes_87732" -> "utils_87713" [label=35; weight=35; penwidth=0.3; color = 3]
+	"server_87716" -> "history_87703" [label=32; weight=32; penwidth=0.3; color = 3]
+	"context_87688" -> "router_87711" [label=30; weight=30; penwidth=0.3; color = 3]
+	"dom_87691" -> "history_87703" [label=30; weight=30; penwidth=0.3; color = 3]
+	"fog-of-war_87697" -> "dom-export_87678" [label=30; weight=30; penwidth=0.3; color = 3]
+	"server_87716" -> "fog-of-war_87697" [label=30; weight=30; penwidth=0.3; color = 3]
+	"build_87720" -> "entry_87696" [label=27; weight=27; penwidth=0.3; color = 3]
+	"headers_87728" -> "build_87720" [label=27; weight=27; penwidth=0.3; color = 3]
+	"headers_87728" -> "routeModules_87702" [label=27; weight=27; penwidth=0.3; color = 3]
+	"routeModules_87702" -> "react-router_87680" [label=27; weight=27; penwidth=0.3; color = 3]
+	"instrumentation_87705" -> "react-router_87680" [label=25; weight=25; penwidth=0.3; color = 3]
+	"server_87733" -> "history_87703" [label=25; weight=25; penwidth=0.3; color = 3]
+	"server_87733" -> "instrumentation_87705" [label=22; weight=22; penwidth=0.3; color = 3]
+	"cookieStorage_87739" -> "sessions_87735" [label=20; weight=20; penwidth=0.3; color = 3]
+	"dom_87691" -> "utils_87713" [label=20; weight=20; penwidth=0.3; color = 3]
+	"href_87690" -> "utils_87713" [label=20; weight=20; penwidth=0.3; color = 3]
+	"links_87699" -> "links_87706" [label=20; weight=20; penwidth=0.3; color = 3]
+	"single-fetch_87736" -> "headers_87728" [label=20; weight=20; penwidth=0.3; color = 3]
+	"fog-of-war_87697" -> "utils_87713" [label=15; weight=15; penwidth=0.3; color = 3]
+	"links_87699" -> "utils_87713" [label=15; weight=15; penwidth=0.3; color = 3]
+	"build_87720" -> "routes_87732" [label=14; weight=14; penwidth=0.3; color = 3]
+	"build_87720" -> "instrumentation_87705" [label=14; weight=14; penwidth=0.3; color = 3]
+	"entry_87696" -> "router_87711" [label=14; weight=14; penwidth=0.3; color = 3]
+	"entry_87696" -> "routeModules_87702" [label=14; weight=14; penwidth=0.3; color = 3]
+	"routeModules_87702" -> "history_87703" [label=14; weight=14; penwidth=0.3; color = 3]
+	"fog-of-war_87697" -> "history_87703" [label=10; weight=10; penwidth=0.3; color = 3]
+	"memoryStorage_87741" -> "react-router_87680" [label=10; weight=10; penwidth=0.3; color = 3]
+	"memoryStorage_87741" -> "sessions_87735" [label=10; weight=10; penwidth=0.3; color = 3]
+	"routes_87732" -> "dev_87725" [label=10; weight=10; penwidth=0.3; color = 3]
+	"server_87716" -> "headers_87728" [label=10; weight=10; penwidth=0.3; color = 3]
+	"server_87733" -> "headers_87728" [label=10; weight=10; penwidth=0.3; color = 3]
+	"server_87733" -> "routes_87732" [label=10; weight=10; penwidth=0.3; color = 3]
+	"react-router_87680" -> "server_87716" [label=9; weight=9; penwidth=0.3; color = 3]
+	"fog-of-war_87697" -> "routeModules_87702" [label=7; weight=7; penwidth=0.3; color = 3]
+	"react-router_87680" -> "utils_87713" [label=6; weight=6; penwidth=0.3; color = 3]
+	"instrumentation_87705" -> "server_87733" [label=5; weight=5; penwidth=0.3; color = 3]
+	"route-discovery_87701" -> "routeModules_87702" [label=5; weight=5; penwidth=0.3; color = 3]
+	"react-router_87680" -> "cookies_87722" [label=3; weight=3; penwidth=0.3; color = 3]
+	"headers_87728" -> "utils_87713" [label=2; weight=2; penwidth=0.3; color = 3]
+	"links_87699" -> "history_87703" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes_87732" -> "react-router_87680" [label=2; weight=2; penwidth=0.3; color = 3]
+	"dom-export_87678" -> "react-router_87680" [label=1; weight=1; penwidth=0.3; color = 3]
+	"dom-export_87678" -> "server_87716" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_87680" -> "href_87690" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_87680" -> "router_87711" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_87680" -> "memoryStorage_87741" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_87680" -> "dom-export_87678" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_87680" -> "cookieStorage_87739" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_87679" -> "context_87688" [label=1; weight=1; penwidth=0.3; color = 3]
 }
