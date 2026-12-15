@@ -96,6 +96,8 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit --message "${{ inputs.commit-message }}"
             git status
+            git pull --rebase --strategy-option=ours origin main
+            git status
             git push --verbose
           else
             echo "No changes to commit"
