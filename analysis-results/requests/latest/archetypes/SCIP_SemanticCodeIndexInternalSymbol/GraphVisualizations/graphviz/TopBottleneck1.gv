@@ -14,32 +14,32 @@ strict digraph TopBottleneck1 {
 
 	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bottleneck\nRequestException\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #1\nRequestException"];
-	"HTTPError_679"  [label = "HTTPError\n(211.5)"; penwidth = 2; ]; "HTTPError_679" -> central [label=2; weight=2; penwidth=1.0];
-	"ChunkedEncodingError_675"  [label = "ChunkedEncodingError\n(72.39)"; penwidth = 2; ]; "ChunkedEncodingError_675" -> central [label=1; weight=1; penwidth=0.7];
-	"ContentDecodingError_677"  [label = "ContentDecodingError\n(72.39)"; penwidth = 2; ]; "ContentDecodingError_677" -> central [label=1; weight=1; penwidth=0.7];
-	"InvalidHeader_680"  [label = "InvalidHeader\n(377.9)"; penwidth = 2; ]; "InvalidHeader_680" -> central [label=1; weight=1; penwidth=0.7];
-	"InvalidJSONError_681"  [label = "InvalidJSONError\n(310.48)"; penwidth = 2; ]; "InvalidJSONError_681" -> central [label=1; weight=1; penwidth=0.7];
-	"InvalidSchema_683"  [label = "InvalidSchema\n(220.2)"; penwidth = 2; ]; "InvalidSchema_683" -> central [label=1; weight=1; penwidth=0.7];
-	"InvalidURL_684"  [label = "InvalidURL\n(594.71)"; penwidth = 2; ]; "InvalidURL_684" -> central [label=1; weight=1; penwidth=0.7];
-	"MissingSchema_686"  [label = "MissingSchema\n(158.48)"; penwidth = 2; ]; "MissingSchema_686" -> central [label=1; weight=1; penwidth=0.7];
-	"RetryError_692"  [label = "RetryError\n(70.57)"; penwidth = 2; ]; "RetryError_692" -> central [label=1; weight=1; penwidth=0.7];
-	"StreamConsumedError_694"  [label = "StreamConsumedError\n(1872.09)"; penwidth = 2; ]; "StreamConsumedError_694" -> central [label=1; weight=1; penwidth=0.7];
-	"Timeout_695"  [label = "Timeout\n(222.0)"; penwidth = 2; ]; "Timeout_695" -> central [label=1; weight=1; penwidth=0.7];
-	"TooManyRedirects_696"  [label = "TooManyRedirects\n(11.58)"; penwidth = 2; ]; "TooManyRedirects_696" -> central [label=1; weight=1; penwidth=0.7];
-	"URLRequired_697"  [label = "URLRequired\n(0.0)"; penwidth = 2; ]; "URLRequired_697" -> central [label=1; weight=1; penwidth=0.7];
-	"UnrewindableBodyError_698"  [label = "UnrewindableBodyError\n(92.33)"; penwidth = 2; ]; "UnrewindableBodyError_698" -> central [label=1; weight=1; penwidth=0.7];
-	"_check_cryptography().(cryptography_version)_550"  [label = "_check_cryptography().(cryptography_version)\n(213.0)"; penwidth = 2; ]; "_check_cryptography().(cryptography_version)_550" -> central [label=1; weight=1; penwidth=0.7];
-	"PreparedRequest_709"  [label = "PreparedRequest\n(1186.86)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Request_732"  [label = "Request\n(5481.98)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Request_732" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Response_750"  [label = "Response\n(3956.25)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Response_750" [label=1; weight=1; penwidth=0.7; color = 5];
-	"Response_750" -> "PreparedRequest_709" [label=3; weight=3; penwidth=0.3; color = 3]
-	"Request_732" -> "PreparedRequest_709" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Response_750" -> "StreamConsumedError_694" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_550" -> "Response_750" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_550" -> "Request_732" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_550" -> "PreparedRequest_709" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_550" -> "URLRequired_697" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_550" -> "TooManyRedirects_696" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_550" -> "Timeout_695" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_550" -> "HTTPError_679" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HTTPError_133"  [label = "HTTPError\n(211.5)"; penwidth = 2; ]; "HTTPError_133" -> central [label=2; weight=2; penwidth=1.0];
+	"ChunkedEncodingError_129"  [label = "ChunkedEncodingError\n(72.39)"; penwidth = 2; ]; "ChunkedEncodingError_129" -> central [label=1; weight=1; penwidth=0.7];
+	"ContentDecodingError_131"  [label = "ContentDecodingError\n(72.39)"; penwidth = 2; ]; "ContentDecodingError_131" -> central [label=1; weight=1; penwidth=0.7];
+	"InvalidHeader_134"  [label = "InvalidHeader\n(377.9)"; penwidth = 2; ]; "InvalidHeader_134" -> central [label=1; weight=1; penwidth=0.7];
+	"InvalidJSONError_135"  [label = "InvalidJSONError\n(310.48)"; penwidth = 2; ]; "InvalidJSONError_135" -> central [label=1; weight=1; penwidth=0.7];
+	"InvalidSchema_137"  [label = "InvalidSchema\n(220.2)"; penwidth = 2; ]; "InvalidSchema_137" -> central [label=1; weight=1; penwidth=0.7];
+	"InvalidURL_138"  [label = "InvalidURL\n(594.71)"; penwidth = 2; ]; "InvalidURL_138" -> central [label=1; weight=1; penwidth=0.7];
+	"MissingSchema_140"  [label = "MissingSchema\n(158.48)"; penwidth = 2; ]; "MissingSchema_140" -> central [label=1; weight=1; penwidth=0.7];
+	"RetryError_146"  [label = "RetryError\n(70.57)"; penwidth = 2; ]; "RetryError_146" -> central [label=1; weight=1; penwidth=0.7];
+	"StreamConsumedError_148"  [label = "StreamConsumedError\n(1872.09)"; penwidth = 2; ]; "StreamConsumedError_148" -> central [label=1; weight=1; penwidth=0.7];
+	"Timeout_149"  [label = "Timeout\n(222.0)"; penwidth = 2; ]; "Timeout_149" -> central [label=1; weight=1; penwidth=0.7];
+	"TooManyRedirects_150"  [label = "TooManyRedirects\n(11.58)"; penwidth = 2; ]; "TooManyRedirects_150" -> central [label=1; weight=1; penwidth=0.7];
+	"URLRequired_151"  [label = "URLRequired\n(0.0)"; penwidth = 2; ]; "URLRequired_151" -> central [label=1; weight=1; penwidth=0.7];
+	"UnrewindableBodyError_152"  [label = "UnrewindableBodyError\n(92.33)"; penwidth = 2; ]; "UnrewindableBodyError_152" -> central [label=1; weight=1; penwidth=0.7];
+	"_check_cryptography().(cryptography_version)_4"  [label = "_check_cryptography().(cryptography_version)\n(213.0)"; penwidth = 2; ]; "_check_cryptography().(cryptography_version)_4" -> central [label=1; weight=1; penwidth=0.7];
+	"PreparedRequest_163"  [label = "PreparedRequest\n(1186.86)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Request_186"  [label = "Request\n(5481.98)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Request_186" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Response_204"  [label = "Response\n(3956.25)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Response_204" [label=1; weight=1; penwidth=0.7; color = 5];
+	"Response_204" -> "PreparedRequest_163" [label=3; weight=3; penwidth=0.3; color = 3]
+	"Request_186" -> "PreparedRequest_163" [label=2; weight=2; penwidth=0.3; color = 3]
+	"Response_204" -> "StreamConsumedError_148" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_4" -> "Response_204" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_4" -> "Request_186" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_4" -> "PreparedRequest_163" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_4" -> "URLRequired_151" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_4" -> "TooManyRedirects_150" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_4" -> "Timeout_149" [label=1; weight=1; penwidth=0.3; color = 3]
+	"_check_cryptography().(cryptography_version)_4" -> "HTTPError_133" [label=1; weight=1; penwidth=0.3; color = 3]
 }
