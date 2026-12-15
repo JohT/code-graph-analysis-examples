@@ -12,45 +12,27 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 Java Type Bridge\norg.axonframework.messaging.eventstreaming.StreamableEventSource\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nStreamableEventSource"];
-	"PooledStreamingEventProcessorConfiguration_7315" [label = "PooledStreamingEventProcessorConfiguration"; ]; "PooledStreamingEventProcessorConfiguration_7315" -> central [label=3; weight=3; penwidth=0.4];
-	"Coordinator$Builder_7317" [label = "Coordinator$\nBuilder"; ]; "Coordinator$Builder_7317" -> central [label=2; weight=2; penwidth=0.4];
-	"Coordinator$CoordinationTask_7316" [label = "Coordinator$\nCoordinationTask"; ]; "Coordinator$CoordinationTask_7316" -> central [label=2; weight=2; penwidth=0.4];
-	"Coordinator_7243" [label = "Coordinator"; ]; "Coordinator_7243" -> central [label=1; weight=1; penwidth=0.4];
-	"EventStore_43601" [label = "EventStore"; ]; "EventStore_43601" -> central [label=1; weight=1; penwidth=0.4];
-	"PooledStreamingEventProcessor_7233" [label = "PooledStreamingEventProcessor"; ]; "PooledStreamingEventProcessor_7233" -> central [label=1; weight=1; penwidth=0.4];
-	"PooledStreamingEventProcessorsConfigurer_8344" [label = "PooledStreamingEventProcessorsConfigurer"; ]; "PooledStreamingEventProcessorsConfigurer_8344" -> central [label=1; weight=1; penwidth=0.4];
-	"EventMessage_106" [label = "EventMessage"; color = 5; fillcolor = 1; ]; central -> "EventMessage_106" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageStream_111" [label = "MessageStream"; color = 5; fillcolor = 1; ]; central -> "MessageStream_111" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ProcessingContext_109" [label = "ProcessingContext"; color = 5; fillcolor = 1; ]; central -> "ProcessingContext_109" [label=1; weight=1; penwidth=0.4; color = 5];
-	"StreamingCondition_7249" [label = "StreamingCondition"; color = 5; fillcolor = 1; ]; central -> "StreamingCondition_7249" [label=1; weight=1; penwidth=0.4; color = 5];
-	"TrackingTokenSource_7222" [label = "TrackingTokenSource"; color = 5; fillcolor = 1; ]; central -> "TrackingTokenSource_7222" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Coordinator$CoordinationTask_7316" -> "Coordinator_7243" [label=186; weight=186; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_7233" -> "PooledStreamingEventProcessorConfiguration_7315" [label=32; weight=32; penwidth=0.3; color = 3]
-	"Coordinator_7243" -> "Coordinator$Builder_7317" [label=26; weight=26; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_7233" -> "Coordinator$Builder_7317" [label=20; weight=20; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_7233" -> "ProcessingContext_109" [label=16; weight=16; penwidth=0.3; color = 3]
-	"Coordinator$CoordinationTask_7316" -> "MessageStream_111" [label=13; weight=13; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessorsConfigurer_8344" -> "PooledStreamingEventProcessorConfiguration_7315" [label=11; weight=11; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_7233" -> "Coordinator_7243" [label=10; weight=10; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessorConfiguration_7315" -> "EventMessage_106" [label=10; weight=10; penwidth=0.3; color = 3]
-	"Coordinator_7243" -> "Coordinator$CoordinationTask_7316" [label=8; weight=8; penwidth=0.3; color = 3]
-	"Coordinator$CoordinationTask_7316" -> "EventMessage_106" [label=6; weight=6; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_7233" -> "MessageStream_111" [label=5; weight=5; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessorConfiguration_7315" -> "TrackingTokenSource_7222" [label=5; weight=5; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessorConfiguration_7315" -> "ProcessingContext_109" [label=5; weight=5; penwidth=0.3; color = 3]
-	"Coordinator$Builder_7317" -> "Coordinator_7243" [label=3; weight=3; penwidth=0.3; color = 3]
-	"Coordinator$Builder_7317" -> "EventMessage_106" [label=3; weight=3; penwidth=0.3; color = 3]
-	"Coordinator$CoordinationTask_7316" -> "ProcessingContext_109" [label=3; weight=3; penwidth=0.3; color = 3]
-	"TrackingTokenSource_7222" -> "ProcessingContext_109" [label=3; weight=3; penwidth=0.3; color = 3]
-	"Coordinator_7243" -> "ProcessingContext_109" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Coordinator$Builder_7317" -> "TrackingTokenSource_7222" [label=2; weight=2; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_7233" -> "TrackingTokenSource_7222" [label=2; weight=2; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessorConfiguration_7315" -> "PooledStreamingEventProcessor_7233" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Coordinator_7243" -> "TrackingTokenSource_7222" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Coordinator_7243" -> "EventMessage_106" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Coordinator$CoordinationTask_7316" -> "StreamingCondition_7249" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EventStore_43601" -> "ProcessingContext_109" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PooledStreamingEventProcessor_7233" -> "EventMessage_106" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 Java Type Bridge\norg.axonframework.messaging.core.retry.RetryPolicy\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nRetryPolicy"];
+	"FilteringRetryPolicy_19892" [label = "FilteringRetryPolicy"; ]; "FilteringRetryPolicy_19892" -> central [label=4; weight=4; penwidth=0.5];
+	"MaxAttemptsPolicy_19887" [label = "MaxAttemptsPolicy"; ]; "MaxAttemptsPolicy_19887" -> central [label=4; weight=4; penwidth=0.5];
+	"AsyncRetryScheduler_19888" [label = "AsyncRetryScheduler"; ]; "AsyncRetryScheduler_19888" -> central [label=3; weight=3; penwidth=0.4];
+	"AsyncRetryScheduler$RetryTask_19908" [label = "AsyncRetryScheduler$\nRetryTask"; ]; "AsyncRetryScheduler$RetryTask_19908" -> central [label=1; weight=1; penwidth=0.4];
+	"ExponentialBackOffRetryPolicy_19891" [label = "ExponentialBackOffRetryPolicy"; ]; "ExponentialBackOffRetryPolicy_19891" -> central [label=1; weight=1; penwidth=0.4];
+	"RetryPolicy$Outcome_19825" [label = "RetryPolicy$\nOutcome"; color = 5; fillcolor = 1; ]; central -> "RetryPolicy$Outcome_19825" [label=2; weight=2; penwidth=0.4; color = 5];
+	"DescribableComponent_28941" [label = "DescribableComponent"; color = 5; fillcolor = 1; ]; central -> "DescribableComponent_28941" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Message_99" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_99" [label=1; weight=1; penwidth=0.4; color = 5];
+	"AsyncRetryScheduler_19888" -> "RetryPolicy$Outcome_19825" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler_19888" -> "AsyncRetryScheduler$RetryTask_19908" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler$RetryTask_19908" -> "RetryPolicy$Outcome_19825" [label=4; weight=4; penwidth=0.3; color = 3]
+	"ExponentialBackOffRetryPolicy_19891" -> "RetryPolicy$Outcome_19825" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler_19888" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler$RetryTask_19908" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler$RetryTask_19908" -> "AsyncRetryScheduler_19888" [label=3; weight=3; penwidth=0.3; color = 3]
+	"FilteringRetryPolicy_19892" -> "RetryPolicy$Outcome_19825" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MaxAttemptsPolicy_19887" -> "RetryPolicy$Outcome_19825" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AsyncRetryScheduler_19888" -> "DescribableComponent_28941" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ExponentialBackOffRetryPolicy_19891" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
+	"FilteringRetryPolicy_19892" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MaxAttemptsPolicy_19887" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
 }

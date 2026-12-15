@@ -217,9 +217,9 @@ Graph diameter = longest shortest path. Higher = deeper transitive dependencies.
 
 | distance | pairCount | sourceNodeCount | targetNodeCount | examples |
 | --- | --- | --- | --- | --- |
-| 5 | 117 | 28 | 26 | ["/org/axonframework/messaging/eventhandling/conversion ->/org/axonframework/messaging/commandhandling/gateway","/org/axonframework/messaging/eventhandling/processing/streaming ->/org/axonframework/messaging/commandhandling/gateway"] |
-| 4 | 750 | 101 | 53 | ["/org/axonframework/messaging/tracing/annotation ->/org/axonframework/messaging/monitoring/interception","/org/axonframework/messaging/tracing/attributes/configuration ->/org/axonframework/messaging/monitoring/interception"] |
-| 3 | 1287 | 118 | 70 | ["/org/axonframework/messaging/tracing/annotation ->/org/axonframework/messaging/monitoring","/org/axonframework/messaging/tracing/attributes/configuration ->/org/axonframework/messaging/monitoring"] |
+| 5 | 117 | 28 | 26 | ["/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/common/io","/io/axoniq/framework/springboot/workflow ->/org/axonframework/common/io"] |
+| 4 | 750 | 101 | 53 | ["/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/messaging/monitoring/interception","/io/axoniq/framework/springboot/autoconfig ->/org/axonframework/messaging/monitoring/interception"] |
+| 3 | 1287 | 118 | 70 | ["/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/messaging/monitoring","/org/axonframework/test/extension ->/org/axonframework/messaging/monitoring"] |
 | 2 | 1226 | 127 | 92 | ["/org/axonframework/eventsourcing/configuration ->/org/axonframework/messaging/monitoring","/org/axonframework/test/fixture ->/org/axonframework/messaging/monitoring"] |
 | 1 | 965 | 137 | 114 | ["/org/axonframework/test/util ->/org/axonframework/messaging/monitoring","/org/axonframework/eventsourcing/configuration ->/org/axonframework/messaging/commandhandling"] |
 

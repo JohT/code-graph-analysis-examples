@@ -44,7 +44,7 @@
 "io.axoniq.framework.tracing.micrometer","micrometer","centralityBetweenness",33.5,""
 "io.axoniq.framework.axonserver.connector.event","event","centralityBetweenness",33,""
 "org.axonframework.eventsourcing.annotation.reflection","reflection","centralityBetweenness",31.28333333333333,""
-"org.axonframework.messaging.eventhandling.processing.streaming","streaming","centralityBetweenness",28.142857142857142,""
+"org.axonframework.messaging.eventhandling.processing.streaming","streaming","centralityBetweenness",28.14285714285714,""
 "org.axonframework.messaging.core.interception","interception","centralityBetweenness",25.333333333333332,""
 "org.axonframework.messaging.queryhandling.configuration","configuration","centralityBetweenness",22.983333333333334,""
 "org.axonframework.messaging.core.correlation","correlation","centralityBetweenness",20,""
