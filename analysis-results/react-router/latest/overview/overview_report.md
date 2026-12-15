@@ -104,12 +104,12 @@ Shows the number of relationships for each type and their share of the total rel
 Shows which node labels are connected by each relationship type, with count and percentage share.
 | sourceLabels | relationshipType | targetLabels | relationshipCount |
 | --- | --- | --- | --- |
-| ["Git","Update","Change"] | UPDATES | ["Git"] | 66130 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 66130 |
 | ["Git","Update","Change"] | MODIFIES | ["Git"] | 66130 |
+| ["Git","Update","Change"] | UPDATES | ["Git"] | 66130 |
 | ["TS","Union"] | CONTAINS | ["TS","NotIdentified"] | 53956 |
-| ["Git","Change","Create"] | MODIFIES | ["Git"] | 18710 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 18710 |
+| ["Git","Change","Create"] | MODIFIES | ["Git"] | 18710 |
 | ["Git","Change","Create"] | CREATES | ["Git"] | 18710 |
 | ["Commit","Git"] | HAS_PARENT | ["Commit","Git"] | 12518 |
 | ["Author","Person","Git","Committer"] | COMMITTED | ["Commit","Git"] | 11410 |

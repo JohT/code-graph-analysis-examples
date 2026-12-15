@@ -21,8 +21,8 @@ strict digraph TopBottleneck5 {
 	"dev_87725"  [label = "dev\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dev_87725" [label=10; weight=10; penwidth=0.4; color = 5];
 	"react-router_87680"  [label = "react-router\n(781.5)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_87680" [label=2; weight=2; penwidth=0.4; color = 5];
 	"utils_87713" -> "react-router_87680" [label=5175; weight=5175; penwidth=0.3; color = 3]
-	"data_87724" -> "utils_87713" [label=410; weight=410; penwidth=0.3; color = 3]
 	"data_87724" -> "react-router_87681" [label=410; weight=410; penwidth=0.3; color = 3]
+	"data_87724" -> "utils_87713" [label=410; weight=410; penwidth=0.3; color = 3]
 	"utils_87713" -> "react-router_87681" [label=355; weight=355; penwidth=0.3; color = 3]
 	"routeModules_87702" -> "react-router_87681" [label=114; weight=114; penwidth=0.3; color = 3]
 	"routeModules_87702" -> "utils_87713" [label=100; weight=100; penwidth=0.3; color = 3]

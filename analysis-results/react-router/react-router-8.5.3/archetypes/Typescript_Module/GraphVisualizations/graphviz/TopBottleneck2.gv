@@ -73,8 +73,8 @@ strict digraph TopBottleneck2 {
 	"react-router_87681" -> "instrumentation_87705" [label=2; weight=2; penwidth=0.3; color = 3]
 	"dom-export_87678" -> "server_87716" [label=1; weight=1; penwidth=0.3; color = 3]
 	"dom-export_87678" -> "react-router_87681" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_87681" -> "cookieStorage_87739" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_87681" -> "href_87690" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_87681" -> "memoryStorage_87741" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_87681" -> "cookieStorage_87739" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_87681" -> "dom-export_87678" [label=1; weight=1; penwidth=0.3; color = 3]
 }

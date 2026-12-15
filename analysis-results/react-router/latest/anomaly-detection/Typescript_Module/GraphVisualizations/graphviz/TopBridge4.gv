@@ -22,13 +22,13 @@ strict digraph TopBridge4 {
 	"plugin_98684" [label = "plugin"; ]; "plugin_98684" -> central [label=1; weight=1; penwidth=0.4];
 	"resolve-relative-route-file-path_98672" [label = "resolve-relative-route-file-path"; ]; "resolve-relative-route-file-path_98672" -> central [label=1; weight=1; penwidth=0.4];
 	"routes_98634" [label = "routes"; color = 5; fillcolor = 1; ]; central -> "routes_98634" [label=119; weight=119; penwidth=0.4; color = 5];
-	"plugin_98667" -> "styles_98675" [label=10; weight=10; penwidth=0.3; color = 3]
 	"plugin_98667" -> "resolve-relative-route-file-path_98672" [label=10; weight=10; penwidth=0.3; color = 3]
+	"plugin_98667" -> "styles_98675" [label=10; weight=10; penwidth=0.3; color = 3]
 	"plugin_98667" -> "config_98644" [label=9; weight=9; penwidth=0.3; color = 3]
 	"virtual-route-config_98686" -> "routes_98634" [label=9; weight=9; penwidth=0.3; color = 3]
 	"plugin_98684" -> "config_98644" [label=4; weight=4; penwidth=0.3; color = 3]
-	"plugin_98684" -> "plugin_98667" [label=2; weight=2; penwidth=0.3; color = 3]
-	"plugin_98684" -> "virtual-route-config_98686" [label=2; weight=2; penwidth=0.3; color = 3]
 	"plugin_98684" -> "resolve-relative-route-file-path_98672" [label=2; weight=2; penwidth=0.3; color = 3]
+	"plugin_98684" -> "virtual-route-config_98686" [label=2; weight=2; penwidth=0.3; color = 3]
+	"plugin_98684" -> "plugin_98667" [label=2; weight=2; penwidth=0.3; color = 3]
 	"styles_98675" -> "plugin_98667" [label=2; weight=2; penwidth=0.3; color = 3]
 }
