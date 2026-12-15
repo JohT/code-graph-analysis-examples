@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-06"
+model_version: "v6.0.4"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -68,9 +68,9 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | RequestException | 5742.6238095238095 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | Request | 5481.979365079364 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Response | 3956.249999999999 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare() | 3553.1000000000013 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare() | 3553.1000000000017 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#request() | 2216.2666666666664 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | StreamConsumedError | 1872.0928571428572 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | StreamConsumedError | 1872.0928571428574 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest | 1186.8595238095227 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | request | 1132.138888888889 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare_body() | 1026 |
@@ -86,14 +86,14 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
+| 2 | 60 |
 | 9 | 56 |
-| 2 | 54 |
-| 3 | 45 |
-| 4 | 43 |
-| 1 | 30 |
-| 6 | 28 |
-| 5 | 22 |
-| 7 | 21 |
+| 4 | 45 |
+| 1 | 39 |
+| 3 | 32 |
+| 5 | 27 |
+| 6 | 26 |
+| 7 | 14 |
 | 0 | 13 |
 | 11 | 5 |
 

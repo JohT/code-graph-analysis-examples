@@ -14,7 +14,7 @@ strict digraph TopBridge5 {
 
 	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nLookupDict#__init__().(name)\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
 	central [label="🌉 bridge #5\nLookupDict#__init__().(name)"];
-	"LookupDict_286" [label = "LookupDict"; ]; "LookupDict_286" -> central [label=1; weight=1; penwidth=0.7];
-	"codes.codes_282" [label = "codes.codes"; ]; "codes.codes_282" -> central [label=1; weight=1; penwidth=0.7];
-	"codes.codes_282" -> "LookupDict_286" [label=2; weight=2; penwidth=0.3; color = 3]
+	"LookupDict_832" [label = "LookupDict"; ]; "LookupDict_832" -> central [label=1; weight=1; penwidth=0.7];
+	"codes.codes_828" [label = "codes.codes"; ]; "codes.codes_828" -> central [label=1; weight=1; penwidth=0.7];
+	"codes.codes_828" -> "LookupDict_832" [label=2; weight=2; penwidth=0.3; color = 3]
 }

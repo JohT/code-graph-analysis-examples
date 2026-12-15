@@ -1,7 +1,7 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-06"
+model_version: "v6.0.4"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -127,10 +127,10 @@ Artifacts (package + version) by dependency count. `isExternal = true` = no inte
 | --- | --- | --- | --- | --- | --- |
 | null | certifi | 2026.11.20 | 0 | 0 | true |
 | null | charset-normalizer | 3.5.3 | 0 | 0 | true |
-| null | idna | 3.22 | 0 | 0 | true |
+| null | idna | 3.21 | 0 | 0 | true |
 | null | python-stdlib | 3.12 | 0 | 0 | true |
 | requests-2.34.2 | requests | 6e83187b8feb273ed4c6cdab5efd8d54901dfab3 | 0 | 0 | false |
-| null | urllib3 | 2.8.1 | 0 | 0 | true |
+| null | urllib3 | 2.8.0 | 0 | 0 | true |
 
 [Full data](./SCIP_Semantic_Index_Artifact/List_all_SCIP_artifacts.csv)
 
