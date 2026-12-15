@@ -1,7 +1,7 @@
 ---
 title: "Git History Report"
-generated: "2026-12-14"
-model_version: "v6.0.4"
+generated: "2026-12-15"
+model_version: "v6.0.5"
 dataset: "react-router-scip-8.5.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---

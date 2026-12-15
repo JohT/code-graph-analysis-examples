@@ -12,14 +12,14 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\nadd.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nadd.ts"];
-	"getPackagePath_4837" [label = "getPackagePath"; color = 5; fillcolor = 1; ]; central -> "getPackagePath_4837" [label=2; weight=2; penwidth=0.5; color = 5];
-	"getAllPackageDirNames_4832" [label = "getAllPackageDirNames"; color = 5; fillcolor = 1; ]; central -> "getAllPackageDirNames_4832" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getPackages_4715" [label = "getPackages"; color = 5; fillcolor = 1; ]; central -> "getPackages_4715" [label=1; weight=1; penwidth=0.4; color = 5];
-	"packages.ts_4840" [label = "packages.ts"; color = 5; fillcolor = 1; ]; central -> "packages.ts_4840" [label=1; weight=1; penwidth=0.4; color = 5];
-	"packages.ts_4840" -> "getAllPackageDirNames_4832" [label=2; weight=2; penwidth=0.3; color = 3]
-	"getAllPackageDirNames_4832" -> "getPackagePath_4837" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getPackages_4715" -> "getPackagePath_4837" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getPackages_4715" -> "getAllPackageDirNames_4832" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\ncreatePagesFunctionHandlerParams\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\ncreatePagesFunctionHandlerParams"];
+	"createPagesFunctionHandler_340" [label = "createPagesFunctionHandler"; ]; "createPagesFunctionHandler_340" -> central [label=1; weight=1; penwidth=0.4];
+	"createRequestHandler_342" [label = "createRequestHandler"; ]; "createRequestHandler_342" -> central [label=1; weight=1; penwidth=0.4];
+	"index.ts_332" [label = "index.ts"; ]; "index.ts_332" -> central [label=1; weight=1; penwidth=0.4];
+	"GetLoadContextFunction_338" [label = "GetLoadContextFunction"; color = 5; fillcolor = 1; ]; central -> "GetLoadContextFunction_338" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createPagesFunctionHandler_340" -> "createRequestHandler_342" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_332" -> "createRequestHandler_342" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_332" -> "createPagesFunctionHandler_340" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_332" -> "GetLoadContextFunction_338" [label=1; weight=1; penwidth=0.3; color = 3]
 }

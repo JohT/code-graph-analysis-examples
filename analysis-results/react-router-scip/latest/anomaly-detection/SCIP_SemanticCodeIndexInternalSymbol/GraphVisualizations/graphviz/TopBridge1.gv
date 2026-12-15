@@ -12,12 +12,12 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\ngetPackages\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\ngetPackages"];
-	"add.ts_4714" [label = "add.ts"; ]; "add.ts_4714" -> central [label=1; weight=1; penwidth=0.4];
-	"getAllPackageDirNames_4832" [label = "getAllPackageDirNames"; color = 5; fillcolor = 1; ]; central -> "getAllPackageDirNames_4832" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getPackagePath_4837" [label = "getPackagePath"; color = 5; fillcolor = 1; ]; central -> "getPackagePath_4837" [label=1; weight=1; penwidth=0.4; color = 5];
-	"add.ts_4714" -> "getPackagePath_4837" [label=2; weight=2; penwidth=0.3; color = 3]
-	"add.ts_4714" -> "getAllPackageDirNames_4832" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getAllPackageDirNames_4832" -> "getPackagePath_4837" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\ncreatePagesFunctionHandler\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\ncreatePagesFunctionHandler"];
+	"index.ts_332" [label = "index.ts"; ]; "index.ts_332" -> central [label=1; weight=1; penwidth=0.4];
+	"createPagesFunctionHandlerParams_341" [label = "createPagesFunctionHandlerParams"; color = 5; fillcolor = 1; ]; central -> "createPagesFunctionHandlerParams_341" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createRequestHandler_342" [label = "createRequestHandler"; color = 5; fillcolor = 1; ]; central -> "createRequestHandler_342" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createRequestHandler_342" -> "createPagesFunctionHandlerParams_341" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_332" -> "createRequestHandler_342" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_332" -> "createPagesFunctionHandlerParams_341" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -12,11 +12,12 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nDecodePlugin\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nDecodePlugin"];
-	"turbo-stream.ts_4448" [label = "turbo-stream.ts"; ]; "turbo-stream.ts_4448" -> central [label=2; weight=2; penwidth=0.5];
-	"ThisDecode_4475" [label = "ThisDecode"; ]; "ThisDecode_4475" -> central [label=1; weight=1; penwidth=0.4];
-	"decode_4443" [label = "decode"; ]; "decode_4443" -> central [label=1; weight=1; penwidth=0.4];
-	"decode_4443" -> "ThisDecode_4475" [label=1; weight=1; penwidth=0.3; color = 3]
-	"turbo-stream.ts_4448" -> "ThisDecode_4475" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nDefineRouteFunction\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nDefineRouteFunction"];
+	"index.ts_2434" [label = "index.ts"; ]; "index.ts_2434" -> central [label=2; weight=2; penwidth=0.5];
+	"DefineRoutesFunction_2429" [label = "DefineRoutesFunction"; ]; "DefineRoutesFunction_2429" -> central [label=1; weight=1; penwidth=0.4];
+	"defineRoutes_2431" [label = "defineRoutes"; ]; "defineRoutes_2431" -> central [label=1; weight=1; penwidth=0.4];
+	"index.ts_2434" -> "DefineRoutesFunction_2429" [label=2; weight=2; penwidth=0.3; color = 3]
+	"defineRoutes_2431" -> "DefineRoutesFunction_2429" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2434" -> "defineRoutes_2431" [label=1; weight=1; penwidth=0.3; color = 3]
 }
