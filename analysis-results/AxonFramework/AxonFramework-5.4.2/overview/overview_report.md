@@ -111,8 +111,8 @@ Shows which node labels are connected by each relationship type, with count and 
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 125936 |
 | ["Git","Change","Create"] | CREATES | ["Git"] | 125936 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Delete"] | 76228 |
-| ["Git","Change","Delete"] | MODIFIES | ["Git"] | 76228 |
 | ["Git","Change","Delete"] | DELETES | ["Git"] | 76228 |
+| ["Git","Change","Delete"] | MODIFIES | ["Git"] | 76228 |
 | ["Git","Change","Rename"] | MODIFIES | ["Git"] | 29095 |
 
 [Full data](./Node_labels_and_their_relationships.csv)
