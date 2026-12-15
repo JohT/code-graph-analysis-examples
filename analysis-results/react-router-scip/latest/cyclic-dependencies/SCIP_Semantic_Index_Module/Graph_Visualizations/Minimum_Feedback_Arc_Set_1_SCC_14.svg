@@ -1,34 +1,1021 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1619pt" height="871pt" viewBox="0 0 1619 871"><g class="graph" transform="translate(4 867.2)"><title>MinimumFeedbackArcSet_Cycle_group_router_SCC_14_Rank_nr1</title><path fill="#f0f4f8" d="M-4 4v-871.2h1619.03V4z"/><text xml:space="preserve" x="805.52" y="-848.4" font-family="Arial" font-size="12" text-anchor="middle">Cycle group router (SCC 14, Rank #1) (SCC)</text><text xml:space="preserve" x="805.52" y="-834" font-family="Arial" font-size="12" text-anchor="middle">Minimum Feedback Arc Set</text><g class="node"><title>packages/react-router</title><a xlink:title="packages/react-router">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M998.46-816.4h-72.85v36h72.85z"/>
-<text xml:space="preserve" x="962.03" y="-795.1" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">react-router</text>
-</a></g><g class="node"><title>packages/react-router/lib</title><a xlink:title="packages/react-router/lib">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M1124.03-604.8h-54v36h54z"/>
-<text xml:space="preserve" x="1097.03" y="-583.5" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">lib</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M961.2-779.74c-.37 24.71 1.9 70.24 20.82 102.94 18 31.1 51.53 55.13 77.77 70.33"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m1061.49-609.53 7.02 7.94-10.44-1.83z"/><text xml:space="preserve" x="987.03" y="-692.1" font-family="Arial" font-size="9" text-anchor="middle">32</text></g><g class="node"><title>packages/react-router/lib/dom</title><a xlink:title="packages/react-router/lib/dom">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M359.03-212.4h-54v36h54z"/>
-<text xml:space="preserve" x="332.03" y="-191.1" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">dom</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib/dom</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M925.19-796.22c-99.97 3.53-374.59 15.6-460.16 43.82-45.95 15.15-93 8.21-93 56.6v394.4c0 28.23-12.57 58.12-23.62 78.94"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m351.6-220.99-7.91 7.05 1.79-10.45z"/><text xml:space="preserve" x="374.54" y="-490.5" font-family="Arial" font-size="9" text-anchor="middle">8</text></g><g class="node"><title>packages/react-router/lib/dom/ssr</title><a xlink:title="packages/react-router/lib/dom/ssr">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M323.03-320.4h-54v36h54z"/>
-<text xml:space="preserve" x="296.03" y="-299.1" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">ssr</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib/dom/ssr</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M924.93-797.77c-115.04-.68-464.18 1.08-566.9 45.37-34.26 14.77-62 19.29-62 56.6v363.87"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m299.53-332.09-3.5 10-3.5-10z"/><text xml:space="preserve" x="301.04" y="-537.3" font-family="Arial" font-size="9" text-anchor="middle">41</text></g><g class="node"><title>packages/react-router/lib/router</title><a xlink:title="packages/react-router/lib/router">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M864.03-511.2h-54v36h54z"/>
-<text xml:space="preserve" x="837.03" y="-489.9" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">router</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib/router</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M954.77-779.79c-20.84 50.55-80.97 196.42-106.29 257.82"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m851.76-520.75-7.04 7.91.57-10.58z"/><text xml:space="preserve" x="911.36" y="-638.1" font-family="Arial" font-size="9" text-anchor="middle">130</text></g><g class="node"><title>packages/react-router/lib/rsc</title><a xlink:title="packages/react-router/lib/rsc">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M1055.03-712.8h-54v36h54z"/>
-<text xml:space="preserve" x="1028.03" y="-691.5" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">rsc</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib/rsc</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M969.48-779.7c6.21 13.85 15.74 33.33 26.54 48.9 2.13 3.07 4.51 6.15 6.99 9.14"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m1005.46-724.17 3.95 9.83-9.22-5.22z"/><text xml:space="preserve" x="1001.03" y="-738.9" font-family="Arial" font-size="9" text-anchor="middle">78</text></g><g class="node"><title>packages/react-router/lib/rsc/html-stream</title><a xlink:title="packages/react-router/lib/rsc/html-stream">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M238.06-428.4H164v36h74.06z"/>
-<text xml:space="preserve" x="201.03" y="-407.1" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">html-stream</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib/rsc/html-stream</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M925-796.38c-133.28 3.87-583.72 18.72-642.97 43.98-34.32 14.63-62 19.29-62 56.6v203.6c0 17.86-4.45 37.36-9.04 52.73"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="M214.37-438.56 208-430.1l-.3-10.59z"/><text xml:space="preserve" x="222.54" y="-584.1" font-family="Arial" font-size="9" text-anchor="middle">3</text></g><g class="node"><title>packages/react-router/lib/server-runtime</title><a xlink:title="packages/react-router/lib/server-runtime">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M801.48-118.8h-86.9v36h86.9z"/>
-<text xml:space="preserve" x="758.03" y="-97.5" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">server-runtime</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib/server-runtime</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M925.18-797.01c-108.32 2.14-418.15 15.72-418.15 101.21v245c0 50.52-7.87 68.42 17 112.4 24.71 43.69 50.85 37.18 87 72 47.88 46.11 98.38 105.32 125.96 138.7"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m739.49-130.17 3.65 9.95-9.05-5.5z"/><text xml:space="preserve" x="512.04" y="-449.1" font-family="Arial" font-size="9" text-anchor="middle">58</text></g><g class="node"><title>packages/react-router/lib/server-runtime/sessions</title><a xlink:title="packages/react-router/lib/server-runtime/sessions">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M469.43-658.8h-58.8v36h58.8z"/>
-<text xml:space="preserve" x="440.03" y="-637.5" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">sessions</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib/server-runtime/sessions</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M925.02-796.03c-105.41 4.19-401.87 18.13-436.99 43.63-26.56 19.28-38.59 56.44-43.93 82.33"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m447.59-669.65-5.25 9.21-1.64-10.47z"/><text xml:space="preserve" x="490.53" y="-738.9" font-family="Arial" font-size="9" text-anchor="middle">8</text></g><g class="node"><title>packages/react-router/lib/types</title><a xlink:title="packages/react-router/lib/types">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M1183.03-212.4h-54v36h54z"/>
-<text xml:space="preserve" x="1156.03" y="-191.1" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">types</text>
-</a></g><g class="edge"><title>packages/react-router-&gt;packages/react-router/lib/types</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M987.95-779.9c6.35 3.63 13.28 7.08 20.08 9.5 103.17 36.65 487-34.88 487 74.6v394.4c0 62.32-211.36 92.31-300.29 102.17"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m1195.15-195.75-10.32-2.41 9.57-4.55z"/><text xml:space="preserve" x="1497.54" y="-490.5" font-family="Arial" font-size="9" text-anchor="middle">6</text></g><g class="node"><title>packages_react-router__index-react-server-client_ts</title><ellipse cx="1396.03" cy="-493.2" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="63.19" ry="18"/><text xml:space="preserve" x="1396.03" y="-490.8" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">index-react-server-client.ts</text></g><g class="edge"><title>packages/react-router-&gt;packages_react-router__index-react-server-client_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1001.11-773.65c2.32 1.15 4.63 2.25 6.92 3.25 25.11 11.01 32.88 9.68 59 18 125.83 40.07 167.57 27.69 282 93.6 31.38 18.07 46.14 20.98 61 54 13.91 30.88 2.26 71.23-6.5 93.66"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1001.23-773.58-3.4-6.36-7.18.69 3.41 6.36z"/></g><g class="node"><title>packages_react-router__index_ts</title><ellipse cx="1569.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="27" ry="18"/><text xml:space="preserve" x="1569.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">index.ts</text></g><g class="edge"><title>packages/react-router-&gt;packages_react-router__index_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M998.5-773.9c3.14 1.37 6.34 2.57 9.53 3.5 105.89 30.85 389.46-10.51 496 18 51.97 13.9 107 2.8 107 56.6v596c0 25.3-16.4 50.53-28.71 65.91"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m998.45-773.93-3.53-6.29-7.16.83 3.52 6.29z"/></g><g class="edge"><title>packages/react-router/lib-&gt;packages/react-router/lib/router</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M1069.52-577.61c-22.56 6.83-55.25 17-83.5 26.81-38.23 13.28-81.4 29.86-111.4 41.63"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m876.17-506.01-10.59.41 8.02-6.93z"/><text xml:space="preserve" x="991.03" y="-537.3" font-family="Arial" font-size="9" text-anchor="middle">59</text></g><g class="edge"><title>packages/react-router/lib-&gt;packages/react-router/lib/types</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M1124.78-580.58c22.39 5.11 54.04 14.41 78.25 29.78 63.28 40.17 85.7 53.85 116 122.4 25.92 58.63 41.26 89.2 8 144-28.71 47.31-91.66 70.63-132.65 81.22"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m1195.28-199.8-10.55-1.03 8.89-5.77z"/><text xml:space="preserve" x="1336.9" y="-407.7" font-family="Arial" font-size="9" text-anchor="middle">8</text></g><g class="node"><title>packages_react-router_lib__Navigator</title><ellipse cx="1218.03" cy="-302.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="28.79" ry="18"/><text xml:space="preserve" x="1218.03" y="-300" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">Navigator</text></g><g class="edge"><title>packages/react-router/lib-&gt;packages_react-router_lib__Navigator</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1136.45-569.72c9.8 4.93 19.71 11.17 27.58 18.92 13.91 13.69 13.5 20.87 19 39.6 20.25 68.89 24.73 155.17 29.86 191"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1136.59-569.66-3.79-6.14-7.12 1.14 3.79 6.13z"/></g><g class="edge"><title>packages/react-router/lib-&gt;packages_react-router_lib__Navigator</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1136.8-576.79c15.81 5.54 32.98 13.93 45.23 25.99 13.91 13.69 13.5 20.87 19 39.6 20.2 68.72 24.71 154.73 21.61 190.73"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1137.02-576.72-4.53-5.61-6.92 2.02 4.53 5.61z"/></g><g class="node"><title>packages_react-router_lib__createHref</title><ellipse cx="870.03" cy="-302.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="30.58" ry="18"/><text xml:space="preserve" x="870.03" y="-300" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">createHref</text></g><g class="edge"><title>packages/react-router/lib-&gt;packages_react-router_lib__createHref</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1056.69-580.68c-72.21 9.97-219.38 34.12-255.66 69.48-38.91 37.94-51 69.1-29 118.8 15.54 35.1 52.51 62.28 76.34 76.93"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1056.7-580.68 6.48 3.17 5.41-4.77-6.48-3.16z"/></g><g class="node"><title>packages_react-router_lib__createURL</title><ellipse cx="950.03" cy="-302.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="31.09" ry="18"/><text xml:space="preserve" x="950.03" y="-300" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">createURL</text></g><g class="edge"><title>packages/react-router/lib-&gt;packages_react-router_lib__createURL</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1091.25-555.5c-2.11 8.66-4.83 18-8.22 26.3-34.29 84.04-95.9 174.22-121.43 209.94"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1091.25-555.52 5.2-5-2.62-6.72-5.19 5z"/></g><g class="node"><title>packages_react-router_lib__context_ts</title><ellipse cx="1104.03" cy="-302.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="28.79" ry="18"/><text xml:space="preserve" x="1104.03" y="-300" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">context.ts</text></g><g class="edge"><title>packages/react-router/lib-&gt;packages_react-router_lib__context_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1135.55-566.51c5.42 4.4 10.24 9.62 13.48 15.71 10.5 19.72 69.28 14.92-14 212.4-3.28 7.78-9.01 15.01-14.66 20.86"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1135.42-566.6-2.68-6.69-7.21-.1 2.68 6.69z"/></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages/react-router/lib/dom/ssr</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M304.44-206.98c-9.68-5.57-19.49-13.28-24.91-23.42-6.77-12.64-4.32-27.99.52-41.18"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m276.7-272.64 7.21-7.76-.8 10.56z"/><text xml:space="preserve" x="302.78" y="-251.1" font-family="Arial" font-size="9" text-anchor="middle">6 refs</text><text xml:space="preserve" x="302.78" y="-240.3" font-family="Arial" font-size="9" text-anchor="middle">(4 symbols)</text></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages/react-router/lib/router</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M359.59-211.43c8.77-5.58 18.31-12.16 26.44-18.97 105.79-88.58 89.76-162.81 212-226.8 34.05-17.82 141.85-28.07 200.35-32.45"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m798.1-493.14 10.23 2.77-9.73 4.22z"/><text xml:space="preserve" x="504.85" y="-353.7" font-family="Arial" font-size="9" text-anchor="middle">31</text></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages/react-router/lib/server-runtime</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M359.44-181.65c15.7 6.76 35.78 15.43 53.59 23.25 21.61 9.48 25.75 15.35 48.5 21.6 81.14 22.31 178.62 30.4 239.08 33.33"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m700.42-106.98 9.83 3.94-10.14 3.05z"/><text xml:space="preserve" x="484.78" y="-150.3" font-family="Arial" font-size="9" text-anchor="middle">3 refs</text><text xml:space="preserve" x="484.78" y="-139.5" font-family="Arial" font-size="9" text-anchor="middle">(3 symbols)</text></g><g class="node"><title>packages_react-router_lib_dom__global_ts</title><ellipse cx="328.03" cy="-100.8" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="27" ry="18"/><text xml:space="preserve" x="328.03" y="-98.4" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">global.ts</text></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages_react-router_lib_dom__global_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M299.19-164.62c-5.6 18.1-3.36 40.33 7.33 52.91"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m299.19-164.63 6.09-3.88-1.24-7.1-6.08 3.87z"/></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages_react-router_lib_dom__global_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M311.56-163.28c-2.99 15.87-2.48 34.6 1.91 47.18"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m311.51-163.1 5.42-4.76-2.32-6.83-5.41 4.76z"/></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages_react-router_lib_dom__global_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M324.27-162.64c-1.31 14.63-1.7 31.57-.88 43.85"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m324.29-162.75 4.67-5.49-3.28-6.42-4.67 5.49z"/></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages_react-router_lib_dom__global_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M337.11-162.55c.03 14.73-1.08 31.79-3 44.07"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m337.1-162.66 3.83-6.12-4.18-5.88-3.82 6.12z"/></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages_react-router_lib_dom__global_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M349.93-162.72c1.51 15.88-.69 34.48-6.22 46.91"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m349.9-162.86 2.9-6.6-4.98-5.21-2.9 6.6z"/></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages_react-router_lib_dom__global_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M362.65-163.23c3.53 17.93-.8 39.49-12.42 51.71"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m362.63-163.31 1.93-6.95-5.67-4.45-1.93 6.95z"/></g><g class="node"><title>packages_react-router_lib_dom__WindowReactRouterContext</title><ellipse cx="440.03" cy="-100.8" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="67.02" ry="18"/><text xml:space="preserve" x="440.03" y="-98.4" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">WindowReactRouterContext</text></g><g class="edge"><title>packages/react-router/lib/dom-&gt;packages_react-router_lib_dom__WindowReactRouterContext</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M370.39-171.36c6.1 4.04 12.19 8.43 17.64 12.96 14.48 12.02 28.78 27.97 38.71 39.87"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m370.59-171.24-2.93-6.59-7.21.17 2.93 6.59z"/></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages/react-router/lib/dom</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M318.06-283.74c4.81 5.05 9.27 10.94 11.97 17.34 5.57 13.18 6.5 29 5.85 42.35"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m339.38-223.81-4.3 9.68-2.68-10.25z"/><text xml:space="preserve" x="338.56" y="-245.7" font-family="Arial" font-size="9" text-anchor="middle">8</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages/react-router/lib/router</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M323.66-318.41c28.65-16.24 73.97-43.89 108.37-73.99 28.65-25.06 22.22-47.26 56-64.8 53.25-27.65 231.31-33.47 310.49-34.69"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m798.35-495.38 10.05 3.36-9.96 3.64z"/><text xml:space="preserve" x="466.03" y="-407.7" font-family="Arial" font-size="9" text-anchor="middle">239</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages/react-router/lib/server-runtime</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M323.5-299.45c34.75 3.27 95.79 11.76 143.53 33.05 87.1 38.83 85.96 86.45 171 129.6 19.52 9.9 42.27 17.43 62.69 22.92"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m701.58-117.27 8.83 5.86-10.55.93z"/><text xml:space="preserve" x="605.81" y="-197.1" font-family="Arial" font-size="9" text-anchor="middle">32 refs</text><text xml:space="preserve" x="605.81" y="-186.3" font-family="Arial" font-size="9" text-anchor="middle">(32 symbols)</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages/react-router/lib/types</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M323.75-300.59c85.39 2.7 343.52 12.5 424.28 34.19 35.71 9.59 39.43 25.92 75 36 103.72 29.39 231.93 34.57 294.71 35.19"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m1117.64-198.71 9.98 3.56-10.02 3.44z"/><text xml:space="preserve" x="825.53" y="-245.7" font-family="Arial" font-size="9" text-anchor="middle">6</text></g><g class="node"><title>packages_react-router_lib_dom_ssr__AssetsManifest</title><ellipse cx="355.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="40.26" ry="18"/><text xml:space="preserve" x="355.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">AssetsManifest</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages_react-router_lib_dom_ssr__AssetsManifest</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M273.4-272.35c-.92 1.95-1.72 3.94-2.37 5.95-29.04 90.62-27.73 134.55 27 212.4 7.02 9.97 17.86 17.66 28.22 23.25"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m273.47-272.46 6.52-3.1-.35-7.2-6.52 3.09z"/></g><g class="node"><title>packages_react-router_lib_dom_ssr__RouteModules</title><ellipse cx="258.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="38.74" ry="18"/><text xml:space="preserve" x="258.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">RouteModules</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages_react-router_lib_dom_ssr__RouteModules</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M257.03-285.48c-7.6 4.95-14.57 11.24-19 19.08-46.4 82.21-24.23 121.16 0 212.4 1.73 6.49 4.97 13.04 8.35 18.68"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m256.95-285.44 7.19.57 3.29-6.42-7.19-.57z"/></g><g class="node"><title>packages_react-router_lib_dom_ssr__entry_ts</title><ellipse cx="174.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="27" ry="18"/><text xml:space="preserve" x="174.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">entry.ts</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages_react-router_lib_dom_ssr__entry_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M256.27-292.16c-14.38 5.26-29.46 13.38-39.24 25.76-55.38 70.14-49.64 186.59-45.15 230.21"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m256.1-292.11 6.94 1.98 4.5-5.63-6.94-1.99z"/></g><g class="node"><title>packages_react-router_lib_dom_ssr__routeModules_ts</title><ellipse cx="456.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="41.79" ry="18"/><text xml:space="preserve" x="456.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">routeModules.ts</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages_react-router_lib_dom_ssr__routeModules_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M334.01-276.13c3.87 3.11 7.62 6.38 11.02 9.73 51.13 50.25 36.22 90.05 96 129.6 28.59 18.91 53.78-8.92 75 18 9.91 12.56 6.13 21.22 0 36-4.33 10.45-10.17 9.83-18 18-9.4 9.82-19.72 21.07-27.78 29.96"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m334.11-276.05-2.37-6.81-7.2-.42 2.38 6.81z"/></g><g class="node"><title>packages_react-router_lib_dom_ssr__escapeAttribute</title><ellipse cx="41.03" cy="-194.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="41.03" ry="18"/><text xml:space="preserve" x="41.03" y="-192" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">escapeAttribute</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages_react-router_lib_dom_ssr__escapeAttribute</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M255.56-296.37c-45.29 6.58-114.99 18.61-138.53 29.97-27.71 13.37-53.98 37.76-67.59 54.17"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m255.52-296.37 6.5 3.13 5.38-4.8-6.5-3.13z"/></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages_react-router_lib_dom_ssr__escapeAttribute</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M255.39-294.27c-40.44 6.85-99.14 17.64-120.36 27.87-28.74 13.87-55.95 39.6-73.98 55.99"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m255.42-294.27 6.58 2.95 5.26-4.93-6.58-2.96z"/></g><g class="node"><title>packages_react-router_lib_dom_ssr__markup_ts</title><ellipse cx="129.03" cy="-194.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="29.3" ry="18"/><text xml:space="preserve" x="129.03" y="-192" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">markup.ts</text></g><g class="edge"><title>packages/react-router/lib/dom/ssr-&gt;packages_react-router_lib_dom_ssr__markup_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M255.77-297.03c-25.2 4.4-57.22 13.17-80.74 30.63-9.96 7.4-26.82 35.97-37.12 54.54"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m255.68-297.01 6.54 3.04 5.32-4.86-6.54-3.05z"/></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages/react-router/lib</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M864.75-497.78c32.3-4.73 86.9-14.53 131.28-31.42 6.59-2.51 36.29-19.26 61.79-33.9"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m1055.82-565.98 10.41-1.96-6.92 8.02z"/><text xml:space="preserve" x="1057.22" y="-542.7" font-family="Arial" font-size="9" text-anchor="middle">6 refs</text><text xml:space="preserve" x="1057.22" y="-531.9" font-family="Arial" font-size="9" text-anchor="middle">(5 symbols)</text></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages/react-router/lib/rsc/html-stream</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M809.72-490.59c-63.39 3.91-225.35 15-359.7 33.39-70.24 9.62-150.81 25.3-200.81 35.58"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m249.94-418.2-10.5-1.4 9.08-5.45z"/><text xml:space="preserve" x="455.03" y="-449.1" font-family="Arial" font-size="9" text-anchor="middle">14</text></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages/react-router/lib/server-runtime</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M810.74-474.56c-14.37 11.3-30.81 27.35-38.71 46.16-6.19 14.75-.25 20 0 36 1.15 72.01 9.01 90.15 4 162-2.34 33.62-8.08 71.83-12.46 97.8"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m767.05-132.18-5.15 9.26-1.75-10.45z"/><text xml:space="preserve" x="800.81" y="-305.1" font-family="Arial" font-size="9" text-anchor="middle">4 refs</text><text xml:space="preserve" x="800.81" y="-294.3" font-family="Arial" font-size="9" text-anchor="middle">(3 symbols)</text></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages/react-router/lib/types</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M864.57-492.55c43.64.44 130.5 5.44 196.46 35.35 52.24 23.69 74.72 30.83 99 82.8 22.96 49.13 12.77 114.42 3.95 151.04"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m1167.45-222.82-5.86 8.82-.92-10.55z"/><text xml:space="preserve" x="1175.92" y="-353.7" font-family="Arial" font-size="9" text-anchor="middle">41</text></g><g class="node"><title>packages_react-router_lib_router__getNavigatorCurrentUrl</title><ellipse cx="837.03" cy="-410.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="56.32" ry="18"/><text xml:space="preserve" x="837.03" y="-408" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">getNavigatorCurrentUrl</text></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages_react-router_lib_router__getNavigatorCurrentUrl</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M823.9-461.69c-.85 11.29-.22 23.69 1.9 33.35"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m823.9-461.71 4.78-5.4-3.15-6.49-4.78 5.41z"/></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages_react-router_lib_router__getNavigatorCurrentUrl</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M837.03-461.42v32.8"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m837.03-461.59 4-6-4-6-4 6z"/></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages_react-router_lib_router__getNavigatorCurrentUrl</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M850.17-461.69c.85 11.29.21 23.69-1.91 33.35"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m850.16-461.71 3.15-6.48-4.77-5.41-3.15 6.49z"/></g><g class="node"><title>packages_react-router_lib_router__navigation_ts</title><ellipse cx="946.03" cy="-410.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="34.92" ry="18"/><text xml:space="preserve" x="946.03" y="-408" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">navigation.ts</text></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages_react-router_lib_router__navigation_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M865.28-466.57c18.1 14.04 41.17 30.84 58.11 42.18"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m865.28-466.57-2.24-6.85-7.18-.58 2.23 6.86z"/></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages_react-router_lib_router__navigation_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M875.48-468.31c19.11 13.49 41.03 29.94 55.42 41.68"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m875.38-468.38-2.64-6.71-7.21-.14 2.64 6.71z"/></g><g class="node"><title>packages_react-router_lib_router__instrumentHandler</title><ellipse cx="605.03" cy="-356.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="46.63" ry="18"/><text xml:space="preserve" x="605.03" y="-354" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">instrumentHandler</text></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages_react-router_lib_router__instrumentHandler</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M796.4-491.68c-58.32 1.67-161.49 8.34-186.37 34.48-20.93 21.99-15.58 60.55-10.1 82.75"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m796.42-491.68 6.09 3.86 5.9-4.14-6.09-3.86z"/></g><g class="node"><title>packages_react-router_lib_router__instrumentation_ts</title><ellipse cx="882.03" cy="-248.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="45.36" ry="18"/><text xml:space="preserve" x="882.03" y="-246" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">instrumentation.ts</text></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages_react-router_lib_router__instrumentation_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M796.43-488.19c-38.54 5.04-92 15-104.4 30.99-2.94 3.79-1.58 6.27 0 10.8 30.37 86.88 61.37 99.58 129 162 9.12 8.41 20.43 16.28 30.96 22.41"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m796.36-488.18 6.44 3.24 5.47-4.69-6.44-3.25z"/></g><g class="edge"><title>packages/react-router/lib/router-&gt;packages_react-router_lib_router__instrumentation_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M796.58-486.15c-33 5.49-75.65 14.89-86.55 28.95-2.94 3.79-1.58 6.27 0 10.8 30.37 86.88 61.37 99.58 129 162 7.6 7.01 16.72 13.64 24.73 19.2"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m796.65-486.16 6.55 3.02 5.3-4.89-6.55-3.01z"/></g><g class="edge"><title>packages/react-router/lib/rsc-&gt;packages/react-router</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M1023.18-713.51c-3.66-11.62-9.38-26.84-17.15-38.89-4.07-6.31-9.12-12.48-14.34-18.13"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m989.48-767.78-4.53-9.57 9.52 4.66z"/><text xml:space="preserve" x="1039.86" y="-744.3" font-family="Arial" font-size="9" text-anchor="middle">1 refs</text><text xml:space="preserve" x="1039.86" y="-733.5" font-family="Arial" font-size="9" text-anchor="middle">(1 symbols)</text></g><g class="edge"><title>packages/react-router/lib/rsc-&gt;packages/react-router/lib</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M1039.43-676.3c10.93 16.81 27.6 42.41 40.2 61.77"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m1082.52-616.51 2.52 10.29-8.38-6.47z"/><text xml:space="preserve" x="1077.75" y="-638.1" font-family="Arial" font-size="9" text-anchor="middle">11</text></g><g class="edge"><title>packages/react-router/lib/rsc-&gt;packages/react-router/lib/dom/ssr</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M1000.35-678.41c-1.44.58-2.89 1.13-4.32 1.61-46.51 15.72-61.51 5.52-109 18-235.73 61.94-336.49 30.43-510 201.6-19.37 19.12-51.66 87.65-69.04 126.47"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m311.39-329.77-7.25 7.71.86-10.56z"/><text xml:space="preserve" x="440.59" y="-490.5" font-family="Arial" font-size="9" text-anchor="middle">27</text></g><g class="edge"><title>packages/react-router/lib/rsc-&gt;packages/react-router/lib/router</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M1011.08-676.09c-33.91 35.44-110.21 115.18-149.56 156.3"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m864.12-517.44-9.44 4.8 4.38-9.64z"/><text xml:space="preserve" x="949.58" y="-584.1" font-family="Arial" font-size="9" text-anchor="middle">168</text></g><g class="edge"><title>packages/react-router/lib/rsc-&gt;packages/react-router/lib/server-runtime</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M1055.61-689.32c70.06 12.17 249.42 48.48 249.42 101.52v137c0 37.61-6.57 137.8-31 166.4-46.55 54.52-235.43 87.05-304 108-30.72 9.39-40.61 5.03-70 18-16.03 7.08-17.18 14.05-33 21.6-17.16 8.19-36.72 15.15-54.49 20.65"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m813.63-112.83-10.58-.47 8.57-6.23z"/><text xml:space="preserve" x="1309.44" y="-407.7" font-family="Arial" font-size="9" text-anchor="middle">10</text></g><g class="node"><title>packages_react-router_lib_rsc__server_rsc_ts</title><ellipse cx="1367.03" cy="-586.8" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="34.14" ry="18"/><text xml:space="preserve" x="1367.03" y="-584.4" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">server.rsc.ts</text></g><g class="edge"><title>packages/react-router/lib/rsc-&gt;packages_react-router_lib_rsc__server_rsc_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1068.55-693.02c69.83 2 209.36 9.12 250.48 34.22 20.45 12.48 34.16 37.34 41.53 54.08"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1068.64-693.02-5.9-4.15-6.1 3.84 5.89 4.15z"/></g><g class="edge"><title>packages/react-router/lib/rsc/html-stream-&gt;packages/react-router/lib/dom/ssr</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M206.25-391.93c5.34 15.52 14.9 38.08 29.28 53.53 5.96 6.41 13.38 11.99 20.94 16.7"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m258.02-324.85 7 7.96-10.43-1.86z"/><text xml:space="preserve" x="258.78" y="-359.1" font-family="Arial" font-size="9" text-anchor="middle">3 refs</text><text xml:space="preserve" x="258.78" y="-348.3" font-family="Arial" font-size="9" text-anchor="middle">(3 symbols)</text></g><g class="node"><title>packages_react-router_lib_rsc_html-stream__server_ts</title><ellipse cx="147.03" cy="-302.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="27" ry="18"/><text xml:space="preserve" x="147.03" y="-300" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">server.ts</text></g><g class="edge"><title>packages/react-router/lib/rsc/html-stream-&gt;packages_react-router_lib_rsc_html-stream__server_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M180.21-380.48c-10.9 19.19-23.09 43.73-29.56 59.9"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m180.3-380.63 6.5-3.13-.4-7.2-6.49 3.13z"/></g><g class="edge"><title>packages/react-router/lib/rsc/html-stream-&gt;packages_react-router_lib_rsc_html-stream__server_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M192.06-379.76c-9.02 19.92-22.38 45.34-32.43 61.24"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m192.11-379.88 6.05-3.93-1.31-7.09-6.04 3.93z"/></g><g class="node"><title>packages_react-router_lib_rsc_html-stream__writeChunk</title><ellipse cx="52.03" cy="-302.4" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="32.11" ry="18"/><text xml:space="preserve" x="52.03" y="-300" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">writeChunk</text></g><g class="edge"><title>packages/react-router/lib/rsc/html-stream-&gt;packages_react-router_lib_rsc_html-stream__writeChunk</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M165.4-384.05c-29.5 20.99-70.29 50.01-94.05 66.91"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m165.43-384.07 7.21-.22 2.57-6.74-7.21.22z"/></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages/react-router/lib</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M794.05-119.46c23.09-11.26 53.73-26.1 80.98-38.94 69.45-32.72 89.23-35.95 157-72 27.12-14.43 29.93-26.1 59-36 34.92-11.89 140.38 9.46 165-18 40.46-45.11-85.66-211.04-137.66-275.53"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m1115.81-557.54-3.59-9.97 9.02 5.56z"/><text xml:space="preserve" x="1260.91" y="-353.7" font-family="Arial" font-size="9" text-anchor="middle">6</text></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages/react-router/lib/dom/ssr</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M713.91-104.86c-41.35-3.94-104.35-12.73-155.88-31.94-32.05-11.95-42.12-15.11-66.01-39.6-32.1-32.91-14.28-62.32-50.99-90-30.84-23.26-74.98-31.3-106.44-33.95"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m334.41-296.86-9.73-4.17 10.21-2.81z"/><text xml:space="preserve" x="497.03" y="-191.7" font-family="Arial" font-size="9" text-anchor="middle">79</text></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages/react-router/lib/router</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M752.3-119.28c-8.14-23.04-24.74-64.05-48.27-93.12-8.16-10.09-17.31-6.33-23-18-2.85-5.85-1.93-80.57-.01-90 13.15-64.72 8.73-92.84 58.01-136.8 18.96-16.9 31.73-9.95 60.07-18.29"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m797.74-478.72 10.59.11-8.35 6.52z"/><text xml:space="preserve" x="688.52" y="-299.7" font-family="Arial" font-size="9" text-anchor="middle">317</text></g><g class="node"><title>packages/react-router/vendor/turbo-stream-v2</title><a xlink:title="packages/react-router/vendor/turbo-stream-v2">
-<path fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" d="M983.85-36h-93.63V0h93.63z"/>
-<text xml:space="preserve" x="937.03" y="-14.7" fill="#1a1a1a" font-family="Arial" font-size="11" text-anchor="middle">turbo-stream-v2</text>
-</a></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages/react-router/vendor/turbo-stream-v2</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M797.32-82.07c26.69 12.05 62.2 28.08 90.74 40.97"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m889.2-44.43 7.68 7.3-10.56-.92z"/><text xml:space="preserve" x="860.75" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">4</text></g><g class="node"><title>packages_react-router_lib_server-runtime__ServerHandoff</title><ellipse cx="555.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="38.74" ry="18"/><text xml:space="preserve" x="555.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">ServerHandoff</text></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__ServerHandoff</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M700.81-93.73c-30.65 4.98-68.16 13.77-98.78 28.93-14.86 7.35-29.28 19.3-38.53 29.15"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m700.98-93.76 6.53 3.07 5.34-4.85-6.53-3.06z"/></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__ServerHandoff</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M701.03-90.79c-25.63 5.27-55.67 13.45-81 25.99-16.09 7.97-31.68 21.32-43.87 31.56"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m701.14-90.82 6.65 2.8 5.14-5.07-6.65-2.79z"/></g><g class="node"><title>packages_react-router_lib_server-runtime__serverHandoff_ts</title><ellipse cx="655.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="42.81" ry="18"/><text xml:space="preserve" x="655.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">serverHandoff.ts</text></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__serverHandoff_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M725.47-74.25a96033 96033 0 0 0-51 40.01"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m725.14-73.99 7.19-.56 2.25-6.85-7.19.56z"/></g><g class="node"><title>packages_react-router_lib_server-runtime__RequestHandler</title><ellipse cx="758.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="42.31" ry="18"/><text xml:space="preserve" x="758.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">RequestHandler</text></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__RequestHandler</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M751.47-69.29c-.43 11.29-.11 23.69.95 33.35"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m751.46-69.22 4.4-5.71-3.58-6.26-4.4 5.71z"/></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__RequestHandler</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M764.6-69.29c.43 11.29.11 23.69-.95 33.35"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m764.61-69.22 3.58-6.26-4.4-5.71-3.59 6.26z"/></g><g class="node"><title>packages_react-router_lib_server-runtime__server_ts</title><ellipse cx="845.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="27" ry="18"/><text xml:space="preserve" x="845.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">server.ts</text></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__server_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M786.45-73.41c14.49 13.46 31.54 29.3 43.5 40.4"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m786.5-73.37-1.68-7.01-7.12-1.15 1.68 7.01z"/></g><g class="node"><title>packages_react-router_lib_server-runtime__Serializable</title><ellipse cx="1127.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="32.87" ry="18"/><text xml:space="preserve" x="1127.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">Serializable</text></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__Serializable</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M815.17-91.05c64.29 9.97 171.18 28.42 260.86 55.05 7.54 2.24 15.6 5.32 23.16 8.25"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m815.05-91.07-5.32-4.86-6.54 3.04 5.33 4.86z"/></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__Serializable</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M814.87-93.01C882.54-83.6 998.12-64.48 1094.03-36c3.92 1.16 7.99 2.56 11.89 4.04"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m814.96-92.99-5.4-4.78-6.49 3.16 5.41 4.77z"/></g><g class="node"><title>packages_react-router_lib_server-runtime__single-fetch_ts</title><ellipse cx="1039.03" cy="-18" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="37.46" ry="18"/><text xml:space="preserve" x="1039.03" y="-15.6" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">single-fetch.ts</text></g><g class="edge"><title>packages/react-router/lib/server-runtime-&gt;packages_react-router_lib_server-runtime__single-fetch_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M814.69-85.92C862.55-73.84 932.73-55.29 993.03-36c5.68 1.82 11.69 3.91 17.43 5.99"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m814.81-85.89-4.85-5.34-6.79 2.42 4.84 5.34z"/></g><g class="edge"><title>packages/react-router/lib/server-runtime/sessions-&gt;packages/react-router/lib/server-runtime</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M432.67-622.25c-16.43 42.03-51.87 150.86-14.65 229.85 53.56 113.67 138.65 82.58 218.01 180 24.01 29.47 12.03 49.86 40 75.6 8.03 7.39 17.86 13.36 27.88 18.14"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m705.21-121.91 7.76 7.21-10.56-.8z"/><text xml:space="preserve" x="423.03" y="-407.7" font-family="Arial" font-size="9" text-anchor="middle">43</text></g><g class="edge"><title>packages/react-router/lib/types-&gt;packages/react-router</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M1183.77-197.02c62-3.91 210.01-14.92 256.26-33.38 49.29-19.67 96-17.93 96-71v-394.4c0-41.76-35.67-42.55-75-56.6-94.87-33.89-356.32 10.35-453-18-3.07-.9-6.15-2.05-9.19-3.37"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m997.5-770.53-7.33-7.65 10.5 1.42z"/><text xml:space="preserve" x="1559.29" y="-495.9" font-family="Arial" font-size="9" text-anchor="middle">1 refs</text><text xml:space="preserve" x="1559.29" y="-485.1" font-family="Arial" font-size="9" text-anchor="middle">(1 symbols)</text></g><g class="edge"><title>packages/react-router/lib/types-&gt;packages/react-router/lib/dom/ssr</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M1128.36-195.37c-71.79-.38-269.67-4.38-430.83-35.03-53.24-10.13-63.51-24.65-116.5-36-85.87-18.39-188.52-28.04-244.19-32.28"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m336.91-295.16-9.72-4.22 10.23-2.76z"/><text xml:space="preserve" x="720.78" y="-251.1" font-family="Arial" font-size="9" text-anchor="middle">9 refs</text><text xml:space="preserve" x="720.78" y="-240.3" font-family="Arial" font-size="9" text-anchor="middle">(8 symbols)</text></g><g class="edge"><title>packages/react-router/lib/types-&gt;packages/react-router/lib/router</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M1133.46-213.09c-19.97-16.62-48.74-43.1-67.43-71.31-14.26-21.54-14.39-29.16-21.51-54-14.78-51.58 16.32-80.73-21.49-118.8-19.86-20-96.64-28.91-145.12-32.62"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m877.96-486.3-9.73-4.2 10.22-2.79z"/><text xml:space="preserve" x="1070.28" y="-359.1" font-family="Arial" font-size="9" text-anchor="middle">23 refs</text><text xml:space="preserve" x="1070.28" y="-348.3" font-family="Arial" font-size="9" text-anchor="middle">(20 symbols)</text></g><g class="edge"><title>packages/react-router/lib/types-&gt;packages/react-router/lib/server-runtime</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" stroke-width="2.5" d="M1128.54-184.29c-7.9 2.59-16.53 5.38-24.51 7.89-58.02 18.25-71.74 25.88-131 39.6-52.86 12.24-114 21.75-157.53 27.75"/><path fill="#e91e63" stroke="#e91e63" stroke-width="2.5" d="m816.14-105.61-10.38-2.12 9.44-4.81z"/><text xml:space="preserve" x="1070.97" y="-150.3" font-family="Arial" font-size="9" text-anchor="middle">3 refs</text><text xml:space="preserve" x="1070.97" y="-139.5" font-family="Arial" font-size="9" text-anchor="middle">(3 symbols)</text></g><g class="node"><title>packages_react-router_lib_types__internal_ts</title><ellipse cx="1467.03" cy="-100.8" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="29.05" ry="18"/><text xml:space="preserve" x="1467.03" y="-98.4" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">internal.ts</text></g><g class="edge"><title>packages/react-router/lib/types-&gt;packages_react-router_lib_types__internal_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1196.12-181.59c64.84 19.09 190.93 56.23 245.13 72.2"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1196.18-181.58-4.62-5.53-6.89 2.14 4.63 5.54z"/></g><g class="node"><title>packages_react-router_lib_types__Serialize</title><ellipse cx="1199.03" cy="-100.8" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="27" ry="18"/><text xml:space="preserve" x="1199.03" y="-98.4" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">Serialize</text></g><g class="edge"><title>packages/react-router/lib/types-&gt;packages_react-router_lib_types__Serialize</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1169.91-163.83c7.11 15.14 15.49 33 21.44 45.65"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1169.88-163.9 1.07-7.13-6.17-3.73-1.07 7.13z"/></g><g class="node"><title>packages_react-router_lib_types__route-data_ts</title><ellipse cx="1119.03" cy="-100.8" fill="#e8f4f8" stroke="#01579b" stroke-width=".7" rx="34.91" ry="18"/><text xml:space="preserve" x="1119.03" y="-98.4" fill="#1a1a1a" font-family="Arial" font-size="8" text-anchor="middle">route-data.ts</text></g><g class="edge"><title>packages/react-router/lib/types-&gt;packages_react-router_lib_types__route-data_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1137.84-164.07c-6.75 14.83-13.5 32.31-17.24 44.97"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1137.78-163.95 6.2-3.67-1.01-7.14-6.2 3.67z"/></g><g class="edge"><title>packages/react-router/lib/types-&gt;packages_react-router_lib_types__route-data_ts</title><path fill="none" stroke="#8e24aa" stroke-dasharray="1,5" stroke-width="1.2" d="M1150.26-163.3c-5.39 15.15-12.93 32.9-19.45 45.43"/><path fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" d="m1150.26-163.31 5.68-4.45-1.92-6.95-5.68 4.45z"/></g><g class="edge"><title>packages/react-router/vendor/turbo-stream-v2-&gt;packages/react-router/lib/router</title><path fill="none" stroke="#b0bec5" stroke-width=".7" d="M947.23-36.73c33.73-61.24 134.51-266.95 42.8-391.67-26.96-36.67-78.99-52.38-114.84-59.03"/><path fill="#b0bec5" stroke="#b0bec5" stroke-width=".7" d="m874.95-483.92-9.27-5.12 10.44-1.79z"/><text xml:space="preserve" x="1028.03" y="-245.7" font-family="Arial" font-size="9" text-anchor="middle">6</text></g><g class="edge"><title>packages_react-router_lib_dom__global_ts-&gt;packages_react-router_lib_dom_ssr__AssetsManifest</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M333.63-83.06c3.77 11.3 8.82 26.41 13.07 39.12"/><path fill="#e91e63" stroke="#e91e63" d="m348.98-44.85-.11 7.42-4.54-5.87z"/><text xml:space="preserve" x="349.15" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_dom__global_ts-&gt;packages_react-router_lib_dom_ssr__RouteModules</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M315.19-84.98c-10.61 12.25-25.83 29.82-37.9 43.76"/><path fill="#e91e63" stroke="#e91e63" d="m279.42-39.94-6.44 3.68 2.73-6.89z"/><text xml:space="preserve" x="303.23" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_dom__global_ts-&gt;packages_react-router_lib_dom_ssr__entry_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M307.26-88.9c-27.24 14.29-75.15 39.43-105.48 55.34"/><path fill="#e91e63" stroke="#e91e63" d="m203.15-31.51-7.34 1.08 5.06-5.42z"/><text xml:space="preserve" x="266.26" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_dom__global_ts-&gt;packages_react-router_lib_dom_ssr__routeModules_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M346.92-87.88c21.01 13.27 55.23 34.87 79.74 50.34"/><path fill="#e91e63" stroke="#e91e63" d="m427.73-39.77 4.61 5.81-7.23-1.66z"/><text xml:space="preserve" x="405.7" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_dom__global_ts-&gt;packages_react-router_lib_server-runtime__ServerHandoff</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M349.16-89.29c4.84 2.26 9.99 4.55 14.87 6.49 31.07 12.36 111.35 36.02 143 46.8 3.3 1.12 6.71 2.3 10.14 3.49"/><path fill="#e91e63" stroke="#e91e63" d="m517.89-34.85 5.8 4.63-7.42-.01z"/><text xml:space="preserve" x="454.67" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_dom__global_ts-&gt;packages_react-router_lib_server-runtime__serverHandoff_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M348.5-88.64c4.96 2.28 10.33 4.41 15.53 5.84 82.23 22.54 108.64-4.06 191 18 23.94 6.41 49.31 18.09 68.5 28.05"/><path fill="#e91e63" stroke="#e91e63" d="m624.45-39.03 5.04 5.43-7.33-1.1z"/><text xml:space="preserve" x="592.39" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_dom__WindowReactRouterContext-&gt;packages_react-router_lib_server-runtime__ServerHandoff</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M487.85-88.16c14.74 5.32 30.22 12.85 42.18 23.36 6.64 5.83 11.84 13.86 15.75 21.58"/><path fill="#e91e63" stroke="#e91e63" d="m547.9-44.47.72 7.38-5.16-5.32z"/><text xml:space="preserve" x="545.32" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_router__getNavigatorCurrentUrl-&gt;packages_react-router_lib__Navigator</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M863.04-394.27c10.56 6.15 22.86 13.34 33.99 19.87 27.15 15.93 31.07 26.24 61 36 78.12 25.49 102.87 5.01 184 18 13.69 2.19 28.61 5.36 41.57 8.36"/><path fill="#e91e63" stroke="#e91e63" d="m1184.09-314.44 6.24 3.99-7.37.78z"/><text xml:space="preserve" x="964.03" y="-353.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_router__getNavigatorCurrentUrl-&gt;packages_react-router_lib__createHref</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M836.96-392.22c.46 14.73 2.39 36.28 9.07 53.82 1.63 4.3 3.9 8.59 6.4 12.62"/><path fill="#e91e63" stroke="#e91e63" d="m854.35-327.31 1.88 7.18-5.94-4.44z"/><text xml:space="preserve" x="852.03" y="-353.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_router__getNavigatorCurrentUrl-&gt;packages_react-router_lib__createURL</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M847.06-392.64c11.14 18.23 28.75 45.91 37.97 54.24 9.5 8.59 21.49 15.81 32.58 21.42"/><path fill="#e91e63" stroke="#e91e63" d="m918.5-319.27 5.23 5.25-7.37-.84z"/><text xml:space="preserve" x="891.03" y="-353.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_router__navigation_ts-&gt;packages_react-router_lib__Navigator</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M980.09-405.82c32.12 4.33 81 13.4 119.94 31.42 24.2 11.2 25.32 21.98 48 36 12.54 7.75 27.02 15.22 39.55 21.25"/><path fill="#e91e63" stroke="#e91e63" d="m1188.45-319.45 5.27 5.21-7.37-.78z"/><text xml:space="preserve" x="1154.03" y="-353.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_router__navigation_ts-&gt;packages_react-router_lib__context_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M957.73-393.31c12.24 15.85 32.78 39.81 55.3 54.91 17.31 11.61 39.02 20.15 56.9 25.89"/><path fill="#e91e63" stroke="#e91e63" d="m1070.43-314.92 5.97 4.4-7.42.28z"/><text xml:space="preserve" x="1019.03" y="-353.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_router__instrumentHandler-&gt;packages_react-router_lib_server-runtime__RequestHandler</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M588.92-339.68c-30.4 31.65-90.55 105.02-59.89 163.28 39.93 75.89 134.82 122.28 189.09 143.55"/><path fill="#e91e63" stroke="#e91e63" d="m718.75-35.24 5.66 4.8-7.41-.22z"/><text xml:space="preserve" x="535.03" y="-191.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_router__instrumentation_ts-&gt;packages_react-router_lib_server-runtime__RequestHandler</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M876.3-230.31c-10.68 30.76-35.39 96.93-66.27 147.51-8.98 14.72-21.05 29.73-31.3 41.5"/><path fill="#e91e63" stroke="#e91e63" d="m780.74-39.87-6.48 3.61 2.81-6.86z"/><text xml:space="preserve" x="853.48" y="-144.9" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_router__instrumentation_ts-&gt;packages_react-router_lib_server-runtime__server_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M910.8-234.23c8.67 5.47 17.21 12.7 22.23 21.83 27.82 50.53 22.38 79.96-7 129.6-12.55 21.22-35.04 38.07-53.14 49.11"/><path fill="#e91e63" stroke="#e91e63" d="m874.52-31.81-7.27 1.44 4.79-5.66z"/><text xml:space="preserve" x="957.24" y="-144.9" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_rsc__server_rsc_ts-&gt;packages_react-router__index-react-server-client_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="m1372.35-569 15.82 49.95"/><path fill="#e91e63" stroke="#e91e63" d="m1390.42-520.06-.23 7.41-4.45-5.93z"/><text xml:space="preserve" x="1390.13" y="-537.3" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_rsc_html-stream__server_ts-&gt;packages_react-router_lib_dom_ssr__escapeAttribute</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M123.62-293.57c-25.12 8.59-62.03 21.87-66.59 27.17-10.75 12.49-14.7 30.68-15.99 45.52"/><path fill="#e91e63" stroke="#e91e63" d="m43.5-220.96-2.85 6.85-2.04-7.13z"/><text xml:space="preserve" x="63.03" y="-245.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_rsc_html-stream__server_ts-&gt;packages_react-router_lib_dom_ssr__markup_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M140.44-284.9c-2.05 5.77-4.12 12.34-5.41 18.5-3.14 14.9-4.64 31.87-5.36 45.49"/><path fill="#e91e63" stroke="#e91e63" d="m132.12-220.9-2.75 6.89-2.14-7.1z"/><text xml:space="preserve" x="141.03" y="-245.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_rsc_html-stream__writeChunk-&gt;packages_react-router_lib_dom_ssr__escapeAttribute</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M35.6-286.95c-5.4 5.78-10.74 12.89-13.57 20.55-5.55 15.01-3.94 20.49 0 36 .94 3.72 2.37 7.47 4.03 11.07"/><path fill="#e91e63" stroke="#e91e63" d="m28.23-220.48 1.03 7.35-5.39-5.1z"/><text xml:space="preserve" x="28.03" y="-245.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_types__internal_ts-&gt;packages_react-router__index_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1484.34-86.09c16.9 13.39 42.75 33.87 61.45 48.68"/><path fill="#e91e63" stroke="#e91e63" d="m1547.17-39.44 3.97 6.26-7.01-2.42z"/><text xml:space="preserve" x="1530.14" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_types__Serialize-&gt;packages_react-router_lib_server-runtime__Serializable</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1185.83-84.98c-11.06 12.41-26.98 30.28-39.47 44.29"/><path fill="#e91e63" stroke="#e91e63" d="m1148.38-39.28-6.48 3.6 2.83-6.86z"/><text xml:space="preserve" x="1173.35" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_types__route-data_ts-&gt;packages_react-router_lib_server-runtime__Serializable</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1120.73-82.66c1.1 11.14 2.56 25.86 3.8 38.34"/><path fill="#e91e63" stroke="#e91e63" d="m1126.94-44.82-1.75 7.2-3.13-6.72z"/><text xml:space="preserve" x="1129.51" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="edge"><title>packages_react-router_lib_types__route-data_ts-&gt;packages_react-router_lib_server-runtime__single-fetch_ts</title><path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1103.99-84.6c-12.36 12.48-30.01 30.3-43.79 44.22"/><path fill="#e91e63" stroke="#e91e63" d="m1062.29-39.01-6.67 3.25 3.19-6.69z"/><text xml:space="preserve" x="1089.83" y="-56.7" font-family="Arial" font-size="9" text-anchor="middle">cut</text></g><g class="node"><title>__legend__</title><path fill="#f3e5f5" stroke="#8e24aa" d="M1219.29-826.4h-202.51v56h208.51v-50z"/><path fill="none" stroke="#8e24aa" d="M1219.29-826.4v6M1225.29-820.4h-6"/><text xml:space="preserve" x="1024.78" y="-815.2" fill="#424242" font-family="Arial" font-size="8">Legend:</text><text xml:space="preserve" x="1024.78" y="-805.6" fill="#424242" font-family="Arial" font-size="8"> �box �──────────▶ �box �������keep (DAG edge)</text><text xml:space="preserve" x="1024.78" y="-796" fill="#424242" font-family="Arial" font-size="8"> �box �- - - - - ▶ �box �������cut (feedback arc)</text><text xml:space="preserve" x="1024.78" y="-786.4" fill="#424242" font-family="Arial" font-size="8"> �box �♦- - - - - ��ellipse ���module contains symbol</text><text xml:space="preserve" x="1024.78" y="-776.8" fill="#424242" font-family="Arial" font-size="8"> �ellipse �- - ▶ �ellipse ���cut this symbol dependency</text></g></g></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 16.1.2 (0)
+ -->
+<!-- Title: MinimumFeedbackArcSet_Cycle_group_router_SCC_14_Rank_nr1 Pages: 1 -->
+<svg width="1619pt" height="871pt"
+ viewBox="0.00 0.00 1619.00 871.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 867.2)">
+<title>MinimumFeedbackArcSet_Cycle_group_router_SCC_14_Rank_nr1</title>
+<polygon fill="#f0f4f8" stroke="none" points="-4,4 -4,-867.2 1615.03,-867.2 1615.03,4 -4,4"/>
+<text xml:space="preserve" text-anchor="middle" x="805.52" y="-848.4" font-family="Arial" font-size="12.00">Cycle group router (SCC 14, Rank #1) (SCC)</text>
+<text xml:space="preserve" text-anchor="middle" x="805.52" y="-834" font-family="Arial" font-size="12.00">Minimum Feedback Arc Set</text>
+<!-- packages/react&#45;router -->
+<g id="node1" class="node">
+<title>packages/react&#45;router</title>
+<g id="a_node1"><a xlink:title="packages/react&#45;router">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="998.46,-816.4 925.61,-816.4 925.61,-780.4 998.46,-780.4 998.46,-816.4"/>
+<text xml:space="preserve" text-anchor="middle" x="962.03" y="-795.1" font-family="Arial" font-size="11.00" fill="#1a1a1a">react&#45;router</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router/lib -->
+<g id="node2" class="node">
+<title>packages/react&#45;router/lib</title>
+<g id="a_node2"><a xlink:title="packages/react&#45;router/lib">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="1124.03,-604.8 1070.03,-604.8 1070.03,-568.8 1124.03,-568.8 1124.03,-604.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1097.03" y="-583.5" font-family="Arial" font-size="11.00" fill="#1a1a1a">lib</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib -->
+<g id="edge12" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M961.2,-779.74C960.83,-755.03 963.1,-709.5 982.02,-676.8 1000.02,-645.7 1033.55,-621.67 1059.79,-606.47"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1061.49,-609.53 1068.51,-601.59 1058.07,-603.42 1061.49,-609.53"/>
+<text xml:space="preserve" text-anchor="middle" x="987.03" y="-692.1" font-family="Arial" font-size="9.00">32</text>
+</g>
+<!-- packages/react&#45;router/lib/dom -->
+<g id="node3" class="node">
+<title>packages/react&#45;router/lib/dom</title>
+<g id="a_node3"><a xlink:title="packages/react&#45;router/lib/dom">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="359.03,-212.4 305.03,-212.4 305.03,-176.4 359.03,-176.4 359.03,-212.4"/>
+<text xml:space="preserve" text-anchor="middle" x="332.03" y="-191.1" font-family="Arial" font-size="11.00" fill="#1a1a1a">dom</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/dom -->
+<g id="edge18" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/dom</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M925.19,-796.22C825.22,-792.69 550.6,-780.62 465.03,-752.4 419.08,-737.25 372.03,-744.19 372.03,-695.8 372.03,-695.8 372.03,-695.8 372.03,-301.4 372.03,-273.17 359.46,-243.28 348.41,-222.46"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="351.6,-220.99 343.69,-213.94 345.48,-224.39 351.6,-220.99"/>
+<text xml:space="preserve" text-anchor="middle" x="374.54" y="-490.5" font-family="Arial" font-size="9.00">8</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr -->
+<g id="node4" class="node">
+<title>packages/react&#45;router/lib/dom/ssr</title>
+<g id="a_node4"><a xlink:title="packages/react&#45;router/lib/dom/ssr">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="323.03,-320.4 269.03,-320.4 269.03,-284.4 323.03,-284.4 323.03,-320.4"/>
+<text xml:space="preserve" text-anchor="middle" x="296.03" y="-299.1" font-family="Arial" font-size="11.00" fill="#1a1a1a">ssr</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/dom/ssr -->
+<g id="edge10" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/dom/ssr</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M924.93,-797.77C809.89,-798.45 460.75,-796.69 358.03,-752.4 323.77,-737.63 296.03,-733.11 296.03,-695.8 296.03,-695.8 296.03,-695.8 296.03,-409.4 296.03,-383.16 296.03,-353.26 296.03,-331.93"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="299.53,-332.09 296.03,-322.09 292.53,-332.09 299.53,-332.09"/>
+<text xml:space="preserve" text-anchor="middle" x="301.04" y="-537.3" font-family="Arial" font-size="9.00">41</text>
+</g>
+<!-- packages/react&#45;router/lib/router -->
+<g id="node5" class="node">
+<title>packages/react&#45;router/lib/router</title>
+<g id="a_node5"><a xlink:title="packages/react&#45;router/lib/router">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="864.03,-511.2 810.03,-511.2 810.03,-475.2 864.03,-475.2 864.03,-511.2"/>
+<text xml:space="preserve" text-anchor="middle" x="837.03" y="-489.9" font-family="Arial" font-size="11.00" fill="#1a1a1a">router</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/router -->
+<g id="edge4" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/router</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M954.77,-779.79C933.93,-729.24 873.8,-583.37 848.48,-521.97"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="851.76,-520.75 844.72,-512.84 845.29,-523.42 851.76,-520.75"/>
+<text xml:space="preserve" text-anchor="middle" x="911.36" y="-638.1" font-family="Arial" font-size="9.00">130</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc -->
+<g id="node6" class="node">
+<title>packages/react&#45;router/lib/rsc</title>
+<g id="a_node6"><a xlink:title="packages/react&#45;router/lib/rsc">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="1055.03,-712.8 1001.03,-712.8 1001.03,-676.8 1055.03,-676.8 1055.03,-712.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1028.03" y="-691.5" font-family="Arial" font-size="11.00" fill="#1a1a1a">rsc</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/rsc -->
+<g id="edge6" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/rsc</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M969.48,-779.7C975.69,-765.85 985.22,-746.37 996.02,-730.8 998.15,-727.73 1000.53,-724.65 1003.01,-721.66"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1005.46,-724.17 1009.41,-714.34 1000.19,-719.56 1005.46,-724.17"/>
+<text xml:space="preserve" text-anchor="middle" x="1001.03" y="-738.9" font-family="Arial" font-size="9.00">78</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc/html&#45;stream -->
+<g id="node7" class="node">
+<title>packages/react&#45;router/lib/rsc/html&#45;stream</title>
+<g id="a_node7"><a xlink:title="packages/react&#45;router/lib/rsc/html&#45;stream">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="238.06,-428.4 164,-428.4 164,-392.4 238.06,-392.4 238.06,-428.4"/>
+<text xml:space="preserve" text-anchor="middle" x="201.03" y="-407.1" font-family="Arial" font-size="11.00" fill="#1a1a1a">html&#45;stream</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/rsc/html&#45;stream -->
+<g id="edge27" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/rsc/html&#45;stream</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M925,-796.38C791.72,-792.51 341.28,-777.66 282.03,-752.4 247.71,-737.77 220.03,-733.11 220.03,-695.8 220.03,-695.8 220.03,-695.8 220.03,-492.2 220.03,-474.34 215.58,-454.84 210.99,-439.47"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="214.37,-438.56 208,-430.1 207.7,-440.69 214.37,-438.56"/>
+<text xml:space="preserve" text-anchor="middle" x="222.54" y="-584.1" font-family="Arial" font-size="9.00">3</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime -->
+<g id="node8" class="node">
+<title>packages/react&#45;router/lib/server&#45;runtime</title>
+<g id="a_node8"><a xlink:title="packages/react&#45;router/lib/server&#45;runtime">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="801.48,-118.8 714.58,-118.8 714.58,-82.8 801.48,-82.8 801.48,-118.8"/>
+<text xml:space="preserve" text-anchor="middle" x="758.03" y="-97.5" font-family="Arial" font-size="11.00" fill="#1a1a1a">server&#45;runtime</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
+<g id="edge8" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M925.18,-797.01C816.86,-794.87 507.03,-781.29 507.03,-695.8 507.03,-695.8 507.03,-695.8 507.03,-450.8 507.03,-400.28 499.16,-382.38 524.03,-338.4 548.74,-294.71 574.88,-301.22 611.03,-266.4 658.91,-220.29 709.41,-161.08 736.99,-127.7"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="739.49,-130.17 743.14,-120.22 734.09,-125.72 739.49,-130.17"/>
+<text xml:space="preserve" text-anchor="middle" x="512.04" y="-449.1" font-family="Arial" font-size="9.00">58</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime/sessions -->
+<g id="node9" class="node">
+<title>packages/react&#45;router/lib/server&#45;runtime/sessions</title>
+<g id="a_node9"><a xlink:title="packages/react&#45;router/lib/server&#45;runtime/sessions">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="469.43,-658.8 410.63,-658.8 410.63,-622.8 469.43,-622.8 469.43,-658.8"/>
+<text xml:space="preserve" text-anchor="middle" x="440.03" y="-637.5" font-family="Arial" font-size="11.00" fill="#1a1a1a">sessions</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/server&#45;runtime/sessions -->
+<g id="edge19" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/server&#45;runtime/sessions</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M925.02,-796.03C819.61,-791.84 523.15,-777.9 488.03,-752.4 461.47,-733.12 449.44,-695.96 444.1,-670.07"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="447.59,-669.65 442.34,-660.44 440.7,-670.91 447.59,-669.65"/>
+<text xml:space="preserve" text-anchor="middle" x="490.53" y="-738.9" font-family="Arial" font-size="9.00">8</text>
+</g>
+<!-- packages/react&#45;router/lib/types -->
+<g id="node10" class="node">
+<title>packages/react&#45;router/lib/types</title>
+<g id="a_node10"><a xlink:title="packages/react&#45;router/lib/types">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="1183.03,-212.4 1129.03,-212.4 1129.03,-176.4 1183.03,-176.4 1183.03,-212.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1156.03" y="-191.1" font-family="Arial" font-size="11.00" fill="#1a1a1a">types</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/types -->
+<g id="edge22" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/types</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M987.95,-779.9C994.3,-776.27 1001.23,-772.82 1008.03,-770.4 1111.2,-733.75 1495.03,-805.28 1495.03,-695.8 1495.03,-695.8 1495.03,-695.8 1495.03,-301.4 1495.03,-239.08 1283.67,-209.09 1194.74,-199.23"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1195.15,-195.75 1184.83,-198.16 1194.4,-202.71 1195.15,-195.75"/>
+<text xml:space="preserve" text-anchor="middle" x="1497.54" y="-490.5" font-family="Arial" font-size="9.00">6</text>
+</g>
+<!-- packages_react&#45;router__index&#45;react&#45;server&#45;client_ts -->
+<g id="node31" class="node">
+<title>packages_react&#45;router__index&#45;react&#45;server&#45;client_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1396.03" cy="-493.2" rx="63.19" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1396.03" y="-490.8" font-family="Arial" font-size="8.00" fill="#1a1a1a">index&#45;react&#45;server&#45;client.ts</text>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages_react&#45;router__index&#45;react&#45;server&#45;client_ts -->
+<g id="edge81" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages_react&#45;router__index&#45;react&#45;server&#45;client_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1001.11,-773.65C1003.43,-772.5 1005.74,-771.4 1008.03,-770.4 1033.14,-759.39 1040.91,-760.72 1067.03,-752.4 1192.86,-712.33 1234.6,-724.71 1349.03,-658.8 1380.41,-640.73 1395.17,-637.82 1410.03,-604.8 1423.94,-573.92 1412.29,-533.57 1403.53,-511.14"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1001.23,-773.58 997.83,-779.94 990.65,-779.25 994.06,-772.89 1001.23,-773.58"/>
+</g>
+<!-- packages_react&#45;router__index_ts -->
+<g id="node37" class="node">
+<title>packages_react&#45;router__index_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1569.03" cy="-18" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1569.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">index.ts</text>
+</g>
+<!-- packages/react&#45;router&#45;&gt;packages_react&#45;router__index_ts -->
+<g id="edge95" class="edge">
+<title>packages/react&#45;router&#45;&gt;packages_react&#45;router__index_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M998.5,-773.9C1001.64,-772.53 1004.84,-771.33 1008.03,-770.4 1113.92,-739.55 1397.49,-780.91 1504.03,-752.4 1556,-738.5 1611.03,-749.6 1611.03,-695.8 1611.03,-695.8 1611.03,-695.8 1611.03,-99.8 1611.03,-74.5 1594.63,-49.27 1582.32,-33.89"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="998.45,-773.93 994.92,-780.22 987.76,-779.39 991.28,-773.1 998.45,-773.93"/>
+</g>
+<!-- packages/react&#45;router/lib&#45;&gt;packages/react&#45;router/lib/router -->
+<g id="edge7" class="edge">
+<title>packages/react&#45;router/lib&#45;&gt;packages/react&#45;router/lib/router</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1069.52,-577.61C1046.96,-570.78 1014.27,-560.61 986.02,-550.8 947.79,-537.52 904.62,-520.94 874.62,-509.17"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="876.17,-506.01 865.58,-505.6 873.6,-512.53 876.17,-506.01"/>
+<text xml:space="preserve" text-anchor="middle" x="991.03" y="-537.3" font-family="Arial" font-size="9.00">59</text>
+</g>
+<!-- packages/react&#45;router/lib&#45;&gt;packages/react&#45;router/lib/types -->
+<g id="edge20" class="edge">
+<title>packages/react&#45;router/lib&#45;&gt;packages/react&#45;router/lib/types</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1124.78,-580.58C1147.17,-575.47 1178.82,-566.17 1203.03,-550.8 1266.31,-510.63 1288.73,-496.95 1319.03,-428.4 1344.95,-369.77 1360.29,-339.2 1327.03,-284.4 1298.32,-237.09 1235.37,-213.77 1194.38,-203.18"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1195.28,-199.8 1184.73,-200.83 1193.62,-206.6 1195.28,-199.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1336.9" y="-407.7" font-family="Arial" font-size="9.00">8</text>
+</g>
+<!-- packages_react&#45;router_lib__Navigator -->
+<g id="node21" class="node">
+<title>packages_react&#45;router_lib__Navigator</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1218.03" cy="-302.4" rx="28.79" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1218.03" y="-300" font-family="Arial" font-size="8.00" fill="#1a1a1a">Navigator</text>
+</g>
+<!-- packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__Navigator -->
+<g id="edge55" class="edge">
+<title>packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__Navigator</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1136.45,-569.72C1146.25,-564.79 1156.16,-558.55 1164.03,-550.8 1177.94,-537.11 1177.53,-529.93 1183.03,-511.2 1203.28,-442.31 1207.76,-356.03 1212.89,-320.2"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1136.59,-569.66 1132.8,-575.8 1125.68,-574.66 1129.47,-568.53 1136.59,-569.66"/>
+</g>
+<!-- packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__Navigator -->
+<g id="edge64" class="edge">
+<title>packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__Navigator</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1136.8,-576.79C1152.61,-571.25 1169.78,-562.86 1182.03,-550.8 1195.94,-537.11 1195.53,-529.93 1201.03,-511.2 1221.23,-442.48 1225.74,-356.47 1222.64,-320.47"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1137.02,-576.72 1132.49,-582.33 1125.57,-580.31 1130.1,-574.7 1137.02,-576.72"/>
+</g>
+<!-- packages_react&#45;router_lib__createHref -->
+<g id="node22" class="node">
+<title>packages_react&#45;router_lib__createHref</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="870.03" cy="-302.4" rx="30.58" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="870.03" y="-300" font-family="Arial" font-size="8.00" fill="#1a1a1a">createHref</text>
+</g>
+<!-- packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__createHref -->
+<g id="edge58" class="edge">
+<title>packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__createHref</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1056.69,-580.68C984.48,-570.71 837.31,-546.56 801.03,-511.2 762.12,-473.26 750.03,-442.1 772.03,-392.4 787.57,-357.3 824.54,-330.12 848.37,-315.47"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1056.7,-580.68 1063.18,-577.51 1068.59,-582.28 1062.11,-585.44 1056.7,-580.68"/>
+</g>
+<!-- packages_react&#45;router_lib__createURL -->
+<g id="node23" class="node">
+<title>packages_react&#45;router_lib__createURL</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="950.03" cy="-302.4" rx="31.09" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="950.03" y="-300" font-family="Arial" font-size="8.00" fill="#1a1a1a">createURL</text>
+</g>
+<!-- packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__createURL -->
+<g id="edge61" class="edge">
+<title>packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__createURL</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1091.25,-555.5C1089.14,-546.84 1086.42,-537.5 1083.03,-529.2 1048.74,-445.16 987.13,-354.98 961.6,-319.26"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1091.25,-555.52 1096.45,-560.52 1093.83,-567.24 1088.64,-562.24 1091.25,-555.52"/>
+</g>
+<!-- packages_react&#45;router_lib__context_ts -->
+<g id="node25" class="node">
+<title>packages_react&#45;router_lib__context_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1104.03" cy="-302.4" rx="28.79" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1104.03" y="-300" font-family="Arial" font-size="8.00" fill="#1a1a1a">context.ts</text>
+</g>
+<!-- packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__context_ts -->
+<g id="edge67" class="edge">
+<title>packages/react&#45;router/lib&#45;&gt;packages_react&#45;router_lib__context_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1135.55,-566.51C1140.97,-562.11 1145.79,-556.89 1149.03,-550.8 1159.53,-531.08 1218.31,-535.88 1135.03,-338.4 1131.75,-330.62 1126.02,-323.39 1120.37,-317.54"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1135.42,-566.6 1132.74,-573.29 1125.53,-573.39 1128.21,-566.7 1135.42,-566.6"/>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages/react&#45;router/lib/dom/ssr -->
+<g id="edge28" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages/react&#45;router/lib/dom/ssr</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M304.44,-206.98C294.76,-212.55 284.95,-220.26 279.53,-230.4 272.76,-243.04 275.21,-258.39 280.05,-271.58"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="276.7,-272.64 283.91,-280.4 283.11,-269.84 276.7,-272.64"/>
+<text xml:space="preserve" text-anchor="middle" x="302.78" y="-251.1" font-family="Arial" font-size="9.00">6 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="302.78" y="-240.3" font-family="Arial" font-size="9.00">(4 symbols)</text>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages/react&#45;router/lib/router -->
+<g id="edge13" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages/react&#45;router/lib/router</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M359.59,-211.43C368.36,-217.01 377.9,-223.59 386.03,-230.4 491.82,-318.98 475.79,-393.21 598.03,-457.2 632.08,-475.02 739.88,-485.27 798.38,-489.65"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="798.1,-493.14 808.33,-490.37 798.6,-486.15 798.1,-493.14"/>
+<text xml:space="preserve" text-anchor="middle" x="504.85" y="-353.7" font-family="Arial" font-size="9.00">31</text>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
+<g id="edge41" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M359.44,-181.65C375.14,-174.89 395.22,-166.22 413.03,-158.4 434.64,-148.92 438.78,-143.05 461.53,-136.8 542.67,-114.49 640.15,-106.4 700.61,-103.47"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="700.42,-106.98 710.25,-103.04 700.11,-99.99 700.42,-106.98"/>
+<text xml:space="preserve" text-anchor="middle" x="484.78" y="-150.3" font-family="Arial" font-size="9.00">3 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="484.78" y="-139.5" font-family="Arial" font-size="9.00">(3 symbols)</text>
+</g>
+<!-- packages_react&#45;router_lib_dom__global_ts -->
+<g id="node12" class="node">
+<title>packages_react&#45;router_lib_dom__global_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="328.03" cy="-100.8" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="328.03" y="-98.4" font-family="Arial" font-size="8.00" fill="#1a1a1a">global.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts -->
+<g id="edge30" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M299.19,-164.62C293.59,-146.52 295.83,-124.29 306.52,-111.71"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="299.19,-164.63 305.28,-168.51 304.04,-175.61 297.96,-171.74 299.19,-164.63"/>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts -->
+<g id="edge33" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M311.56,-163.28C308.57,-147.41 309.08,-128.68 313.47,-116.1"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="311.51,-163.1 316.93,-167.86 314.61,-174.69 309.2,-169.93 311.51,-163.1"/>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts -->
+<g id="edge36" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M324.27,-162.64C322.96,-148.01 322.57,-131.07 323.39,-118.79"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="324.29,-162.75 328.96,-168.24 325.68,-174.66 321.01,-169.17 324.29,-162.75"/>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts -->
+<g id="edge39" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M337.11,-162.55C337.14,-147.82 336.03,-130.76 334.11,-118.48"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="337.1,-162.66 340.93,-168.78 336.75,-174.66 332.93,-168.54 337.1,-162.66"/>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts -->
+<g id="edge46" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M349.93,-162.72C351.44,-146.84 349.24,-128.24 343.71,-115.81"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="349.9,-162.86 352.8,-169.46 347.82,-174.67 344.92,-168.07 349.9,-162.86"/>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts -->
+<g id="edge49" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__global_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M362.65,-163.23C366.18,-145.3 361.85,-123.74 350.23,-111.52"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="362.63,-163.31 364.56,-170.26 358.89,-174.71 356.96,-167.76 362.63,-163.31"/>
+</g>
+<!-- packages_react&#45;router_lib_dom__WindowReactRouterContext -->
+<g id="node17" class="node">
+<title>packages_react&#45;router_lib_dom__WindowReactRouterContext</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="440.03" cy="-100.8" rx="67.02" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="440.03" y="-98.4" font-family="Arial" font-size="8.00" fill="#1a1a1a">WindowReactRouterContext</text>
+</g>
+<!-- packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__WindowReactRouterContext -->
+<g id="edge43" class="edge">
+<title>packages/react&#45;router/lib/dom&#45;&gt;packages_react&#45;router_lib_dom__WindowReactRouterContext</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M370.39,-171.36C376.49,-167.32 382.58,-162.93 388.03,-158.4 402.51,-146.38 416.81,-130.43 426.74,-118.53"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="370.59,-171.24 367.66,-177.83 360.45,-177.66 363.38,-171.07 370.59,-171.24"/>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/dom -->
+<g id="edge21" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/dom</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M318.06,-283.74C322.87,-278.69 327.33,-272.8 330.03,-266.4 335.6,-253.22 336.53,-237.4 335.88,-224.05"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="339.38,-223.81 335.08,-214.13 332.4,-224.38 339.38,-223.81"/>
+<text xml:space="preserve" text-anchor="middle" x="338.56" y="-245.7" font-family="Arial" font-size="9.00">8</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/router -->
+<g id="edge2" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/router</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M323.66,-318.41C352.31,-334.65 397.63,-362.3 432.03,-392.4 460.68,-417.46 454.25,-439.66 488.03,-457.2 541.28,-484.85 719.34,-490.67 798.52,-491.89"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="798.35,-495.38 808.4,-492.02 798.44,-488.38 798.35,-495.38"/>
+<text xml:space="preserve" text-anchor="middle" x="466.03" y="-407.7" font-family="Arial" font-size="9.00">239</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
+<g id="edge51" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M323.5,-299.45C358.25,-296.18 419.29,-287.69 467.03,-266.4 554.13,-227.57 552.99,-179.95 638.03,-136.8 657.55,-126.9 680.3,-119.37 700.72,-113.88"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="701.58,-117.27 710.41,-111.41 699.86,-110.48 701.58,-117.27"/>
+<text xml:space="preserve" text-anchor="middle" x="605.81" y="-197.1" font-family="Arial" font-size="9.00">32 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="605.81" y="-186.3" font-family="Arial" font-size="9.00">(32 symbols)</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/types -->
+<g id="edge23" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/types</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M323.75,-300.59C409.14,-297.89 667.27,-288.09 748.03,-266.4 783.74,-256.81 787.46,-240.48 823.03,-230.4 926.75,-201.01 1054.96,-195.83 1117.74,-195.21"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1117.64,-198.71 1127.62,-195.15 1117.6,-191.71 1117.64,-198.71"/>
+<text xml:space="preserve" text-anchor="middle" x="825.53" y="-245.7" font-family="Arial" font-size="9.00">6</text>
+</g>
+<!-- packages_react&#45;router_lib_dom_ssr__AssetsManifest -->
+<g id="node13" class="node">
+<title>packages_react&#45;router_lib_dom_ssr__AssetsManifest</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="355.03" cy="-18" rx="40.26" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="355.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">AssetsManifest</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__AssetsManifest -->
+<g id="edge31" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__AssetsManifest</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M273.4,-272.35C272.48,-270.4 271.68,-268.41 271.03,-266.4 241.99,-175.78 243.3,-131.85 298.03,-54 305.05,-44.03 315.89,-36.34 326.25,-30.75"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="273.47,-272.46 279.99,-275.56 279.64,-282.76 273.12,-279.67 273.47,-272.46"/>
+</g>
+<!-- packages_react&#45;router_lib_dom_ssr__RouteModules -->
+<g id="node14" class="node">
+<title>packages_react&#45;router_lib_dom_ssr__RouteModules</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="258.03" cy="-18" rx="38.74" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="258.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">RouteModules</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__RouteModules -->
+<g id="edge34" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__RouteModules</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M257.03,-285.48C249.43,-280.53 242.46,-274.24 238.03,-266.4 191.63,-184.19 213.8,-145.24 238.03,-54 239.76,-47.51 243,-40.96 246.38,-35.32"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="256.95,-285.44 264.14,-284.87 267.43,-291.29 260.24,-291.86 256.95,-285.44"/>
+</g>
+<!-- packages_react&#45;router_lib_dom_ssr__entry_ts -->
+<g id="node15" class="node">
+<title>packages_react&#45;router_lib_dom_ssr__entry_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="174.03" cy="-18" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="174.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">entry.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__entry_ts -->
+<g id="edge37" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__entry_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M256.27,-292.16C241.89,-286.9 226.81,-278.78 217.03,-266.4 161.65,-196.26 167.39,-79.81 171.88,-36.19"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="256.1,-292.11 263.04,-290.13 267.54,-295.76 260.6,-297.75 256.1,-292.11"/>
+</g>
+<!-- packages_react&#45;router_lib_dom_ssr__routeModules_ts -->
+<g id="node16" class="node">
+<title>packages_react&#45;router_lib_dom_ssr__routeModules_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="456.03" cy="-18" rx="41.79" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="456.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">routeModules.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__routeModules_ts -->
+<g id="edge40" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__routeModules_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M334.01,-276.13C337.88,-273.02 341.63,-269.75 345.03,-266.4 396.16,-216.15 381.25,-176.35 441.03,-136.8 469.62,-117.89 494.81,-145.72 516.03,-118.8 525.94,-106.24 522.16,-97.58 516.03,-82.8 511.7,-72.35 505.86,-72.97 498.03,-64.8 488.63,-54.98 478.31,-43.73 470.25,-34.84"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="334.11,-276.05 331.74,-282.86 324.54,-283.28 326.92,-276.47 334.11,-276.05"/>
+</g>
+<!-- packages_react&#45;router_lib_dom_ssr__escapeAttribute -->
+<g id="node33" class="node">
+<title>packages_react&#45;router_lib_dom_ssr__escapeAttribute</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="41.03" cy="-194.4" rx="41.03" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="41.03" y="-192" font-family="Arial" font-size="8.00" fill="#1a1a1a">escapeAttribute</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__escapeAttribute -->
+<g id="edge85" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__escapeAttribute</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M255.56,-296.37C210.27,-289.79 140.57,-277.76 117.03,-266.4 89.32,-253.03 63.05,-228.64 49.44,-212.23"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="255.52,-296.37 262.02,-293.24 267.4,-298.04 260.9,-301.17 255.52,-296.37"/>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__escapeAttribute -->
+<g id="edge91" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__escapeAttribute</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M255.39,-294.27C214.95,-287.42 156.25,-276.63 135.03,-266.4 106.29,-252.53 79.08,-226.8 61.05,-210.41"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="255.42,-294.27 262,-291.32 267.26,-296.25 260.68,-299.21 255.42,-294.27"/>
+</g>
+<!-- packages_react&#45;router_lib_dom_ssr__markup_ts -->
+<g id="node34" class="node">
+<title>packages_react&#45;router_lib_dom_ssr__markup_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="129.03" cy="-194.4" rx="29.3" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="129.03" y="-192" font-family="Arial" font-size="8.00" fill="#1a1a1a">markup.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__markup_ts -->
+<g id="edge88" class="edge">
+<title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages_react&#45;router_lib_dom_ssr__markup_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M255.77,-297.03C230.57,-292.63 198.55,-283.86 175.03,-266.4 165.07,-259 148.21,-230.43 137.91,-211.86"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="255.68,-297.01 262.22,-293.97 267.54,-298.83 261,-301.88 255.68,-297.01"/>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib -->
+<g id="edge52" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M864.75,-497.78C897.05,-502.51 951.65,-512.31 996.03,-529.2 1002.62,-531.71 1032.32,-548.46 1057.82,-563.1"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="1055.82,-565.98 1066.23,-567.94 1059.31,-559.92 1055.82,-565.98"/>
+<text xml:space="preserve" text-anchor="middle" x="1057.22" y="-542.7" font-family="Arial" font-size="9.00">6 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="1057.22" y="-531.9" font-family="Arial" font-size="9.00">(5 symbols)</text>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib/rsc/html&#45;stream -->
+<g id="edge15" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib/rsc/html&#45;stream</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M809.72,-490.59C746.33,-486.68 584.37,-475.59 450.02,-457.2 379.78,-447.58 299.21,-431.9 249.21,-421.62"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="249.94,-418.2 239.44,-419.6 248.52,-425.05 249.94,-418.2"/>
+<text xml:space="preserve" text-anchor="middle" x="455.03" y="-449.1" font-family="Arial" font-size="9.00">14</text>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
+<g id="edge68" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M810.74,-474.56C796.37,-463.26 779.93,-447.21 772.03,-428.4 765.84,-413.65 771.78,-408.4 772.03,-392.4 773.18,-320.39 781.04,-302.25 776.03,-230.4 773.69,-196.78 767.95,-158.57 763.57,-132.6"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="767.05,-132.18 761.9,-122.92 760.15,-133.37 767.05,-132.18"/>
+<text xml:space="preserve" text-anchor="middle" x="800.81" y="-305.1" font-family="Arial" font-size="9.00">4 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="800.81" y="-294.3" font-family="Arial" font-size="9.00">(3 symbols)</text>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib/types -->
+<g id="edge11" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib/types</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M864.57,-492.55C908.21,-492.11 995.07,-487.11 1061.03,-457.2 1113.27,-433.51 1135.75,-426.37 1160.03,-374.4 1182.99,-325.27 1172.8,-259.98 1163.98,-223.36"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1167.45,-222.82 1161.59,-214 1160.67,-224.55 1167.45,-222.82"/>
+<text xml:space="preserve" text-anchor="middle" x="1175.92" y="-353.7" font-family="Arial" font-size="9.00">41</text>
+</g>
+<!-- packages_react&#45;router_lib_router__getNavigatorCurrentUrl -->
+<g id="node20" class="node">
+<title>packages_react&#45;router_lib_router__getNavigatorCurrentUrl</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="837.03" cy="-410.4" rx="56.32" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="837.03" y="-408" font-family="Arial" font-size="8.00" fill="#1a1a1a">getNavigatorCurrentUrl</text>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__getNavigatorCurrentUrl -->
+<g id="edge54" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__getNavigatorCurrentUrl</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M823.9,-461.69C823.05,-450.4 823.68,-438 825.8,-428.34"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="823.9,-461.71 828.68,-467.11 825.53,-473.6 820.75,-468.19 823.9,-461.71"/>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__getNavigatorCurrentUrl -->
+<g id="edge57" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__getNavigatorCurrentUrl</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M837.03,-461.42C837.03,-450.3 837.03,-438.16 837.03,-428.62"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="837.03,-461.59 841.03,-467.59 837.03,-473.59 833.03,-467.59 837.03,-461.59"/>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__getNavigatorCurrentUrl -->
+<g id="edge60" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__getNavigatorCurrentUrl</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M850.17,-461.69C851.02,-450.4 850.38,-438 848.26,-428.34"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="850.16,-461.71 853.31,-468.19 848.54,-473.6 845.39,-467.11 850.16,-461.71"/>
+</g>
+<!-- packages_react&#45;router_lib_router__navigation_ts -->
+<g id="node24" class="node">
+<title>packages_react&#45;router_lib_router__navigation_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="946.03" cy="-410.4" rx="34.92" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="946.03" y="-408" font-family="Arial" font-size="8.00" fill="#1a1a1a">navigation.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__navigation_ts -->
+<g id="edge63" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__navigation_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M865.28,-466.57C883.38,-452.53 906.45,-435.73 923.39,-424.39"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="865.28,-466.57 863.04,-473.42 855.86,-474 858.09,-467.14 865.28,-466.57"/>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__navigation_ts -->
+<g id="edge66" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__navigation_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M875.48,-468.31C894.59,-454.82 916.51,-438.37 930.9,-426.63"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="875.38,-468.38 872.74,-475.09 865.53,-475.23 868.17,-468.52 875.38,-468.38"/>
+</g>
+<!-- packages_react&#45;router_lib_router__instrumentHandler -->
+<g id="node26" class="node">
+<title>packages_react&#45;router_lib_router__instrumentHandler</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="605.03" cy="-356.4" rx="46.63" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="605.03" y="-354" font-family="Arial" font-size="8.00" fill="#1a1a1a">instrumentHandler</text>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__instrumentHandler -->
+<g id="edge70" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__instrumentHandler</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M796.4,-491.68C738.08,-490.01 634.91,-483.34 610.03,-457.2 589.1,-435.21 594.45,-396.65 599.93,-374.45"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="796.42,-491.68 802.51,-487.82 808.41,-491.96 802.32,-495.82 796.42,-491.68"/>
+</g>
+<!-- packages_react&#45;router_lib_router__instrumentation_ts -->
+<g id="node28" class="node">
+<title>packages_react&#45;router_lib_router__instrumentation_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="882.03" cy="-248.4" rx="45.36" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="882.03" y="-246" font-family="Arial" font-size="8.00" fill="#1a1a1a">instrumentation.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__instrumentation_ts -->
+<g id="edge73" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__instrumentation_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M796.43,-488.19C757.89,-483.15 704.43,-473.19 692.03,-457.2 689.09,-453.41 690.45,-450.93 692.03,-446.4 722.4,-359.52 753.4,-346.82 821.03,-284.4 830.15,-275.99 841.46,-268.12 851.99,-261.99"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="796.36,-488.18 802.8,-484.94 808.27,-489.63 801.83,-492.88 796.36,-488.18"/>
+</g>
+<!-- packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__instrumentation_ts -->
+<g id="edge76" class="edge">
+<title>packages/react&#45;router/lib/router&#45;&gt;packages_react&#45;router_lib_router__instrumentation_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M796.58,-486.15C763.58,-480.66 720.93,-471.26 710.03,-457.2 707.09,-453.41 708.45,-450.93 710.03,-446.4 740.4,-359.52 771.4,-346.82 839.03,-284.4 846.63,-277.39 855.75,-270.76 863.76,-265.2"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="796.65,-486.16 803.2,-483.14 808.5,-488.03 801.95,-491.04 796.65,-486.16"/>
+</g>
+<!-- packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router -->
+<g id="edge78" class="edge">
+<title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M1023.18,-713.51C1019.52,-725.13 1013.8,-740.35 1006.03,-752.4 1001.96,-758.71 996.91,-764.88 991.69,-770.53"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="989.48,-767.78 984.95,-777.35 994.47,-772.69 989.48,-767.78"/>
+<text xml:space="preserve" text-anchor="middle" x="1039.86" y="-744.3" font-family="Arial" font-size="9.00">1 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="1039.86" y="-733.5" font-family="Arial" font-size="9.00">(1 symbols)</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib -->
+<g id="edge16" class="edge">
+<title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1039.43,-676.3C1050.36,-659.49 1067.03,-633.89 1079.63,-614.53"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1082.52,-616.51 1085.04,-606.22 1076.66,-612.69 1082.52,-616.51"/>
+<text xml:space="preserve" text-anchor="middle" x="1077.75" y="-638.1" font-family="Arial" font-size="9.00">11</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/dom/ssr -->
+<g id="edge14" class="edge">
+<title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/dom/ssr</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1000.35,-678.41C998.91,-677.83 997.46,-677.28 996.03,-676.8 949.52,-661.08 934.52,-671.28 887.03,-658.8 651.3,-596.86 550.54,-628.37 377.03,-457.2 357.66,-438.08 325.37,-369.55 307.99,-330.73"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="311.39,-329.77 304.14,-322.06 305,-332.62 311.39,-329.77"/>
+<text xml:space="preserve" text-anchor="middle" x="440.59" y="-490.5" font-family="Arial" font-size="9.00">27</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/router -->
+<g id="edge3" class="edge">
+<title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/router</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1011.08,-676.09C977.17,-640.65 900.87,-560.91 861.52,-519.79"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="864.12,-517.44 854.68,-512.64 859.06,-522.28 864.12,-517.44"/>
+<text xml:space="preserve" text-anchor="middle" x="949.58" y="-584.1" font-family="Arial" font-size="9.00">168</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
+<g id="edge17" class="edge">
+<title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1055.61,-689.32C1125.67,-677.15 1305.03,-640.84 1305.03,-587.8 1305.03,-587.8 1305.03,-587.8 1305.03,-450.8 1305.03,-413.19 1298.46,-313 1274.03,-284.4 1227.48,-229.88 1038.6,-197.35 970.03,-176.4 939.31,-167.01 929.42,-171.37 900.03,-158.4 884,-151.32 882.85,-144.35 867.03,-136.8 849.87,-128.61 830.31,-121.65 812.54,-116.15"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="813.63,-112.83 803.05,-113.3 811.62,-119.53 813.63,-112.83"/>
+<text xml:space="preserve" text-anchor="middle" x="1309.44" y="-407.7" font-family="Arial" font-size="9.00">10</text>
+</g>
+<!-- packages_react&#45;router_lib_rsc__server_rsc_ts -->
+<g id="node30" class="node">
+<title>packages_react&#45;router_lib_rsc__server_rsc_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1367.03" cy="-586.8" rx="34.14" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1367.03" y="-584.4" font-family="Arial" font-size="8.00" fill="#1a1a1a">server.rsc.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc&#45;&gt;packages_react&#45;router_lib_rsc__server_rsc_ts -->
+<g id="edge80" class="edge">
+<title>packages/react&#45;router/lib/rsc&#45;&gt;packages_react&#45;router_lib_rsc__server_rsc_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1068.55,-693.02C1138.38,-691.02 1277.91,-683.9 1319.03,-658.8 1339.48,-646.32 1353.19,-621.46 1360.56,-604.72"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1068.64,-693.02 1062.74,-697.17 1056.64,-693.33 1062.53,-689.18 1068.64,-693.02"/>
+</g>
+<!-- packages/react&#45;router/lib/rsc/html&#45;stream&#45;&gt;packages/react&#45;router/lib/dom/ssr -->
+<g id="edge82" class="edge">
+<title>packages/react&#45;router/lib/rsc/html&#45;stream&#45;&gt;packages/react&#45;router/lib/dom/ssr</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M206.25,-391.93C211.59,-376.41 221.15,-353.85 235.53,-338.4 241.49,-331.99 248.91,-326.41 256.47,-321.7"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="258.02,-324.85 265.02,-316.89 254.59,-318.75 258.02,-324.85"/>
+<text xml:space="preserve" text-anchor="middle" x="258.78" y="-359.1" font-family="Arial" font-size="9.00">3 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="258.78" y="-348.3" font-family="Arial" font-size="9.00">(3 symbols)</text>
+</g>
+<!-- packages_react&#45;router_lib_rsc_html&#45;stream__server_ts -->
+<g id="node32" class="node">
+<title>packages_react&#45;router_lib_rsc_html&#45;stream__server_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="147.03" cy="-302.4" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="147.03" y="-300" font-family="Arial" font-size="8.00" fill="#1a1a1a">server.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc/html&#45;stream&#45;&gt;packages_react&#45;router_lib_rsc_html&#45;stream__server_ts -->
+<g id="edge84" class="edge">
+<title>packages/react&#45;router/lib/rsc/html&#45;stream&#45;&gt;packages_react&#45;router_lib_rsc_html&#45;stream__server_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M180.21,-380.48C169.31,-361.29 157.12,-336.75 150.65,-320.58"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="180.3,-380.63 186.8,-383.76 186.4,-390.96 179.91,-387.83 180.3,-380.63"/>
+</g>
+<!-- packages/react&#45;router/lib/rsc/html&#45;stream&#45;&gt;packages_react&#45;router_lib_rsc_html&#45;stream__server_ts -->
+<g id="edge87" class="edge">
+<title>packages/react&#45;router/lib/rsc/html&#45;stream&#45;&gt;packages_react&#45;router_lib_rsc_html&#45;stream__server_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M192.06,-379.76C183.04,-359.84 169.68,-334.42 159.63,-318.52"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="192.11,-379.88 198.16,-383.81 196.85,-390.9 190.81,-386.97 192.11,-379.88"/>
+</g>
+<!-- packages_react&#45;router_lib_rsc_html&#45;stream__writeChunk -->
+<g id="node35" class="node">
+<title>packages_react&#45;router_lib_rsc_html&#45;stream__writeChunk</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="52.03" cy="-302.4" rx="32.11" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="52.03" y="-300" font-family="Arial" font-size="8.00" fill="#1a1a1a">writeChunk</text>
+</g>
+<!-- packages/react&#45;router/lib/rsc/html&#45;stream&#45;&gt;packages_react&#45;router_lib_rsc_html&#45;stream__writeChunk -->
+<g id="edge90" class="edge">
+<title>packages/react&#45;router/lib/rsc/html&#45;stream&#45;&gt;packages_react&#45;router_lib_rsc_html&#45;stream__writeChunk</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M165.4,-384.05C135.9,-363.06 95.11,-334.04 71.35,-317.14"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="165.43,-384.07 172.64,-384.29 175.21,-391.03 168,-390.81 165.43,-384.07"/>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib -->
+<g id="edge24" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M794.05,-119.46C817.14,-130.72 847.78,-145.56 875.03,-158.4 944.48,-191.12 964.26,-194.35 1032.03,-230.4 1059.15,-244.83 1061.96,-256.5 1091.03,-266.4 1125.95,-278.29 1231.41,-256.94 1256.03,-284.4 1296.49,-329.51 1170.37,-495.44 1118.37,-559.93"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1115.81,-557.54 1112.22,-567.51 1121.24,-561.95 1115.81,-557.54"/>
+<text xml:space="preserve" text-anchor="middle" x="1260.91" y="-353.7" font-family="Arial" font-size="9.00">6</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib/dom/ssr -->
+<g id="edge5" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib/dom/ssr</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M713.91,-104.86C672.56,-108.8 609.56,-117.59 558.03,-136.8 525.98,-148.75 515.91,-151.91 492.02,-176.4 459.92,-209.31 477.74,-238.72 441.03,-266.4 410.19,-289.66 366.05,-297.7 334.59,-300.35"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="334.41,-296.86 324.68,-301.03 334.89,-303.84 334.41,-296.86"/>
+<text xml:space="preserve" text-anchor="middle" x="497.03" y="-191.7" font-family="Arial" font-size="9.00">79</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib/router -->
+<g id="edge1" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib/router</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M752.3,-119.28C744.16,-142.32 727.56,-183.33 704.03,-212.4 695.87,-222.49 686.72,-218.73 681.03,-230.4 678.18,-236.25 679.1,-310.97 681.02,-320.4 694.17,-385.12 689.75,-413.24 739.03,-457.2 757.99,-474.1 770.76,-467.15 799.1,-475.49"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="797.74,-478.72 808.33,-478.61 799.98,-472.09 797.74,-478.72"/>
+<text xml:space="preserve" text-anchor="middle" x="688.52" y="-299.7" font-family="Arial" font-size="9.00">317</text>
+</g>
+<!-- packages/react&#45;router/vendor/turbo&#45;stream&#45;v2 -->
+<g id="node11" class="node">
+<title>packages/react&#45;router/vendor/turbo&#45;stream&#45;v2</title>
+<g id="a_node11"><a xlink:title="packages/react&#45;router/vendor/turbo&#45;stream&#45;v2">
+<polygon fill="#b3e5fc" stroke="#0277bd" stroke-width="1.5" points="983.85,-36 890.22,-36 890.22,0 983.85,0 983.85,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="937.03" y="-14.7" font-family="Arial" font-size="11.00" fill="#1a1a1a">turbo&#45;stream&#45;v2</text>
+</a>
+</g>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/vendor/turbo&#45;stream&#45;v2 -->
+<g id="edge26" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/vendor/turbo&#45;stream&#45;v2</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M797.32,-82.07C824.01,-70.02 859.52,-53.99 888.06,-41.1"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="889.2,-44.43 896.88,-37.13 886.32,-38.05 889.2,-44.43"/>
+<text xml:space="preserve" text-anchor="middle" x="860.75" y="-56.7" font-family="Arial" font-size="9.00">4</text>
+</g>
+<!-- packages_react&#45;router_lib_server&#45;runtime__ServerHandoff -->
+<g id="node18" class="node">
+<title>packages_react&#45;router_lib_server&#45;runtime__ServerHandoff</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="555.03" cy="-18" rx="38.74" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="555.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">ServerHandoff</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__ServerHandoff -->
+<g id="edge44" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__ServerHandoff</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M700.81,-93.73C670.16,-88.75 632.65,-79.96 602.03,-64.8 587.17,-57.45 572.75,-45.5 563.5,-35.65"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="700.98,-93.76 707.51,-90.69 712.85,-95.54 706.32,-98.6 700.98,-93.76"/>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__ServerHandoff -->
+<g id="edge47" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__ServerHandoff</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M701.03,-90.79C675.4,-85.52 645.36,-77.34 620.03,-64.8 603.94,-56.83 588.35,-43.48 576.16,-33.24"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="701.14,-90.82 707.79,-88.02 712.93,-93.09 706.28,-95.88 701.14,-90.82"/>
+</g>
+<!-- packages_react&#45;router_lib_server&#45;runtime__serverHandoff_ts -->
+<g id="node19" class="node">
+<title>packages_react&#45;router_lib_server&#45;runtime__serverHandoff_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="655.03" cy="-18" rx="42.81" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="655.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">serverHandoff.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__serverHandoff_ts -->
+<g id="edge50" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__serverHandoff_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M725.47,-74.25C708.7,-61.1 688.82,-45.51 674.47,-34.24"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="725.14,-73.99 732.33,-74.55 734.58,-81.4 727.39,-80.84 725.14,-73.99"/>
+</g>
+<!-- packages_react&#45;router_lib_server&#45;runtime__RequestHandler -->
+<g id="node27" class="node">
+<title>packages_react&#45;router_lib_server&#45;runtime__RequestHandler</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="758.03" cy="-18" rx="42.31" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="758.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">RequestHandler</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__RequestHandler -->
+<g id="edge71" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__RequestHandler</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M751.47,-69.29C751.04,-58 751.36,-45.6 752.42,-35.94"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="751.46,-69.22 755.86,-74.93 752.28,-81.19 747.88,-75.48 751.46,-69.22"/>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__RequestHandler -->
+<g id="edge74" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__RequestHandler</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M764.6,-69.29C765.03,-58 764.71,-45.6 763.65,-35.94"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="764.61,-69.22 768.19,-75.48 763.79,-81.19 760.2,-74.93 764.61,-69.22"/>
+</g>
+<!-- packages_react&#45;router_lib_server&#45;runtime__server_ts -->
+<g id="node29" class="node">
+<title>packages_react&#45;router_lib_server&#45;runtime__server_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="845.03" cy="-18" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="845.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">server.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__server_ts -->
+<g id="edge77" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__server_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M786.45,-73.41C800.94,-59.95 817.99,-44.11 829.95,-33.01"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="786.5,-73.37 784.82,-80.38 777.7,-81.53 779.38,-74.52 786.5,-73.37"/>
+</g>
+<!-- packages_react&#45;router_lib_server&#45;runtime__Serializable -->
+<g id="node39" class="node">
+<title>packages_react&#45;router_lib_server&#45;runtime__Serializable</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1127.03" cy="-18" rx="32.87" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1127.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">Serializable</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__Serializable -->
+<g id="edge101" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__Serializable</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M815.17,-91.05C879.46,-81.08 986.35,-62.63 1076.03,-36 1083.57,-33.76 1091.63,-30.68 1099.19,-27.75"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="815.05,-91.07 809.73,-95.93 803.19,-92.89 808.52,-88.03 815.05,-91.07"/>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__Serializable -->
+<g id="edge104" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__Serializable</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M814.87,-93.01C882.54,-83.6 998.12,-64.48 1094.03,-36 1097.95,-34.84 1102.02,-33.44 1105.92,-31.96"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="814.96,-92.99 809.56,-97.77 803.07,-94.61 808.48,-89.84 814.96,-92.99"/>
+</g>
+<!-- packages_react&#45;router_lib_server&#45;runtime__single&#45;fetch_ts -->
+<g id="node41" class="node">
+<title>packages_react&#45;router_lib_server&#45;runtime__single&#45;fetch_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1039.03" cy="-18" rx="37.46" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1039.03" y="-15.6" font-family="Arial" font-size="8.00" fill="#1a1a1a">single&#45;fetch.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__single&#45;fetch_ts -->
+<g id="edge107" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__single&#45;fetch_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M814.69,-85.92C862.55,-73.84 932.73,-55.29 993.03,-36 998.71,-34.18 1004.72,-32.09 1010.46,-30.01"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="814.81,-85.89 809.96,-91.23 803.17,-88.81 808.01,-83.47 814.81,-85.89"/>
+</g>
+<!-- packages/react&#45;router/lib/server&#45;runtime/sessions&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
+<g id="edge9" class="edge">
+<title>packages/react&#45;router/lib/server&#45;runtime/sessions&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M432.67,-622.25C416.24,-580.22 380.8,-471.39 418.02,-392.4 471.58,-278.73 556.67,-309.82 636.03,-212.4 660.04,-182.93 648.06,-162.54 676.03,-136.8 684.06,-129.41 693.89,-123.44 703.91,-118.66"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="705.21,-121.91 712.97,-114.7 702.41,-115.5 705.21,-121.91"/>
+<text xml:space="preserve" text-anchor="middle" x="423.03" y="-407.7" font-family="Arial" font-size="9.00">43</text>
+</g>
+<!-- packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router -->
+<g id="edge92" class="edge">
+<title>packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M1183.77,-197.02C1245.77,-200.93 1393.78,-211.94 1440.03,-230.4 1489.32,-250.07 1536.03,-248.33 1536.03,-301.4 1536.03,-695.8 1536.03,-695.8 1536.03,-695.8 1536.03,-737.56 1500.36,-738.35 1461.03,-752.4 1366.16,-786.29 1104.71,-742.05 1008.03,-770.4 1004.96,-771.3 1001.88,-772.45 998.84,-773.77"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="997.5,-770.53 990.17,-778.18 1000.67,-776.76 997.5,-770.53"/>
+<text xml:space="preserve" text-anchor="middle" x="1559.29" y="-495.9" font-family="Arial" font-size="9.00">1 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="1559.29" y="-485.1" font-family="Arial" font-size="9.00">(1 symbols)</text>
+</g>
+<!-- packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router/lib/dom/ssr -->
+<g id="edge96" class="edge">
+<title>packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router/lib/dom/ssr</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M1128.36,-195.37C1056.57,-195.75 858.69,-199.75 697.53,-230.4 644.29,-240.53 634.02,-255.05 581.03,-266.4 495.16,-284.79 392.51,-294.44 336.84,-298.68"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="336.91,-295.16 327.19,-299.38 337.42,-302.14 336.91,-295.16"/>
+<text xml:space="preserve" text-anchor="middle" x="720.78" y="-251.1" font-family="Arial" font-size="9.00">9 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="720.78" y="-240.3" font-family="Arial" font-size="9.00">(8 symbols)</text>
+</g>
+<!-- packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router/lib/router -->
+<g id="edge97" class="edge">
+<title>packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router/lib/router</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M1133.46,-213.09C1113.49,-229.71 1084.72,-256.19 1066.03,-284.4 1051.77,-305.94 1051.64,-313.56 1044.52,-338.4 1029.74,-389.98 1060.84,-419.13 1023.03,-457.2 1003.17,-477.2 926.39,-486.11 877.91,-489.82"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="877.96,-486.3 868.23,-490.5 878.45,-493.29 877.96,-486.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1070.28" y="-359.1" font-family="Arial" font-size="9.00">23 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="1070.28" y="-348.3" font-family="Arial" font-size="9.00">(20 symbols)</text>
+</g>
+<!-- packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
+<g id="edge98" class="edge">
+<title>packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
+<path fill="none" stroke="#e91e63" stroke-width="2.5" stroke-dasharray="5,2" d="M1128.54,-184.29C1120.64,-181.7 1112.01,-178.91 1104.03,-176.4 1046.01,-158.15 1032.29,-150.52 973.03,-136.8 920.17,-124.56 859.03,-115.05 815.5,-109.05"/>
+<polygon fill="#e91e63" stroke="#e91e63" stroke-width="2.5" points="816.14,-105.61 805.76,-107.73 815.2,-112.54 816.14,-105.61"/>
+<text xml:space="preserve" text-anchor="middle" x="1070.97" y="-150.3" font-family="Arial" font-size="9.00">3 refs</text>
+<text xml:space="preserve" text-anchor="middle" x="1070.97" y="-139.5" font-family="Arial" font-size="9.00">(3 symbols)</text>
+</g>
+<!-- packages_react&#45;router_lib_types__internal_ts -->
+<g id="node36" class="node">
+<title>packages_react&#45;router_lib_types__internal_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1467.03" cy="-100.8" rx="29.05" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1467.03" y="-98.4" font-family="Arial" font-size="8.00" fill="#1a1a1a">internal.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/types&#45;&gt;packages_react&#45;router_lib_types__internal_ts -->
+<g id="edge94" class="edge">
+<title>packages/react&#45;router/lib/types&#45;&gt;packages_react&#45;router_lib_types__internal_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1196.12,-181.59C1260.96,-162.5 1387.05,-125.36 1441.25,-109.39"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1196.18,-181.58 1191.56,-187.11 1184.67,-184.97 1189.3,-179.43 1196.18,-181.58"/>
+</g>
+<!-- packages_react&#45;router_lib_types__Serialize -->
+<g id="node38" class="node">
+<title>packages_react&#45;router_lib_types__Serialize</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1199.03" cy="-100.8" rx="27" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1199.03" y="-98.4" font-family="Arial" font-size="8.00" fill="#1a1a1a">Serialize</text>
+</g>
+<!-- packages/react&#45;router/lib/types&#45;&gt;packages_react&#45;router_lib_types__Serialize -->
+<g id="edge100" class="edge">
+<title>packages/react&#45;router/lib/types&#45;&gt;packages_react&#45;router_lib_types__Serialize</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1169.91,-163.83C1177.02,-148.69 1185.4,-130.83 1191.35,-118.18"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1169.88,-163.9 1170.95,-171.03 1164.78,-174.76 1163.71,-167.63 1169.88,-163.9"/>
+</g>
+<!-- packages_react&#45;router_lib_types__route&#45;data_ts -->
+<g id="node40" class="node">
+<title>packages_react&#45;router_lib_types__route&#45;data_ts</title>
+<ellipse fill="#e8f4f8" stroke="#01579b" stroke-width="0.7" cx="1119.03" cy="-100.8" rx="34.91" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1119.03" y="-98.4" font-family="Arial" font-size="8.00" fill="#1a1a1a">route&#45;data.ts</text>
+</g>
+<!-- packages/react&#45;router/lib/types&#45;&gt;packages_react&#45;router_lib_types__route&#45;data_ts -->
+<g id="edge103" class="edge">
+<title>packages/react&#45;router/lib/types&#45;&gt;packages_react&#45;router_lib_types__route&#45;data_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1137.84,-164.07C1131.09,-149.24 1124.34,-131.76 1120.6,-119.1"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1137.78,-163.95 1143.98,-167.62 1142.97,-174.76 1136.77,-171.09 1137.78,-163.95"/>
+</g>
+<!-- packages/react&#45;router/lib/types&#45;&gt;packages_react&#45;router_lib_types__route&#45;data_ts -->
+<g id="edge106" class="edge">
+<title>packages/react&#45;router/lib/types&#45;&gt;packages_react&#45;router_lib_types__route&#45;data_ts</title>
+<path fill="none" stroke="#8e24aa" stroke-width="1.2" stroke-dasharray="1,5" d="M1150.26,-163.3C1144.87,-148.15 1137.33,-130.4 1130.81,-117.87"/>
+<polygon fill="#8e24aa" stroke="#8e24aa" stroke-width="1.2" points="1150.26,-163.31 1155.94,-167.76 1154.02,-174.71 1148.34,-170.26 1150.26,-163.31"/>
+</g>
+<!-- packages/react&#45;router/vendor/turbo&#45;stream&#45;v2&#45;&gt;packages/react&#45;router/lib/router -->
+<g id="edge25" class="edge">
+<title>packages/react&#45;router/vendor/turbo&#45;stream&#45;v2&#45;&gt;packages/react&#45;router/lib/router</title>
+<path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M947.23,-36.73C980.96,-97.97 1081.74,-303.68 990.03,-428.4 963.07,-465.07 911.04,-480.78 875.19,-487.43"/>
+<polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="874.95,-483.92 865.68,-489.04 876.12,-490.83 874.95,-483.92"/>
+<text xml:space="preserve" text-anchor="middle" x="1028.03" y="-245.7" font-family="Arial" font-size="9.00">6</text>
+</g>
+<!-- packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__AssetsManifest -->
+<g id="edge29" class="edge">
+<title>packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__AssetsManifest</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M333.63,-83.06C337.4,-71.76 342.45,-56.65 346.7,-43.94"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="348.98,-44.85 348.87,-37.43 344.33,-43.3 348.98,-44.85"/>
+<text xml:space="preserve" text-anchor="middle" x="349.15" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__RouteModules -->
+<g id="edge32" class="edge">
+<title>packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__RouteModules</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M315.19,-84.98C304.58,-72.73 289.36,-55.16 277.29,-41.22"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="279.42,-39.94 272.98,-36.26 275.71,-43.15 279.42,-39.94"/>
+<text xml:space="preserve" text-anchor="middle" x="303.23" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__entry_ts -->
+<g id="edge35" class="edge">
+<title>packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__entry_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M307.26,-88.9C280.02,-74.61 232.11,-49.47 201.78,-33.56"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="203.15,-31.51 195.81,-30.43 200.87,-35.85 203.15,-31.51"/>
+<text xml:space="preserve" text-anchor="middle" x="266.26" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__routeModules_ts -->
+<g id="edge38" class="edge">
+<title>packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__routeModules_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M346.92,-87.88C367.93,-74.61 402.15,-53.01 426.66,-37.54"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="427.73,-39.77 432.34,-33.96 425.11,-35.62 427.73,-39.77"/>
+<text xml:space="preserve" text-anchor="middle" x="405.7" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__ServerHandoff -->
+<g id="edge45" class="edge">
+<title>packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__ServerHandoff</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M349.16,-89.29C354,-87.03 359.15,-84.74 364.03,-82.8 395.1,-70.44 475.38,-46.78 507.03,-36 510.33,-34.88 513.74,-33.7 517.17,-32.51"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="517.89,-34.85 523.69,-30.22 516.27,-30.23 517.89,-34.85"/>
+<text xml:space="preserve" text-anchor="middle" x="454.67" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__serverHandoff_ts -->
+<g id="edge48" class="edge">
+<title>packages_react&#45;router_lib_dom__global_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__serverHandoff_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M348.5,-88.64C353.46,-86.36 358.83,-84.23 364.03,-82.8 446.26,-60.26 472.67,-86.86 555.03,-64.8 578.97,-58.39 604.34,-46.71 623.53,-36.75"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="624.45,-39.03 629.49,-33.6 622.16,-34.7 624.45,-39.03"/>
+<text xml:space="preserve" text-anchor="middle" x="592.39" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_dom__WindowReactRouterContext&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__ServerHandoff -->
+<g id="edge42" class="edge">
+<title>packages_react&#45;router_lib_dom__WindowReactRouterContext&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__ServerHandoff</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M487.85,-88.16C502.59,-82.84 518.07,-75.31 530.03,-64.8 536.67,-58.97 541.87,-50.94 545.78,-43.22"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="547.9,-44.47 548.62,-37.09 543.46,-42.41 547.9,-44.47"/>
+<text xml:space="preserve" text-anchor="middle" x="545.32" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_router__getNavigatorCurrentUrl&#45;&gt;packages_react&#45;router_lib__Navigator -->
+<g id="edge53" class="edge">
+<title>packages_react&#45;router_lib_router__getNavigatorCurrentUrl&#45;&gt;packages_react&#45;router_lib__Navigator</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M863.04,-394.27C873.6,-388.12 885.9,-380.93 897.03,-374.4 924.18,-358.47 928.1,-348.16 958.03,-338.4 1036.15,-312.91 1060.9,-333.39 1142.03,-320.4 1155.72,-318.21 1170.64,-315.04 1183.6,-312.04"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="1184.09,-314.44 1190.33,-310.45 1182.96,-309.67 1184.09,-314.44"/>
+<text xml:space="preserve" text-anchor="middle" x="964.03" y="-353.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_router__getNavigatorCurrentUrl&#45;&gt;packages_react&#45;router_lib__createHref -->
+<g id="edge56" class="edge">
+<title>packages_react&#45;router_lib_router__getNavigatorCurrentUrl&#45;&gt;packages_react&#45;router_lib__createHref</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M836.96,-392.22C837.42,-377.49 839.35,-355.94 846.03,-338.4 847.66,-334.1 849.93,-329.81 852.43,-325.78"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="854.35,-327.31 856.23,-320.13 850.29,-324.57 854.35,-327.31"/>
+<text xml:space="preserve" text-anchor="middle" x="852.03" y="-353.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_router__getNavigatorCurrentUrl&#45;&gt;packages_react&#45;router_lib__createURL -->
+<g id="edge59" class="edge">
+<title>packages_react&#45;router_lib_router__getNavigatorCurrentUrl&#45;&gt;packages_react&#45;router_lib__createURL</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M847.06,-392.64C858.2,-374.41 875.81,-346.73 885.03,-338.4 894.53,-329.81 906.52,-322.59 917.61,-316.98"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="918.5,-319.27 923.73,-314.02 916.36,-314.86 918.5,-319.27"/>
+<text xml:space="preserve" text-anchor="middle" x="891.03" y="-353.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_router__navigation_ts&#45;&gt;packages_react&#45;router_lib__Navigator -->
+<g id="edge62" class="edge">
+<title>packages_react&#45;router_lib_router__navigation_ts&#45;&gt;packages_react&#45;router_lib__Navigator</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M980.09,-405.82C1012.21,-401.49 1061.09,-392.42 1100.03,-374.4 1124.23,-363.2 1125.35,-352.42 1148.03,-338.4 1160.57,-330.65 1175.05,-323.18 1187.58,-317.15"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="1188.45,-319.45 1193.72,-314.24 1186.35,-315.02 1188.45,-319.45"/>
+<text xml:space="preserve" text-anchor="middle" x="1154.03" y="-353.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_router__navigation_ts&#45;&gt;packages_react&#45;router_lib__context_ts -->
+<g id="edge65" class="edge">
+<title>packages_react&#45;router_lib_router__navigation_ts&#45;&gt;packages_react&#45;router_lib__context_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M957.73,-393.31C969.97,-377.46 990.51,-353.5 1013.03,-338.4 1030.34,-326.79 1052.05,-318.25 1069.93,-312.51"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="1070.43,-314.92 1076.4,-310.52 1068.98,-310.24 1070.43,-314.92"/>
+<text xml:space="preserve" text-anchor="middle" x="1019.03" y="-353.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_router__instrumentHandler&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__RequestHandler -->
+<g id="edge69" class="edge">
+<title>packages_react&#45;router_lib_router__instrumentHandler&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__RequestHandler</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M588.92,-339.68C558.52,-308.03 498.37,-234.66 529.03,-176.4 568.96,-100.51 663.85,-54.12 718.12,-32.85"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="718.75,-35.24 724.41,-30.44 717,-30.66 718.75,-35.24"/>
+<text xml:space="preserve" text-anchor="middle" x="535.03" y="-191.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_router__instrumentation_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__RequestHandler -->
+<g id="edge72" class="edge">
+<title>packages_react&#45;router_lib_router__instrumentation_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__RequestHandler</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M876.3,-230.31C865.62,-199.55 840.91,-133.38 810.03,-82.8 801.05,-68.08 788.98,-53.07 778.73,-41.3"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="780.74,-39.87 774.26,-36.26 777.07,-43.12 780.74,-39.87"/>
+<text xml:space="preserve" text-anchor="middle" x="853.48" y="-144.9" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_router__instrumentation_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__server_ts -->
+<g id="edge75" class="edge">
+<title>packages_react&#45;router_lib_router__instrumentation_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__server_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M910.8,-234.23C919.47,-228.76 928.01,-221.53 933.03,-212.4 960.85,-161.87 955.41,-132.44 926.03,-82.8 913.48,-61.58 890.99,-44.73 872.89,-33.69"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="874.52,-31.81 867.25,-30.37 872.04,-36.03 874.52,-31.81"/>
+<text xml:space="preserve" text-anchor="middle" x="957.24" y="-144.9" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_rsc__server_rsc_ts&#45;&gt;packages_react&#45;router__index&#45;react&#45;server&#45;client_ts -->
+<g id="edge79" class="edge">
+<title>packages_react&#45;router_lib_rsc__server_rsc_ts&#45;&gt;packages_react&#45;router__index&#45;react&#45;server&#45;client_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1372.35,-569C1376.78,-555.01 1383.15,-534.9 1388.17,-519.05"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="1390.42,-520.06 1390.19,-512.65 1385.74,-518.58 1390.42,-520.06"/>
+<text xml:space="preserve" text-anchor="middle" x="1390.13" y="-537.3" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_rsc_html&#45;stream__server_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__escapeAttribute -->
+<g id="edge83" class="edge">
+<title>packages_react&#45;router_lib_rsc_html&#45;stream__server_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__escapeAttribute</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M123.62,-293.57C98.5,-284.98 61.59,-271.7 57.03,-266.4 46.28,-253.91 42.33,-235.72 41.04,-220.88"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="43.5,-220.96 40.65,-214.11 38.61,-221.24 43.5,-220.96"/>
+<text xml:space="preserve" text-anchor="middle" x="63.03" y="-245.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_rsc_html&#45;stream__server_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__markup_ts -->
+<g id="edge86" class="edge">
+<title>packages_react&#45;router_lib_rsc_html&#45;stream__server_ts&#45;&gt;packages_react&#45;router_lib_dom_ssr__markup_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M140.44,-284.9C138.39,-279.13 136.32,-272.56 135.03,-266.4 131.89,-251.5 130.39,-234.53 129.67,-220.91"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="132.12,-220.9 129.37,-214.01 127.23,-221.11 132.12,-220.9"/>
+<text xml:space="preserve" text-anchor="middle" x="141.03" y="-245.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_rsc_html&#45;stream__writeChunk&#45;&gt;packages_react&#45;router_lib_dom_ssr__escapeAttribute -->
+<g id="edge89" class="edge">
+<title>packages_react&#45;router_lib_rsc_html&#45;stream__writeChunk&#45;&gt;packages_react&#45;router_lib_dom_ssr__escapeAttribute</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M35.6,-286.95C30.2,-281.17 24.86,-274.06 22.03,-266.4 16.48,-251.39 18.09,-245.91 22.03,-230.4 22.97,-226.68 24.4,-222.93 26.06,-219.33"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="28.23,-220.48 29.26,-213.13 23.87,-218.23 28.23,-220.48"/>
+<text xml:space="preserve" text-anchor="middle" x="28.03" y="-245.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_types__internal_ts&#45;&gt;packages_react&#45;router__index_ts -->
+<g id="edge93" class="edge">
+<title>packages_react&#45;router_lib_types__internal_ts&#45;&gt;packages_react&#45;router__index_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1484.34,-86.09C1501.24,-72.7 1527.09,-52.22 1545.79,-37.41"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="1547.17,-39.44 1551.14,-33.18 1544.13,-35.6 1547.17,-39.44"/>
+<text xml:space="preserve" text-anchor="middle" x="1530.14" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_types__Serialize&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__Serializable -->
+<g id="edge99" class="edge">
+<title>packages_react&#45;router_lib_types__Serialize&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__Serializable</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1185.83,-84.98C1174.77,-72.57 1158.85,-54.7 1146.36,-40.69"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="1148.38,-39.28 1141.9,-35.68 1144.73,-42.54 1148.38,-39.28"/>
+<text xml:space="preserve" text-anchor="middle" x="1173.35" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_types__route&#45;data_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__Serializable -->
+<g id="edge102" class="edge">
+<title>packages_react&#45;router_lib_types__route&#45;data_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__Serializable</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1120.73,-82.66C1121.83,-71.52 1123.29,-56.8 1124.53,-44.32"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="1126.94,-44.82 1125.19,-37.62 1122.06,-44.34 1126.94,-44.82"/>
+<text xml:space="preserve" text-anchor="middle" x="1129.51" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- packages_react&#45;router_lib_types__route&#45;data_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__single&#45;fetch_ts -->
+<g id="edge105" class="edge">
+<title>packages_react&#45;router_lib_types__route&#45;data_ts&#45;&gt;packages_react&#45;router_lib_server&#45;runtime__single&#45;fetch_ts</title>
+<path fill="none" stroke="#e91e63" stroke-dasharray="5,2" d="M1103.99,-84.6C1091.63,-72.12 1073.98,-54.3 1060.2,-40.38"/>
+<polygon fill="#e91e63" stroke="#e91e63" points="1062.29,-39.01 1055.62,-35.76 1058.81,-42.45 1062.29,-39.01"/>
+<text xml:space="preserve" text-anchor="middle" x="1089.83" y="-56.7" font-family="Arial" font-size="9.00">cut</text>
+</g>
+<!-- __legend__ -->
+<g id="node42" class="node">
+<title>__legend__</title>
+<polygon fill="#f3e5f5" stroke="#8e24aa" points="1219.29,-826.4 1016.78,-826.4 1016.78,-770.4 1225.29,-770.4 1225.29,-820.4 1219.29,-826.4"/>
+<polyline fill="none" stroke="#8e24aa" points="1219.29,-826.4 1219.29,-820.4"/>
+<polyline fill="none" stroke="#8e24aa" points="1225.29,-820.4 1219.29,-820.4"/>
+<text xml:space="preserve" text-anchor="start" x="1024.78" y="-815.2" font-family="Arial" font-size="8.00" fill="#424242">Legend:</text>
+<text xml:space="preserve" text-anchor="start" x="1024.78" y="-805.6" font-family="Arial" font-size="8.00" fill="#424242"> &#160;box &#160;──────────▶ &#160;box &#160;&#160;&#160;&#160;&#160;&#160;&#160;keep (DAG edge)</text>
+<text xml:space="preserve" text-anchor="start" x="1024.78" y="-796" font-family="Arial" font-size="8.00" fill="#424242"> &#160;box &#160;&#45; &#45; &#45; &#45; &#45; ▶ &#160;box &#160;&#160;&#160;&#160;&#160;&#160;&#160;cut (feedback arc)</text>
+<text xml:space="preserve" text-anchor="start" x="1024.78" y="-786.4" font-family="Arial" font-size="8.00" fill="#424242"> &#160;box &#160;♦&#45; &#45; &#45; &#45; &#45; &#160;&#160;ellipse &#160;&#160;&#160;module contains symbol</text>
+<text xml:space="preserve" text-anchor="start" x="1024.78" y="-776.8" font-family="Arial" font-size="8.00" fill="#424242"> &#160;ellipse &#160;&#45; &#45; ▶ &#160;ellipse &#160;&#160;&#160;cut this symbol dependency</text>
+</g>
+</g>
+</svg>
+

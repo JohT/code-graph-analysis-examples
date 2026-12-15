@@ -12,25 +12,15 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nThisDecode\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nThisDecode"];
-	"decode_4443" [label = "decode"; ]; "decode_4443" -> central [label=1; weight=1; penwidth=0.4];
-	"decodeDeferred_4444" [label = "decodeDeferred"; ]; "decodeDeferred_4444" -> central [label=1; weight=1; penwidth=0.4];
-	"decodeInitial_4445" [label = "decodeInitial"; ]; "decodeInitial_4445" -> central [label=1; weight=1; penwidth=0.4];
-	"hydrate_4450" [label = "hydrate"; ]; "hydrate_4450" -> central [label=1; weight=1; penwidth=0.4];
-	"turbo-stream.ts_4448" [label = "turbo-stream.ts"; ]; "turbo-stream.ts_4448" -> central [label=1; weight=1; penwidth=0.4];
-	"unflatten_4451" [label = "unflatten"; ]; "unflatten_4451" -> central [label=1; weight=1; penwidth=0.4];
-	"unflatten.ts_4453" [label = "unflatten.ts"; ]; "unflatten.ts_4453" -> central [label=1; weight=1; penwidth=0.4];
-	"DecodePlugin_4454" [label = "DecodePlugin"; color = 5; fillcolor = 1; ]; central -> "DecodePlugin_4454" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Deferred_4455" [label = "Deferred"; color = 5; fillcolor = 1; ]; central -> "Deferred_4455" [label=1; weight=1; penwidth=0.4; color = 5];
-	"decodeDeferred_4444" -> "unflatten_4451" [label=2; weight=2; penwidth=0.3; color = 3]
-	"turbo-stream.ts_4448" -> "DecodePlugin_4454" [label=2; weight=2; penwidth=0.3; color = 3]
-	"unflatten_4451" -> "hydrate_4450" [label=2; weight=2; penwidth=0.3; color = 3]
-	"decode_4443" -> "DecodePlugin_4454" [label=1; weight=1; penwidth=0.3; color = 3]
-	"decode_4443" -> "decodeInitial_4445" [label=1; weight=1; penwidth=0.3; color = 3]
-	"decode_4443" -> "decodeDeferred_4444" [label=1; weight=1; penwidth=0.3; color = 3]
-	"decodeInitial_4445" -> "unflatten_4451" [label=1; weight=1; penwidth=0.3; color = 3]
-	"turbo-stream.ts_4448" -> "unflatten_4451" [label=1; weight=1; penwidth=0.3; color = 3]
-	"turbo-stream.ts_4448" -> "unflatten.ts_4453" [label=1; weight=1; penwidth=0.3; color = 3]
-	"unflatten.ts_4453" -> "Deferred_4455" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\ncomment\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\ncomment"];
+	"pr.ts_4779" [label = "pr.ts"; ]; "pr.ts_4779" -> central [label=1; weight=1; penwidth=0.4];
+	"createPrComment_4819" [label = "createPrComment"; color = 5; fillcolor = 1; ]; central -> "createPrComment_4819" [label=1; weight=1; penwidth=0.4; color = 5];
+	"deletePrComment_4821" [label = "deletePrComment"; color = 5; fillcolor = 1; ]; central -> "deletePrComment_4821" [label=1; weight=1; penwidth=0.4; color = 5];
+	"getPrComments_4823" [label = "getPrComments"; color = 5; fillcolor = 1; ]; central -> "getPrComments_4823" [label=1; weight=1; penwidth=0.4; color = 5];
+	"updatePrComment_4830" [label = "updatePrComment"; color = 5; fillcolor = 1; ]; central -> "updatePrComment_4830" [label=1; weight=1; penwidth=0.4; color = 5];
+	"pr.ts_4779" -> "updatePrComment_4830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"pr.ts_4779" -> "getPrComments_4823" [label=1; weight=1; penwidth=0.3; color = 3]
+	"pr.ts_4779" -> "deletePrComment_4821" [label=1; weight=1; penwidth=0.3; color = 3]
+	"pr.ts_4779" -> "createPrComment_4819" [label=1; weight=1; penwidth=0.3; color = 3]
 }
