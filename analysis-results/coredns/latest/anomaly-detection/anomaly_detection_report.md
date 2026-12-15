@@ -1,7 +1,7 @@
 ---
 title: "Anomaly Detection Report"
-generated: "2026-12-07"
-model_version: "v6.0.4"
+generated: "2026-12-15"
+model_version: "v6.0.5"
 dataset: "coredns-1.15.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -34,14 +34,14 @@ The goal is to detect potential **software quality, design, and architecture iss
 
 | Abstraction Level | Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- | --- |
-| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | 847 | 30 | 0 | 3 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 831 | 26 | 1 | 5 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexStruct | 214 | 25 | 1 | 1 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexTypeAlias,_SemanticCodeIndexTypeAlias | 205 | 17 | 1 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexVariable,_SemanticCodeIndexVariable | 210 | 11 | 5 | 1 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexMethod,SemanticCodeIndexInternalExecutable | 564 | 9 | 2 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexPackage | 103 | 2 | 0 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexInterface | 27 | 2 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 831 | 36 | 1 | 5 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexTypeAlias,_SemanticCodeIndexTypeAlias | 205 | 28 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexStruct | 214 | 20 | 2 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | 847 | 19 | 6 | 4 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexVariable,_SemanticCodeIndexVariable | 210 | 7 | 1 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexMethod,SemanticCodeIndexInternalExecutable | 564 | 5 | 0 | 1 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexInterface | 27 | 4 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexPackage | 103 | 3 | 0 | 0 |
 | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 2596 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalFile | 737 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexInternalType,_SemanticCodeIndexFile | 727 | 0 | 0 | 0 |
@@ -81,50 +81,50 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 | Feature | Mean absolute SHAP value |
 | --- | --- |
-| *Node embeddings aggregated* | 0.048986 |
-| localClusteringCoefficient | 0.014729 |
-| articleRank | 0.009412 |
-| pageToArticleRankDifference | 0.009084 |
-| degree | 0.009080 |
-| pageRank | 0.008806 |
-| nodeEmbeddingPCA_25 | 0.007237 |
-| betweenness | 0.005496 |
-| nodeEmbeddingPCA_9 | 0.003989 |
-| outgoingDependencies | 0.003231 |
-| nodeEmbeddingPCA_31 | 0.002731 |
+| *Node embeddings aggregated* | 0.036313 |
+| degree | 0.016125 |
+| outgoingDependencies | 0.008321 |
+| pageToArticleRankDifference | 0.007112 |
+| localClusteringCoefficient | 0.006742 |
+| pageRank | 0.006552 |
+| articleRank | 0.006375 |
+| betweenness | 0.004781 |
+| abstractness | 0.003514 |
+| nodeEmbeddingPCA_28 | 0.003086 |
+| nodeEmbeddingPCA_26 | 0.002777 |
 
 #### Archetype Distribution
 
 | Archetype | Count | Max. Score | Model Status | Examples |
 | --- | --- | --- | --- | --- |
-| Bridge | 9 | 0.0369 | Anomalous | warning, log, debug |
-| Outlier | 2 | 0.079 | Anomalous | NextOrFailure, Warningf |
-| Outlier | 8 | -0.0002 | Typical | permissions, key, WithServer |
+| Bridge | 10 | 0.0131 | Anomalous | setup, Rules, repl |
+| Outlier | 1 | 0.0599 | Anomalous | GetConfig |
+| Outlier | 9 | -0.0101 | Typical | bytes, records, endpointsliceReady |
 
 #### Top anomalies with their local contributing features (via SHAP)
 
 | Name | Contained in | Anomaly Score | Archetypes | Top Feature 1 | Top Feature 1 SHAP | Top Feature 2 | Top Feature 2 SHAP | Top Feature 3 | Top Feature 3 SHAP | Model Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Handler | github.com/coredns/coredns | 0.1226 | Bridge, Outlier | pageRank | -0.2281 | articleRank | -0.2105 | pageToArticleRankDifference | -0.1914 | Anomalous |
-| Request | github.com/coredns/coredns | 0.1205 | Bridge, Outlier | pageRank | -0.2371 | articleRank | -0.2051 | pageToArticleRankDifference | -0.1955 | Anomalous |
-| GetConfig | github.com/coredns/coredns | 0.1075 | Bridge, Outlier | pageRank | -0.2263 | pageToArticleRankDifference | -0.2058 | articleRank | -0.1844 | Anomalous |
-| Req | github.com/coredns/coredns | 0.0949 | Bridge, Outlier | pageRank | -0.2364 | articleRank | -0.2062 | pageToArticleRankDifference | -0.1824 | Anomalous |
-| Error | github.com/coredns/coredns | 0.0825 | Bridge, Outlier | pageRank | -0.2578 | articleRank | -0.2216 | pageToArticleRankDifference | -0.1944 | Anomalous |
-| Group | github.com/coredns/coredns | 0.0796 | Bridge, Outlier | pageRank | -0.2252 | pageToArticleRankDifference | -0.2083 | localClusteringCoefficient | -0.1085 | Anomalous |
-| NextOrFailure | github.com/coredns/coredns | 0.079 | Outlier, Bridge | pageRank | -0.2909 | articleRank | -0.2541 | pageToArticleRankDifference | -0.1863 | Anomalous |
-| signAndLog | github.com/coredns/coredns | 0.0753 | Bridge, Outlier | degree | -0.1583 | betweenness | -0.1454 | outgoingDependencies | -0.0618 | Anomalous |
-| Register | github.com/coredns/coredns | 0.0751 | Bridge, Outlier | pageRank | -0.2653 | articleRank | -0.2303 | pageToArticleRankDifference | -0.1926 | Anomalous |
-| W | github.com/coredns/coredns | 0.0729 | Bridge, Outlier | pageRank | -0.2656 | articleRank | -0.2203 | pageToArticleRankDifference | -0.1559 | Anomalous |
-| Namespace | github.com/coredns/coredns | 0.0634 | Bridge, Outlier | pageRank | -0.2951 | articleRank | -0.2792 | pageToArticleRankDifference | -0.2295 | Anomalous |
-| timeFmt | github.com/coredns/coredns | 0.0623 | Bridge, Outlier | nodeEmbeddingPCA_25 | -0.2773 | nodeEmbeddingPCA_11 | -0.1238 | localClusteringCoefficient | -0.0506 | Anomalous |
-| Warningf | github.com/coredns/coredns | 0.0599 | Outlier, Bridge | pageRank | -0.2879 | pageToArticleRankDifference | -0.224 | articleRank | -0.1983 | Anomalous |
-| Config#AddPlugin() | github.com/coredns/coredns | 0.0599 | Bridge, Outlier | pageRank | -0.304 | articleRank | -0.2602 | pageToArticleRankDifference | -0.153 | Anomalous |
-| jsonBackend | github.com/coredns/coredns | 0.0555 | Bridge, Outlier | nodeEmbeddingPCA_9 | -0.3517 | localClusteringCoefficient | -0.0906 | nodeEmbeddingPCA_31 | -0.081 | Anomalous |
-| NameScope | github.com/coredns/coredns | 0.0522 | Bridge, Outlier | nodeEmbeddingPCA_14 | -0.173 | betweenness | -0.1573 | localClusteringCoefficient | -0.0746 | Anomalous |
-| Zone | github.com/coredns/coredns | 0.0516 | Bridge, Outlier | pageRank | -0.2701 | articleRank | -0.2538 | pageToArticleRankDifference | -0.2137 | Anomalous |
-| NewRecorder | github.com/coredns/coredns | 0.0516 | Bridge, Outlier | degree | -0.2823 | incomingDependencies | -0.2114 | pageToArticleRankDifference | -0.0466 | Anomalous |
-| zones | github.com/coredns/coredns | 0.0512 | Bridge, Outlier | degree | -0.2452 | outgoingDependencies | -0.1117 | nodeEmbeddingPCA_32 | -0.0428 | Anomalous |
-| View | github.com/coredns/coredns | 0.0508 | Bridge, Outlier | pageToArticleRankDifference | -0.1392 | localClusteringCoefficient | -0.1199 | nodeEmbeddingPCA_25 | -0.1155 | Anomalous |
+| Handler | github.com/coredns/coredns | 0.1124 | Bridge, Outlier | degree | -0.212 | articleRank | -0.1832 | pageRank | -0.1466 | Anomalous |
+| Namespace | github.com/coredns/coredns | 0.0823 | Bridge, Outlier | articleRank | -0.243 | pageToArticleRankDifference | -0.2284 | pageRank | -0.2216 | Anomalous |
+| Request | github.com/coredns/coredns | 0.0817 | Bridge, Outlier | degree | -0.2189 | articleRank | -0.1846 | pageRank | -0.1577 | Anomalous |
+| Error | github.com/coredns/coredns | 0.0796 | Bridge, Outlier | articleRank | -0.2182 | pageRank | -0.1875 | pageToArticleRankDifference | -0.1823 | Anomalous |
+| Group | github.com/coredns/coredns | 0.0689 | Bridge, Outlier | pageToArticleRankDifference | -0.2499 | pageRank | -0.1484 | nodeEmbeddingPCA_30 | -0.0398 | Anomalous |
+| NextOrFailure | github.com/coredns/coredns | 0.0607 | Bridge, Outlier | articleRank | -0.2427 | pageRank | -0.2222 | pageToArticleRankDifference | -0.1924 | Anomalous |
+| GetConfig | github.com/coredns/coredns | 0.0599 | Outlier, Bridge | articleRank | -0.1963 | degree | -0.1755 | pageRank | -0.1664 | Anomalous |
+| Req | github.com/coredns/coredns | 0.0566 | Bridge, Outlier | degree | -0.2011 | articleRank | -0.1977 | pageRank | -0.1653 | Anomalous |
+| Group#Do() | github.com/coredns/coredns | 0.047 | Bridge, Outlier | nodeEmbeddingPCA_9 | -0.1326 | nodeEmbeddingPCA_22 | -0.0438 | localClusteringCoefficient | -0.0378 | Anomalous |
+| transport | github.com/coredns/coredns | 0.0424 | Bridge, Outlier | articleRank | -0.2599 | pageRank | -0.2299 | pageToArticleRankDifference | -0.2087 | Anomalous |
+| W | github.com/coredns/coredns | 0.0408 | Bridge, Outlier | articleRank | -0.2033 | degree | -0.1775 | pageRank | -0.176 | Anomalous |
+| Register | github.com/coredns/coredns | 0.0393 | Bridge, Outlier | articleRank | -0.2336 | pageRank | -0.1924 | pageToArticleRankDifference | -0.1817 | Anomalous |
+| Zone | github.com/coredns/coredns | 0.0391 | Bridge, Outlier | articleRank | -0.248 | pageRank | -0.2144 | pageToArticleRankDifference | -0.1882 | Anomalous |
+| NameScope | github.com/coredns/coredns | 0.0367 | Bridge, Outlier | betweenness | -0.2543 | localClusteringCoefficient | -0.0418 | nodeEmbeddingPCA_23 | -0.0394 | Anomalous |
+| twoDays | github.com/coredns/coredns | 0.0353 | Bridge, Outlier | betweenness | -0.2185 | degree | -0.1939 | outgoingDependencies | -0.1098 | Anomalous |
+| signAndLog | github.com/coredns/coredns | 0.035 | Bridge, Outlier | degree | -0.3121 | betweenness | -0.1665 | outgoingDependencies | -0.1505 | Anomalous |
+| encoder | github.com/coredns/coredns | 0.0342 | Bridge, Outlier | pageToArticleRankDifference | -0.2614 | pageRank | -0.1466 | articleRank | -0.0753 | Anomalous |
+| zones | github.com/coredns/coredns | 0.0324 | Bridge, Outlier | degree | -0.3647 | outgoingDependencies | -0.219 | abstractness | -0.0389 | Anomalous |
+| uniqAddr | github.com/coredns/coredns | 0.0314 | Bridge, Outlier | nodeEmbeddingPCA_21 | -0.0851 | abstractness | -0.0564 | localClusteringCoefficient | -0.0417 | Anomalous |
+| Msg | github.com/coredns/coredns | 0.0304 | Bridge, Outlier | degree | -0.3543 | incomingDependencies | -0.2007 | localClusteringCoefficient | -0.0311 | Anomalous |
 
 #### Visualizations
 
@@ -204,16 +204,6 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 ![TopBridge 4](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBridge4.svg)
 
 ![TopBridge 5](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBridge5.svg)
-
----
-
-##### TopOutlier Graph Visualizations
-
-![TopOutlier 1](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier1.svg)
-
-![TopOutlier 2](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier2.svg)
-
-![TopOutlier 3](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier3.svg)
 
 --
 
