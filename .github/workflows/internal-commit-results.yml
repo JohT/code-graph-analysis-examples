@@ -96,18 +96,6 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit --message "${{ inputs.commit-message }}"
             git status
-            
-            # Attempt to rebase in case there were changes pushed to origin between git fetch and now
-            if git rebase --strategy-option=theirs origin/main --verbose; then
-              # Rebase succeeded without conflicts
-              git status
-            else
-              # Rebase encountered conflicts, resolve them and continue
-              git add ${{ env.GIT_ADD_PATH }} ${{ env.SECOND_GIT_ADD_PATH }}
-              GIT_EDITOR=true git rebase --continue
-              git status
-            fi
-            
             git push --verbose
           else
             echo "No changes to commit"
