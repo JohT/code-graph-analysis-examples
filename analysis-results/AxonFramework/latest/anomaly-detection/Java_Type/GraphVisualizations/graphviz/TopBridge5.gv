@@ -12,27 +12,45 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 Java Type Bridge\norg.axonframework.test.util.MessageMonitorReport$Report\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nMessageMonitorReport$Report"];
-	"MessageMonitorReport_51233" [label = "MessageMonitorReport"; ]; "MessageMonitorReport_51233" -> central [label=8; weight=8; penwidth=0.5];
-	"MessageMonitorReport$Report$Failure_51453" [label = "MessageMonitorReport$\nReport$\nFailure"; ]; "MessageMonitorReport$Report$Failure_51453" -> central [label=2; weight=2; penwidth=0.4];
-	"MessageMonitorReport$Report$Ignored_51452" [label = "MessageMonitorReport$\nReport$\nIgnored"; ]; "MessageMonitorReport$Report$Ignored_51452" -> central [label=2; weight=2; penwidth=0.4];
-	"MessageMonitorReport$Report$Success_51451" [label = "MessageMonitorReport$\nReport$\nSuccess"; ]; "MessageMonitorReport$Report$Success_51451" -> central [label=2; weight=2; penwidth=0.4];
-	"RecordingMessageMonitor$1_51224" [label = "RecordingMessageMonitor$\n1"; ]; "RecordingMessageMonitor$1_51224" -> central [label=1; weight=1; penwidth=0.4];
-	"Message_99" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_99" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Failure_51453" [label = "MessageMonitorReport$\nReport$\nFailure"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Ignored_51452" [label = "MessageMonitorReport$\nReport$\nIgnored"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Success_51451" [label = "MessageMonitorReport$\nReport$\nSuccess"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport_51233" -> "MessageMonitorReport$Report$Success_51451" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MessageMonitorReport_51233" -> "MessageMonitorReport$Report$Failure_51453" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MessageMonitorReport_51233" -> "MessageMonitorReport$Report$Ignored_51452" [label=7; weight=7; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51224" -> "MessageMonitorReport_51233" [label=6; weight=6; penwidth=0.3; color = 3]
-	"MessageMonitorReport_51233" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_51453" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_51452" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_51451" -> "Message_99" [label=3; weight=3; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51224" -> "Message_99" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51224" -> "MessageMonitorReport$Report$Ignored_51452" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51224" -> "MessageMonitorReport$Report$Success_51451" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor$1_51224" -> "MessageMonitorReport$Report$Failure_51453" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 Java Type Bridge\norg.axonframework.messaging.eventstreaming.StreamableEventSource\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\nStreamableEventSource"];
+	"PooledStreamingEventProcessorConfiguration_7315" [label = "PooledStreamingEventProcessorConfiguration"; ]; "PooledStreamingEventProcessorConfiguration_7315" -> central [label=3; weight=3; penwidth=0.4];
+	"Coordinator$Builder_7317" [label = "Coordinator$\nBuilder"; ]; "Coordinator$Builder_7317" -> central [label=2; weight=2; penwidth=0.4];
+	"Coordinator$CoordinationTask_7316" [label = "Coordinator$\nCoordinationTask"; ]; "Coordinator$CoordinationTask_7316" -> central [label=2; weight=2; penwidth=0.4];
+	"Coordinator_7243" [label = "Coordinator"; ]; "Coordinator_7243" -> central [label=1; weight=1; penwidth=0.4];
+	"EventStore_43601" [label = "EventStore"; ]; "EventStore_43601" -> central [label=1; weight=1; penwidth=0.4];
+	"PooledStreamingEventProcessor_7233" [label = "PooledStreamingEventProcessor"; ]; "PooledStreamingEventProcessor_7233" -> central [label=1; weight=1; penwidth=0.4];
+	"PooledStreamingEventProcessorsConfigurer_8344" [label = "PooledStreamingEventProcessorsConfigurer"; ]; "PooledStreamingEventProcessorsConfigurer_8344" -> central [label=1; weight=1; penwidth=0.4];
+	"EventMessage_106" [label = "EventMessage"; color = 5; fillcolor = 1; ]; central -> "EventMessage_106" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageStream_111" [label = "MessageStream"; color = 5; fillcolor = 1; ]; central -> "MessageStream_111" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ProcessingContext_109" [label = "ProcessingContext"; color = 5; fillcolor = 1; ]; central -> "ProcessingContext_109" [label=1; weight=1; penwidth=0.4; color = 5];
+	"StreamingCondition_7249" [label = "StreamingCondition"; color = 5; fillcolor = 1; ]; central -> "StreamingCondition_7249" [label=1; weight=1; penwidth=0.4; color = 5];
+	"TrackingTokenSource_7222" [label = "TrackingTokenSource"; color = 5; fillcolor = 1; ]; central -> "TrackingTokenSource_7222" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Coordinator$CoordinationTask_7316" -> "Coordinator_7243" [label=186; weight=186; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_7233" -> "PooledStreamingEventProcessorConfiguration_7315" [label=32; weight=32; penwidth=0.3; color = 3]
+	"Coordinator_7243" -> "Coordinator$Builder_7317" [label=26; weight=26; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_7233" -> "Coordinator$Builder_7317" [label=20; weight=20; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_7233" -> "ProcessingContext_109" [label=16; weight=16; penwidth=0.3; color = 3]
+	"Coordinator$CoordinationTask_7316" -> "MessageStream_111" [label=13; weight=13; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessorsConfigurer_8344" -> "PooledStreamingEventProcessorConfiguration_7315" [label=11; weight=11; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_7233" -> "Coordinator_7243" [label=10; weight=10; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessorConfiguration_7315" -> "EventMessage_106" [label=10; weight=10; penwidth=0.3; color = 3]
+	"Coordinator_7243" -> "Coordinator$CoordinationTask_7316" [label=8; weight=8; penwidth=0.3; color = 3]
+	"Coordinator$CoordinationTask_7316" -> "EventMessage_106" [label=6; weight=6; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_7233" -> "MessageStream_111" [label=5; weight=5; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessorConfiguration_7315" -> "TrackingTokenSource_7222" [label=5; weight=5; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessorConfiguration_7315" -> "ProcessingContext_109" [label=5; weight=5; penwidth=0.3; color = 3]
+	"Coordinator$Builder_7317" -> "Coordinator_7243" [label=3; weight=3; penwidth=0.3; color = 3]
+	"Coordinator$Builder_7317" -> "EventMessage_106" [label=3; weight=3; penwidth=0.3; color = 3]
+	"Coordinator$CoordinationTask_7316" -> "ProcessingContext_109" [label=3; weight=3; penwidth=0.3; color = 3]
+	"TrackingTokenSource_7222" -> "ProcessingContext_109" [label=3; weight=3; penwidth=0.3; color = 3]
+	"Coordinator_7243" -> "ProcessingContext_109" [label=2; weight=2; penwidth=0.3; color = 3]
+	"Coordinator$Builder_7317" -> "TrackingTokenSource_7222" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_7233" -> "TrackingTokenSource_7222" [label=2; weight=2; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessorConfiguration_7315" -> "PooledStreamingEventProcessor_7233" [label=2; weight=2; penwidth=0.3; color = 3]
+	"Coordinator_7243" -> "TrackingTokenSource_7222" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Coordinator_7243" -> "EventMessage_106" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Coordinator$CoordinationTask_7316" -> "StreamingCondition_7249" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EventStore_43601" -> "ProcessingContext_109" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PooledStreamingEventProcessor_7233" -> "EventMessage_106" [label=1; weight=1; penwidth=0.3; color = 3]
 }

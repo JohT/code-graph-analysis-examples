@@ -1,6 +1,6 @@
 ---
 title: "Cyclic Dependencies Report"
-generated: "2026-12-14"
+generated: "2026-12-15"
 model_version: "v6.0.5"
 dataset: "AxonFramework-5.4.2"
 authors: ["JohT/code-graph-analysis-pipeline"]

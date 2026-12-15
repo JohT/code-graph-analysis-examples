@@ -1,6 +1,6 @@
 ---
 title: "Overview Report"
-generated: "2026-12-14"
+generated: "2026-12-15"
 model_version: "v6.0.5"
 dataset: "AxonFramework-5.4.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -111,8 +111,8 @@ Shows which node labels are connected by each relationship type, with count and 
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 125936 |
 | ["Git","Change","Create"] | CREATES | ["Git"] | 125936 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Delete"] | 76228 |
-| ["Git","Change","Delete"] | MODIFIES | ["Git"] | 76228 |
 | ["Git","Change","Delete"] | DELETES | ["Git"] | 76228 |
+| ["Git","Change","Delete"] | MODIFIES | ["Git"] | 76228 |
 | ["Git","Change","Rename"] | MODIFIES | ["Git"] | 29095 |
 
 [Full data](./Node_labels_and_their_relationships.csv)

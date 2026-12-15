@@ -2,7 +2,7 @@
 "org.axonframework.test.extension.ProvidedAxonTestFixture","ProvidedAxonTestFixture","axon-test-5.4.2.jar","Strong outlier (betweenness ≥ 1.5 IQRs)",235,2,1,1,1.5895316804407713,""
 "org.axonframework.common.TypeReflectionUtils$VarMap$UnresolvedTypeVariableException","TypeReflectionUtils$VarMap$UnresolvedTypeVariableException","axon-common-5.4.2.jar","Strong outlier (betweenness ≥ 1.5 IQRs)",821,3,2,1,8.046831955922865,""
 "org.axonframework.test.extension.AxonTestFixtureProvider","AxonTestFixtureProvider","axon-test-5.4.2.jar","Strong outlier (betweenness ≥ 1.5 IQRs)",718,4,3,1,6.911845730027548,""
-"io.axoniq.framework.springboot.autoconfig.AxonServerAutoConfiguration$1","AxonServerAutoConfiguration$1","axoniq-spring-boot-autoconfigure-5.4.2.jar","Strong outlier (betweenness ≥ 1.5 IQRs)",1230.392857142857,5,1,4,12.558048012593467,""
+"io.axoniq.framework.springboot.autoconfig.AxonServerAutoConfiguration$1","AxonServerAutoConfiguration$1","axoniq-spring-boot-autoconfigure-5.4.2.jar","Strong outlier (betweenness ≥ 1.5 IQRs)",1230.3928571428569,5,1,4,12.558048012593463,""
 "io.axoniq.framework.springboot.workflow.WorkflowDefinitionLookup","WorkflowDefinitionLookup","axoniq-spring-boot-autoconfigure-5.4.2.jar","Moderate outlier (betweenness ≥ 0.9 IQRs)",217,3,1,2,1.3911845730027548,""
 "org.axonframework.messaging.core.ConversionCache","ConversionCache","axon-messaging-5.4.2.jar","Moderate outlier (betweenness ≥ 0.9 IQRs)",219,4,1,3,1.4132231404958677,""
 "org.axonframework.modelling.entity.annotation.AnnotatedEntityMetamodelFactory","AnnotatedEntityMetamodelFactory","axon-modelling-5.4.2.jar","Moderate outlier (betweenness ≥ 0.9 IQRs)",176.86904761904765,4,2,2,0.9489702216974948,""
