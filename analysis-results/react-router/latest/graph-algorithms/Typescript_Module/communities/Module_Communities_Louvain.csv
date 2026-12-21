@@ -6,7 +6,7 @@
 34,34,"34,34",7,"./index-react-server.ts,./lib/router/matcher-route-pattern.preload.ts,./lib/router/matcher-route-pattern.ts,./lib/router/matcher.ts,./lib/router/router.ts,./lib/router/url.ts,./lib/router/utils.ts",""
 10,25,"10,25",6,"./lib/server-runtime/cookies.ts,./lib/server-runtime/crypto.ts,./lib/server-runtime/sessions.ts,./lib/server-runtime/warnings.ts,./lib/server-runtime/sessions/cookieStorage.ts,./lib/server-runtime/sessions/memoryStorage.ts",""
 93,100,"93,100",6,"./restart-with-conditions.ts,./cli/commands.ts,./cli/run.ts,./vite/dev.ts,./vite/has-rsc-plugin.ts,./vite/profiler.ts",""
-35,35,"35,35",5,"./dom-export.ts,./index-react-server-client.ts,./lib/actions.ts,./lib/rsc/server.rsc.ts,./lib/rsc/html-stream/browser.ts",""
+35,25,"35,25",5,"./dom-export.ts,./index-react-server-client.ts,./lib/actions.ts,./lib/rsc/server.rsc.ts,./lib/rsc/html-stream/browser.ts",""
 100,100,"100,100",5,"./routes.ts,./config/format.ts,./config/routes.ts,./typegen/route.ts,./vite/rsc/virtual-route-config.ts",""
 103,100,"103,100",5,"./typegen/context.ts,./typegen/generate.ts,./typegen/index.ts,./typegen/lock.ts,./typegen/params.ts",""
 1,1,"1,1",4,"./index.ts,./server.ts,./stream.ts,./sessions/fileStorage.ts",""

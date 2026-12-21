@@ -1,0 +1,45 @@
+strict digraph cycle {
+    graph [layout = "fdp"; start = "7"; splines = "curved"; pad = "0.8,0.4"; outputorder = "edgesfirst";];
+    graph [fontname = "Arial"; labelloc = "t"; bgcolor = "#F0F4F8";];
+    node [fontname = "Arial"; style = "filled"; fontcolor = "#1A1A1A"; fontsize = 10; margin = "0.08,0.06";];
+    edge [fontsize = 8; arrowsize = "0.5"; color = "#B0BEC5"; arrowcolor = "#B0BEC5";];
+
+    subgraph cluster_package {
+        label = "./lib/dom/ssr/route-discovery.ts";
+        style = "filled,rounded";
+        fillcolor = "#E8F4F8";
+        color = "#01579B";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#01579B";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"useRouteDiscovery" [label="useRouteDiscovery"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+"RouteDiscoveryRuntime" [label="RouteDiscoveryRuntime"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth="1.5"];
+    }
+
+    subgraph cluster_dependent {
+        label = "./lib/dom/ssr/entry.ts";
+        style = "filled,rounded";
+        fillcolor = "#F8E8F4";
+        color = "#6A1B9A";
+        penwidth = "2.5";
+        labeljust = "c";
+        fontname = "Arial";
+        fontsize = 16;
+        fontcolor = "#6A1B9A";
+        labelfontname = "Arial";
+        labelfontsize = 16;
+"AssetsManifest" [label="AssetsManifest"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"FrameworkContextObject" [label="FrameworkContextObject"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+"FutureConfig" [label="FutureConfig"; fillcolor="#F3E5F5"; color="#8E24AA"; penwidth="1.5"];
+    }
+
+"useRouteDiscovery" -> "FrameworkContextObject" [color="#90CAF9"; penwidth="0.7"];
+"RouteDiscoveryRuntime" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
+"useRouteDiscovery" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
+"useRouteDiscovery" -> "FutureConfig" [color="#90CAF9"; penwidth="0.7"];
+"FrameworkContextObject" -> "RouteDiscoveryRuntime" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+}

@@ -12,11 +12,11 @@
 
 ![Cycle 3](./Typescript_Module/Graph_Visualizations/TypescriptModuleCyclicDependencies3.svg)
 
-##### Cycle 4: `./lib/server-runtime/sessions.ts` ↔ `./index-react-server.ts`
+##### Cycle 4: `./index.ts` ↔ `./lib/router/navigation.ts`
 
 ![Cycle 4](./Typescript_Module/Graph_Visualizations/TypescriptModuleCyclicDependencies4.svg)
 
-##### Cycle 5: `./lib/server-runtime/sessions.ts` ↔ `./index.ts`
+##### Cycle 5: `./lib/server-runtime/sessions.ts` ↔ `./index-react-server.ts`
 
 ![Cycle 5](./Typescript_Module/Graph_Visualizations/TypescriptModuleCyclicDependencies5.svg)
 

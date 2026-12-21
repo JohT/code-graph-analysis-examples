@@ -12,7 +12,7 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Typescript Module Bridge\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-express/server.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nserver"];
-	"react-router-express_88594" [label = "react-router-express"; color = 5; fillcolor = 1; ]; central -> "react-router-express_88594" [label=30; weight=30; penwidth=0.4; color = 5];
+	graph   [label="Top Rank #1 Typescript Module Bridge\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/types/route-module.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nroute-module"];
+	"utils_88004" [label = "utils"; color = 5; fillcolor = 1; ]; central -> "utils_88004" [label=25; weight=25; penwidth=0.4; color = 5];
 }

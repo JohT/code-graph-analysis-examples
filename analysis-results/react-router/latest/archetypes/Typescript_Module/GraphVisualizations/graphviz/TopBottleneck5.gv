@@ -12,25 +12,25 @@ strict digraph TopBottleneck5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 Typescript Module Bottleneck\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router/lib/server-runtime/routes.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
+	graph   [label="Top Rank #5 Typescript Module Bottleneck\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/server-runtime/routes.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #5\nroutes"];
-	"routeModules_87702"  [label = "routeModules\n(258.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routeModules_87702" [label=139; weight=139; penwidth=0.4; color = 5];
-	"react-router_87681"  [label = "react-router\n(1472.5)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_87681" [label=55; weight=55; penwidth=0.4; color = 5];
-	"utils_87713"  [label = "utils\n(238.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "utils_87713" [label=35; weight=35; penwidth=0.4; color = 5];
-	"data_87724"  [label = "data\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "data_87724" [label=20; weight=20; penwidth=0.4; color = 5];
-	"dev_87725"  [label = "dev\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dev_87725" [label=10; weight=10; penwidth=0.4; color = 5];
-	"react-router_87680"  [label = "react-router\n(781.5)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_87680" [label=2; weight=2; penwidth=0.4; color = 5];
-	"utils_87713" -> "react-router_87680" [label=5175; weight=5175; penwidth=0.3; color = 3]
-	"data_87724" -> "react-router_87681" [label=410; weight=410; penwidth=0.3; color = 3]
-	"data_87724" -> "utils_87713" [label=410; weight=410; penwidth=0.3; color = 3]
-	"utils_87713" -> "react-router_87681" [label=355; weight=355; penwidth=0.3; color = 3]
-	"routeModules_87702" -> "react-router_87681" [label=114; weight=114; penwidth=0.3; color = 3]
-	"routeModules_87702" -> "utils_87713" [label=100; weight=100; penwidth=0.3; color = 3]
-	"react-router_87681" -> "react-router_87680" [label=39; weight=39; penwidth=0.3; color = 3]
-	"routeModules_87702" -> "react-router_87680" [label=27; weight=27; penwidth=0.3; color = 3]
-	"react-router_87681" -> "utils_87713" [label=22; weight=22; penwidth=0.3; color = 3]
-	"react-router_87680" -> "react-router_87681" [label=19; weight=19; penwidth=0.3; color = 3]
-	"react-router_87680" -> "utils_87713" [label=6; weight=6; penwidth=0.3; color = 3]
-	"react-router_87681" -> "routeModules_87702" [label=3; weight=3; penwidth=0.3; color = 3]
-	"react-router_87681" -> "dev_87725" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routeModules_87955"  [label = "routeModules\n(258.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routeModules_87955" [label=139; weight=139; penwidth=0.4; color = 5];
+	"react-router_87934"  [label = "react-router\n(1458.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_87934" [label=55; weight=55; penwidth=0.4; color = 5];
+	"utils_87966"  [label = "utils\n(238.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "utils_87966" [label=35; weight=35; penwidth=0.4; color = 5];
+	"data_87977"  [label = "data\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "data_87977" [label=20; weight=20; penwidth=0.4; color = 5];
+	"dev_87978"  [label = "dev\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dev_87978" [label=10; weight=10; penwidth=0.4; color = 5];
+	"react-router_87933"  [label = "react-router\n(798.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_87933" [label=2; weight=2; penwidth=0.4; color = 5];
+	"utils_87966" -> "react-router_87933" [label=5175; weight=5175; penwidth=0.3; color = 3]
+	"utils_87966" -> "react-router_87934" [label=425; weight=425; penwidth=0.3; color = 3]
+	"data_87977" -> "react-router_87934" [label=410; weight=410; penwidth=0.3; color = 3]
+	"data_87977" -> "utils_87966" [label=410; weight=410; penwidth=0.3; color = 3]
+	"routeModules_87955" -> "react-router_87934" [label=114; weight=114; penwidth=0.3; color = 3]
+	"routeModules_87955" -> "utils_87966" [label=100; weight=100; penwidth=0.3; color = 3]
+	"react-router_87934" -> "react-router_87933" [label=59; weight=59; penwidth=0.3; color = 3]
+	"routeModules_87955" -> "react-router_87933" [label=27; weight=27; penwidth=0.3; color = 3]
+	"react-router_87934" -> "utils_87966" [label=22; weight=22; penwidth=0.3; color = 3]
+	"react-router_87933" -> "react-router_87934" [label=19; weight=19; penwidth=0.3; color = 3]
+	"react-router_87933" -> "utils_87966" [label=6; weight=6; penwidth=0.3; color = 3]
+	"react-router_87934" -> "routeModules_87955" [label=3; weight=3; penwidth=0.3; color = 3]
+	"react-router_87934" -> "dev_87978" [label=1; weight=1; penwidth=0.3; color = 3]
 }

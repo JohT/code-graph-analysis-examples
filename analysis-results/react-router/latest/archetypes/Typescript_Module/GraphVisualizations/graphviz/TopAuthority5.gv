@@ -12,8 +12,8 @@ strict digraph TopAuthority5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.3/source/react-router-8.5.3/packages/react-router-express/index.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
+	graph   [label="Top Rank #5 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-express/index.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #5\nreact-router-express"];
-	"server_88595"  [label = "server\n(9.48%)"; penwidth = 5; ]; "server_88595" -> central [label=30; weight=30; penwidth=0.4];
-	"server_88595"  [label = "server\n(9.48%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "server_88595" [label=1; weight=1; penwidth=0.4; color = 5];
+	"server_88863"  [label = "server\n(9.52%)"; penwidth = 5; ]; "server_88863" -> central [label=30; weight=30; penwidth=0.4];
+	"server_88863"  [label = "server\n(9.52%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "server_88863" [label=1; weight=1; penwidth=0.4; color = 5];
 }

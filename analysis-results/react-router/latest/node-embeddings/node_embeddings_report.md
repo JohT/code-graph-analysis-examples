@@ -1,8 +1,8 @@
 ---
 title: "Node Embeddings Report"
-generated: "2026-12-15"
+generated: "2026-12-21"
 model_version: "v6.0.5"
-dataset: "react-router-8.5.3"
+dataset: "react-router-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -49,14 +49,14 @@ Useful to verify that the embedding pipeline ran end-to-end and that the propert
 
 | nodeLabels | nodeName | embeddingDimensions | communityLeidenId | pageRankScore |
 | --- | --- | --- | --- | --- |
-| ["TS","Local","Module"] | ./index.ts | 32 | 4 | 9.115473380774462 |
-| ["TS","Local","Module"] | ./index-react-server.ts | 32 | 3 | 5.940641848623558 |
-| ["TS","Local","Module"] | ./config/routes.ts | 32 | 19 | 4.378716719180805 |
-| ["TS","Local","Module"] | ./routes.ts | 32 | 19 | 3.9370492853291617 |
-| ["TS","Local","Module"] | ./lib/router/utils.ts | 32 | 3 | 3.898416778644305 |
-| ["TS","Local","Module"] | ./lib/rsc/server.rsc.ts | 32 | 2 | 2.624683985652602 |
-| ["TS","Local","Module"] | ./lib/router/router.ts | 32 | 3 | 1.903414204393109 |
-| ["TS","Local","Module"] | ./lib/router/history.ts | 32 | 4 | 1.8458581796779332 |
+| ["TS","Local","Module"] | ./index.ts | 32 | 4 | 9.071972413826275 |
+| ["TS","Local","Module"] | ./index-react-server.ts | 32 | 3 | 6.078188361376878 |
+| ["TS","Local","Module"] | ./config/routes.ts | 32 | 19 | 4.382253952019088 |
+| ["TS","Local","Module"] | ./routes.ts | 32 | 19 | 3.9335120524908773 |
+| ["TS","Local","Module"] | ./lib/router/utils.ts | 32 | 3 | 3.6343455629592345 |
+| ["TS","Local","Module"] | ./lib/rsc/server.rsc.ts | 32 | 2 | 3.430246047920536 |
+| ["TS","Local","Module"] | ./lib/router/router.ts | 32 | 3 | 1.932731612150721 |
+| ["TS","Local","Module"] | ./lib/router/history.ts | 32 | 4 | 1.7057590744699571 |
 | ["TS","Local","Module"] | ./utils.ts | 32 | 18 | 1.2538037408536684 |
 | ["TS","Local","Module"] | ./config/is-react-router-repo.ts | 32 | 19 | 1.1570457473941609 |
 
