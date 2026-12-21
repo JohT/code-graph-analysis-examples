@@ -70,6 +70,22 @@ Report | Analysis | Description
 | [java_report.md](./AxonFramework/AxonFramework-5.4.2/java/java_report.md) | AxonFramework-5.4.2 | ☕ Java Report |
 | [node_embeddings_report.md](./AxonFramework/AxonFramework-5.4.2/node-embeddings/node_embeddings_report.md) | AxonFramework-5.4.2 | 🧬 Node Embeddings Report |
 | [overview_report.md](./AxonFramework/AxonFramework-5.4.2/overview/overview_report.md) | AxonFramework-5.4.2 | Overview Report |
+| [GraphVisualizationsReferenceForSummary.md](./AxonFramework/AxonFramework-5.4.3/anomaly-detection/Java_Package/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | AxonFramework-5.4.3 | Graph Visualizations |
+| [GraphVisualizationsReferenceForSummary.md](./AxonFramework/AxonFramework-5.4.3/anomaly-detection/Java_Type/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | AxonFramework-5.4.3 | Graph Visualizations |
+| [anomaly_detection_report.md](./AxonFramework/AxonFramework-5.4.3/anomaly-detection/anomaly_detection_report.md) | AxonFramework-5.4.3 | 📊 Anomaly Detection Report |
+| [GraphVisualizationsReferenceForSummary.md](./AxonFramework/AxonFramework-5.4.3/archetypes/Java_Artifact/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | AxonFramework-5.4.3 | Graph Visualizations |
+| [GraphVisualizationsReferenceForSummary.md](./AxonFramework/AxonFramework-5.4.3/archetypes/Java_Package/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | AxonFramework-5.4.3 | Graph Visualizations |
+| [GraphVisualizationsReferenceForSummary.md](./AxonFramework/AxonFramework-5.4.3/archetypes/Java_Type/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | AxonFramework-5.4.3 | Graph Visualizations |
+| [archetypes_report.md](./AxonFramework/AxonFramework-5.4.3/archetypes/archetypes_report.md) | AxonFramework-5.4.3 | 📊 Archetypes Report |
+| [GraphVisualizationsReferenceForSummary.md](./AxonFramework/AxonFramework-5.4.3/cyclic-dependencies/Java_Package/Graph_Visualizations/GraphVisualizationsReferenceForSummary.md) | AxonFramework-5.4.3 | Graph Visualizations |
+| [cyclic_dependencies_report.md](./AxonFramework/AxonFramework-5.4.3/cyclic-dependencies/cyclic_dependencies_report.md) | AxonFramework-5.4.3 | ♻️ Cyclic Dependencies Report |
+| [external_dependencies_report.md](./AxonFramework/AxonFramework-5.4.3/external-dependencies/external_dependencies_report.md) | AxonFramework-5.4.3 | 📦 External Dependencies Report |
+| [git_history_report.md](./AxonFramework/AxonFramework-5.4.3/git-history/git_history_report.md) | AxonFramework-5.4.3 | 📜 Git History Report |
+| [graph_algorithms_report.md](./AxonFramework/AxonFramework-5.4.3/graph-algorithms/graph_algorithms_report.md) | AxonFramework-5.4.3 | 📊 Graph Algorithms Report |
+| [internal_dependencies_report.md](./AxonFramework/AxonFramework-5.4.3/internal-dependencies/internal_dependencies_report.md) | AxonFramework-5.4.3 | 🔗 Internal Dependencies Report |
+| [java_report.md](./AxonFramework/AxonFramework-5.4.3/java/java_report.md) | AxonFramework-5.4.3 | ☕ Java Report |
+| [node_embeddings_report.md](./AxonFramework/AxonFramework-5.4.3/node-embeddings/node_embeddings_report.md) | AxonFramework-5.4.3 | 🧬 Node Embeddings Report |
+| [overview_report.md](./AxonFramework/AxonFramework-5.4.3/overview/overview_report.md) | AxonFramework-5.4.3 | Overview Report |
 | [GraphVisualizationsReferenceForSummary.md](./AxonFramework/latest/anomaly-detection/Java_Package/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
 | [GraphVisualizationsReferenceForSummary.md](./AxonFramework/latest/anomaly-detection/Java_Type/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
 | [anomaly_detection_report.md](./AxonFramework/latest/anomaly-detection/anomaly_detection_report.md) | latest | 📊 Anomaly Detection Report |
