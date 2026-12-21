@@ -1,8 +1,8 @@
 ---
 title: "Overview Report"
-generated: "2026-12-15"
+generated: "2026-12-21"
 model_version: "v6.0.5"
-dataset: "AxonFramework-5.4.2"
+dataset: "AxonFramework-5.4.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -30,16 +30,16 @@ Shows how many nodes carry each combination of labels and their share of the tot
 
 | nodeLabels | nodesWithThatLabels | nodesWithThatLabelsPercent |
 | --- | --- | --- |
-| ["Git","Update","Change"] | 331998 | 50.24312066139716 |
-| ["Git","Change","Create"] | 125936 | 19.058601689208107 |
-| ["Git","Change","Delete"] | 76228 | 11.536011065659983 |
-| ["Git","Change","Rename"] | 29095 | 4.403109644164575 |
-| ["File","Git"] | 19826 | 3.0003798523872436 |
-| ["Commit","Git"] | 19382 | 2.933186840460484 |
-| ["Java","ByteCode","Parameter"] | 11199 | 1.6948075238013085 |
-| ["Java","ByteCode","Member","Method"] | 10301 | 1.5589081438233126 |
-| ["Java","ByteCode","Bound"] | 7584 | 1.1477292848030292 |
-| ["Java","ByteCode","ParameterizedType","Bound"] | 5871 | 0.8884913806801931 |
+| ["Git","Update","Change"] | 332203 | 50.20644607465308 |
+| ["Git","Change","Create"] | 125962 | 19.036867097694635 |
+| ["Git","Change","Delete"] | 76229 | 11.52062798296442 |
+| ["Git","Change","Rename"] | 29095 | 4.397180484649541 |
+| ["File","Git"] | 19838 | 2.9981531690832646 |
+| ["Commit","Git"] | 19443 | 2.9384560977157936 |
+| ["Java","ByteCode","Parameter"] | 11342 | 1.7141371732907746 |
+| ["Java","ByteCode","Member","Method"] | 10392 | 1.5705619383563507 |
+| ["Java","ByteCode","Bound"] | 7693 | 1.16265713931634 |
+| ["Java","ByteCode","ParameterizedType","Bound"] | 5942 | 0.8980253115582598 |
 
 [Full data](./Node_label_combination_count.csv)
 
@@ -56,16 +56,16 @@ Shows the number of nodes carrying each individual label, sorted by count descen
 
 | nodeLabel | nodesWithThatLabel | nodesWithThatLabelPercent |
 | --- | --- | --- |
-| Git | 604814 | 91.5298971069171 |
-| Change | 564860 | 85.48343404718341 |
-| Update | 331998 | 50.24312066139716 |
-| Create | 125936 | 19.058601689208107 |
-| Delete | 76228 | 11.536011065659983 |
-| Java | 49445 | 7.48278935747439 |
-| ByteCode | 49216 | 7.448133502223876 |
-| Rename | 29095 | 4.403109644164575 |
-| File | 23390 | 3.539739975150692 |
-| Commit | 19382 | 2.933186840460484 |
+| Git | 605121 | 91.45304183026687 |
+| Change | 565092 | 85.40338595743523 |
+| Update | 332203 | 50.20644607465308 |
+| Create | 125962 | 19.036867097694635 |
+| Delete | 76229 | 11.52062798296442 |
+| Java | 50026 | 7.560520739820515 |
+| ByteCode | 49797 | 7.525911551610006 |
+| Rename | 29095 | 4.397180484649541 |
+| File | 23420 | 3.539507370699166 |
+| Commit | 19443 | 2.9384560977157936 |
 
 [Full data](./Node_label_count.csv)
 
@@ -79,16 +79,16 @@ Shows the number of relationships for each type and their share of the total rel
 
 | relationshipType | nodesWithThatRelationshipType | nodesWithThatRelationshipTypePercent |
 | --- | --- | --- |
-| CONTAINS_CHANGE | 564860 | 27.43858306041773 |
-| MODIFIES | 564860 | 27.43858306041773 |
-| UPDATES | 331998 | 16.12710175776753 |
-| CREATES | 156634 | 7.608637572293084 |
-| DELETES | 105323 | 5.116159550459188 |
-| COMMITTED | 38764 | 1.882996200393076 |
-| RENAMES | 29095 | 1.4133158201020677 |
-| INVOKES | 27066 | 1.3147553183324476 |
-| DEPENDS_ON | 26128 | 1.2691911238228846 |
-| HAS_PARENT | 23604 | 1.1465855513899024 |
+| CONTAINS_CHANGE | 565092 | 27.410866129662846 |
+| MODIFIES | 565092 | 27.410866129662846 |
+| UPDATES | 332203 | 16.114140637050937 |
+| CREATES | 156660 | 7.599092338721804 |
+| DELETES | 105324 | 5.108941666561568 |
+| COMMITTED | 38886 | 1.886239657114363 |
+| RENAMES | 29095 | 1.4113085126714597 |
+| INVOKES | 27452 | 1.3316116614489402 |
+| DEPENDS_ON | 26331 | 1.277235416640392 |
+| HAS_PARENT | 23683 | 1.1487891220346513 |
 
 [Full data](./Relationship_type_count.csv)
 
@@ -104,16 +104,16 @@ Shows the number of relationships for each type and their share of the total rel
 Shows which node labels are connected by each relationship type, with count and percentage share.
 | sourceLabels | relationshipType | targetLabels | relationshipCount |
 | --- | --- | --- | --- |
-| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 331998 |
-| ["Git","Update","Change"] | MODIFIES | ["Git"] | 331998 |
-| ["Git","Update","Change"] | UPDATES | ["Git"] | 331998 |
-| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 125936 |
-| ["Git","Change","Create"] | MODIFIES | ["Git"] | 125936 |
-| ["Git","Change","Create"] | CREATES | ["Git"] | 125936 |
-| ["Git","Change","Delete"] | MODIFIES | ["Git"] | 76228 |
-| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Delete"] | 76228 |
-| ["Git","Change","Delete"] | DELETES | ["Git"] | 76228 |
-| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Rename"] | 29095 |
+| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 332203 |
+| ["Git","Update","Change"] | MODIFIES | ["Git"] | 332203 |
+| ["Git","Update","Change"] | UPDATES | ["Git"] | 332203 |
+| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 125962 |
+| ["Git","Change","Create"] | MODIFIES | ["Git"] | 125962 |
+| ["Git","Change","Create"] | CREATES | ["Git"] | 125962 |
+| ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Delete"] | 76229 |
+| ["Git","Change","Delete"] | MODIFIES | ["Git"] | 76229 |
+| ["Git","Change","Delete"] | DELETES | ["Git"] | 76229 |
+| ["Git","Change","Rename"] | MODIFIES | ["Git"] | 29095 |
 
 [Full data](./Node_labels_and_their_relationships.csv)
 
@@ -133,16 +133,16 @@ Shows node labels present on dependency nodes — nodes that represent external 
 
 | sourceLabels | targetLabels | numberOfNodes | percentageOfTotalNodes |
 | --- | --- | --- | --- |
-| StronglyConnectedComponent,TypeMembers | StronglyConnectedComponent,TypeMembers | 4866 | 0.74 |
-| StronglyConnectedComponent,PackageMembers | StronglyConnectedComponent,PackageMembers | 498 | 0.08 |
-| Type,File,Java,ByteCode,Interface | Type,File,Java,ByteCode,ExternalAnnotation,ExternalType,JavaType | 143 | 0.02 |
-| Type,File,Java,ByteCode,Class,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,JavaType | 44 | 0.01 |
-| Type,File,Java,ByteCode,Class,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,JavaType | 34 | 0.01 |
-| Type,File,Java,ByteCode,Class,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,ResolvedDuplicateType | 33 | 0 |
-| Type,File,Java,ByteCode,Class,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,JavaType | 30 | 0 |
-| Type,File,Java,ByteCode,GenericDeclaration,Class,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,ResolvedDuplicateType | 29 | 0 |
-| Type,File,Java,ByteCode,Class,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,ExternalType | 28 | 0 |
-| StronglyConnectedComponent,ArtifactMembers | StronglyConnectedComponent,ArtifactMembers | 27 | 0 |
+| StronglyConnectedComponent,TypeMembers | StronglyConnectedComponent,TypeMembers | 4900 | 0.74 |
+| StronglyConnectedComponent,PackageMembers | StronglyConnectedComponent,PackageMembers | 499 | 0.08 |
+| Type,File,Java,ByteCode,Interface | Type,File,Java,ByteCode,ExternalType,ExternalAnnotation,JavaType | 143 | 0.02 |
+| Type,File,Java,Class,ByteCode,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,JavaType | 44 | 0.01 |
+| Type,File,Java,Class,ByteCode,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,JavaType | 34 | 0.01 |
+| Type,File,Java,Class,ByteCode,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,ResolvedDuplicateType | 33 | 0 |
+| Type,File,Java,Class,ByteCode,GenericDeclaration,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,ResolvedDuplicateType | 30 | 0 |
+| Type,File,Java,Class,ByteCode,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,JavaType | 30 | 0 |
+| Type,File,Java,Class,ByteCode,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,ResolvedDuplicateType | 29 | 0 |
+| Type,File,Java,Class,ByteCode,InternalJavaType,ConnectedInternalJavaType | Type,File,Java,ByteCode,ExternalType | 28 | 0 |
 
 [Full data](./Dependency_node_labels.csv)
 
@@ -156,7 +156,7 @@ Overview of scanned Java artifacts: number of packages, types, methods, and line
 
 | nodeCount | relationshipCount | artifactCount | packageCount | typeCount | methodCount | memberCount |
 | --- | --- | --- | --- | --- | --- | --- |
-| 660783 | 2058634 | 10 | 154 | 2111 | 6524 | 8197 |
+| 661674 | 2061562 | 10 | 154 | 2125 | 6606 | 8290 |
 
 [Full data](./Overview_size.csv)
 

@@ -1,0 +1,7 @@
+"codeUnitName","shortCodeUnitName","projectName","outlierClassification","localClusteringCoefficient","pageRank","degree","incomingDependencies","outgoingDependencies","pageRankTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionOverReferencesUtilities.cypher"
+"org.axonframework.common","common","axon-common-5.4.3.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0.14969135802469136,13.258682052589506,22,22,0,155.47851727906055,""
+"org.axonframework.messaging.core","core","axon-messaging-5.4.3.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0.15261044176706828,7.192354548739081,19,15,4,83.05681238439531,""
+"org.axonframework.common.annotation","annotation","axon-common-5.4.3.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0.1230291447682752,3.4917533172455686,47,44,3,38.87788367506498,""
+"org.axonframework.messaging.core.unitofwork","unitofwork","axon-messaging-5.4.3.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0.13568559954102122,2.015265454713344,5,3,2,21.251112256444205,""
+"org.axonframework.common.infra","infra","axon-common-5.4.3.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0.12655367231638417,0.9304157543159406,52,51,1,8.299839050805568,""
+"org.axonframework.common.io","io","axon-common-5.4.3.jar","Strong outlier (pageRank ≥ 1.5 IQRs)",0,0.436228577442146,2,2,0,2.4000787982367626,""

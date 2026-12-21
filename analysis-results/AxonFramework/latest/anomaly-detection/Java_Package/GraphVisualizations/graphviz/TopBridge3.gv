@@ -12,8 +12,183 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Package Bridge\norg.axonframework.common.io\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nio"];
-	"jpa_43545" [label = "jpa"; ]; "jpa_43545" -> central [label=2; weight=2; penwidth=0.4];
-	"util_25605" [label = "util"; ]; "util_25605" -> central [label=2; weight=2; penwidth=0.4];
+	graph   [label="Top Rank #3 Java Package Bridge\norg.axonframework.common.annotation\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nannotation"];
+	"annotation_1036" [label = "annotation"; ]; "annotation_1036" -> central [label=16; weight=16; penwidth=0.6];
+	"configuration_35719" [label = "configuration"; ]; "configuration_35719" -> central [label=14; weight=14; penwidth=0.6];
+	"eventstore_43617" [label = "eventstore"; ]; "eventstore_43617" -> central [label=11; weight=11; penwidth=0.6];
+	"event_25038" [label = "event"; ]; "event_25038" -> central [label=10; weight=10; penwidth=0.5];
+	"core_1035" [label = "core"; ]; "core_1035" -> central [label=9; weight=9; penwidth=0.5];
+	"annotation_51438" [label = "annotation"; ]; "annotation_51438" -> central [label=8; weight=8; penwidth=0.5];
+	"pooled_1019" [label = "pooled"; ]; "pooled_1019" -> central [label=8; weight=8; penwidth=0.5];
+	"api_22" [label = "api"; ]; "api_22" -> central [label=6; weight=6; penwidth=0.5];
+	"configuration_23" [label = "configuration"; ]; "configuration_23" -> central [label=6; weight=6; penwidth=0.5];
+	"configuration_43624" [label = "configuration"; ]; "configuration_43624" -> central [label=6; weight=6; penwidth=0.5];
+	"eventhandling_1003" [label = "eventhandling"; ]; "eventhandling_1003" -> central [label=6; weight=6; penwidth=0.5];
+	"fixture_40878" [label = "fixture"; ]; "fixture_40878" -> central [label=6; weight=6; penwidth=0.5];
+	"nullability_35714" [label = "nullability"; ]; "nullability_35714" -> central [label=6; weight=6; penwidth=0.5];
+	"segmenting_1021" [label = "segmenting"; ]; "segmenting_1021" -> central [label=6; weight=6; penwidth=0.5];
+	"configuration_1980" [label = "configuration"; ]; "configuration_1980" -> central [label=5; weight=5; penwidth=0.5];
+	"detection_20" [label = "detection"; ]; "detection_20" -> central [label=5; weight=5; penwidth=0.5];
+	"extension_40879" [label = "extension"; ]; "extension_40879" -> central [label=5; weight=5; penwidth=0.5];
+	"interception_1038" [label = "interception"; ]; "interception_1038" -> central [label=5; weight=5; penwidth=0.5];
+	"query_25034" [label = "query"; ]; "query_25034" -> central [label=5; weight=5; penwidth=0.5];
+	"reflection_43608" [label = "reflection"; ]; "reflection_43608" -> central [label=5; weight=5; penwidth=0.5];
+	"annotation_1004" [label = "annotation"; ]; "annotation_1004" -> central [label=4; weight=4; penwidth=0.5];
+	"autoconfig_31496" [label = "autoconfig"; ]; "autoconfig_31496" -> central [label=4; weight=4; penwidth=0.5];
+	"configuration_43623" [label = "configuration"; ]; "configuration_43623" -> central [label=4; weight=4; penwidth=0.5];
+	"configuration_51441" [label = "configuration"; ]; "configuration_51441" -> central [label=4; weight=4; penwidth=0.5];
+	"configuration_1026" [label = "configuration"; ]; "configuration_1026" -> central [label=4; weight=4; penwidth=0.5];
+	"handler_43614" [label = "handler"; ]; "handler_43614" -> central [label=4; weight=4; penwidth=0.5];
+	"progress_1020" [label = "progress"; ]; "progress_1020" -> central [label=4; weight=4; penwidth=0.5];
+	"replay_1005" [label = "replay"; ]; "replay_1005" -> central [label=4; weight=4; penwidth=0.5];
+	"subscribing_1023" [label = "subscribing"; ]; "subscribing_1023" -> central [label=4; weight=4; penwidth=0.5];
+	"threadlocal_49814" [label = "threadlocal"; ]; "threadlocal_49814" -> central [label=4; weight=4; penwidth=0.5];
+	"update_19" [label = "update"; ]; "update_19" -> central [label=4; weight=4; penwidth=0.5];
+	"workflow_31497" [label = "workflow"; ]; "workflow_31497" -> central [label=4; weight=4; penwidth=0.5];
+	"annotation_996" [label = "annotation"; ]; "annotation_996" -> central [label=3; weight=3; penwidth=0.4];
+	"attributes_1054" [label = "attributes"; ]; "attributes_1054" -> central [label=3; weight=3; penwidth=0.4];
+	"tracing_1025" [label = "tracing"; ]; "tracing_1025" -> central [label=3; weight=3; penwidth=0.4];
+	"annotation_1006" [label = "annotation"; ]; "annotation_1006" -> central [label=2; weight=2; penwidth=0.4];
+	"annotation_1039" [label = "annotation"; ]; "annotation_1039" -> central [label=2; weight=2; penwidth=0.4];
+	"configuration_978" [label = "configuration"; ]; "configuration_978" -> central [label=2; weight=2; penwidth=0.4];
+	"configuration_994" [label = "configuration"; ]; "configuration_994" -> central [label=2; weight=2; penwidth=0.4];
+	"correlation_1040" [label = "correlation"; ]; "correlation_1040" -> central [label=2; weight=2; penwidth=0.4];
+	"common_35705" [label = "common"; color = 5; fillcolor = 1; ]; central -> "common_35705" [label=5; weight=5; penwidth=0.5; color = 5];
+	"pooled_1019" -> "segmenting_1021" [label=174; weight=174; penwidth=0.3; color = 3]
+	"event_25038" -> "eventstore_43617" [label=95; weight=95; penwidth=0.3; color = 3]
+	"annotation_1036" -> "core_1035" [label=90; weight=90; penwidth=0.3; color = 3]
+	"event_25038" -> "core_1035" [label=72; weight=72; penwidth=0.3; color = 3]
+	"eventhandling_1003" -> "core_1035" [label=62; weight=62; penwidth=0.3; color = 3]
+	"interception_1038" -> "core_1035" [label=62; weight=62; penwidth=0.3; color = 3]
+	"eventstore_43617" -> "core_1035" [label=61; weight=61; penwidth=0.3; color = 3]
+	"pooled_1019" -> "common_35705" [label=61; weight=61; penwidth=0.3; color = 3]
+	"update_19" -> "api_22" [label=57; weight=57; penwidth=0.3; color = 3]
+	"annotation_1004" -> "annotation_1036" [label=56; weight=56; penwidth=0.3; color = 3]
+	"core_1035" -> "common_35705" [label=48; weight=48; penwidth=0.3; color = 3]
+	"pooled_1019" -> "core_1035" [label=47; weight=47; penwidth=0.3; color = 3]
+	"query_25034" -> "core_1035" [label=45; weight=45; penwidth=0.3; color = 3]
+	"configuration_35719" -> "common_35705" [label=43; weight=43; penwidth=0.3; color = 3]
+	"configuration_43624" -> "configuration_35719" [label=42; weight=42; penwidth=0.3; color = 3]
+	"fixture_40878" -> "core_1035" [label=36; weight=36; penwidth=0.3; color = 3]
+	"annotation_51438" -> "common_35705" [label=35; weight=35; penwidth=0.3; color = 3]
+	"reflection_43608" -> "common_35705" [label=34; weight=34; penwidth=0.3; color = 3]
+	"annotation_51438" -> "core_1035" [label=32; weight=32; penwidth=0.3; color = 3]
+	"pooled_1019" -> "configuration_1026" [label=30; weight=30; penwidth=0.3; color = 3]
+	"subscribing_1023" -> "configuration_1026" [label=30; weight=30; penwidth=0.3; color = 3]
+	"configuration_1026" -> "configuration_35719" [label=29; weight=29; penwidth=0.3; color = 3]
+	"eventstore_43617" -> "eventhandling_1003" [label=29; weight=29; penwidth=0.3; color = 3]
+	"interception_1038" -> "common_35705" [label=29; weight=29; penwidth=0.3; color = 3]
+	"interception_1038" -> "configuration_35719" [label=29; weight=29; penwidth=0.3; color = 3]
+	"replay_1005" -> "core_1035" [label=28; weight=28; penwidth=0.3; color = 3]
+	"fixture_40878" -> "eventhandling_1003" [label=25; weight=25; penwidth=0.3; color = 3]
+	"pooled_1019" -> "configuration_35719" [label=25; weight=25; penwidth=0.3; color = 3]
+	"event_25038" -> "eventhandling_1003" [label=24; weight=24; penwidth=0.3; color = 3]
+	"annotation_1039" -> "core_1035" [label=23; weight=23; penwidth=0.3; color = 3]
+	"configuration_43624" -> "common_35705" [label=23; weight=23; penwidth=0.3; color = 3]
+	"eventstore_43617" -> "common_35705" [label=21; weight=21; penwidth=0.3; color = 3]
+	"annotation_1036" -> "common_35705" [label=20; weight=20; penwidth=0.3; color = 3]
+	"annotation_1004" -> "eventhandling_1003" [label=20; weight=20; penwidth=0.3; color = 3]
+	"annotation_1039" -> "annotation_1036" [label=20; weight=20; penwidth=0.3; color = 3]
+	"annotation_51438" -> "annotation_1036" [label=19; weight=19; penwidth=0.3; color = 3]
+	"subscribing_1023" -> "configuration_35719" [label=19; weight=19; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "configuration_35719" [label=18; weight=18; penwidth=0.3; color = 3]
+	"configuration_994" -> "configuration_35719" [label=18; weight=18; penwidth=0.3; color = 3]
+	"pooled_1019" -> "eventhandling_1003" [label=18; weight=18; penwidth=0.3; color = 3]
+	"annotation_1004" -> "core_1035" [label=16; weight=16; penwidth=0.3; color = 3]
+	"annotation_996" -> "common_35705" [label=16; weight=16; penwidth=0.3; color = 3]
+	"handler_43614" -> "eventstore_43617" [label=16; weight=16; penwidth=0.3; color = 3]
+	"reflection_43608" -> "core_1035" [label=16; weight=16; penwidth=0.3; color = 3]
+	"segmenting_1021" -> "core_1035" [label=16; weight=16; penwidth=0.3; color = 3]
+	"workflow_31497" -> "pooled_1019" [label=16; weight=16; penwidth=0.3; color = 3]
+	"configuration_43624" -> "eventstore_43617" [label=15; weight=15; penwidth=0.3; color = 3]
+	"configuration_994" -> "common_35705" [label=15; weight=15; penwidth=0.3; color = 3]
+	"query_25034" -> "common_35705" [label=14; weight=14; penwidth=0.3; color = 3]
+	"annotation_996" -> "annotation_1036" [label=13; weight=13; penwidth=0.3; color = 3]
+	"annotation_1039" -> "common_35705" [label=13; weight=13; penwidth=0.3; color = 3]
+	"fixture_40878" -> "configuration_35719" [label=13; weight=13; penwidth=0.3; color = 3]
+	"configuration_1026" -> "eventhandling_1003" [label=12; weight=12; penwidth=0.3; color = 3]
+	"event_25038" -> "configuration_35719" [label=12; weight=12; penwidth=0.3; color = 3]
+	"eventhandling_1003" -> "common_35705" [label=12; weight=12; penwidth=0.3; color = 3]
+	"segmenting_1021" -> "eventhandling_1003" [label=12; weight=12; penwidth=0.3; color = 3]
+	"replay_1005" -> "common_35705" [label=11; weight=11; penwidth=0.3; color = 3]
+	"annotation_1006" -> "annotation_1036" [label=10; weight=10; penwidth=0.3; color = 3]
+	"reflection_43608" -> "annotation_1036" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_43624" -> "annotation_51438" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_43624" -> "core_1035" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_1026" -> "pooled_1019" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_1026" -> "common_35705" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_1026" -> "subscribing_1023" [label=9; weight=9; penwidth=0.3; color = 3]
+	"subscribing_1023" -> "core_1035" [label=9; weight=9; penwidth=0.3; color = 3]
+	"tracing_1025" -> "eventhandling_1003" [label=9; weight=9; penwidth=0.3; color = 3]
+	"annotation_996" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_1026" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
+	"detection_20" -> "api_22" [label=8; weight=8; penwidth=0.3; color = 3]
+	"handler_43614" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
+	"subscribing_1023" -> "common_35705" [label=8; weight=8; penwidth=0.3; color = 3]
+	"tracing_1025" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
+	"update_19" -> "detection_20" [label=8; weight=8; penwidth=0.3; color = 3]
+	"annotation_1006" -> "replay_1005" [label=7; weight=7; penwidth=0.3; color = 3]
+	"attributes_1054" -> "core_1035" [label=7; weight=7; penwidth=0.3; color = 3]
+	"configuration_978" -> "attributes_1054" [label=7; weight=7; penwidth=0.3; color = 3]
+	"configuration_978" -> "configuration_1980" [label=7; weight=7; penwidth=0.3; color = 3]
+	"event_25038" -> "common_35705" [label=7; weight=7; penwidth=0.3; color = 3]
+	"extension_40879" -> "common_35705" [label=7; weight=7; penwidth=0.3; color = 3]
+	"subscribing_1023" -> "eventhandling_1003" [label=7; weight=7; penwidth=0.3; color = 3]
+	"annotation_51438" -> "annotation_1039" [label=6; weight=6; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "common_35705" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_43624" -> "handler_43614" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_1980" -> "configuration_35719" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_1980" -> "tracing_1025" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_43623" -> "configuration_35719" [label=6; weight=6; penwidth=0.3; color = 3]
+	"extension_40879" -> "fixture_40878" [label=6; weight=6; penwidth=0.3; color = 3]
+	"update_19" -> "configuration_35719" [label=6; weight=6; penwidth=0.3; color = 3]
+	"attributes_1054" -> "configuration_35719" [label=5; weight=5; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "subscribing_1023" [label=5; weight=5; penwidth=0.3; color = 3]
+	"configuration_1980" -> "configuration_1026" [label=5; weight=5; penwidth=0.3; color = 3]
+	"correlation_1040" -> "core_1035" [label=5; weight=5; penwidth=0.3; color = 3]
+	"event_25038" -> "subscribing_1023" [label=5; weight=5; penwidth=0.3; color = 3]
+	"eventhandling_1003" -> "replay_1005" [label=5; weight=5; penwidth=0.3; color = 3]
+	"interception_1038" -> "eventhandling_1003" [label=5; weight=5; penwidth=0.3; color = 3]
+	"pooled_1019" -> "progress_1020" [label=5; weight=5; penwidth=0.3; color = 3]
+	"annotation_1036" -> "annotation_1039" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_1004" -> "common_35705" [label=4; weight=4; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "event_25038" [label=4; weight=4; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "pooled_1019" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_43623" -> "configuration_1980" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_51441" -> "configuration_35719" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_1026" -> "annotation_1004" [label=4; weight=4; penwidth=0.3; color = 3]
+	"event_25038" -> "segmenting_1021" [label=4; weight=4; penwidth=0.3; color = 3]
+	"threadlocal_49814" -> "configuration_35719" [label=4; weight=4; penwidth=0.3; color = 3]
+	"update_19" -> "configuration_23" [label=4; weight=4; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "workflow_31497" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_51441" -> "attributes_1054" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_994" -> "core_1035" [label=3; weight=3; penwidth=0.3; color = 3]
+	"correlation_1040" -> "configuration_35719" [label=3; weight=3; penwidth=0.3; color = 3]
+	"fixture_40878" -> "eventstore_43617" [label=3; weight=3; penwidth=0.3; color = 3]
+	"fixture_40878" -> "common_35705" [label=3; weight=3; penwidth=0.3; color = 3]
+	"handler_43614" -> "eventhandling_1003" [label=3; weight=3; penwidth=0.3; color = 3]
+	"replay_1005" -> "eventhandling_1003" [label=3; weight=3; penwidth=0.3; color = 3]
+	"workflow_31497" -> "configuration_35719" [label=3; weight=3; penwidth=0.3; color = 3]
+	"annotation_51438" -> "annotation_996" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_1004" -> "replay_1005" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_1004" -> "annotation_1039" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_1006" -> "core_1035" [label=2; weight=2; penwidth=0.3; color = 3]
+	"attributes_1054" -> "interception_1038" [label=2; weight=2; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "threadlocal_49814" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_43624" -> "annotation_1036" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_43624" -> "eventhandling_1003" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_1980" -> "attributes_1054" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_1980" -> "eventhandling_1003" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_43623" -> "eventstore_43617" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_1026" -> "annotation_1036" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_978" -> "configuration_35719" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_994" -> "eventhandling_1003" [label=2; weight=2; penwidth=0.3; color = 3]
+	"pooled_1019" -> "replay_1005" [label=2; weight=2; penwidth=0.3; color = 3]
+	"progress_1020" -> "common_35705" [label=2; weight=2; penwidth=0.3; color = 3]
+	"reflection_43608" -> "eventhandling_1003" [label=2; weight=2; penwidth=0.3; color = 3]
+	"segmenting_1021" -> "common_35705" [label=2; weight=2; penwidth=0.3; color = 3]
+	"subscribing_1023" -> "segmenting_1021" [label=2; weight=2; penwidth=0.3; color = 3]
+	"workflow_31497" -> "common_35705" [label=2; weight=2; penwidth=0.3; color = 3]
+	"annotation_1036" -> "annotation_1004" [label=1; weight=1; penwidth=0.3; color = 3]
 }

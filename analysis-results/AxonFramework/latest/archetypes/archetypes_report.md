@@ -16,18 +16,18 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Analyzed Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- |
-| 1652 | 16 | 21 | 4 |
+| 1655 | 16 | 21 | 4 |
 
 ### 1.2 Overview of Analyzed Structures
 
 | Abstraction Level | Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- | --- |
-| Type,Java,Class | 857 | 7 | 3 | 0 |
+| Type,Java,Class | 858 | 7 | 3 | 0 |
 | Package,Java | 172 | 5 | 10 | 4 |
 | Type,Java,Interface | 430 | 2 | 5 | 0 |
 | Type,Java,Class,Throwable | 43 | 1 | 0 | 0 |
 | Artifact,Jar,Archive,Zip,Java | 10 | 1 | 1 | 0 |
-| Type,Java,Record | 75 | 0 | 2 | 0 |
+| Type,Java,Record | 77 | 0 | 2 | 0 |
 | Type,Java,Annotation | 47 | 0 | 0 | 0 |
 | Type,Java,Enum | 18 | 0 | 0 | 0 |
 
@@ -53,8 +53,8 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 1 | 1 | /axon-common-5.4.2.jar |
-| Bottleneck | 1 | 1 | /axon-conversion-5.4.2.jar |
+| Authority | 1 | 1 | /axon-common-5.4.3.jar |
+| Bottleneck | 1 | 1 | /axon-conversion-5.4.3.jar |
 
 #### Graph Visualizations
 
@@ -132,7 +132,7 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 10 | 10 | org.axonframework.common.TypeReference, org.axonframework.common.TypeReflectionUtils$VarMap, org.axonframework.common.TypeReference$2 |
+| Authority | 10 | 10 | org.axonframework.common.TypeReference, org.axonframework.common.TypeReflectionUtils$VarMap, org.axonframework.common.TypeReference$1 |
 | Bottleneck | 10 | 10 | org.axonframework.messaging.core.MessageStream, org.axonframework.messaging.core.Message, org.axonframework.messaging.core.unitofwork.ProcessingContext |
 
 #### Graph Visualizations

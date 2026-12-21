@@ -12,16 +12,12 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Package Bridge\norg.axonframework.common.jpa\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\njpa"];
-	"jpa_76" [label = "jpa"; ]; "jpa_76" -> central [label=6; weight=6; penwidth=0.5];
-	"jpa_43545" [label = "jpa"; ]; "jpa_43545" -> central [label=1; weight=1; penwidth=0.4];
-	"tx_25608" [label = "tx"; color = 5; fillcolor = 1; ]; central -> "tx_25608" [label=5; weight=5; penwidth=0.5; color = 5];
-	"common_25601" [label = "common"; color = 5; fillcolor = 1; ]; central -> "common_25601" [label=1; weight=1; penwidth=0.4; color = 5];
-	"function_25616" [label = "function"; color = 5; fillcolor = 1; ]; central -> "function_25616" [label=0; weight=0; penwidth=0.4; color = 5];
-	"jpa_43545" -> "common_25601" [label=26; weight=26; penwidth=0.3; color = 3]
-	"jpa_76" -> "tx_25608" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_43545" -> "tx_25608" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tx_25608" -> "function_25616" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_76" -> "function_25616" [label=0; weight=0; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Package Bridge\norg.axonframework.common.util\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nutil"];
+	"util_25033" [label = "util"; ]; "util_25033" -> central [label=10; weight=10; penwidth=0.5];
+	"annotation_1029" [label = "annotation"; ]; "annotation_1029" -> central [label=1; weight=1; penwidth=0.4];
+	"annotation_1036" [label = "annotation"; ]; "annotation_1036" -> central [label=1; weight=1; penwidth=0.4];
+	"io_35706" [label = "io"; color = 5; fillcolor = 1; ]; central -> "io_35706" [label=2; weight=2; penwidth=0.4; color = 5];
+	"annotation_1029" -> "annotation_1036" [label=23; weight=23; penwidth=0.3; color = 3]
+	"annotation_1036" -> "annotation_1029" [label=1; weight=1; penwidth=0.3; color = 3]
 }

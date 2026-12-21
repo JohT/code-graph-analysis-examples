@@ -12,21 +12,16 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Type Bridge\norg.axonframework.messaging.eventstreaming.OrEventCriteriaBuilder\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nOrEventCriteriaBuilder"];
-	"EventCriteria_7225" [label = "EventCriteria"; ]; "EventCriteria_7225" -> central [label=3; weight=3; penwidth=0.4];
-	"EventCriteria_7225" [label = "EventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventCriteria_7225" [label=6; weight=6; penwidth=0.5; color = 5];
-	"EventTypeRestrictableEventCriteria_7235" [label = "EventTypeRestrictableEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableEventCriteria_7235" [label=6; weight=6; penwidth=0.5; color = 5];
-	"EventTypeRestrictableOrEventCriteria_11347" [label = "EventTypeRestrictableOrEventCriteria"; color = 5; fillcolor = 1; ]; central -> "EventTypeRestrictableOrEventCriteria_11347" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Tag_10364" [label = "Tag"; color = 5; fillcolor = 1; ]; central -> "Tag_10364" [label=2; weight=2; penwidth=0.4; color = 5];
-	"TagFilteredEventCriteria_10366" [label = "TagFilteredEventCriteria"; color = 5; fillcolor = 1; ]; central -> "TagFilteredEventCriteria_10366" [label=2; weight=2; penwidth=0.4; color = 5];
-	"EventTypeRestrictableEventCriteria_7235" -> "EventCriteria_7225" [label=6; weight=6; penwidth=0.3; color = 3]
-	"EventCriteria_7225" -> "Tag_10364" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10366" -> "Tag_10364" [label=5; weight=5; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10366" -> "EventCriteria_7225" [label=5; weight=5; penwidth=0.3; color = 3]
-	"EventCriteria_7225" -> "EventTypeRestrictableEventCriteria_7235" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventTypeRestrictableOrEventCriteria_11347" -> "EventCriteria_7225" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventTypeRestrictableOrEventCriteria_11347" -> "EventTypeRestrictableEventCriteria_7235" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventCriteria_7225" -> "TagFilteredEventCriteria_10366" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TagFilteredEventCriteria_10366" -> "EventTypeRestrictableEventCriteria_7235" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Type Bridge\nio.axoniq.framework.springboot.autoconfig.DistributedTracingAutoConfiguration\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nDistributedTracingAutoConfiguration"];
+	"DistributedTracingProperties_30960" [label = "DistributedTracingProperties"; color = 5; fillcolor = 1; ]; central -> "DistributedTracingProperties_30960" [label=6; weight=6; penwidth=0.5; color = 5];
+	"ComponentRegistry_38285" [label = "ComponentRegistry"; color = 5; fillcolor = 1; ]; central -> "ComponentRegistry_38285" [label=2; weight=2; penwidth=0.4; color = 5];
+	"DistributedTracingProperties$CommandBusConnector_30998" [label = "DistributedTracingProperties$\nCommandBusConnector"; color = 5; fillcolor = 1; ]; central -> "DistributedTracingProperties$CommandBusConnector_30998" [label=2; weight=2; penwidth=0.4; color = 5];
+	"DistributedTracingProperties$QueryBusConnector_30996" [label = "DistributedTracingProperties$\nQueryBusConnector"; color = 5; fillcolor = 1; ]; central -> "DistributedTracingProperties$QueryBusConnector_30996" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Configuration_38287" [label = "Configuration"; color = 5; fillcolor = 1; ]; central -> "Configuration_38287" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ConfigurationEnhancer_39436" [label = "ConfigurationEnhancer"; color = 5; fillcolor = 1; ]; central -> "ConfigurationEnhancer_39436" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DistributedTracingProperties_30960" -> "DistributedTracingProperties$QueryBusConnector_30996" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DistributedTracingProperties_30960" -> "DistributedTracingProperties$CommandBusConnector_30998" [label=5; weight=5; penwidth=0.3; color = 3]
+	"ComponentRegistry_38285" -> "ConfigurationEnhancer_39436" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ConfigurationEnhancer_39436" -> "ComponentRegistry_38285" [label=1; weight=1; penwidth=0.3; color = 3]
 }

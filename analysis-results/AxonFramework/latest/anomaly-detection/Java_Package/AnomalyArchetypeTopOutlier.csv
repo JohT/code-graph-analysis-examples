@@ -1,4 +1,4 @@
 "projectName","shortCodeUnitName","codeUnitName","outlierClassification","clusteringNormalizedDistanceToMedoid","clusterApproximateOutlierScore","distanceTukeyFenceStrengthIQRs","rank","Source Cypher File: domains/anomaly-detection/labels/AnomalyDetectionArchetypeOutlier.cypher"
-"axon-eventsourcing-5.4.2.jar","inmemory","org.axonframework.eventsourcing.snapshot.inmemory","Light outlier (distance >= Tukey Fence + low probability)",1,0.9605905448814069,0.8423312234626398,1,""
-"axon-common-5.4.2.jar","tx","org.axonframework.common.tx","Light outlier (distance >= Tukey Fence + low probability)",1,0.40580004917408485,0.8423312234626398,2,""
-"axon-eventsourcing-5.4.2.jar","tracing","org.axonframework.eventsourcing.handler.tracing","Light outlier (distance >= Tukey Fence + low probability)",0.9959611083188408,0.4270419822679211,0.8321525965367799,3,""
+"axon-conversion-5.4.3.jar","conversion","org.axonframework.conversion","Light outlier (distance >= Tukey Fence + low probability)",1,0.7846504076142768,0.8639664795360817,1,""
+"axon-update-5.4.3.jar","detection","org.axonframework.update.detection","Light outlier (distance >= Tukey Fence + low probability)",1,0.56175206326089,0.8639664795360817,2,""
+"axon-eventsourcing-5.4.3.jar","inmemory","org.axonframework.eventsourcing.snapshot.inmemory","Light outlier (distance >= Tukey Fence + low probability)",1,0.5570222468739581,0.8639664795360817,3,""

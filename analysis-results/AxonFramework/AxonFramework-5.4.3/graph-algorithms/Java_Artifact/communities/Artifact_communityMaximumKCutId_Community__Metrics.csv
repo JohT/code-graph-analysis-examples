@@ -1,0 +1,6 @@
+"communityId","conductance","modularity","memberCount","someMemberNamesShort","someMemberNames","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_9_Community_Metrics.cypher"
+0,0.9969088098918083,-0.02246933476763596,2,"axoniq-spring-boot-autoconfigure-5.4.3.jar,axon-eventsourcing-5.4.3.jar","/axoniq-spring-boot-autoconfigure-5.4.3.jar,/axon-eventsourcing-5.4.3.jar",""
+1,1,-0.06910301948757873,1,"axon-common-5.4.3.jar","/axon-common-5.4.3.jar",""
+2,1,-0.11712032185891232,1,"axon-messaging-5.4.3.jar","/axon-messaging-5.4.3.jar",""
+3,0.9974226804123711,-0.032527809339449286,3,"axon-server-connector-5.4.3.jar,axoniq-tracing-micrometer-5.4.3.jar,axon-modelling-5.4.3.jar","/axon-server-connector-5.4.3.jar,/axoniq-tracing-micrometer-5.4.3.jar,/axon-modelling-5.4.3.jar",""
+4,1,-0.0038189622522408788,3,"axon-update-5.4.3.jar,axon-conversion-5.4.3.jar,axon-test-5.4.3.jar","/axon-update-5.4.3.jar,/axon-conversion-5.4.3.jar,/axon-test-5.4.3.jar",""

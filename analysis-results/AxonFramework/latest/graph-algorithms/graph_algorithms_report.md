@@ -1,8 +1,8 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-15"
+generated: "2026-12-21"
 model_version: "v6.0.5"
-dataset: "AxonFramework-5.4.2"
+dataset: "AxonFramework-5.4.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -35,16 +35,16 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | pageRankScore |
 | --- | --- | --- |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 38.1067562581865 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 25.695315350029496 |
-| ["Type","Java","Class"] | org.axonframework.common.TypeReflectionUtils$VarMap | 20.610570604831786 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 20.37397075958755 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 18.310239667997767 |
-| ["Package","Java"] | org.axonframework.common | 13.242623340767226 |
-| ["Type","Java","Class"] | org.axonframework.common.TypeReference$1 | 13.106286591971658 |
-| ["Type","Java","Class"] | org.axonframework.common.TypeReference$2 | 13.106286591971658 |
-| ["Type","Java","Interface"] | org.axonframework.common.infra.ComponentDescriptor | 11.531595429308192 |
-| ["Type","Java","Interface"] | org.axonframework.common.infra.DescribableComponent | 11.158058267108016 |
+| ["Type","Java","Class","GenericDeclaration"] | org.axonframework.common.TypeReference | 38.09034954908409 |
+| ["Type","Java","Class","GenericDeclaration"] | org.axonframework.messaging.core.Context$ResourceKey | 25.67442195766564 |
+| ["Type","Java","Class"] | org.axonframework.common.TypeReflectionUtils$VarMap | 20.631265141318153 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 20.357220632011398 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 18.28502751070223 |
+| ["Package","Java"] | org.axonframework.common | 13.258682052589506 |
+| ["Type","Java","Class"] | org.axonframework.common.TypeReference$2 | 13.100708317596782 |
+| ["Type","Java","Class"] | org.axonframework.common.TypeReference$1 | 13.100708317596782 |
+| ["Type","Java","Interface"] | org.axonframework.common.infra.ComponentDescriptor | 11.491984072991372 |
+| ["Type","Java","Interface"] | org.axonframework.common.infra.DescribableComponent | 11.123341952270172 |
 
 [Full data](./Java_Package/centrality/Package_Centrality_Page_Rank.csv)
 
@@ -52,16 +52,16 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | articleRankScore |
 | --- | --- | --- |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 8.86475110395578 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 8.615161154650973 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 8.426908829463843 |
-| ["Package","Java"] | org.axonframework.common | 6.646921463952659 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 6.05317208588581 |
-| ["Package","Java"] | org.axonframework.messaging.core | 4.848987088330844 |
-| ["Type","Java","Interface"] | org.axonframework.conversion.Converter | 4.5571432489718235 |
-| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 4.052488035081978 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.Context | 3.576399830089832 |
-| ["Type","Java","Interface"] | org.axonframework.common.configuration.Configuration | 3.1140162375751284 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 8.858609124777349 |
+| ["Type","Java","Class","GenericDeclaration"] | org.axonframework.messaging.core.Context$ResourceKey | 8.599065126241097 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 8.409377448271735 |
+| ["Package","Java"] | org.axonframework.common | 6.689955524278912 |
+| ["Type","Java","Class","GenericDeclaration"] | org.axonframework.common.TypeReference | 6.038256841784751 |
+| ["Package","Java"] | org.axonframework.messaging.core | 4.968935709351347 |
+| ["Type","Java","Interface"] | org.axonframework.conversion.Converter | 4.538708694360082 |
+| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 4.06619178833416 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.Context | 3.564048395250164 |
+| ["Type","Java","Interface"] | org.axonframework.common.configuration.Configuration | 3.1103108719575667 |
 
 [Full data](./Java_Package/centrality/Package_Centrality_Article_Rank.csv)
 
@@ -69,16 +69,16 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 15653.060173160175 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 10307.230519480518 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 7232.101984126984 |
-| ["Type","Java","Record"] | org.axonframework.messaging.core.MessageType | 4721.283333333333 |
-| ["Type","Java","Record"] | org.axonframework.messaging.core.QualifiedName | 4520.542857142857 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 3570.407142857143 |
-| ["Type","Java","Class"] | org.axonframework.common.ReflectionUtils | 3557.4095238095247 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.VersionedType | 3335.7833333333338 |
-| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.modelling.entity.EntityMetamodel | 3060.6075396825395 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.modelling.entity.annotation.AnnotatedEntityMetamodel | 2701.0166666666664 |
+| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 15455.819738594731 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 10090.650099900104 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 7256.582936507941 |
+| ["Type","Java","Record"] | org.axonframework.messaging.core.MessageType | 4124.316666666667 |
+| ["Type","Java","Record"] | org.axonframework.messaging.core.QualifiedName | 4022.8761904761905 |
+| ["Type","Java","Class","GenericDeclaration"] | org.axonframework.common.TypeReference | 3896.0071428571428 |
+| ["Type","Java","Class"] | org.axonframework.common.ReflectionUtils | 3185.1761904761906 |
+| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.modelling.entity.EntityMetamodel | 3074.2813492063483 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.VersionedType | 2753.316666666667 |
+| ["Type","Java","Class","GenericDeclaration"] | org.axonframework.modelling.entity.annotation.AnnotatedEntityMetamodel | 2738.683333333334 |
 
 [Full data](./Java_Package/centrality/Package_Centrality_Betweeness.csv)
 
@@ -92,16 +92,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 2 | 196 |
-| 1 | 157 |
-| 3 | 154 |
-| 0 | 153 |
-| 6 | 124 |
-| 4 | 114 |
-| 8 | 94 |
-| 11 | 93 |
-| 5 | 91 |
-| 9 | 67 |
+| 3 | 202 |
+| 1 | 162 |
+| 5 | 160 |
+| 2 | 152 |
+| 4 | 107 |
+| 12 | 96 |
+| 9 | 93 |
+| 7 | 85 |
+| 6 | 80 |
+| 8 | 74 |
 
 [Full data](./Java_Package/communities/Package_Communities_Leiden.csv)
 
@@ -111,16 +111,16 @@ Components with more than one member = circular dependencies.
 
 | componentId | componentSize |
 | --- | --- |
-| 10 | 39 |
-| 3 | 21 |
-| 670 | 16 |
-| 679 | 12 |
-| 907 | 12 |
-| 912 | 12 |
-| 915 | 10 |
-| 723 | 9 |
-| 222 | 9 |
-| 89 | 8 |
+| 26 | 39 |
+| 9 | 21 |
+| 942 | 16 |
+| 917 | 12 |
+| 778 | 12 |
+| 971 | 12 |
+| 782 | 10 |
+| 995 | 9 |
+| 245 | 9 |
+| 741 | 8 |
 
 [Full data](./Java_Package/communities/Package_Communities_Strongly_Connected_Components.csv)
 
@@ -130,10 +130,10 @@ Weakly connected components identify isolated clusters of code units.
 
 | componentId | componentSize |
 | --- | --- |
-| 0 | 1456 |
+| 0 | 1459 |
 | 1 | 5 |
-| 2 | 3 |
-| 3 | 2 |
+| 3 | 3 |
+| 2 | 2 |
 
 [Full data](./Java_Package/communities/Package_Communities_Weakly_Connected_Components.csv)
 
@@ -154,15 +154,15 @@ Jaccard similarity: code units sharing common dependencies. High = potential dup
 
 | sourceNodeLabels | sourceNodeName | targetNodeLabels | targetNodeName | similarityScore |
 | --- | --- | --- | --- | --- |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.ResultMessage | ["Type","Java","Interface"] | org.axonframework.messaging.eventhandling.EventMessage | 1 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.ResultMessage | ["Type","Java","Interface"] | org.axonframework.messaging.queryhandling.QueryMessage | 1 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.queryhandling.QueryMessage | ["Type","Java","Interface"] | org.axonframework.messaging.eventhandling.EventMessage | 1 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.commandhandling.CommandMessage | ["Type","Java","Interface"] | org.axonframework.messaging.queryhandling.QueryMessage | 1 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.queryhandling.QueryMessage | ["Type","Java","Interface"] | org.axonframework.messaging.core.ResultMessage | 1 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.commandhandling.CommandMessage | ["Type","Java","Interface"] | org.axonframework.messaging.core.ResultMessage | 1 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.eventhandling.EventMessage | ["Type","Java","Interface"] | org.axonframework.messaging.core.ResultMessage | 1 |
-| ["Package","Java"] | org.axonframework.update.configuration | ["Package","Java"] | org.axonframework.update.api | 1 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.commandhandling.CommandMessage | ["Type","Java","Interface"] | org.axonframework.messaging.eventhandling.EventMessage | 1 |
-| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageDispatchInterceptorChain | ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageHandlerInterceptorChain | 1 |
+| ["Type","Java","Class"] | org.axonframework.update.configuration.DefaultUsagePropertyProvider | ["Type","Java","Class"] | org.axonframework.update.configuration.CommandLineUsagePropertyProvider | 1 |
+| ["Type","Java","Record"] | org.axonframework.update.api.Artifact | ["Type","Java","Class"] | org.axonframework.update.detection.MachineId | 1 |
+| ["Type","Java","Class"] | org.axonframework.update.detection.TestEnvironmentDetector | ["Type","Java","Class"] | org.axonframework.update.detection.MachineId | 1 |
+| ["Type","Java","Class"] | org.axonframework.update.detection.TestEnvironmentDetector | ["Type","Java","Class"] | org.axonframework.update.detection.KotlinVersion | 1 |
+| ["Type","Java","Class"] | org.axonframework.update.detection.KotlinVersion | ["Type","Java","Class"] | org.axonframework.update.detection.TestEnvironmentDetector | 1 |
+| ["Type","Java","Class"] | org.axonframework.update.configuration.CommandLineUsagePropertyProvider | ["Type","Java","Class"] | org.axonframework.update.configuration.DefaultUsagePropertyProvider | 1 |
+| ["Package","Java"] | org.axonframework.common.caching | ["Package","Java"] | org.axonframework.common.digest | 1 |
+| ["Type","Java","Class"] | org.axonframework.update.common.DelayedTask | ["Type","Java","Class"] | org.axonframework.update.detection.TestEnvironmentDetector | 1 |
+| ["Type","Java","Class"] | org.axonframework.update.detection.MachineId | ["Type","Java","Class"] | org.axonframework.update.common.DelayedTask | 1 |
+| ["Type","Java","Class"] | org.axonframework.update.detection.TestEnvironmentDetector | ["Type","Java","Class"] | org.axonframework.update.common.DelayedTask | 1 |
 
 [Full data](./Java_Package/similarity/Package_Similarity.csv)

@@ -1,0 +1,6 @@
+"projectName","shortCodeUnitName","codeUnitName","authorityClassification","pageRank","articleRank","normalizedPageRankToArticleRankDifference","pageRankTukeyFenceStrengthIQRs","rank","Source Cypher File: domains/archetypes/labels/ArchetypeAuthority.cypher"
+"axon-messaging-5.4.3.jar","annotation","org.axonframework.messaging.core.interception.annotation","Strong authority (pageRank >= 1.5 IQRs + strong difference)",0.5637418329266514,0.22213196039032657,0.02053300121131503,3.922371709886426,1,""
+"axon-common-5.4.3.jar","tx","org.axonframework.common.tx","Strong authority (pageRank >= 1.5 IQRs + strong difference)",0.4955634549053228,0.3160666793990089,0.0009687872936896512,3.10843702368236,2,""
+"axon-common-5.4.3.jar","io","org.axonframework.common.io","Strong authority (pageRank >= 1.5 IQRs + strong difference)",0.436228577442146,0.19949553411528265,0.014266862560287382,2.4000787982367626,3,""
+"axon-common-5.4.3.jar","common","org.axonframework.common","Moderate authority (pageRank >= 0.9 IQRs)",13.258682052589506,6.689955524278912,0,155.47851727906055,4,""
+"axon-common-5.4.3.jar","function","org.axonframework.common.function","Light authority",0.3100934049658808,0.18778617874921705,0.006435034100094003,0.8942378702427416,5,""

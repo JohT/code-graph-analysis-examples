@@ -1,0 +1,2 @@
+"projectName","shortCodeUnitName","codeUnitName","authorityClassification","pageRank","articleRank","normalizedPageRankToArticleRankDifference","pageRankTukeyFenceStrengthIQRs","rank","Source Cypher File: domains/archetypes/labels/ArchetypeAuthority.cypher"
+"","axon-common-5.4.3.jar","/axon-common-5.4.3.jar","Strong authority (pageRank >= 1.5 IQRs + strong difference)",1.2125817346303427,1.185393249550672,0,23.369592419688967,1,""
