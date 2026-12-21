@@ -94,11 +94,11 @@
 </g>
 </g>
 <!-- packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/rsc -->
-<g id="edge6" class="edge">
+<g id="edge5" class="edge">
 <title>packages/react&#45;router&#45;&gt;packages/react&#45;router/lib/rsc</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M969.48,-779.7C975.69,-765.85 985.22,-746.37 996.02,-730.8 998.15,-727.73 1000.53,-724.65 1003.01,-721.66"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1005.46,-724.17 1009.41,-714.34 1000.19,-719.56 1005.46,-724.17"/>
-<text xml:space="preserve" text-anchor="middle" x="1001.03" y="-738.9" font-family="Arial" font-size="9.00">78</text>
+<text xml:space="preserve" text-anchor="middle" x="1001.03" y="-738.9" font-family="Arial" font-size="9.00">86</text>
 </g>
 <!-- packages/react&#45;router/lib/rsc/html&#45;stream -->
 <g id="node7" class="node">
@@ -345,7 +345,7 @@
 <title>packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/router</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M323.66,-318.41C352.31,-334.65 397.63,-362.3 432.03,-392.4 460.68,-417.46 454.25,-439.66 488.03,-457.2 541.28,-484.85 719.34,-490.67 798.52,-491.89"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="798.35,-495.38 808.4,-492.02 798.44,-488.38 798.35,-495.38"/>
-<text xml:space="preserve" text-anchor="middle" x="466.03" y="-407.7" font-family="Arial" font-size="9.00">239</text>
+<text xml:space="preserve" text-anchor="middle" x="466.03" y="-407.7" font-family="Arial" font-size="9.00">241</text>
 </g>
 <!-- packages/react&#45;router/lib/dom/ssr&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
 <g id="edge51" class="edge">
@@ -449,7 +449,7 @@
 <text xml:space="preserve" text-anchor="middle" x="1057.22" y="-531.9" font-family="Arial" font-size="9.00">(5 symbols)</text>
 </g>
 <!-- packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib/rsc/html&#45;stream -->
-<g id="edge15" class="edge">
+<g id="edge16" class="edge">
 <title>packages/react&#45;router/lib/router&#45;&gt;packages/react&#45;router/lib/rsc/html&#45;stream</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M809.72,-490.59C746.33,-486.68 584.37,-475.59 450.02,-457.2 379.78,-447.58 299.21,-431.9 249.21,-421.62"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="249.94,-418.2 239.44,-419.6 248.52,-425.05 249.94,-418.2"/>
@@ -551,7 +551,7 @@
 <text xml:space="preserve" text-anchor="middle" x="1039.86" y="-733.5" font-family="Arial" font-size="9.00">(1 symbols)</text>
 </g>
 <!-- packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib -->
-<g id="edge16" class="edge">
+<g id="edge17" class="edge">
 <title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1039.43,-676.3C1050.36,-659.49 1067.03,-633.89 1079.63,-614.53"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="1082.52,-616.51 1085.04,-606.22 1076.66,-612.69 1082.52,-616.51"/>
@@ -562,21 +562,21 @@
 <title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/dom/ssr</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1000.35,-678.41C998.91,-677.83 997.46,-677.28 996.03,-676.8 949.52,-661.08 934.52,-671.28 887.03,-658.8 651.3,-596.86 550.54,-628.37 377.03,-457.2 357.66,-438.08 325.37,-369.55 307.99,-330.73"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="311.39,-329.77 304.14,-322.06 305,-332.62 311.39,-329.77"/>
-<text xml:space="preserve" text-anchor="middle" x="440.59" y="-490.5" font-family="Arial" font-size="9.00">27</text>
+<text xml:space="preserve" text-anchor="middle" x="440.59" y="-490.5" font-family="Arial" font-size="9.00">31</text>
 </g>
 <!-- packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/router -->
 <g id="edge3" class="edge">
 <title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/router</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1011.08,-676.09C977.17,-640.65 900.87,-560.91 861.52,-519.79"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="864.12,-517.44 854.68,-512.64 859.06,-522.28 864.12,-517.44"/>
-<text xml:space="preserve" text-anchor="middle" x="949.58" y="-584.1" font-family="Arial" font-size="9.00">168</text>
+<text xml:space="preserve" text-anchor="middle" x="949.58" y="-584.1" font-family="Arial" font-size="9.00">177</text>
 </g>
 <!-- packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/server&#45;runtime -->
-<g id="edge17" class="edge">
+<g id="edge15" class="edge">
 <title>packages/react&#45;router/lib/rsc&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M1055.61,-689.32C1125.67,-677.15 1305.03,-640.84 1305.03,-587.8 1305.03,-587.8 1305.03,-587.8 1305.03,-450.8 1305.03,-413.19 1298.46,-313 1274.03,-284.4 1227.48,-229.88 1038.6,-197.35 970.03,-176.4 939.31,-167.01 929.42,-171.37 900.03,-158.4 884,-151.32 882.85,-144.35 867.03,-136.8 849.87,-128.61 830.31,-121.65 812.54,-116.15"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="813.63,-112.83 803.05,-113.3 811.62,-119.53 813.63,-112.83"/>
-<text xml:space="preserve" text-anchor="middle" x="1309.44" y="-407.7" font-family="Arial" font-size="9.00">10</text>
+<text xml:space="preserve" text-anchor="middle" x="1309.44" y="-407.7" font-family="Arial" font-size="9.00">19</text>
 </g>
 <!-- packages_react&#45;router_lib_rsc__server_rsc_ts -->
 <g id="node30" class="node">
@@ -636,18 +636,18 @@
 <text xml:space="preserve" text-anchor="middle" x="1260.91" y="-353.7" font-family="Arial" font-size="9.00">6</text>
 </g>
 <!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib/dom/ssr -->
-<g id="edge5" class="edge">
+<g id="edge6" class="edge">
 <title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib/dom/ssr</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M713.91,-104.86C672.56,-108.8 609.56,-117.59 558.03,-136.8 525.98,-148.75 515.91,-151.91 492.02,-176.4 459.92,-209.31 477.74,-238.72 441.03,-266.4 410.19,-289.66 366.05,-297.7 334.59,-300.35"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="334.41,-296.86 324.68,-301.03 334.89,-303.84 334.41,-296.86"/>
-<text xml:space="preserve" text-anchor="middle" x="497.03" y="-191.7" font-family="Arial" font-size="9.00">79</text>
+<text xml:space="preserve" text-anchor="middle" x="497.03" y="-191.7" font-family="Arial" font-size="9.00">84</text>
 </g>
 <!-- packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib/router -->
 <g id="edge1" class="edge">
 <title>packages/react&#45;router/lib/server&#45;runtime&#45;&gt;packages/react&#45;router/lib/router</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M752.3,-119.28C744.16,-142.32 727.56,-183.33 704.03,-212.4 695.87,-222.49 686.72,-218.73 681.03,-230.4 678.18,-236.25 679.1,-310.97 681.02,-320.4 694.17,-385.12 689.75,-413.24 739.03,-457.2 757.99,-474.1 770.76,-467.15 799.1,-475.49"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="797.74,-478.72 808.33,-478.61 799.98,-472.09 797.74,-478.72"/>
-<text xml:space="preserve" text-anchor="middle" x="688.52" y="-299.7" font-family="Arial" font-size="9.00">317</text>
+<text xml:space="preserve" text-anchor="middle" x="688.52" y="-299.7" font-family="Arial" font-size="9.00">318</text>
 </g>
 <!-- packages/react&#45;router/vendor/turbo&#45;stream&#45;v2 -->
 <g id="node11" class="node">
@@ -760,7 +760,7 @@
 <title>packages/react&#45;router/lib/server&#45;runtime/sessions&#45;&gt;packages/react&#45;router/lib/server&#45;runtime</title>
 <path fill="none" stroke="#b0bec5" stroke-width="0.7" d="M432.67,-622.25C416.24,-580.22 380.8,-471.39 418.02,-392.4 471.58,-278.73 556.67,-309.82 636.03,-212.4 660.04,-182.93 648.06,-162.54 676.03,-136.8 684.06,-129.41 693.89,-123.44 703.91,-118.66"/>
 <polygon fill="#b0bec5" stroke="#b0bec5" stroke-width="0.7" points="705.21,-121.91 712.97,-114.7 702.41,-115.5 705.21,-121.91"/>
-<text xml:space="preserve" text-anchor="middle" x="423.03" y="-407.7" font-family="Arial" font-size="9.00">43</text>
+<text xml:space="preserve" text-anchor="middle" x="423.03" y="-407.7" font-family="Arial" font-size="9.00">52</text>
 </g>
 <!-- packages/react&#45;router/lib/types&#45;&gt;packages/react&#45;router -->
 <g id="edge92" class="edge">

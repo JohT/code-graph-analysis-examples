@@ -14,40 +14,40 @@ strict digraph TopAuthority4 {
 
 	graph   [label="Top Rank #4 SCIP SemanticCodeIndexModule Authority\npackages/react-router/lib/router\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #4\nrouter"];
-	"server-runtime_1571"  [label = "server-runtime\n(18.53%)"; penwidth = 2; ]; "server-runtime_1571" -> central [label=317; weight=317; penwidth=2.9];
-	"ssr_1567"  [label = "ssr\n(38.12%)"; penwidth = 5; ]; "ssr_1567" -> central [label=239; weight=239; penwidth=2.3];
-	"rsc_1570"  [label = "rsc\n(0.99%)"; penwidth = 2; ]; "rsc_1570" -> central [label=168; weight=168; penwidth=1.7];
-	"react-router_1564"  [label = "react-router\n(1.48%)"; penwidth = 2; ]; "react-router_1564" -> central [label=130; weight=130; penwidth=1.4];
-	"lib_1565"  [label = "lib\n(9.06%)"; penwidth = 2; ]; "lib_1565" -> central [label=59; weight=59; penwidth=0.9];
-	"dom_1566"  [label = "dom\n(1.11%)"; penwidth = 2; ]; "dom_1566" -> central [label=31; weight=31; penwidth=0.6];
-	"types_1573"  [shape = "circle"; height=2; label = "types\n(57.88%)"; penwidth = 2; ]; "types_1573" -> central [label=23; weight=23; penwidth=0.6];
-	"turbo-stream-v2_1574"  [label = "turbo-stream-v2\n(0.19%)"; penwidth = 2; ]; "turbo-stream-v2_1574" -> central [label=6; weight=6; penwidth=0.4];
-	"types_1573"  [shape = "circle"; height=2; label = "types\n(57.88%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "types_1573" [label=41; weight=41; penwidth=0.7; color = 5];
-	"html-stream_1569"  [label = "html-stream\n(19.07%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "html-stream_1569" [label=14; weight=14; penwidth=0.5; color = 5];
-	"lib_1565"  [label = "lib\n(9.06%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "lib_1565" [label=6; weight=6; penwidth=0.4; color = 5];
-	"server-runtime_1571"  [label = "server-runtime\n(18.53%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server-runtime_1571" [label=4; weight=4; penwidth=0.4; color = 5];
-	"server-runtime_1571" -> "ssr_1567" [label=79; weight=79; penwidth=0.3; color = 3]
-	"react-router_1564" -> "rsc_1570" [label=78; weight=78; penwidth=0.3; color = 3]
-	"react-router_1564" -> "server-runtime_1571" [label=58; weight=58; penwidth=0.3; color = 3]
-	"react-router_1564" -> "ssr_1567" [label=41; weight=41; penwidth=0.3; color = 3]
-	"react-router_1564" -> "lib_1565" [label=32; weight=32; penwidth=0.3; color = 3]
-	"ssr_1567" -> "server-runtime_1571" [label=32; weight=32; penwidth=0.3; color = 3]
-	"rsc_1570" -> "ssr_1567" [label=27; weight=27; penwidth=0.3; color = 3]
-	"rsc_1570" -> "lib_1565" [label=11; weight=11; penwidth=0.3; color = 3]
-	"rsc_1570" -> "server-runtime_1571" [label=10; weight=10; penwidth=0.3; color = 3]
-	"types_1573" -> "ssr_1567" [label=9; weight=9; penwidth=0.3; color = 3]
-	"lib_1565" -> "types_1573" [label=8; weight=8; penwidth=0.3; color = 3]
-	"react-router_1564" -> "dom_1566" [label=8; weight=8; penwidth=0.3; color = 3]
-	"ssr_1567" -> "dom_1566" [label=8; weight=8; penwidth=0.3; color = 3]
-	"dom_1566" -> "ssr_1567" [label=6; weight=6; penwidth=0.3; color = 3]
-	"react-router_1564" -> "types_1573" [label=6; weight=6; penwidth=0.3; color = 3]
-	"server-runtime_1571" -> "lib_1565" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ssr_1567" -> "types_1573" [label=6; weight=6; penwidth=0.3; color = 3]
-	"server-runtime_1571" -> "turbo-stream-v2_1574" [label=4; weight=4; penwidth=0.3; color = 3]
-	"dom_1566" -> "server-runtime_1571" [label=3; weight=3; penwidth=0.3; color = 3]
-	"html-stream_1569" -> "ssr_1567" [label=3; weight=3; penwidth=0.3; color = 3]
-	"react-router_1564" -> "html-stream_1569" [label=3; weight=3; penwidth=0.3; color = 3]
-	"types_1573" -> "server-runtime_1571" [label=3; weight=3; penwidth=0.3; color = 3]
-	"rsc_1570" -> "react-router_1564" [label=1; weight=1; penwidth=0.3; color = 3]
-	"types_1573" -> "react-router_1564" [label=1; weight=1; penwidth=0.3; color = 3]
+	"server-runtime_1585"  [label = "server-runtime\n(18.66%)"; penwidth = 2; ]; "server-runtime_1585" -> central [label=318; weight=318; penwidth=2.9];
+	"ssr_1581"  [label = "ssr\n(38.35%)"; penwidth = 5; ]; "ssr_1581" -> central [label=241; weight=241; penwidth=2.3];
+	"rsc_1584"  [label = "rsc\n(1.07%)"; penwidth = 2; ]; "rsc_1584" -> central [label=177; weight=177; penwidth=1.8];
+	"react-router_1578"  [label = "react-router\n(1.48%)"; penwidth = 2; ]; "react-router_1578" -> central [label=130; weight=130; penwidth=1.4];
+	"lib_1579"  [label = "lib\n(9.03%)"; penwidth = 2; ]; "lib_1579" -> central [label=59; weight=59; penwidth=0.9];
+	"dom_1580"  [label = "dom\n(1.1%)"; penwidth = 2; ]; "dom_1580" -> central [label=31; weight=31; penwidth=0.6];
+	"types_1587"  [shape = "circle"; height=2; label = "types\n(57.88%)"; penwidth = 2; ]; "types_1587" -> central [label=23; weight=23; penwidth=0.6];
+	"turbo-stream-v2_1588"  [label = "turbo-stream-v2\n(0.19%)"; penwidth = 2; ]; "turbo-stream-v2_1588" -> central [label=6; weight=6; penwidth=0.4];
+	"types_1587"  [shape = "circle"; height=2; label = "types\n(57.88%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "types_1587" [label=41; weight=41; penwidth=0.7; color = 5];
+	"html-stream_1583"  [label = "html-stream\n(19.07%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "html-stream_1583" [label=14; weight=14; penwidth=0.5; color = 5];
+	"lib_1579"  [label = "lib\n(9.03%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "lib_1579" [label=6; weight=6; penwidth=0.4; color = 5];
+	"server-runtime_1585"  [label = "server-runtime\n(18.66%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "server-runtime_1585" [label=4; weight=4; penwidth=0.4; color = 5];
+	"react-router_1578" -> "rsc_1584" [label=86; weight=86; penwidth=0.3; color = 3]
+	"server-runtime_1585" -> "ssr_1581" [label=84; weight=84; penwidth=0.3; color = 3]
+	"react-router_1578" -> "server-runtime_1585" [label=58; weight=58; penwidth=0.3; color = 3]
+	"react-router_1578" -> "ssr_1581" [label=41; weight=41; penwidth=0.3; color = 3]
+	"react-router_1578" -> "lib_1579" [label=32; weight=32; penwidth=0.3; color = 3]
+	"ssr_1581" -> "server-runtime_1585" [label=32; weight=32; penwidth=0.3; color = 3]
+	"rsc_1584" -> "ssr_1581" [label=31; weight=31; penwidth=0.3; color = 3]
+	"rsc_1584" -> "server-runtime_1585" [label=19; weight=19; penwidth=0.3; color = 3]
+	"rsc_1584" -> "lib_1579" [label=11; weight=11; penwidth=0.3; color = 3]
+	"types_1587" -> "ssr_1581" [label=9; weight=9; penwidth=0.3; color = 3]
+	"lib_1579" -> "types_1587" [label=8; weight=8; penwidth=0.3; color = 3]
+	"react-router_1578" -> "dom_1580" [label=8; weight=8; penwidth=0.3; color = 3]
+	"ssr_1581" -> "dom_1580" [label=8; weight=8; penwidth=0.3; color = 3]
+	"dom_1580" -> "ssr_1581" [label=6; weight=6; penwidth=0.3; color = 3]
+	"react-router_1578" -> "types_1587" [label=6; weight=6; penwidth=0.3; color = 3]
+	"server-runtime_1585" -> "lib_1579" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ssr_1581" -> "types_1587" [label=6; weight=6; penwidth=0.3; color = 3]
+	"server-runtime_1585" -> "turbo-stream-v2_1588" [label=4; weight=4; penwidth=0.3; color = 3]
+	"dom_1580" -> "server-runtime_1585" [label=3; weight=3; penwidth=0.3; color = 3]
+	"html-stream_1583" -> "ssr_1581" [label=3; weight=3; penwidth=0.3; color = 3]
+	"react-router_1578" -> "html-stream_1583" [label=3; weight=3; penwidth=0.3; color = 3]
+	"types_1587" -> "server-runtime_1585" [label=3; weight=3; penwidth=0.3; color = 3]
+	"rsc_1584" -> "react-router_1578" [label=1; weight=1; penwidth=0.3; color = 3]
+	"types_1587" -> "react-router_1578" [label=1; weight=1; penwidth=0.3; color = 3]
 }

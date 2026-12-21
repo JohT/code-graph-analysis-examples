@@ -1,8 +1,8 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-15"
+generated: "2026-12-21"
 model_version: "v6.0.5"
-dataset: "react-router-scip-8.5.3"
+dataset: "react-router-scip-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -35,46 +35,46 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | pageRankScore |
 | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/router | 3.941336007333326 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouteManifestEntry | 2.7908616251074556 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexTypeAlias","_SemanticCodeIndexTypeAlias"] | RouteObject | 2.629718493361339 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | invariant | 2.6001661670378193 |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/types | 2.3445512237337027 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Path | 2.2567636039893313 |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/config | 2.1761653451660323 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouterContext | 2.078713898446621 |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/vite | 1.9852863176251963 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/router | 3.9351467895186407 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouteManifestEntry | 2.790063733817994 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexTypeAlias","_SemanticCodeIndexTypeAlias"] | RouteObject | 2.6731063801467503 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | invariant | 2.576687522285477 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Path | 2.3800036369661357 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/types | 2.340923683926796 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/config | 2.1792242188991566 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouterContext | 2.0754937383289693 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/vite | 1.9854798865653345 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | color | 1.826056364356127 |
 
 ### 2.2 Top Nodes by ArticleRank
 
 | nodeLabels | nodeName | articleRankScore |
 | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/router | 2.9674458021233376 |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/types | 1.764264388491529 |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/config | 1.6438629215079787 |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/vite | 1.4678893869047602 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexTypeAlias","_SemanticCodeIndexTypeAlias"] | RouteObject | 1.1183631880902742 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | color | 1.0950384446016805 |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/dom/ssr | 1.058299530059394 |
-| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev | 1.0049939124861624 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | typeLiteral11:id | 0.9874617083131424 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | invariant | 0.8877905829337047 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/router | 2.9647774591225207 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/types | 1.7626760577349858 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/config | 1.6462870721344756 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/vite | 1.4678875755704741 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexTypeAlias","_SemanticCodeIndexTypeAlias"] | RouteObject | 1.145405350799215 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | color | 1.095476570947113 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/dom/ssr | 1.0647723720626467 |
+| ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev | 1.0025612945288396 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | typeLiteral11:id | 0.986447364795895 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | invariant | 0.8762103216228884 |
 
 ### 2.3 Top Nodes by Betweenness Centrality
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | router.ts | 9628.823692814436 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | server.ts | 7582.292277167276 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | instrumentation.ts | 7570.978735153733 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | context.ts | 5194.617698999548 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | utils.ts | 4929.2345822438365 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | navigation.ts | 4293.919286301136 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | createStaticHandler | 3814.328846153846 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | single-fetch.ts | 3236.1916666666666 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Router | 2536.6377344877346 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | build.ts | 2374.462118640168 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | router.ts | 9769.20464519539 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | server.ts | 7642.792277167276 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | instrumentation.ts | 7633.526354201353 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | context.ts | 5238.617698999548 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | utils.ts | 4956.282201291454 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | navigation.ts | 4327.919286301135 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | createStaticHandler | 3828.4205128205126 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | single-fetch.ts | 3235.0666666666666 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Router | 2536.471067821068 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | build.ts | 2397.4025948306435 |
 
 ---
 
@@ -86,16 +86,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 128 | 300 |
-| 141 | 288 |
-| 142 | 197 |
-| 144 | 148 |
-| 122 | 135 |
-| 231 | 115 |
-| 145 | 96 |
-| 149 | 73 |
-| 150 | 52 |
-| 211 | 37 |
+| 135 | 327 |
+| 148 | 251 |
+| 151 | 225 |
+| 149 | 164 |
+| 130 | 135 |
+| 238 | 116 |
+| 152 | 103 |
+| 156 | 74 |
+| 157 | 52 |
+| 218 | 37 |
 
 ### 3.2 Strongly Connected Components (SCC)
 
@@ -103,13 +103,13 @@ Components with more than one member = circular dependencies.
 
 | componentId | componentSize |
 | --- | --- |
-| 736 | 25 |
+| 754 | 25 |
 | 14 | 12 |
 | 11 | 8 |
 | 24 | 5 |
-| 756 | 5 |
-| 324 | 4 |
-| 825 | 3 |
+| 774 | 5 |
+| 341 | 4 |
+| 845 | 3 |
 | 6 | 2 |
 | 5 | 2 |
 | 2 | 2 |
@@ -120,16 +120,16 @@ Weakly connected components identify isolated clusters of code units.
 
 | componentId | componentSize |
 | --- | --- |
-| 139 | 881 |
-| 127 | 348 |
-| 122 | 135 |
-| 222 | 115 |
-| 202 | 37 |
-| 135 | 19 |
-| 131 | 17 |
-| 159 | 15 |
-| 73 | 13 |
-| 123 | 12 |
+| 147 | 894 |
+| 135 | 349 |
+| 130 | 135 |
+| 230 | 116 |
+| 210 | 37 |
+| 143 | 19 |
+| 75 | 18 |
+| 139 | 17 |
+| 131 | 16 |
+| 167 | 15 |
 
 ### 3.4 Local Clustering Coefficient
 
@@ -148,13 +148,13 @@ Jaccard similarity: code units sharing common dependencies. High = potential dup
 
 | sourceNodeLabels | sourceNodeName | targetNodeLabels | targetNodeName | similarityScore |
 | --- | --- | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#right() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#delete() | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | clear | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | align | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#left() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#delete() | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#deleteForward() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#delete() | 1 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | TextPromptOptions | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | ConfirmPromptOptions | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#right() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#left() | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#delete() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#deleteForward() | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#delete() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#left() | 1 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | MultiSelectPromptOptions | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | SelectPromptOptions | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#delete() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | TextPrompt#right() | 1 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | ConfirmPromptOptions | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | TextPromptOptions | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | ConfirmPrompt#submit() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | ConfirmPrompt#abort() | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | rsc-action-id-header-test.ts | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | rsc-discovery-patch-middleware-test.ts | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | ConfirmPrompt#moveCursor() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | MultiSelectPrompt#moveCursor() | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | ConfirmPrompt#abort() | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | ConfirmPrompt#submit() | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | align | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | lines | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | rsc-data-suffix-test.ts | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | rsc-discovery-patch-middleware-test.ts | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | rsc-data-suffix-test.ts | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | rsc-middleware-error-child-ui-test.ts | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | rsc-discovery-patch-middleware-test.ts | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | rsc-action-id-header-test.ts | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | isGithubRepoShorthand | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | isValidGithubRepoUrl | 1 |

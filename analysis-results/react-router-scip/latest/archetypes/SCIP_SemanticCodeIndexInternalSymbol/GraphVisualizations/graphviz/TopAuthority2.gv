@@ -14,63 +14,63 @@ strict digraph TopAuthority2 {
 
 	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Authority\ninvariant\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #2\ninvariant"];
-	"reactRouterVitePlugin_2254"  [label = "reactRouterVitePlugin\n(1.61%)"; penwidth = 2; ]; "reactRouterVitePlugin_2254" -> central [label=25; weight=25; penwidth=1.1];
-	"reactRouterRSCVitePlugin_2323"  [label = "reactRouterRSCVitePlugin\n(1.61%)"; penwidth = 2; ]; "reactRouterRSCVitePlugin_2323" -> central [label=3; weight=3; penwidth=0.5];
-	"getChunkedExport_2306"  [label = "getChunkedExport\n(1.18%)"; penwidth = 2; ]; "getChunkedExport_2306" -> central [label=2; weight=2; penwidth=0.5];
-	"getExportDependencies_2307"  [label = "getExportDependencies\n(3.7%)"; penwidth = 2; ]; "getExportDependencies_2307" -> central [label=2; weight=2; penwidth=0.5];
-	"omitChunkedExports_2313"  [label = "omitChunkedExports\n(1.18%)"; penwidth = 2; ]; "omitChunkedExports_2313" -> central [label=2; weight=2; penwidth=0.5];
-	"plugin.ts_2252"  [label = "plugin.ts\n(1.36%)"; penwidth = 2; ]; "plugin.ts_2252" -> central [label=2; weight=2; penwidth=0.5];
-	"validateSsrFalsePrerenderExports_2259"  [label = "validateSsrFalsePrerenderExports\n(0.02%)"; penwidth = 5; ]; "validateSsrFalsePrerenderExports_2259" -> central [label=2; weight=2; penwidth=0.5];
-	"assertNodePath_2297"  [label = "assertNodePath\n(1.44%)"; penwidth = 2; ]; "assertNodePath_2297" -> central [label=1; weight=1; penwidth=0.4];
-	"assertNodePathIsPattern_2298"  [label = "assertNodePathIsPattern\n(1.0%)"; penwidth = 2; ]; "assertNodePathIsPattern_2298" -> central [label=1; weight=1; penwidth=0.4];
-	"assertNodePathIsStatement_2299"  [label = "assertNodePathIsStatement\n(0.29%)"; penwidth = 2; ]; "assertNodePathIsStatement_2299" -> central [label=1; weight=1; penwidth=0.4];
-	"assertNodePathIsVariableDeclarator_2300"  [label = "assertNodePathIsVariableDeclarator\n(1.0%)"; penwidth = 2; ]; "assertNodePathIsVariableDeclarator_2300" -> central [label=1; weight=1; penwidth=0.4];
-	"fromNodeRequest_2204"  [label = "fromNodeRequest\n(0.1%)"; penwidth = 2; ]; "fromNodeRequest_2204" -> central [label=1; weight=1; penwidth=0.4];
-	"getAddressableRoutes_2223"  [label = "getAddressableRoutes\n(0.29%)"; penwidth = 2; ]; "getAddressableRoutes_2223" -> central [label=1; weight=1; penwidth=0.4];
-	"getAppDirectory_432"  [label = "getAppDirectory\n(0.69%)"; penwidth = 2; ]; "getAppDirectory_432" -> central [label=1; weight=1; penwidth=0.4];
-	"getClientEntryChunk_2226"  [label = "getClientEntryChunk\n(0.35%)"; penwidth = 2; ]; "getClientEntryChunk_2226" -> central [label=1; weight=1; penwidth=0.4];
-	"getCssCodeSplitDisabledFile_2227"  [label = "getCssCodeSplitDisabledFile\n(0.35%)"; penwidth = 2; ]; "getCssCodeSplitDisabledFile_2227" -> central [label=1; weight=1; penwidth=0.4];
-	"getReactRouterManifestBuildAssets_2233"  [label = "getReactRouterManifestBuildAssets\n(0.04%)"; penwidth = 5; ]; "getReactRouterManifestBuildAssets_2233" -> central [label=1; weight=1; penwidth=0.4];
-	"getRouteBranch_2235"  [label = "getRouteBranch\n(1.32%)"; penwidth = 2; ]; "getRouteBranch_2235" -> central [label=1; weight=1; penwidth=0.4];
-	"getServerBuildDirectory_2240"  [label = "getServerBuildDirectory\n(0.04%)"; penwidth = 5; ]; "getServerBuildDirectory_2240" -> central [label=1; weight=1; penwidth=0.4];
-	"getServerBundleRouteIds_2241"  [label = "getServerBundleRouteIds\n(0.04%)"; penwidth = 5; ]; "getServerBundleRouteIds_2241" -> central [label=1; weight=1; penwidth=0.4];
-	"getVite_2369"  [shape = "circle"; height=2; label = "getVite\n(53.13%)"; penwidth = 2; ]; "getVite_2369" -> central [label=1; weight=1; penwidth=0.4];
-	"node-adapter.ts_2205"  [label = "node-adapter.ts\n(0.12%)"; penwidth = 2; ]; "node-adapter.ts_2205" -> central [label=1; weight=1; penwidth=0.4];
-	"plugin.ts_2321"  [label = "plugin.ts\n(0.8%)"; penwidth = 2; ]; "plugin.ts_2321" -> central [label=1; weight=1; penwidth=0.4];
-	"resolveRouteFileCode_2256"  [label = "resolveRouteFileCode\n(0.99%)"; penwidth = 2; ]; "resolveRouteFileCode_2256" -> central [label=1; weight=1; penwidth=0.4];
-	"route-chunks.ts_2314"  [label = "route-chunks.ts\n(1.41%)"; penwidth = 2; ]; "route-chunks.ts_2314" -> central [label=1; weight=1; penwidth=0.4];
-	"routes.ts_445"  [label = "routes.ts\n(8.43%)"; penwidth = 2; ]; "routes.ts_445" -> central [label=1; weight=1; penwidth=0.4];
-	"vite.ts_2377"  [label = "vite.ts\n(11.1%)"; penwidth = 2; ]; "vite.ts_2377" -> central [label=1; weight=1; penwidth=0.4];
-	"warn-on-client-source-maps.ts_2275"  [label = "warn-on-client-source-maps.ts\n(0.17%)"; penwidth = 2; ]; "warn-on-client-source-maps.ts_2275" -> central [label=1; weight=1; penwidth=0.4];
-	"warnOnClientSourceMaps_2277"  [label = "warnOnClientSourceMaps\n(0.24%)"; penwidth = 2; ]; "warnOnClientSourceMaps_2277" -> central [label=1; weight=1; penwidth=0.4];
-	"reactRouterVitePlugin_2254" -> "getVite_2369" [label=8; weight=8; penwidth=0.3; color = 3]
-	"route-chunks.ts_2314" -> "assertNodePath_2297" [label=5; weight=5; penwidth=0.3; color = 3]
-	"plugin.ts_2252" -> "node-adapter.ts_2205" [label=2; weight=2; penwidth=0.3; color = 3]
-	"reactRouterVitePlugin_2254" -> "getServerBundleRouteIds_2241" [label=2; weight=2; penwidth=0.3; color = 3]
-	"reactRouterVitePlugin_2254" -> "getServerBuildDirectory_2240" [label=2; weight=2; penwidth=0.3; color = 3]
-	"reactRouterVitePlugin_2254" -> "getReactRouterManifestBuildAssets_2233" [label=2; weight=2; penwidth=0.3; color = 3]
-	"reactRouterVitePlugin_2254" -> "fromNodeRequest_2204" [label=2; weight=2; penwidth=0.3; color = 3]
-	"getChunkedExport_2306" -> "getExportDependencies_2307" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getExportDependencies_2307" -> "assertNodePathIsVariableDeclarator_2300" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getExportDependencies_2307" -> "assertNodePathIsPattern_2298" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getReactRouterManifestBuildAssets_2233" -> "getCssCodeSplitDisabledFile_2227" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getReactRouterManifestBuildAssets_2233" -> "getClientEntryChunk_2226" [label=1; weight=1; penwidth=0.3; color = 3]
-	"omitChunkedExports_2313" -> "getExportDependencies_2307" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2252" -> "warnOnClientSourceMaps_2277" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2252" -> "warn-on-client-source-maps.ts_2275" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2252" -> "getVite_2369" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2252" -> "vite.ts_2377" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2252" -> "route-chunks.ts_2314" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2252" -> "fromNodeRequest_2204" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2252" -> "routes.ts_445" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2321" -> "warnOnClientSourceMaps_2277" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2321" -> "warn-on-client-source-maps.ts_2275" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2321" -> "getVite_2369" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2321" -> "vite.ts_2377" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2321" -> "plugin.ts_2252" [label=1; weight=1; penwidth=0.3; color = 3]
-	"reactRouterRSCVitePlugin_2323" -> "warnOnClientSourceMaps_2277" [label=1; weight=1; penwidth=0.3; color = 3]
-	"reactRouterRSCVitePlugin_2323" -> "getVite_2369" [label=1; weight=1; penwidth=0.3; color = 3]
-	"reactRouterVitePlugin_2254" -> "warnOnClientSourceMaps_2277" [label=1; weight=1; penwidth=0.3; color = 3]
-	"reactRouterVitePlugin_2254" -> "validateSsrFalsePrerenderExports_2259" [label=1; weight=1; penwidth=0.3; color = 3]
-	"route-chunks.ts_2314" -> "assertNodePathIsStatement_2299" [label=1; weight=1; penwidth=0.3; color = 3]
+	"reactRouterVitePlugin_2279"  [label = "reactRouterVitePlugin\n(1.61%)"; penwidth = 2; ]; "reactRouterVitePlugin_2279" -> central [label=25; weight=25; penwidth=1.0];
+	"reactRouterRSCVitePlugin_2348"  [label = "reactRouterRSCVitePlugin\n(1.61%)"; penwidth = 2; ]; "reactRouterRSCVitePlugin_2348" -> central [label=3; weight=3; penwidth=0.5];
+	"getChunkedExport_2331"  [label = "getChunkedExport\n(1.18%)"; penwidth = 2; ]; "getChunkedExport_2331" -> central [label=2; weight=2; penwidth=0.4];
+	"getExportDependencies_2332"  [label = "getExportDependencies\n(3.83%)"; penwidth = 2; ]; "getExportDependencies_2332" -> central [label=2; weight=2; penwidth=0.4];
+	"plugin.ts_2277"  [label = "plugin.ts\n(1.36%)"; penwidth = 2; ]; "plugin.ts_2277" -> central [label=2; weight=2; penwidth=0.4];
+	"validateSsrFalsePrerenderExports_2284"  [label = "validateSsrFalsePrerenderExports\n(0.02%)"; penwidth = 5; ]; "validateSsrFalsePrerenderExports_2284" -> central [label=2; weight=2; penwidth=0.4];
+	"assertNodePath_2322"  [label = "assertNodePath\n(1.21%)"; penwidth = 2; ]; "assertNodePath_2322" -> central [label=1; weight=1; penwidth=0.4];
+	"assertNodePathIsPattern_2323"  [label = "assertNodePathIsPattern\n(1.01%)"; penwidth = 2; ]; "assertNodePathIsPattern_2323" -> central [label=1; weight=1; penwidth=0.4];
+	"assertNodePathIsStatement_2324"  [label = "assertNodePathIsStatement\n(0.3%)"; penwidth = 2; ]; "assertNodePathIsStatement_2324" -> central [label=1; weight=1; penwidth=0.4];
+	"assertNodePathIsVariableDeclarator_2325"  [label = "assertNodePathIsVariableDeclarator\n(1.01%)"; penwidth = 2; ]; "assertNodePathIsVariableDeclarator_2325" -> central [label=1; weight=1; penwidth=0.4];
+	"fromNodeRequest_2229"  [label = "fromNodeRequest\n(0.1%)"; penwidth = 2; ]; "fromNodeRequest_2229" -> central [label=1; weight=1; penwidth=0.4];
+	"getAddressableRoutes_2248"  [label = "getAddressableRoutes\n(0.29%)"; penwidth = 2; ]; "getAddressableRoutes_2248" -> central [label=1; weight=1; penwidth=0.4];
+	"getAppDirectory_457"  [label = "getAppDirectory\n(0.48%)"; penwidth = 2; ]; "getAppDirectory_457" -> central [label=1; weight=1; penwidth=0.4];
+	"getClientEntryChunk_2251"  [label = "getClientEntryChunk\n(0.35%)"; penwidth = 2; ]; "getClientEntryChunk_2251" -> central [label=1; weight=1; penwidth=0.4];
+	"getCssCodeSplitDisabledFile_2252"  [label = "getCssCodeSplitDisabledFile\n(0.35%)"; penwidth = 2; ]; "getCssCodeSplitDisabledFile_2252" -> central [label=1; weight=1; penwidth=0.4];
+	"getReactRouterManifestBuildAssets_2258"  [label = "getReactRouterManifestBuildAssets\n(0.04%)"; penwidth = 5; ]; "getReactRouterManifestBuildAssets_2258" -> central [label=1; weight=1; penwidth=0.4];
+	"getRouteBranch_2260"  [label = "getRouteBranch\n(1.32%)"; penwidth = 2; ]; "getRouteBranch_2260" -> central [label=1; weight=1; penwidth=0.4];
+	"getServerBuildDirectory_2265"  [label = "getServerBuildDirectory\n(0.04%)"; penwidth = 5; ]; "getServerBuildDirectory_2265" -> central [label=1; weight=1; penwidth=0.4];
+	"getServerBundleRouteIds_2266"  [label = "getServerBundleRouteIds\n(0.04%)"; penwidth = 5; ]; "getServerBundleRouteIds_2266" -> central [label=1; weight=1; penwidth=0.4];
+	"getVite_2394"  [shape = "circle"; height=2; label = "getVite\n(53.15%)"; penwidth = 2; ]; "getVite_2394" -> central [label=1; weight=1; penwidth=0.4];
+	"node-adapter.ts_2230"  [label = "node-adapter.ts\n(0.12%)"; penwidth = 2; ]; "node-adapter.ts_2230" -> central [label=1; weight=1; penwidth=0.4];
+	"omitChunkedExports_2338"  [label = "omitChunkedExports\n(1.18%)"; penwidth = 2; ]; "omitChunkedExports_2338" -> central [label=1; weight=1; penwidth=0.4];
+	"plugin.ts_2346"  [label = "plugin.ts\n(0.8%)"; penwidth = 2; ]; "plugin.ts_2346" -> central [label=1; weight=1; penwidth=0.4];
+	"resolveRouteFileCode_2281"  [label = "resolveRouteFileCode\n(0.99%)"; penwidth = 2; ]; "resolveRouteFileCode_2281" -> central [label=1; weight=1; penwidth=0.4];
+	"route-chunks.ts_2339"  [label = "route-chunks.ts\n(1.41%)"; penwidth = 2; ]; "route-chunks.ts_2339" -> central [label=1; weight=1; penwidth=0.4];
+	"routes.ts_470"  [label = "routes.ts\n(9.66%)"; penwidth = 2; ]; "routes.ts_470" -> central [label=1; weight=1; penwidth=0.4];
+	"vite.ts_2402"  [label = "vite.ts\n(11.1%)"; penwidth = 2; ]; "vite.ts_2402" -> central [label=1; weight=1; penwidth=0.4];
+	"warn-on-client-source-maps.ts_2300"  [label = "warn-on-client-source-maps.ts\n(0.17%)"; penwidth = 2; ]; "warn-on-client-source-maps.ts_2300" -> central [label=1; weight=1; penwidth=0.4];
+	"warnOnClientSourceMaps_2302"  [label = "warnOnClientSourceMaps\n(0.24%)"; penwidth = 2; ]; "warnOnClientSourceMaps_2302" -> central [label=1; weight=1; penwidth=0.4];
+	"reactRouterVitePlugin_2279" -> "getVite_2394" [label=8; weight=8; penwidth=0.3; color = 3]
+	"route-chunks.ts_2339" -> "assertNodePath_2322" [label=4; weight=4; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "node-adapter.ts_2230" [label=2; weight=2; penwidth=0.3; color = 3]
+	"reactRouterVitePlugin_2279" -> "getServerBundleRouteIds_2266" [label=2; weight=2; penwidth=0.3; color = 3]
+	"reactRouterVitePlugin_2279" -> "getServerBuildDirectory_2265" [label=2; weight=2; penwidth=0.3; color = 3]
+	"reactRouterVitePlugin_2279" -> "getReactRouterManifestBuildAssets_2258" [label=2; weight=2; penwidth=0.3; color = 3]
+	"reactRouterVitePlugin_2279" -> "fromNodeRequest_2229" [label=2; weight=2; penwidth=0.3; color = 3]
+	"getChunkedExport_2331" -> "getExportDependencies_2332" [label=1; weight=1; penwidth=0.3; color = 3]
+	"getExportDependencies_2332" -> "assertNodePathIsVariableDeclarator_2325" [label=1; weight=1; penwidth=0.3; color = 3]
+	"getExportDependencies_2332" -> "assertNodePathIsPattern_2323" [label=1; weight=1; penwidth=0.3; color = 3]
+	"getReactRouterManifestBuildAssets_2258" -> "getCssCodeSplitDisabledFile_2252" [label=1; weight=1; penwidth=0.3; color = 3]
+	"getReactRouterManifestBuildAssets_2258" -> "getClientEntryChunk_2251" [label=1; weight=1; penwidth=0.3; color = 3]
+	"omitChunkedExports_2338" -> "getExportDependencies_2332" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "warnOnClientSourceMaps_2302" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "warn-on-client-source-maps.ts_2300" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "getVite_2394" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "vite.ts_2402" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "route-chunks.ts_2339" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "fromNodeRequest_2229" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "routes.ts_470" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2346" -> "warnOnClientSourceMaps_2302" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2346" -> "warn-on-client-source-maps.ts_2300" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2346" -> "getVite_2394" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2346" -> "vite.ts_2402" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2346" -> "plugin.ts_2277" [label=1; weight=1; penwidth=0.3; color = 3]
+	"reactRouterRSCVitePlugin_2348" -> "warnOnClientSourceMaps_2302" [label=1; weight=1; penwidth=0.3; color = 3]
+	"reactRouterRSCVitePlugin_2348" -> "getVite_2394" [label=1; weight=1; penwidth=0.3; color = 3]
+	"reactRouterVitePlugin_2279" -> "warnOnClientSourceMaps_2302" [label=1; weight=1; penwidth=0.3; color = 3]
+	"reactRouterVitePlugin_2279" -> "validateSsrFalsePrerenderExports_2284" [label=1; weight=1; penwidth=0.3; color = 3]
+	"route-chunks.ts_2339" -> "assertNodePathIsStatement_2324" [label=1; weight=1; penwidth=0.3; color = 3]
 }

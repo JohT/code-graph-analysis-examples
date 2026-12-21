@@ -1,8 +1,8 @@
 ---
 title: "Git History Report"
-generated: "2026-12-15"
+generated: "2026-12-21"
 model_version: "v6.0.5"
-dataset: "react-router-scip-8.5.3"
+dataset: "react-router-scip-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -66,10 +66,10 @@ Files committed together = logical coupling signal. May belong to the same conce
 | null | null | 3 |
 | null | null | 3 |
 | null | null | 3 |
-| null | null | 4 |
-| null | null | 4 |
-| null | null | 4 |
 | null | null | 3 |
+| null | null | 4 |
+| null | null | 4 |
+| null | null | 4 |
 
 ### 3.2 Co-Changed File Pairs (All in One Commit)
 
@@ -83,16 +83,16 @@ Shows all files that were changed together with another particular file.
 
 | filePath | commitCount | coChangeRate | maxLift | avgLift |
 | --- | --- | --- | --- | --- |
-| react-router/packages/remix-express/package.json | 1151 | 0.18685064935064935 | 9.336002066115704 | 5.147797927896371 |
-| react-router/packages/remix-dev/package.json | 1115 | 0.05807291666666667 | 6.846401515151515 | 2.369173478512378 |
-| react-router/package.json | 979 | 0.007117722328854766 | 9.376199616122841 | 1.721418526671207 |
-| react-router/packages/remix-node/package.json | 780 | 0.13948497854077252 | 8.862758486149042 | 4.4389299318596995 |
-| react-router/packages/react-router-dom/package.json | 694 | 0.025108538350217077 | 8.517427161613167 | 2.8704585859210434 |
-| react-router/packages/remix-serve/package.json | 583 | 0.14722222222222223 | 6.965304182509505 | 4.529363235884642 |
-| react-router/packages/remix-server-runtime/package.json | 527 | 0.050095057034220535 | 5.825027560915247 | 2.3737466015866984 |
-| react-router/contributors.yml | 507 | 0.006241690057615601 | 5.051706308169596 | 1.0510959375264244 |
-| react-router/packages/react-router/package.json | 439 | 0.012338739143877005 | 7.308335057535292 | 2.200557346167878 |
-| react-router/packages/react-router-native/package.json | 433 | 0.03714187682278264 | 11.881702598120508 | 5.3228415988480755 |
+| react-router/packages/remix-express/package.json | 1151 | 0.18685064935064935 | 9.408626033057852 | 5.187842210651759 |
+| react-router/packages/remix-dev/package.json | 1115 | 0.05807291666666667 | 6.899659090909091 | 2.3876030777311033 |
+| react-router/package.json | 979 | 0.007117722328854766 | 9.449136276391554 | 1.7346676164908654 |
+| react-router/packages/remix-node/package.json | 780 | 0.13948497854077252 | 8.93170113148654 | 4.473459990695047 |
+| react-router/packages/react-router-dom/package.json | 694 | 0.025108538350217077 | 8.583683503914356 | 2.8923769669658173 |
+| react-router/packages/remix-serve/package.json | 583 | 0.14722222222222223 | 7.019486692015208 | 4.564596767709331 |
+| react-router/packages/remix-server-runtime/package.json | 527 | 0.050095057034220535 | 5.870339955452562 | 2.3922117747413134 |
+| react-router/contributors.yml | 507 | 0.006241690057615601 | 5.091003102378489 | 1.0572729157196452 |
+| react-router/packages/react-router/package.json | 439 | 0.01229003359462486 | 7.336112872542804 | 2.2085198694508215 |
+| react-router/packages/react-router-native/package.json | 433 | 0.03714187682278264 | 11.97412935323383 | 5.36344562258135 |
 
 [Full data](./List_git_files_that_were_changed_together_with_another_file.csv)
 
@@ -131,16 +131,16 @@ Commit overlap counts and dependency info between file pairs.
 
 | firstFileName | secondFileName | filePairLineBreak | filePairWithRelativePathLineBreak | filePair | filePairWithRelativePath | firstFileExtension | secondFileExtension | fileExtensionPair | updateCommitCount | updateCommitMinConfidence | updateCommitSupport | updateCommitLift | updateCommitJaccardSimilarity |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| modules/__tests__/matchContext-test.js | modules/matchProvider.js | matchContext-test<br>matchProvider | modules/__tests__/matchContext-test.js<br>modules/matchProvider.js | matchContext-test↔matchProvider | modules/__tests__/matchContext-test.js↔modules/matchProvider.js | js | js | js↔js | 3 | 1 | 0.0003070624360286592 | 3256.6666666666665 | 1 |
-| packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts | packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | serverAssetsPlugin<br>serverEntryModulesPlugin | packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts<br>packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | serverAssetsPlugin↔serverEntryModulesPlugin | packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts↔packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | ts | ts | ts↔ts | 3 | 1 | 0.0003070624360286592 | 3256.6666666666665 | 1 |
-| modules/matchProvider.js | modules/withMatch.js | matchProvider<br>withMatch | modules/matchProvider.js<br>modules/withMatch.js | matchProvider↔withMatch | modules/matchProvider.js↔modules/withMatch.js | js | js | js↔js | 3 | 1 | 0.0003070624360286592 | 3256.6666666666665 | 1 |
-| modules/__tests__/RenderTestSequences/RevertUndoesAPush.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPush<br>RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js<br>modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPush↔RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js↔modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | js | js | js↔js | 3 | 1 | 0.0003070624360286592 | 3256.6666666666665 | 1 |
-| modules/__tests__/matchContext-test.js | modules/withMatch.js | matchContext-test<br>withMatch | modules/__tests__/matchContext-test.js<br>modules/withMatch.js | matchContext-test↔withMatch | modules/__tests__/matchContext-test.js↔modules/withMatch.js | js | js | js↔js | 3 | 1 | 0.0003070624360286592 | 3256.6666666666665 | 1 |
-| dist/react-nested-router.js | dist/react-nested-router.min.js | react-nested-router<br>react-nested-router.min | dist/react-nested-router.js<br>dist/react-nested-router.min.js | react-nested-router↔react-nested-router.min | dist/react-nested-router.js↔dist/react-nested-router.min.js | js | js | js↔js | 3 | 1 | 0.0003070624360286592 | 3256.6666666666665 | 1 |
-| modules/__tests__/RenderTestSequences/RevertUndoesAPop.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPop<br>RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPop.js<br>modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPop↔RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPop.js↔modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | js | js | js↔js | 3 | 1 | 0.0003070624360286592 | 2442.5 | 0.75 |
-| example/components/Auth.js | example/components/Recursive.js | Auth<br>Recursive | example/components/Auth.js<br>example/components/Recursive.js | Auth↔Recursive | example/components/Auth.js↔example/components/Recursive.js | js | js | js↔js | 4 | 1 | 0.00040941658137154553 | 2442.5 | 1 |
-| packages/react-router-website/api/Route.md | packages/react-router-website/api/NativeRouter.md | Route<br>NativeRouter | packages/react-router-website/api/Route.md<br>packages/react-router-website/api/NativeRouter.md | Route↔NativeRouter | packages/react-router-website/api/Route.md↔packages/react-router-website/api/NativeRouter.md | md | md | md↔md | 3 | 1 | 0.0003070624360286592 | 2442.5 | 0.75 |
-| example/components/Auth.js | example/components/Params.js | Auth<br>Params | example/components/Auth.js<br>example/components/Params.js | Auth↔Params | example/components/Auth.js↔example/components/Params.js | js | js | js↔js | 4 | 1 | 0.00040941658137154553 | 2442.5 | 1 |
+| modules/__tests__/matchContext-test.js | modules/withMatch.js | matchContext-test<br>withMatch | modules/__tests__/matchContext-test.js<br>modules/withMatch.js | matchContext-test↔withMatch | modules/__tests__/matchContext-test.js↔modules/withMatch.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
+| dist/react-nested-router.js | dist/react-nested-router.min.js | react-nested-router<br>react-nested-router.min | dist/react-nested-router.js<br>dist/react-nested-router.min.js | react-nested-router↔react-nested-router.min | dist/react-nested-router.js↔dist/react-nested-router.min.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
+| modules/__tests__/RenderTestSequences/RevertUndoesAPush.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPush<br>RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js<br>modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPush↔RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js↔modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
+| modules/matchProvider.js | modules/withMatch.js | matchProvider<br>withMatch | modules/matchProvider.js<br>modules/withMatch.js | matchProvider↔withMatch | modules/matchProvider.js↔modules/withMatch.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
+| modules/__tests__/matchContext-test.js | modules/matchProvider.js | matchContext-test<br>matchProvider | modules/__tests__/matchContext-test.js<br>modules/matchProvider.js | matchContext-test↔matchProvider | modules/__tests__/matchContext-test.js↔modules/matchProvider.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
+| packages/react-router/lib/router/navigation.ts | packages/react-router/__tests__/external-navigation-test.tsx | navigation<br>external-navigation-test | packages/react-router/lib/router/navigation.ts<br>packages/react-router/__tests__/external-navigation-test.tsx | navigation↔external-navigation-test | packages/react-router/lib/router/navigation.ts↔packages/react-router/__tests__/external-navigation-test.tsx | ts | tsx | ts↔tsx | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
+| packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts | packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | serverAssetsPlugin<br>serverEntryModulesPlugin | packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts<br>packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | serverAssetsPlugin↔serverEntryModulesPlugin | packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts↔packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | ts | ts | ts↔ts | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
+| packages/remix-node/entry.ts | packages/remix-node/routeData.ts | entry<br>routeData | packages/remix-node/entry.ts<br>packages/remix-node/routeData.ts | entry↔routeData | packages/remix-node/entry.ts↔packages/remix-node/routeData.ts | ts | ts | ts↔ts | 3 | 1 | 0.0003046922608165753 | 2461.5 | 0.75 |
+| example/components/Auth.js | example/components/Params.js | Auth<br>Params | example/components/Auth.js<br>example/components/Params.js | Auth↔Params | example/components/Auth.js↔example/components/Params.js | js | js | js↔js | 4 | 1 | 0.0004062563477554337 | 2461.5 | 1 |
+| packages/react-router-website/api/Route.md | packages/react-router-website/api/NativeRouter.md | Route<br>NativeRouter | packages/react-router-website/api/Route.md<br>packages/react-router-website/api/NativeRouter.md | Route↔NativeRouter | packages/react-router-website/api/Route.md↔packages/react-router-website/api/NativeRouter.md | md | md | md↔md | 3 | 1 | 0.0003046922608165753 | 2461.5 | 0.75 |
 
 [Full data](./List_pairwise_changed_files.csv)
 
@@ -150,16 +150,16 @@ File pairs that co-change more often than random chance (lift > 1).
 
 | fileExtensionPair | firstFileNameShort | secondFileNameShort | updateCommitCount | updateCommitMinConfidence | updateCommitLift | updateCommitJaccardSimilarity | updateCommitSupport | firstFileName | secondFileName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| js↔js | react-nested-router | react-nested-router.min | 3 | 1 | 3256.6666666666665 | 1 | 0.0003070624360286592 | dist/react-nested-router.js | dist/react-nested-router.min.js |
-| js↔js | RevertUndoesAPush | RevertUndoesAReplace | 3 | 1 | 3256.6666666666665 | 1 | 0.0003070624360286592 | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js |
-| js↔js | matchContext-test | matchProvider | 3 | 1 | 3256.6666666666665 | 1 | 0.0003070624360286592 | modules/__tests__/matchContext-test.js | modules/matchProvider.js |
-| js↔js | matchContext-test | withMatch | 3 | 1 | 3256.6666666666665 | 1 | 0.0003070624360286592 | modules/__tests__/matchContext-test.js | modules/withMatch.js |
-| js↔js | matchProvider | withMatch | 3 | 1 | 3256.6666666666665 | 1 | 0.0003070624360286592 | modules/matchProvider.js | modules/withMatch.js |
-| js↔js | Auth | NestedNoMatch | 3 | 1 | 2442.5 | 0.75 | 0.0003070624360286592 | example/components/Auth.js | example/components/NestedNoMatch.js |
-| js↔js | Auth | Params | 4 | 1 | 2442.5 | 1 | 0.00040941658137154553 | example/components/Auth.js | example/components/Params.js |
-| js↔js | Auth | Recursive | 4 | 1 | 2442.5 | 1 | 0.00040941658137154553 | example/components/Auth.js | example/components/Recursive.js |
-| js↔js | Params | NestedNoMatch | 3 | 1 | 2442.5 | 0.75 | 0.0003070624360286592 | example/components/Params.js | example/components/NestedNoMatch.js |
-| js↔js | Params | Recursive | 4 | 1 | 2442.5 | 1 | 0.00040941658137154553 | example/components/Params.js | example/components/Recursive.js |
+| js↔js | react-nested-router | react-nested-router.min | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | dist/react-nested-router.js | dist/react-nested-router.min.js |
+| js↔js | RevertUndoesAPush | RevertUndoesAReplace | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js |
+| js↔js | matchContext-test | matchProvider | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | modules/__tests__/matchContext-test.js | modules/matchProvider.js |
+| js↔js | matchContext-test | withMatch | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | modules/__tests__/matchContext-test.js | modules/withMatch.js |
+| js↔js | matchProvider | withMatch | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | modules/matchProvider.js | modules/withMatch.js |
+| js↔js | Auth | NestedNoMatch | 3 | 1 | 2461.5 | 0.75 | 0.0003046922608165753 | example/components/Auth.js | example/components/NestedNoMatch.js |
+| js↔js | Auth | Params | 4 | 1 | 2461.5 | 1 | 0.0004062563477554337 | example/components/Auth.js | example/components/Params.js |
+| js↔js | Auth | Recursive | 4 | 1 | 2461.5 | 1 | 0.0004062563477554337 | example/components/Auth.js | example/components/Recursive.js |
+| js↔js | Params | NestedNoMatch | 3 | 1 | 2461.5 | 0.75 | 0.0003046922608165753 | example/components/Params.js | example/components/NestedNoMatch.js |
+| js↔js | Params | Recursive | 4 | 1 | 2461.5 | 1 | 0.0004062563477554337 | example/components/Params.js | example/components/Recursive.js |
 
 [Full data](./List_pairwise_changed_files_top_lift.csv)
 
@@ -198,10 +198,10 @@ Resolved vs. ambiguous vs. unresolved files by extension.
 
 | resolved | extension | gitFileCount | fileLabels | gitFileExamples |
 | --- | --- | --- | --- | --- |
-| false | md | 2126 | ["File","Git","Log"] | ["GOVERNANCE.md","README.md","packages/remix-server-runtime/README.md","packages/create-react-router/.changes/patch.use-node-parse-args.md","docs/API.md","packages/react-router-dev/CHANGELOG.md","packages/react-router-dom/CHANGELOG.md","packages/react-router-express/CHANGELOG.md","packages/react-router-node/CHANGELOG.md"] |
+| false | md | 2192 | ["File","Git","Log"] | ["GOVERNANCE.md","README.md","packages/remix-server-runtime/README.md","packages/create-react-router/.changes/patch.use-node-parse-args.md","docs/API.md","packages/react-router-dev/CHANGELOG.md","packages/react-router-dom/CHANGELOG.md","packages/react-router-express/CHANGELOG.md","packages/react-router-node/CHANGELOG.md"] |
 | false | js | 1746 | ["File","Git","Log"] | ["modules/MatcherCache.js","modules/__tests__/MatcherCache-test.js","modules/matchPattern.js","examples/animations/app.js","modules/Route.js","modules/withHistory.js","modules/createRouter.js","karma.conf.js","modules/Router.js"] |
-| false | ts | 660 | ["File","Git","Log"] | ["packages/remix-dev/devServer/liveReload.ts","packages/remix-dev/devServer2.ts","packages/remix-dev/cli/setup.ts","packages/remix-node/cookieSigning.ts","packages/remix-node/globals.ts","packages/remix-node/implementations.ts","packages/remix-node/magicExports/remix.ts","packages/remix-server-runtime/__tests__/cookies-test.ts","packages/remix-server-runtime/__tests__/sessions-test.ts"] |
-| false | tsx | 278 | ["File","Git","Log"] | ["examples/data-router/src/app.tsx","examples/data-router/src/routes.tsx","examples/navigation-blocking/src/app.tsx","packages/react-router-dom/__tests__/use-blocker-test.tsx","packages/react-router-dom/index.tsx","packages/react-router-dom/server.tsx","packages/react-router-native/index.tsx","packages/react-router/lib/components.tsx","packages/react-router/lib/hooks.tsx"] |
+| false | ts | 662 | ["File","Git","Log"] | ["packages/remix-dev/devServer/liveReload.ts","packages/remix-dev/devServer2.ts","packages/remix-dev/cli/setup.ts","packages/remix-node/cookieSigning.ts","packages/remix-node/globals.ts","packages/remix-node/implementations.ts","packages/remix-node/magicExports/remix.ts","packages/remix-server-runtime/__tests__/cookies-test.ts","packages/remix-server-runtime/__tests__/sessions-test.ts"] |
+| false | tsx | 280 | ["File","Git","Log"] | ["examples/data-router/src/app.tsx","examples/data-router/src/routes.tsx","examples/navigation-blocking/src/app.tsx","packages/react-router-dom/__tests__/use-blocker-test.tsx","packages/react-router-dom/index.tsx","packages/react-router-dom/server.tsx","packages/react-router-native/index.tsx","packages/react-router/lib/components.tsx","packages/react-router/lib/hooks.tsx"] |
 | false | json | 193 | ["File","Git","Log"] | [".changeset/pre.json","templates/basic/.vscode/settings.json","templates/basic/tsconfig.json","examples/navigation-blocking/package-lock.json","examples/navigation-blocking/tsconfig.json","packages/remix-dev/__tests__/fixtures/replace-remix-magic-imports/tsconfig.json","packages/remix-dev/__tests__/fixtures/replace-remix-imports/tsconfig.json","packages/remix-dev/tsconfig.json","packages/react-router-dom-v5-compat/tsconfig.json"] |
 | false | css | 85 | ["File","Git","Log"] | ["examples/breadcrumbs/app.css","examples/basic-data-router/src/index.css","examples/animations/app.css","fixtures/hello-cra/src/App.css","fixtures/hello-cra/src/index.css","examples/sidebar/app.css","templates/basic/app/app.css","examples/app.css","examples/async-data/app.css"] |
 | false | gitignore | 85 | ["File","Git","Log"] | ["templates/basic/.gitignore",".gitignore","examples/navigation-blocking/.gitignore","examples/basic-data-router/.gitignore","playground/framework-vite-5/.gitignore","playground/split-route-modules-spa/.gitignore","playground/split-route-modules/.gitignore","integration/helpers/cloudflare-dev-proxy-template/.gitignore","integration/helpers/vite-cloudflare-template/.gitignore"] |
@@ -217,16 +217,16 @@ Match multiple codebase files — excluded from co-change analysis.
 
 | fileName | fileExtension | gitFilesCount | numberOfCases | artifacts | gitFileFirstPathExamples | gitFileExamples |
 | --- | --- | --- | --- | --- | --- | --- |
-| package.json | json | 146 | 1 | [] | ["react-builds","packages","examples","integration","playground","build"] | ["react-builds/16.5.2/node_modules/schedule/package.json","react-builds/16.5.2/node_modules/simple-cache-provider/package.json","packages/remix-server-runtime/package.json","examples/view-transitions/package.json","packages/react-router-native/package.json","integration/helpers/rsc-parcel-framework/package.json"] |
-| config.ts | ts | 109 | 1 | [] | ["playground","packages","integration","examples","templates","tutorials"] | ["playground/framework/vite.config.ts","packages/react-router-architect/tsdown.config.ts","integration/helpers/vite-plugin-cloudflare-template/vite.config.ts","packages/react-router/tsdown.config.ts","playground/framework-rolldown-vite/react-router.config.ts","playground/framework-spa/react-router.config.ts"] |
-| index.ts | ts | 64 | 1 | [] | ["packages","integration"] | ["packages/remix-dev/compiler/serverjs/index.ts","packages/remix-dev/cli/migrate/migrations/replace-remix-imports/transform/index.ts","packages/remix-dev/cli/codemod/run/transforms/update-remix-imports/jscodeshift-transform/map-normalized-imports/index.ts","packages/react-router-dom/index.ts","packages/remix-dev/cli/migrate/migrations/replace-remix-imports/transform/mapNormalizedImports/index.ts","packages/remix-dev/cli/migrate/migrations/convert-to-javascript/index.ts"] |
-| vite.config.ts | ts | 57 | 1 | [] | ["examples","playground","integration","templates","tutorials","packages"] | ["examples/navigation-blocking/vite.config.ts","playground/framework-vite-6/vite.config.ts","integration/helpers/vite-template/vite.config.ts","examples/notes/vite.config.ts","examples/basic-data-router/vite.config.ts","examples/use-routes/vite.config.ts"] |
-| routes.ts | ts | 54 | 1 | [] | ["integration","packages","playground","tutorials","templates"] | ["integration/helpers/vite-template/app/routes.ts","packages/react-router/lib/server-runtime/routes.ts","playground/rsc-parcel-framework/app/routes.ts","playground/compiler/app/routes.ts","playground/framework-spa/app/routes.ts","integration/helpers/vite-7-template/app/routes.ts"] |
-| root.tsx | tsx | 51 | 1 | [] | ["packages","playground","integration","templates","tutorials"] | ["packages/remix-dev/__tests__/fixtures/replace-remix-imports/app/root.tsx","playground/framework/app/root.tsx","playground/framework-vite-7/app/root.tsx","playground/middleware/app/root.tsx","integration/helpers/vite-plugin-cloudflare-template/app/root.tsx","integration/helpers/vite-5-template/app/root.tsx"] |
-| _index.tsx | tsx | 35 | 1 | [] | ["integration","packages","playground"] | ["integration/helpers/node-template/app/routes/_index.tsx","packages/remix-dev/__tests__/fixtures/deno/app/routes/_index.tsx","playground/framework-vite-5/app/routes/_index.tsx","packages/react-router-dev/__tests__/fixtures/node/app/routes/_index.tsx","integration/helpers/rsc-vite-framework/app/routes/_index.tsx","integration/helpers/vite-template/app/routes/_index.tsx"] |
-| route.tsx | tsx | 29 | 1 | [] | ["playground"] | ["playground/rsc-vite-7-framework/app/routes/client-loader-hydrate/route.tsx","playground/rsc-parcel-framework/app/routes/optimistic/route.tsx","playground/rsc-parcel-framework/app/routes/client-loader-hydrate/route.tsx","playground/rsc-vite-framework/app/routes/fixture.server-component/route.tsx","playground/rsc-parcel-framework/app/routes/fixture.server-component/route.tsx","playground/rsc-vite-framework/app/routes/client-loader-hydrate/route.tsx"] |
-| server.ts | ts | 29 | 1 | [] | ["integration","packages","playground"] | ["integration/helpers/cf-template/server.ts","packages/react-router-architect/server.ts","packages/react-router-node/server.ts","packages/remix-node/magicExports/server.ts","packages/remix-dev/__tests__/fixtures/replace-remix-magic-imports/app/session.server.ts","packages/react-router/index-react-server.ts"] |
-| main.tsx | tsx | 22 | 1 | [] | ["examples","playground"] | ["examples/error-boundaries/src/main.tsx","examples/modal-data-router/src/main.tsx","examples/basic/src/main.tsx","playground/data/src/main.tsx","examples/basic-data-router/src/main.tsx","examples/custom-filter-link/src/main.tsx"] |
+| package.json | json | 146 | 1 | [] | ["packages","playground","integration","react-builds","fixtures","examples"] | ["packages/create-react-router/__tests__/fixtures/basic/package.json","playground/framework-spa/package.json","playground/rsc-parcel-framework/package.json","playground/middleware/package.json","packages/react-router-dev/__tests__/fixtures/basic/package.json","integration/helpers/vite-6-template/package.json"] |
+| config.ts | ts | 109 | 1 | [] | ["packages","examples","playground","integration","tutorials","eslint.config.ts"] | ["packages/react-router-cloudflare/tsdown.config.ts","examples/search-params/vite.config.ts","examples/custom-link/vite.config.ts","playground/vite-plugin-cloudflare/vite.config.ts","packages/create-react-router/__tests__/fixtures/basic/vite.config.ts","examples/basic-data-router/vite.config.ts"] |
+| index.ts | ts | 64 | 1 | [] | ["packages","integration"] | ["packages/remix-dev/cli/codemod/run/transforms/index.ts","packages/react-router-dom-v5-compat/index.ts","packages/remix-dev/cli/migrate/run/transforms/replace-remix-imports/jscodeshift-transform/map-normalized-imports/index.ts","packages/remix-dev/cli/codemod/run/index.ts","packages/remix-dev/cli/codemod/run/transforms/update-remix-imports/jscodeshift-transform/index.ts","packages/remix-dev/cli/migrate/run/index.ts"] |
+| vite.config.ts | ts | 57 | 1 | [] | ["integration","templates","playground","examples","packages","tutorials"] | ["integration/helpers/vite-7-template/vite.config.ts","templates/basic/vite.config.ts","integration/helpers/vite-plugin-cloudflare-template/vite.config.ts","playground/rsc-vite-framework/vite.config.ts","integration/helpers/vite-8-template/vite.config.ts","examples/notes/vite.config.ts"] |
+| routes.ts | ts | 54 | 1 | [] | ["playground","packages","integration","tutorials","templates"] | ["playground/compiler-express/app/routes.ts","playground/rsc-vite-7-framework/app/routes.ts","packages/remix-node/routes.ts","packages/react-router/lib/server-runtime/routes.ts","playground/framework/app/routes.ts","packages/remix-dev/compiler/js/plugins/routes.ts"] |
+| root.tsx | tsx | 51 | 1 | [] | ["playground","templates","integration","packages","tutorials"] | ["playground/framework-vite-7/app/root.tsx","playground/rsc-vite-framework/app/root.tsx","templates/basic/app/root.tsx","playground/rsc-vite-7-framework/app/root.tsx","playground/framework/app/root.tsx","integration/helpers/cf-template/app/root.tsx"] |
+| _index.tsx | tsx | 35 | 1 | [] | ["playground","integration","packages"] | ["playground/vite-plugin-cloudflare/app/routes/_index.tsx","integration/helpers/vite-6-template/app/routes/_index.tsx","playground/framework-vite-7/app/routes/_index.tsx","playground/framework-vite-5/app/routes/_index.tsx","integration/helpers/vite-5-template/app/routes/_index.tsx","integration/helpers/vite-7-beta-template/app/routes/_index.tsx"] |
+| route.tsx | tsx | 29 | 1 | [] | ["playground"] | ["playground/rsc-vite-framework/app/routes/client-loader-without-server-loader/route.tsx","playground/rsc-vite-framework/app/routes/client-loader/route.tsx","playground/rsc-vite-framework/app/routes/_index/route.tsx","playground/rsc-vite-7-framework/app/routes/optimistic/route.tsx","playground/performance/app/routes/route.tsx","playground/rsc-parcel-framework/app/routes/_index/route.tsx"] |
+| server.ts | ts | 29 | 1 | [] | ["packages","playground","integration"] | ["packages/remix-dev/__tests__/fixtures/cloudflare/server.ts","playground/rsc-parcel-framework/app/server.ts","packages/remix-dev/__tests__/fixtures/replace-remix-magic-imports/app/models/post.server.ts","packages/remix-dev/__tests__/fixtures/replace-remix-imports/app/session.server.ts","packages/remix-server-runtime/server.ts","packages/react-router-architect/server.ts"] |
+| main.tsx | tsx | 22 | 1 | [] | ["examples","playground"] | ["examples/lazy-loading/src/main.tsx","examples/modal-data-router/src/main.tsx","examples/route-objects/src/main.tsx","examples/use-routes/src/main.tsx","examples/auth/src/main.tsx","examples/custom-filter-link/src/main.tsx"] |
 
 [Full data](./List_ambiguous_git_files.csv)
 

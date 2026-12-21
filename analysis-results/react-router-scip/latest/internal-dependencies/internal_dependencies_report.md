@@ -1,8 +1,8 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-15"
+generated: "2026-12-21"
 model_version: "v6.0.5"
-dataset: "react-router-scip-8.5.3"
+dataset: "react-router-scip-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
 
@@ -115,16 +115,16 @@ Modules by type count and dependency connectivity. High incoming = widely import
 
 | projectName | moduleFqn | moduleName | numberOfTypes | numberOfFunctions | incomingDependencies | outgoingDependencies | isTest |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| react-router-8.5.3 | packages/react-router/lib/router | router | 0 | 0 | 711 | 21 | false |
-| react-router-8.5.3 | packages/react-router-dev/config | config | 0 | 0 | 277 | 15 | false |
-| react-router-8.5.3 | scripts/utils | utils | 0 | 0 | 179 | 0 | false |
-| react-router-8.5.3 | packages/react-router/lib/server-runtime | server-runtime | 0 | 0 | 139 | 294 | false |
-| react-router-8.5.3 | packages/react-router/lib/dom/ssr | ssr | 0 | 0 | 138 | 219 | false |
-| react-router-8.5.3 | packages/react-router-dev/vite | vite | 0 | 0 | 114 | 282 | false |
-| react-router-8.5.3 | packages/react-router-dev | react-router-dev | 0 | 0 | 98 | 21 | false |
-| react-router-8.5.3 | packages/react-router/lib/rsc | rsc | 0 | 0 | 41 | 158 | false |
-| react-router-8.5.3 | packages/react-router/lib | lib | 0 | 0 | 39 | 56 | false |
-| react-router-8.5.3 | packages/react-router-dev/vite/plugins | plugins | 0 | 0 | 39 | 3 | false |
+| react-router-8.5.5 | packages/react-router/lib/router | router | 0 | 0 | 717 | 21 | false |
+| react-router-8.5.5 | packages/react-router-dev/config | config | 0 | 0 | 280 | 15 | false |
+| react-router-8.5.5 | scripts/utils | utils | 0 | 0 | 180 | 0 | false |
+| react-router-8.5.5 | packages/react-router/lib/server-runtime | server-runtime | 0 | 0 | 150 | 299 | false |
+| react-router-8.5.5 | packages/react-router/lib/dom/ssr | ssr | 0 | 0 | 146 | 220 | false |
+| react-router-8.5.5 | packages/react-router-dev/vite | vite | 0 | 0 | 114 | 282 | false |
+| react-router-8.5.5 | packages/react-router-dev | react-router-dev | 0 | 0 | 97 | 21 | false |
+| react-router-8.5.5 | packages/react-router/lib/rsc | rsc | 0 | 0 | 45 | 172 | false |
+| react-router-8.5.5 | packages/react-router/lib | lib | 0 | 0 | 39 | 56 | false |
+| react-router-8.5.5 | packages/react-router-dev/vite/plugins | plugins | 0 | 0 | 39 | 3 | false |
 
 [Full data](./SCIP_Semantic_Index_Module/List_all_SCIP_modules.csv)
 

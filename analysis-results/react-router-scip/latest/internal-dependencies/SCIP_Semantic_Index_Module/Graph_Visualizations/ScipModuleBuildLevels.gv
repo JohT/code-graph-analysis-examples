@@ -9,8 +9,8 @@ strict digraph ScipModuleBuildLevels {
     edge [color = "0.560 0.900 0.700";];
 	"changes\n(level 0/1)" -> "utils\n(level 1/1)" [label = 173; penwidth = 6.0; ];
 	"routes\n(level 0/1)" -> "app\n(level 1/1)" [label = 64; penwidth = 2.83; ];
-	"scripts\n(level 0/1)" -> "utils\n(level 1/1)" [label = 42; penwidth = 2.19; ];
-	"integration\n(level 0/1)" -> "rsc\n(level 1/1)" [label = 25; penwidth = 1.7; ];
+	"integration\n(level 0/1)" -> "rsc\n(level 1/1)" [label = 55; penwidth = 2.57; ];
+	"scripts\n(level 0/1)" -> "utils\n(level 1/1)" [label = 43; penwidth = 2.22; ];
 	"previews\n(level 0/1)" -> "utils\n(level 1/1)" [label = 21; penwidth = 1.58; ];
 	"src\n(level 0/1)" -> "config\n(level 1/1)" [label = 7; penwidth = 1.17; ];
 	"middleware\n(level 0/1)" -> "app\n(level 1/1)" [label = 6; penwidth = 1.15; ];
@@ -21,8 +21,8 @@ strict digraph ScipModuleBuildLevels {
 	"workers\n(level 0/1)" -> "app\n(level 1/1)" [label = 4; penwidth = 1.09; ];
 	"workers\n(level 0/1)" -> "app\n(level 1/1)" [label = 4; penwidth = 1.09; ];
 	"routes\n(level 0/1)" -> "app\n(level 1/1)" [label = 3; penwidth = 1.06; ];
-	"src\n(level 0/1)" -> "routes\n(level 1/1)" [label = 2; penwidth = 1.03; ];
 	"react-router-architect\n(level 0/1)" -> "sessions\n(level 1/1)" [label = 2; penwidth = 1.03; ];
+	"src\n(level 0/1)" -> "routes\n(level 1/1)" [label = 2; penwidth = 1.03; ];
 	"react-router-cloudflare\n(level 0/1)" -> "sessions\n(level 1/1)" [label = 2; penwidth = 1.03; ];
 	"react-router-node\n(level 0/1)" -> "sessions\n(level 1/1)" [label = 2; penwidth = 1.03; ];
 	"Cycle (4)\naround Cycle group src\n(level 0/1)" -> "routes\n(level 1/1)" [label = 2; penwidth = 1.03; ];

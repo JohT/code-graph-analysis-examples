@@ -14,51 +14,51 @@ strict digraph TopAuthority5 {
 
 	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Authority\nLoaderFunctionArgs\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #5\nLoaderFunctionArgs"];
-	"HandleDataRequestFunction_3654"  [label = "HandleDataRequestFunction\n(1.94%)"; penwidth = 2; ]; "HandleDataRequestFunction_3654" -> central [label=3; weight=3; penwidth=0.5];
-	"HandleErrorFunction_3656"  [label = "HandleErrorFunction\n(2.61%)"; penwidth = 2; ]; "HandleErrorFunction_3656" -> central [label=3; weight=3; penwidth=0.5];
-	"InstrumentationResultMeta_2674"  [label = "InstrumentationResultMeta\n(16.19%)"; penwidth = 5; ]; "InstrumentationResultMeta_2674" -> central [label=2; weight=2; penwidth=0.5];
-	"routes.ts_3746"  [label = "routes.ts\n(2.44%)"; penwidth = 2; ]; "routes.ts_3746" -> central [label=2; weight=2; penwidth=0.5];
-	"ClientLoaderFunctionArgs_2590"  [label = "ClientLoaderFunctionArgs\n(15.72%)"; penwidth = 5; ]; "ClientLoaderFunctionArgs_2590" -> central [label=1; weight=1; penwidth=0.4];
-	"LoaderFunction_3450"  [shape = "circle"; height=2; label = "LoaderFunction\n(29.08%)"; penwidth = 2; ]; "LoaderFunction_3450" -> central [label=1; weight=1; penwidth=0.4];
-	"RouteHandlerInstrumentationInfo_2676"  [label = "RouteHandlerInstrumentationInfo\n(1.13%)"; penwidth = 2; ]; "RouteHandlerInstrumentationInfo_2676" -> central [label=1; weight=1; penwidth=0.4];
-	"build.ts_3664"  [label = "build.ts\n(2.45%)"; penwidth = 2; ]; "build.ts_3664" -> central [label=1; weight=1; penwidth=0.4];
-	"callRouteHandler_3702"  [label = "callRouteHandler\n(0.66%)"; penwidth = 2; ]; "callRouteHandler_3702" -> central [label=1; weight=1; penwidth=0.4];
-	"callRouteMiddleware_3342"  [label = "callRouteMiddleware\n(0.39%)"; penwidth = 2; ]; "callRouteMiddleware_3342" -> central [label=1; weight=1; penwidth=0.4];
-	"createStaticHandlerDataRoutes_3743"  [label = "createStaticHandlerDataRoutes\n(0.12%)"; penwidth = 2; ]; "createStaticHandlerDataRoutes_3743" -> central [label=1; weight=1; penwidth=0.4];
-	"data.ts_3704"  [label = "data.ts\n(0.35%)"; penwidth = 2; ]; "data.ts_3704" -> central [label=1; weight=1; penwidth=0.4];
-	"getHandlerInfo_2681"  [label = "getHandlerInfo\n(0.27%)"; penwidth = 2; ]; "getHandlerInfo_2681" -> central [label=1; weight=1; penwidth=0.4];
-	"index.ts_2461"  [label = "index.ts\n(0.44%)"; penwidth = 2; ]; "index.ts_2461" -> central [label=1; weight=1; penwidth=0.4];
-	"instrumentation.ts_2688"  [label = "instrumentation.ts\n(0.86%)"; penwidth = 2; ]; "instrumentation.ts_2688" -> central [label=1; weight=1; penwidth=0.4];
-	"routeModules.ts_2612"  [label = "routeModules.ts\n(5.86%)"; penwidth = 2; ]; "routeModules.ts_2612" -> central [label=1; weight=1; penwidth=0.4];
-	"router.ts_3411"  [label = "router.ts\n(6.3%)"; penwidth = 2; ]; "router.ts_3411" -> central [label=1; weight=1; penwidth=0.4];
-	"runMiddlewarePipeline_3413"  [label = "runMiddlewarePipeline\n(0.73%)"; penwidth = 2; ]; "runMiddlewarePipeline_3413" -> central [label=1; weight=1; penwidth=0.4];
-	"runServerMiddlewarePipeline_3414"  [label = "runServerMiddlewarePipeline\n(0.03%)"; penwidth = 5; ]; "runServerMiddlewarePipeline_3414" -> central [label=1; weight=1; penwidth=0.4];
-	"instrumentation.ts_2688" -> "RouteHandlerInstrumentationInfo_2676" [label=4; weight=4; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "router.ts_3411" [label=3; weight=3; penwidth=0.3; color = 3]
-	"createStaticHandlerDataRoutes_3743" -> "callRouteHandler_3702" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "routeModules.ts_2612" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3411" -> "instrumentation.ts_2688" [label=2; weight=2; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "routes.ts_3746" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "instrumentation.ts_2688" [label=1; weight=1; penwidth=0.3; color = 3]
-	"callRouteHandler_3702" -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.3; color = 3]
-	"data.ts_3704" -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.3; color = 3]
-	"data.ts_3704" -> "router.ts_3411" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getHandlerInfo_2681" -> "RouteHandlerInstrumentationInfo_2676" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "HandleErrorFunction_3656" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "HandleDataRequestFunction_3654" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "build.ts_3664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "instrumentation.ts_2688" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ClientLoaderFunctionArgs_2590" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "router.ts_3411" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "InstrumentationResultMeta_2674" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routeModules.ts_2612" -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3411" -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3411" -> "InstrumentationResultMeta_2674" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes.ts_3746" -> "callRouteHandler_3702" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes.ts_3746" -> "data.ts_3704" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes.ts_3746" -> "routeModules.ts_2612" [label=1; weight=1; penwidth=0.3; color = 3]
-	"runMiddlewarePipeline_3413" -> "callRouteMiddleware_3342" [label=1; weight=1; penwidth=0.3; color = 3]
-	"runServerMiddlewarePipeline_3414" -> "runMiddlewarePipeline_3413" [label=1; weight=1; penwidth=0.3; color = 3]
+	"HandleDataRequestFunction_4237"  [label = "HandleDataRequestFunction\n(1.93%)"; penwidth = 2; ]; "HandleDataRequestFunction_4237" -> central [label=3; weight=3; penwidth=0.5];
+	"HandleErrorFunction_4239"  [label = "HandleErrorFunction\n(2.61%)"; penwidth = 2; ]; "HandleErrorFunction_4239" -> central [label=3; weight=3; penwidth=0.5];
+	"InstrumentationResultMeta_2701"  [label = "InstrumentationResultMeta\n(16.19%)"; penwidth = 5; ]; "InstrumentationResultMeta_2701" -> central [label=2; weight=2; penwidth=0.4];
+	"routes.ts_4329"  [label = "routes.ts\n(2.44%)"; penwidth = 2; ]; "routes.ts_4329" -> central [label=2; weight=2; penwidth=0.4];
+	"ClientLoaderFunctionArgs_2617"  [label = "ClientLoaderFunctionArgs\n(15.67%)"; penwidth = 5; ]; "ClientLoaderFunctionArgs_2617" -> central [label=1; weight=1; penwidth=0.4];
+	"LoaderFunction_4025"  [shape = "circle"; height=2; label = "LoaderFunction\n(28.97%)"; penwidth = 5; ]; "LoaderFunction_4025" -> central [label=1; weight=1; penwidth=0.4];
+	"RouteHandlerInstrumentationInfo_2703"  [label = "RouteHandlerInstrumentationInfo\n(1.13%)"; penwidth = 2; ]; "RouteHandlerInstrumentationInfo_2703" -> central [label=1; weight=1; penwidth=0.4];
+	"build.ts_4247"  [label = "build.ts\n(2.45%)"; penwidth = 2; ]; "build.ts_4247" -> central [label=1; weight=1; penwidth=0.4];
+	"callRouteHandler_4285"  [label = "callRouteHandler\n(0.66%)"; penwidth = 2; ]; "callRouteHandler_4285" -> central [label=1; weight=1; penwidth=0.4];
+	"callRouteMiddleware_3916"  [label = "callRouteMiddleware\n(0.39%)"; penwidth = 2; ]; "callRouteMiddleware_3916" -> central [label=1; weight=1; penwidth=0.4];
+	"createStaticHandlerDataRoutes_4326"  [label = "createStaticHandlerDataRoutes\n(0.12%)"; penwidth = 2; ]; "createStaticHandlerDataRoutes_4326" -> central [label=1; weight=1; penwidth=0.4];
+	"data.ts_4287"  [label = "data.ts\n(0.35%)"; penwidth = 2; ]; "data.ts_4287" -> central [label=1; weight=1; penwidth=0.4];
+	"getHandlerInfo_2708"  [label = "getHandlerInfo\n(0.27%)"; penwidth = 2; ]; "getHandlerInfo_2708" -> central [label=1; weight=1; penwidth=0.4];
+	"index.ts_2486"  [label = "index.ts\n(0.44%)"; penwidth = 2; ]; "index.ts_2486" -> central [label=1; weight=1; penwidth=0.4];
+	"instrumentation.ts_2715"  [label = "instrumentation.ts\n(0.85%)"; penwidth = 2; ]; "instrumentation.ts_2715" -> central [label=1; weight=1; penwidth=0.4];
+	"routeModules.ts_2639"  [label = "routeModules.ts\n(5.85%)"; penwidth = 2; ]; "routeModules.ts_2639" -> central [label=1; weight=1; penwidth=0.4];
+	"router.ts_3986"  [label = "router.ts\n(6.3%)"; penwidth = 2; ]; "router.ts_3986" -> central [label=1; weight=1; penwidth=0.4];
+	"runMiddlewarePipeline_3988"  [label = "runMiddlewarePipeline\n(0.73%)"; penwidth = 2; ]; "runMiddlewarePipeline_3988" -> central [label=1; weight=1; penwidth=0.4];
+	"runServerMiddlewarePipeline_3989"  [label = "runServerMiddlewarePipeline\n(0.03%)"; penwidth = 5; ]; "runServerMiddlewarePipeline_3989" -> central [label=1; weight=1; penwidth=0.4];
+	"instrumentation.ts_2715" -> "RouteHandlerInstrumentationInfo_2703" [label=4; weight=4; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "router.ts_3986" [label=3; weight=3; penwidth=0.3; color = 3]
+	"createStaticHandlerDataRoutes_4326" -> "callRouteHandler_4285" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "routeModules.ts_2639" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_3986" -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "routes.ts_4329" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "instrumentation.ts_2715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"callRouteHandler_4285" -> "LoaderFunction_4025" [label=1; weight=1; penwidth=0.3; color = 3]
+	"data.ts_4287" -> "LoaderFunction_4025" [label=1; weight=1; penwidth=0.3; color = 3]
+	"data.ts_4287" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"getHandlerInfo_2708" -> "RouteHandlerInstrumentationInfo_2703" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "HandleErrorFunction_4239" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "HandleDataRequestFunction_4237" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "LoaderFunction_4025" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "instrumentation.ts_2715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ClientLoaderFunctionArgs_2617" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "LoaderFunction_4025" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "InstrumentationResultMeta_2701" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routeModules.ts_2639" -> "LoaderFunction_4025" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_3986" -> "LoaderFunction_4025" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_3986" -> "InstrumentationResultMeta_2701" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routes.ts_4329" -> "callRouteHandler_4285" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routes.ts_4329" -> "data.ts_4287" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routes.ts_4329" -> "routeModules.ts_2639" [label=1; weight=1; penwidth=0.3; color = 3]
+	"runMiddlewarePipeline_3988" -> "callRouteMiddleware_3916" [label=1; weight=1; penwidth=0.3; color = 3]
+	"runServerMiddlewarePipeline_3989" -> "runMiddlewarePipeline_3988" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -12,9 +12,9 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nRequestHandler\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nRequestHandler"];
-	"createRequestHandler_2386" [label = "createRequestHandler"; ]; "createRequestHandler_2386" -> central [label=1; weight=1; penwidth=0.4];
-	"index.ts_2382" [label = "index.ts"; ]; "index.ts_2382" -> central [label=1; weight=1; penwidth=0.4];
-	"index.ts_2382" -> "createRequestHandler_2386" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\ngetIssueLabels\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\ngetIssueLabels"];
+	"commentOnIssue_4818" [label = "commentOnIssue"; ]; "commentOnIssue_4818" -> central [label=1; weight=1; penwidth=0.4];
+	"logAndExec_4881" [label = "logAndExec"; color = 5; fillcolor = 1; ]; central -> "logAndExec_4881" [label=1; weight=1; penwidth=0.4; color = 5];
+	"commentOnIssue_4818" -> "logAndExec_4881" [label=3; weight=3; penwidth=0.3; color = 3]
 }

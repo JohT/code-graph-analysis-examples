@@ -14,127 +14,125 @@ strict digraph TopBottleneck2 {
 
 	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bottleneck\nserver.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #2\nserver.ts"];
-	"index.ts_2461"  [label = "index.ts\n(627.01)"; penwidth = 2; ]; "index.ts_2461" -> central [label=3; weight=3; penwidth=0.5];
-	"instrumentation.ts_2688"  [label = "instrumentation.ts\n(7570.98)"; penwidth = 5; ]; "instrumentation.ts_2688" -> central [label=1; weight=1; penwidth=0.4];
-	"utils.ts_3605"  [label = "utils.ts\n(4929.23)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "utils.ts_3605" [label=3; weight=3; penwidth=0.5; color = 5];
-	"instrumentation.ts_2688"  [label = "instrumentation.ts\n(7570.98)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "instrumentation.ts_2688" [label=2; weight=2; penwidth=0.5; color = 5];
-	"routeMatching.ts_3740"  [label = "routeMatching.ts\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routeMatching.ts_3740" [label=2; weight=2; penwidth=0.5; color = 5];
-	"router.ts_3411"  [label = "router.ts\n(9628.82)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "router.ts_3411" [label=2; weight=2; penwidth=0.5; color = 5];
-	"routes.ts_3746"  [label = "routes.ts\n(567.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routes.ts_3746" [label=2; weight=2; penwidth=0.5; color = 5];
-	"serverHandoff.ts_3762"  [label = "serverHandoff.ts\n(206.29)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "serverHandoff.ts_3762" [label=2; weight=2; penwidth=0.5; color = 5];
-	"CriticalCss_2509"  [label = "CriticalCss\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "CriticalCss_2509" [label=1; weight=1; penwidth=0.4; color = 5];
-	"EntryContext_2510"  [label = "EntryContext\n(1423.46)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "EntryContext_2510" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ErrorResponse_3440"  [label = "ErrorResponse\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrorResponse_3440" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ErrorResponseImpl_3441"  [label = "ErrorResponseImpl\n(23.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrorResponseImpl_3441" [label=1; weight=1; penwidth=0.4; color = 5];
-	"HandleErrorFunction_3656"  [label = "HandleErrorFunction\n(60.75)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HandleErrorFunction_3656" [label=1; weight=1; penwidth=0.4; color = 5];
-	"InstrumentRequestHandlerFunction_2668"  [label = "InstrumentRequestHandlerFunction\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentRequestHandlerFunction_2668" [label=1; weight=1; penwidth=0.4; color = 5];
-	"RouteMatch_3735"  [label = "RouteMatch\n(6.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteMatch_3735" [label=1; weight=1; penwidth=0.4; color = 5];
-	"RouterContextProvider_3476"  [label = "RouterContextProvider\n(144.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouterContextProvider_3476" [label=1; weight=1; penwidth=0.4; color = 5];
-	"SERVER_NO_BODY_STATUS_CODES_3800"  [label = "SERVER_NO_BODY_STATUS_CODES\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "SERVER_NO_BODY_STATUS_CODES_3800" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ServerBuild_3658"  [label = "ServerBuild\n(1911.55)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ServerBuild_3658" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ServerHandoff_3759"  [label = "ServerHandoff\n(349.18)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ServerHandoff_3759" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ServerMode_3730"  [label = "ServerMode\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ServerMode_3730" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ServerRoute_3741"  [label = "ServerRoute\n(566.73)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ServerRoute_3741" [label=1; weight=1; penwidth=0.4; color = 5];
-	"StaticHandler_3330"  [label = "StaticHandler\n(502.53)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StaticHandler_3330" [label=1; weight=1; penwidth=0.4; color = 5];
-	"StaticHandlerContext_3334"  [label = "StaticHandlerContext\n(1743.75)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "StaticHandlerContext_3334" [label=1; weight=1; penwidth=0.4; color = 5];
-	"URL_LIMIT_2538"  [label = "URL_LIMIT\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "URL_LIMIT_2538" [label=1; weight=1; penwidth=0.4; color = 5];
-	"actions.ts_2463"  [label = "actions.ts\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "actions.ts_2463" [label=1; weight=1; penwidth=0.4; color = 5];
-	"build.ts_3664"  [label = "build.ts\n(2374.46)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "build.ts_3664" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createDataFunctionUrl_3502"  [label = "createDataFunctionUrl\n(40.58)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "createDataFunctionUrl_3502" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createEntryRouteModules_3712"  [label = "createEntryRouteModules\n(25.43)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "createEntryRouteModules_3712" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createServerHandoffString_3760"  [label = "createServerHandoffString\n(29.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "createServerHandoffString_3760" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createStaticHandler_3347"  [label = "createStaticHandler\n(3814.33)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "createStaticHandler_3347" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createStaticHandlerDataRoutes_3743"  [label = "createStaticHandlerDataRoutes\n(372.34)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "createStaticHandlerDataRoutes_3743" [label=1; weight=1; penwidth=0.4; color = 5];
-	"defaultMapRouteProperties_3511"  [label = "defaultMapRouteProperties\n(179.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "defaultMapRouteProperties_3511" [label=1; weight=1; penwidth=0.4; color = 5];
-	"dev.ts_3706"  [label = "dev.ts\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dev.ts_3706" [label=1; weight=1; penwidth=0.4; color = 5];
-	"encodeViaTurboStream_3803"  [label = "encodeViaTurboStream\n(467.52)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "encodeViaTurboStream_3803" [label=1; weight=1; penwidth=0.4; color = 5];
-	"entry.ts_3714"  [label = "entry.ts\n(147.45)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "entry.ts_3714" [label=1; weight=1; penwidth=0.4; color = 5];
-	"entry.ts_2517"  [label = "entry.ts\n(2053.84)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "entry.ts_2517" [label=1; weight=1; penwidth=0.4; color = 5];
-	"errors.ts_3716"  [label = "errors.ts\n(151.25)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "errors.ts_3716" [label=1; weight=1; penwidth=0.4; color = 5];
-	"fog-of-war.ts_2541"  [label = "fog-of-war.ts\n(435.29)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "fog-of-war.ts_2541" [label=1; weight=1; penwidth=0.4; color = 5];
-	"generateSingleFetchRedirectResponse_3804"  [label = "generateSingleFetchRedirectResponse\n(246.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "generateSingleFetchRedirectResponse_3804" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getBuildTimeHeader_3707"  [label = "getBuildTimeHeader\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "getBuildTimeHeader_3707" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getDevServerHooks_3708"  [label = "getDevServerHooks\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "getDevServerHooks_3708" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getDocumentHeaders_3721"  [label = "getDocumentHeaders\n(522.99)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "getDocumentHeaders_3721" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createStaticHandler_3347" -> "StaticHandlerContext_3334" [label=8; weight=8; penwidth=0.3; color = 3]
-	"createStaticHandler_3347" -> "StaticHandler_3330" [label=6; weight=6; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "utils.ts_3605" [label=4; weight=4; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "router.ts_3411" [label=3; weight=3; penwidth=0.3; color = 3]
-	"StaticHandler_3330" -> "StaticHandlerContext_3334" [label=2; weight=2; penwidth=0.3; color = 3]
-	"createStaticHandler_3347" -> "createDataFunctionUrl_3502" [label=2; weight=2; penwidth=0.3; color = 3]
-	"createStaticHandler_3347" -> "RouterContextProvider_3476" [label=2; weight=2; penwidth=0.3; color = 3]
-	"encodeViaTurboStream_3803" -> "ServerMode_3730" [label=2; weight=2; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2541" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ServerMode_3730" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "defaultMapRouteProperties_3511" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ErrorResponseImpl_3441" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "entry.ts_2517" [label=2; weight=2; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "RouterContextProvider_3476" [label=2; weight=2; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3411" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3411" -> "instrumentation.ts_2688" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_3746" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"EntryContext_2510" -> "StaticHandlerContext_3334" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ErrorResponseImpl_3441" -> "ErrorResponse_3440" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ServerHandoff_3759" -> "ServerBuild_3658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ServerHandoff_3759" -> "CriticalCss_2509" [label=1; weight=1; penwidth=0.3; color = 3]
-	"StaticHandlerContext_3334" -> "StaticHandler_3330" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "routes.ts_3746" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "RouterContextProvider_3476" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "instrumentation.ts_2688" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "EntryContext_2510" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "CriticalCss_2509" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_3664" -> "entry.ts_2517" [label=1; weight=1; penwidth=0.3; color = 3]
-	"createServerHandoffString_3760" -> "ServerHandoff_3759" [label=1; weight=1; penwidth=0.3; color = 3]
-	"createStaticHandlerDataRoutes_3743" -> "ServerRoute_3741" [label=1; weight=1; penwidth=0.3; color = 3]
-	"createStaticHandlerDataRoutes_3743" -> "getBuildTimeHeader_3707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"encodeViaTurboStream_3803" -> "ErrorResponseImpl_3441" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_3714" -> "routes.ts_3746" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2517" -> "ServerBuild_3658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2517" -> "build.ts_3664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2517" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2517" -> "StaticHandlerContext_3334" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2517" -> "router.ts_3411" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_3716" -> "ServerMode_3730" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_3716" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_3716" -> "StaticHandlerContext_3334" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_3716" -> "router.ts_3411" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2541" -> "entry.ts_2517" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2541" -> "router.ts_3411" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2541" -> "build.ts_3664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2541" -> "ServerBuild_3658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generateSingleFetchRedirectResponse_3804" -> "ServerMode_3730" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generateSingleFetchRedirectResponse_3804" -> "ServerBuild_3658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getDocumentHeaders_3721" -> "ServerBuild_3658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getDocumentHeaders_3721" -> "StaticHandlerContext_3334" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "dev.ts_3706" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ServerBuild_3658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "HandleErrorFunction_3656" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "build.ts_3664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "RouterContextProvider_3476" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ErrorResponse_3440" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "createStaticHandler_3347" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "StaticHandlerContext_3334" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "StaticHandler_3330" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "InstrumentRequestHandlerFunction_2668" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "instrumentation.ts_2688" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "fog-of-war.ts_2541" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "EntryContext_2510" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "router.ts_3411" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routeMatching.ts_3740" -> "ServerRoute_3741" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routeMatching.ts_3740" -> "routes.ts_3746" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routeMatching.ts_3740" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routeMatching.ts_3740" -> "StaticHandler_3330" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routeMatching.ts_3740" -> "router.ts_3411" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3411" -> "createDataFunctionUrl_3502" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3411" -> "RouterContextProvider_3476" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3411" -> "ErrorResponseImpl_3441" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes.ts_3746" -> "getBuildTimeHeader_3707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes.ts_3746" -> "dev.ts_3706" [label=1; weight=1; penwidth=0.3; color = 3]
-	"serverHandoff.ts_3762" -> "ServerBuild_3658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"serverHandoff.ts_3762" -> "build.ts_3664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"serverHandoff.ts_3762" -> "CriticalCss_2509" [label=1; weight=1; penwidth=0.3; color = 3]
-	"serverHandoff.ts_3762" -> "entry.ts_2517" [label=1; weight=1; penwidth=0.3; color = 3]
-	"utils.ts_3605" -> "RouterContextProvider_3476" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486"  [label = "index.ts\n(639.01)"; penwidth = 2; ]; "index.ts_2486" -> central [label=3; weight=3; penwidth=0.5];
+	"instrumentation.ts_2715"  [label = "instrumentation.ts\n(7633.53)"; penwidth = 5; ]; "instrumentation.ts_2715" -> central [label=1; weight=1; penwidth=0.4];
+	"utils.ts_4183"  [label = "utils.ts\n(4956.28)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "utils.ts_4183" [label=3; weight=3; penwidth=0.5; color = 5];
+	"instrumentation.ts_2715"  [label = "instrumentation.ts\n(7633.53)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.4; color = 5];
+	"routeMatching.ts_4323"  [label = "routeMatching.ts\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routeMatching.ts_4323" [label=2; weight=2; penwidth=0.4; color = 5];
+	"router.ts_3986"  [label = "router.ts\n(9769.2)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "router.ts_3986" [label=2; weight=2; penwidth=0.4; color = 5];
+	"routes.ts_4329"  [label = "routes.ts\n(570.92)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routes.ts_4329" [label=2; weight=2; penwidth=0.4; color = 5];
+	"serverHandoff.ts_4345"  [label = "serverHandoff.ts\n(208.12)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "serverHandoff.ts_4345" [label=2; weight=2; penwidth=0.4; color = 5];
+	"CriticalCss_2534"  [label = "CriticalCss\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "CriticalCss_2534" [label=1; weight=1; penwidth=0.4; color = 5];
+	"EntryContext_2535"  [label = "EntryContext\n(1423.46)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "EntryContext_2535" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ErrorResponse_4015"  [label = "ErrorResponse\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrorResponse_4015" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ErrorResponseImpl_4016"  [label = "ErrorResponseImpl\n(22.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrorResponseImpl_4016" [label=1; weight=1; penwidth=0.4; color = 5];
+	"HandleErrorFunction_4239"  [label = "HandleErrorFunction\n(60.75)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HandleErrorFunction_4239" [label=1; weight=1; penwidth=0.4; color = 5];
+	"InstrumentRequestHandlerFunction_2695"  [label = "InstrumentRequestHandlerFunction\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentRequestHandlerFunction_2695" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MANIFEST_MATCH_COST_LIMIT_2563"  [label = "MANIFEST_MATCH_COST_LIMIT\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "MANIFEST_MATCH_COST_LIMIT_2563" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MANIFEST_PATH_THRESHOLD_2564"  [label = "MANIFEST_PATH_THRESHOLD\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "MANIFEST_PATH_THRESHOLD_2564" [label=1; weight=1; penwidth=0.4; color = 5];
+	"RouteMatch_4318"  [label = "RouteMatch\n(6.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteMatch_4318" [label=1; weight=1; penwidth=0.4; color = 5];
+	"RouterContextProvider_4051"  [label = "RouterContextProvider\n(144.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.4; color = 5];
+	"SERVER_NO_BODY_STATUS_CODES_4384"  [label = "SERVER_NO_BODY_STATUS_CODES\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "SERVER_NO_BODY_STATUS_CODES_4384" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ServerBuild_4241"  [label = "ServerBuild\n(1911.55)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ServerBuild_4241" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ServerHandoff_4342"  [label = "ServerHandoff\n(349.18)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ServerHandoff_4342" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ServerMode_4313"  [label = "ServerMode\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ServerMode_4313" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ServerRoute_4324"  [label = "ServerRoute\n(566.73)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ServerRoute_4324" [label=1; weight=1; penwidth=0.4; color = 5];
+	"StaticHandler_3904"  [label = "StaticHandler\n(488.99)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StaticHandler_3904" [label=1; weight=1; penwidth=0.4; color = 5];
+	"StaticHandlerContext_3908"  [label = "StaticHandlerContext\n(1744.58)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "StaticHandlerContext_3908" [label=1; weight=1; penwidth=0.4; color = 5];
+	"URL_LIMIT_2565"  [label = "URL_LIMIT\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "URL_LIMIT_2565" [label=1; weight=1; penwidth=0.4; color = 5];
+	"actions.ts_2488"  [label = "actions.ts\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "actions.ts_2488" [label=1; weight=1; penwidth=0.4; color = 5];
+	"build.ts_4247"  [label = "build.ts\n(2397.4)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "build.ts_4247" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createDataFunctionUrl_4078"  [label = "createDataFunctionUrl\n(40.98)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "createDataFunctionUrl_4078" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createEntryRouteModules_4295"  [label = "createEntryRouteModules\n(25.43)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "createEntryRouteModules_4295" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createServerHandoffString_4343"  [label = "createServerHandoffString\n(29.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "createServerHandoffString_4343" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createStaticHandler_3921"  [label = "createStaticHandler\n(3828.42)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "createStaticHandler_3921" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createStaticHandlerDataRoutes_4326"  [label = "createStaticHandlerDataRoutes\n(372.34)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "createStaticHandlerDataRoutes_4326" [label=1; weight=1; penwidth=0.4; color = 5];
+	"defaultMapRouteProperties_4087"  [label = "defaultMapRouteProperties\n(179.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "defaultMapRouteProperties_4087" [label=1; weight=1; penwidth=0.4; color = 5];
+	"dev.ts_4289"  [label = "dev.ts\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "dev.ts_4289" [label=1; weight=1; penwidth=0.4; color = 5];
+	"encodeViaTurboStream_4387"  [label = "encodeViaTurboStream\n(467.02)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "encodeViaTurboStream_4387" [label=1; weight=1; penwidth=0.4; color = 5];
+	"entry.ts_2542"  [label = "entry.ts\n(2065.77)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "entry.ts_2542" [label=1; weight=1; penwidth=0.4; color = 5];
+	"entry.ts_4297"  [label = "entry.ts\n(147.45)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "entry.ts_4297" [label=1; weight=1; penwidth=0.4; color = 5];
+	"errors.ts_4299"  [label = "errors.ts\n(155.35)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "errors.ts_4299" [label=1; weight=1; penwidth=0.4; color = 5];
+	"fog-of-war.ts_2568"  [label = "fog-of-war.ts\n(438.93)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "fog-of-war.ts_2568" [label=1; weight=1; penwidth=0.4; color = 5];
+	"generateSingleFetchRedirectResponse_4388"  [label = "generateSingleFetchRedirectResponse\n(246.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "generateSingleFetchRedirectResponse_4388" [label=1; weight=1; penwidth=0.4; color = 5];
+	"getBuildTimeHeader_4290"  [label = "getBuildTimeHeader\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "getBuildTimeHeader_4290" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createStaticHandler_3921" -> "StaticHandlerContext_3908" [label=8; weight=8; penwidth=0.3; color = 3]
+	"createStaticHandler_3921" -> "StaticHandler_3904" [label=6; weight=6; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "utils.ts_4183" [label=4; weight=4; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "router.ts_3986" [label=3; weight=3; penwidth=0.3; color = 3]
+	"StaticHandler_3904" -> "StaticHandlerContext_3908" [label=2; weight=2; penwidth=0.3; color = 3]
+	"createStaticHandler_3921" -> "createDataFunctionUrl_4078" [label=2; weight=2; penwidth=0.3; color = 3]
+	"createStaticHandler_3921" -> "RouterContextProvider_4051" [label=2; weight=2; penwidth=0.3; color = 3]
+	"encodeViaTurboStream_4387" -> "ServerMode_4313" [label=2; weight=2; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ServerMode_4313" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "defaultMapRouteProperties_4087" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ErrorResponseImpl_4016" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "entry.ts_2542" [label=2; weight=2; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "RouterContextProvider_4051" [label=2; weight=2; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_3986" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_3986" -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_4329" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"EntryContext_2535" -> "StaticHandlerContext_3908" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ErrorResponseImpl_4016" -> "ErrorResponse_4015" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ServerHandoff_4342" -> "ServerBuild_4241" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ServerHandoff_4342" -> "CriticalCss_2534" [label=1; weight=1; penwidth=0.3; color = 3]
+	"StaticHandlerContext_3908" -> "StaticHandler_3904" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "routes.ts_4329" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "instrumentation.ts_2715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "EntryContext_2535" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "CriticalCss_2534" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_4247" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
+	"createServerHandoffString_4343" -> "ServerHandoff_4342" [label=1; weight=1; penwidth=0.3; color = 3]
+	"createStaticHandlerDataRoutes_4326" -> "ServerRoute_4324" [label=1; weight=1; penwidth=0.3; color = 3]
+	"createStaticHandlerDataRoutes_4326" -> "getBuildTimeHeader_4290" [label=1; weight=1; penwidth=0.3; color = 3]
+	"encodeViaTurboStream_4387" -> "ErrorResponseImpl_4016" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "ServerBuild_4241" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "StaticHandlerContext_3908" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_4297" -> "routes.ts_4329" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_4299" -> "ServerMode_4313" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_4299" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_4299" -> "StaticHandlerContext_3908" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_4299" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "ServerBuild_4241" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generateSingleFetchRedirectResponse_4388" -> "ServerMode_4313" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generateSingleFetchRedirectResponse_4388" -> "ServerBuild_4241" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "dev.ts_4289" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ServerBuild_4241" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "HandleErrorFunction_4239" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ErrorResponse_4015" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "createStaticHandler_3921" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "StaticHandlerContext_3908" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "StaticHandler_3904" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "InstrumentRequestHandlerFunction_2695" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "instrumentation.ts_2715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "fog-of-war.ts_2568" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "EntryContext_2535" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routeMatching.ts_4323" -> "ServerRoute_4324" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routeMatching.ts_4323" -> "routes.ts_4329" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routeMatching.ts_4323" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routeMatching.ts_4323" -> "StaticHandler_3904" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routeMatching.ts_4323" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_3986" -> "createDataFunctionUrl_4078" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_3986" -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_3986" -> "ErrorResponseImpl_4016" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routes.ts_4329" -> "getBuildTimeHeader_4290" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routes.ts_4329" -> "dev.ts_4289" [label=1; weight=1; penwidth=0.3; color = 3]
+	"serverHandoff.ts_4345" -> "ServerBuild_4241" [label=1; weight=1; penwidth=0.3; color = 3]
+	"serverHandoff.ts_4345" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
+	"serverHandoff.ts_4345" -> "CriticalCss_2534" [label=1; weight=1; penwidth=0.3; color = 3]
+	"serverHandoff.ts_4345" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
+	"utils.ts_4183" -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -12,15 +12,9 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nMetaMatches\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nMetaMatches"];
-	"MetaArgs_2595" [label = "MetaArgs"; ]; "MetaArgs_2595" -> central [label=1; weight=1; penwidth=0.4];
-	"ClientLoaderFunction_2589" [label = "ClientLoaderFunction"; color = 5; fillcolor = 1; ]; central -> "ClientLoaderFunction_2589" [label=1; weight=1; penwidth=0.4; color = 5];
-	"LoaderFunction_3450" [label = "LoaderFunction"; color = 5; fillcolor = 1; ]; central -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MetaMatch_2598" [label = "MetaMatch"; color = 5; fillcolor = 1; ]; central -> "MetaMatch_2598" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MetaArgs_2595" -> "LoaderFunction_3450" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MetaArgs_2595" -> "ClientLoaderFunction_2589" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MetaMatch_2598" -> "LoaderFunction_3450" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MetaMatch_2598" -> "ClientLoaderFunction_2589" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ClientLoaderFunction_2589" -> "LoaderFunction_3450" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nupdatePrComment\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nupdatePrComment"];
+	"comment_4815" [label = "comment"; ]; "comment_4815" -> central [label=1; weight=1; penwidth=0.4];
+	"pr.ts_4817" [label = "pr.ts"; ]; "pr.ts_4817" -> central [label=1; weight=1; penwidth=0.4];
+	"pr.ts_4817" -> "comment_4815" [label=1; weight=1; penwidth=0.3; color = 3]
 }

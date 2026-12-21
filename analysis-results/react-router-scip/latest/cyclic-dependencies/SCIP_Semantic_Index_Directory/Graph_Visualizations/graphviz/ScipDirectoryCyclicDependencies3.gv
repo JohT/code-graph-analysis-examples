@@ -40,8 +40,8 @@ strict digraph cycle {
     }
 
 "context.ts" -> "history.ts" [color="#90CAF9"; penwidth="0.7"];
-"errors.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
 "errors.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
+"errors.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
 "context.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];
 "context.ts" -> "router.ts" [color="#90CAF9"; penwidth="0.7"];
 "href.ts" -> "utils.ts" [color="#90CAF9"; penwidth="0.7"];

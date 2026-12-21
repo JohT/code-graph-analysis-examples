@@ -14,22 +14,22 @@ strict digraph TopAuthority3 {
 
 	graph   [label="Top Rank #3 SCIP SemanticCodeIndexModule Authority\npackages/react-router-dev\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #3\nreact-router-dev"];
-	"vite_1555"  [shape = "circle"; height=2; label = "vite\n(48.41%)"; penwidth = 5; ]; "vite_1555" -> central [label=170; weight=170; penwidth=1.7];
-	"cli_1551"  [label = "cli\n(12.06%)"; penwidth = 2; ]; "cli_1551" -> central [label=7; weight=7; penwidth=0.5];
-	"rsc_1557"  [label = "rsc\n(3.56%)"; penwidth = 2; ]; "rsc_1557" -> central [label=6; weight=6; penwidth=0.4];
-	"config_1553"  [shape = "circle"; height=2; label = "config\n(53.44%)"; penwidth = 2; ]; "config_1553" -> central [label=3; weight=3; penwidth=0.4];
-	"plugins_1556"  [label = "plugins\n(3.48%)"; penwidth = 2; ]; "plugins_1556" -> central [label=3; weight=3; penwidth=0.4];
-	"config_1553"  [shape = "circle"; height=2; label = "config\n(53.44%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "config_1553" [label=16; weight=16; penwidth=0.5; color = 5];
-	"cli_1551"  [label = "cli\n(12.06%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cli_1551" [label=4; weight=4; penwidth=0.4; color = 5];
-	"rsc_1557"  [label = "rsc\n(3.56%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "rsc_1557" [label=3; weight=3; penwidth=0.4; color = 5];
-	"vite_1555"  [shape = "circle"; height=2; label = "vite\n(48.41%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "vite_1555" [label=3; weight=3; penwidth=0.4; color = 5];
-	"vite_1555" -> "config_1553" [label=234; weight=234; penwidth=0.3; color = 3]
-	"rsc_1557" -> "vite_1555" [label=115; weight=115; penwidth=0.3; color = 3]
-	"rsc_1557" -> "config_1553" [label=68; weight=68; penwidth=0.3; color = 3]
-	"cli_1551" -> "vite_1555" [label=31; weight=31; penwidth=0.3; color = 3]
-	"vite_1555" -> "plugins_1556" [label=30; weight=30; penwidth=0.3; color = 3]
-	"cli_1551" -> "config_1553" [label=16; weight=16; penwidth=0.3; color = 3]
-	"rsc_1557" -> "plugins_1556" [label=16; weight=16; penwidth=0.3; color = 3]
-	"config_1553" -> "vite_1555" [label=14; weight=14; penwidth=0.3; color = 3]
-	"config_1553" -> "cli_1551" [label=3; weight=3; penwidth=0.3; color = 3]
+	"vite_1569"  [shape = "circle"; height=2; label = "vite\n(48.49%)"; penwidth = 5; ]; "vite_1569" -> central [label=169; weight=169; penwidth=1.7];
+	"cli_1565"  [label = "cli\n(12.08%)"; penwidth = 2; ]; "cli_1565" -> central [label=7; weight=7; penwidth=0.5];
+	"rsc_1571"  [label = "rsc\n(3.56%)"; penwidth = 2; ]; "rsc_1571" -> central [label=5; weight=5; penwidth=0.4];
+	"config_1567"  [shape = "circle"; height=2; label = "config\n(53.61%)"; penwidth = 2; ]; "config_1567" -> central [label=3; weight=3; penwidth=0.4];
+	"plugins_1570"  [label = "plugins\n(3.49%)"; penwidth = 2; ]; "plugins_1570" -> central [label=3; weight=3; penwidth=0.4];
+	"config_1567"  [shape = "circle"; height=2; label = "config\n(53.61%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "config_1567" [label=16; weight=16; penwidth=0.5; color = 5];
+	"cli_1565"  [label = "cli\n(12.08%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cli_1565" [label=4; weight=4; penwidth=0.4; color = 5];
+	"rsc_1571"  [label = "rsc\n(3.56%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "rsc_1571" [label=3; weight=3; penwidth=0.4; color = 5];
+	"vite_1569"  [shape = "circle"; height=2; label = "vite\n(48.49%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "vite_1569" [label=3; weight=3; penwidth=0.4; color = 5];
+	"vite_1569" -> "config_1567" [label=234; weight=234; penwidth=0.3; color = 3]
+	"rsc_1571" -> "vite_1569" [label=115; weight=115; penwidth=0.3; color = 3]
+	"rsc_1571" -> "config_1567" [label=71; weight=71; penwidth=0.3; color = 3]
+	"cli_1565" -> "vite_1569" [label=31; weight=31; penwidth=0.3; color = 3]
+	"vite_1569" -> "plugins_1570" [label=30; weight=30; penwidth=0.3; color = 3]
+	"cli_1565" -> "config_1567" [label=16; weight=16; penwidth=0.3; color = 3]
+	"rsc_1571" -> "plugins_1570" [label=16; weight=16; penwidth=0.3; color = 3]
+	"config_1567" -> "vite_1569" [label=14; weight=14; penwidth=0.3; color = 3]
+	"config_1567" -> "cli_1565" [label=3; weight=3; penwidth=0.3; color = 3]
 }

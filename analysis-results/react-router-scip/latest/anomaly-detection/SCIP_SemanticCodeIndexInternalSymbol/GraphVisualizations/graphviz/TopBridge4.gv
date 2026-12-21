@@ -12,9 +12,15 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nGetLoadContextFunction\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nGetLoadContextFunction"];
-	"createRequestHandler_2386" [label = "createRequestHandler"; ]; "createRequestHandler_2386" -> central [label=1; weight=1; penwidth=0.4];
-	"index.ts_2382" [label = "index.ts"; ]; "index.ts_2382" -> central [label=1; weight=1; penwidth=0.4];
-	"index.ts_2382" -> "createRequestHandler_2386" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nSelectPromptOptions\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nSelectPromptOptions"];
+	"prompt.ts_224" [label = "prompt.ts"; ]; "prompt.ts_224" -> central [label=2; weight=2; penwidth=0.4];
+	"SelectPrompt_259" [label = "SelectPrompt"; ]; "SelectPrompt_259" -> central [label=1; weight=1; penwidth=0.4];
+	"PromptOptions_250" [label = "PromptOptions"; color = 5; fillcolor = 1; ]; central -> "PromptOptions_250" [label=1; weight=1; penwidth=0.4; color = 5];
+	"SelectChoice_258" [label = "SelectChoice"; color = 5; fillcolor = 1; ]; central -> "SelectChoice_258" [label=1; weight=1; penwidth=0.4; color = 5];
+	"value_271" [label = "value"; color = 5; fillcolor = 1; ]; central -> "value_271" [label=1; weight=1; penwidth=0.4; color = 5];
+	"SelectPrompt_259" -> "value_271" [label=4; weight=4; penwidth=0.3; color = 3]
+	"prompt.ts_224" -> "SelectChoice_258" [label=3; weight=3; penwidth=0.3; color = 3]
+	"prompt.ts_224" -> "SelectPrompt_259" [label=2; weight=2; penwidth=0.3; color = 3]
+	"SelectPrompt_259" -> "SelectChoice_258" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -14,178 +14,178 @@ strict digraph TopBottleneck1 {
 
 	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bottleneck\nrouter.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #1\nrouter.ts"];
-	"index.ts_2461"  [label = "index.ts\n(627.01)"; penwidth = 2; ]; "index.ts_2461" -> central [label=3; weight=3; penwidth=0.5];
-	"server.ts_3758"  [label = "server.ts\n(7582.29)"; penwidth = 5; ]; "server.ts_3758" -> central [label=2; weight=2; penwidth=0.5];
-	"single-fetch.ts_3808"  [label = "single-fetch.ts\n(3236.19)"; penwidth = 5; ]; "single-fetch.ts_3808" -> central [label=2; weight=2; penwidth=0.5];
-	"context.ts_2487"  [label = "context.ts\n(5194.62)"; penwidth = 5; ]; "context.ts_2487" -> central [label=1; weight=1; penwidth=0.4];
-	"data.ts_3704"  [label = "data.ts\n(479.25)"; penwidth = 2; ]; "data.ts_3704" -> central [label=1; weight=1; penwidth=0.4];
-	"dom.ts_2498"  [label = "dom.ts\n(6.13)"; penwidth = 2; ]; "dom.ts_2498" -> central [label=1; weight=1; penwidth=0.4];
-	"entry.ts_2517"  [label = "entry.ts\n(2053.84)"; penwidth = 5; ]; "entry.ts_2517" -> central [label=1; weight=1; penwidth=0.4];
-	"errors.ts_3716"  [label = "errors.ts\n(151.25)"; penwidth = 2; ]; "errors.ts_3716" -> central [label=1; weight=1; penwidth=0.4];
-	"errors.ts_2621"  [label = "errors.ts\n(2.77)"; penwidth = 2; ]; "errors.ts_2621" -> central [label=1; weight=1; penwidth=0.4];
-	"fog-of-war.ts_2541"  [label = "fog-of-war.ts\n(435.29)"; penwidth = 2; ]; "fog-of-war.ts_2541" -> central [label=1; weight=1; penwidth=0.4];
-	"global.ts_2505"  [label = "global.ts\n(531.0)"; penwidth = 2; ]; "global.ts_2505" -> central [label=1; weight=1; penwidth=0.4];
-	"headers.ts_3724"  [label = "headers.ts\n(471.43)"; penwidth = 2; ]; "headers.ts_3724" -> central [label=1; weight=1; penwidth=0.4];
-	"index-react-server.ts_2459"  [label = "index-react-server.ts\n(0.0)"; penwidth = 2; ]; "index-react-server.ts_2459" -> central [label=1; weight=1; penwidth=0.4];
-	"instrumentation.ts_2688"  [label = "instrumentation.ts\n(7570.98)"; penwidth = 5; ]; "instrumentation.ts_2688" -> central [label=1; weight=1; penwidth=0.4];
-	"route-discovery.ts_2584"  [label = "route-discovery.ts\n(339.08)"; penwidth = 2; ]; "route-discovery.ts_2584" -> central [label=1; weight=1; penwidth=0.4];
-	"routeMatching.ts_3740"  [label = "routeMatching.ts\n(0.0)"; penwidth = 2; ]; "routeMatching.ts_3740" -> central [label=1; weight=1; penwidth=0.4];
-	"server.rsc.ts_3649"  [label = "server.rsc.ts\n(1056.59)"; penwidth = 5; ]; "server.rsc.ts_3649" -> central [label=1; weight=1; penwidth=0.4];
-	"RouterState_3328"  [label = "RouterState\n(260.62)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouterState_3328" [label=5; weight=5; penwidth=0.5; color = 5];
-	"DataRouteObject_3431"  [label = "DataRouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteObject_3431" [label=4; weight=4; penwidth=0.5; color = 5];
-	"FetcherStates_3305"  [label = "FetcherStates\n(15.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FetcherStates_3305" [label=3; weight=3; penwidth=0.5; color = 5];
-	"FormMethod_3445"  [label = "FormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FormMethod_3445" [label=3; weight=3; penwidth=0.5; color = 5];
-	"MutationFormMethod_3456"  [label = "MutationFormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "MutationFormMethod_3456" [label=3; weight=3; penwidth=0.5; color = 5];
-	"NavigationStates_3313"  [label = "NavigationStates\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NavigationStates_3313" [label=3; weight=3; penwidth=0.5; color = 5];
-	"RouteData_3470"  [label = "RouteData\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteData_3470" [label=3; weight=3; penwidth=0.5; color = 5];
-	"Action_2627"  [label = "Action\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Action_2627" [label=2; weight=2; penwidth=0.5; color = 5];
-	"BaseNavigateOptions_3292"  [label = "BaseNavigateOptions\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BaseNavigateOptions_3292" [label=2; weight=2; penwidth=0.5; color = 5];
-	"BaseSubmissionOptions_3293"  [label = "BaseSubmissionOptions\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BaseSubmissionOptions_3293" [label=2; weight=2; penwidth=0.5; color = 5];
-	"history.ts_2656"  [label = "history.ts\n(286.62)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "history.ts_2656" [label=2; weight=2; penwidth=0.5; color = 5];
-	"instrumentation.ts_2688"  [label = "instrumentation.ts\n(7570.98)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "instrumentation.ts_2688" [label=2; weight=2; penwidth=0.5; color = 5];
-	"matcher.ts_3286"  [label = "matcher.ts\n(194.53)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "matcher.ts_3286" [label=2; weight=2; penwidth=0.5; color = 5];
-	"matches_3396"  [label = "matches\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "matches_3396" [label=2; weight=2; penwidth=0.5; color = 5];
-	"utils.ts_3605"  [label = "utils.ts\n(4929.23)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "utils.ts_3605" [label=2; weight=2; penwidth=0.5; color = 5];
-	"ActionFunction_3426"  [label = "ActionFunction\n(40.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ActionFunction_3426" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ActionFunctionArgs_3427"  [label = "ActionFunctionArgs\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ActionFunctionArgs_3427" [label=1; weight=1; penwidth=0.4; color = 5];
-	"BlockerBlocked_3295"  [label = "BlockerBlocked\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BlockerBlocked_3295" [label=1; weight=1; penwidth=0.4; color = 5];
-	"BlockerProceeding_3297"  [label = "BlockerProceeding\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BlockerProceeding_3297" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ClientInstrumentation_2667"  [label = "ClientInstrumentation\n(146.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ClientInstrumentation_2667" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataResult_3429"  [label = "DataResult\n(37.6)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataResult_3429" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataRouteMatch_3430"  [label = "DataRouteMatch\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteMatch_3430" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataRouteMatcher_3277"  [label = "DataRouteMatcher\n(13.31)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteMatcher_3277" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataStrategyFunction_3432"  [label = "DataStrategyFunction\n(301.37)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyFunction_3432" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataStrategyFunctionArgs_3433"  [label = "DataStrategyFunctionArgs\n(270.47)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyFunctionArgs_3433" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataStrategyInitiator_3434"  [label = "DataStrategyInitiator\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyInitiator_3434" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataStrategyMatch_3435"  [label = "DataStrategyMatch\n(239.9)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyMatch_3435" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataStrategyResult_3437"  [label = "DataStrategyResult\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyResult_3437" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DataWithResponseInit_3438"  [label = "DataWithResponseInit\n(96.52)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataWithResponseInit_3438" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DiscoveryCancelledError_3439"  [label = "DiscoveryCancelledError\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DiscoveryCancelledError_3439" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ErrorResponseImpl_3441"  [label = "ErrorResponseImpl\n(23.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrorResponseImpl_3441" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ErrorResult_3443"  [label = "ErrorResult\n(42.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrorResult_3443" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Fetcher_3304"  [label = "Fetcher\n(101.89)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Fetcher_3304" [label=1; weight=1; penwidth=0.4; color = 5];
-	"FormEncType_3444"  [label = "FormEncType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FormEncType_3444" [label=1; weight=1; penwidth=0.4; color = 5];
-	"HTMLFormMethod_3446"  [label = "HTMLFormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HTMLFormMethod_3446" [label=1; weight=1; penwidth=0.4; color = 5];
-	"History_2628"  [label = "History\n(34.16)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "History_2628" [label=1; weight=1; penwidth=0.4; color = 5];
-	"InstrumentRouteFunction_2669"  [label = "InstrumentRouteFunction\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentRouteFunction_2669" [label=1; weight=1; penwidth=0.4; color = 5];
-	"InstrumentRouterFunction_2670"  [label = "InstrumentRouterFunction\n(87.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentRouterFunction_2670" [label=1; weight=1; penwidth=0.4; color = 5];
-	"InstrumentationMetaReceiver_2673"  [label = "InstrumentationMetaReceiver\n(9.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentationMetaReceiver_2673" [label=1; weight=1; penwidth=0.4; color = 5];
-	"InstrumentationResultMeta_2674"  [label = "InstrumentationResultMeta\n(92.31)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentationResultMeta_2674" [label=1; weight=1; penwidth=0.4; color = 5];
-	"utils.ts_3605" -> "DataRouteObject_3431" [label=5; weight=5; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "utils.ts_3605" [label=4; weight=4; penwidth=0.3; color = 3]
-	"RouterState_3328" -> "RouteData_3470" [label=3; weight=3; penwidth=0.3; color = 3]
-	"dom.ts_2498" -> "FormEncType_3444" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index-react-server.ts_2459" -> "server.rsc.ts_3649" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "server.ts_3758" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "history.ts_2656" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "route-discovery.ts_2584" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "context.ts_2487" [label=3; weight=3; penwidth=0.3; color = 3]
-	"route-discovery.ts_2584" -> "utils.ts_3605" [label=3; weight=3; penwidth=0.3; color = 3]
-	"server.ts_3758" -> "utils.ts_3605" [label=3; weight=3; penwidth=0.3; color = 3]
-	"Fetcher_3304" -> "FetcherStates_3305" [label=2; weight=2; penwidth=0.3; color = 3]
-	"NavigationStates_3313" -> "DataRouteMatch_3430" [label=2; weight=2; penwidth=0.3; color = 3]
-	"NavigationStates_3313" -> "Action_2627" [label=2; weight=2; penwidth=0.3; color = 3]
-	"context.ts_2487" -> "Action_2627" [label=2; weight=2; penwidth=0.3; color = 3]
-	"dom.ts_2498" -> "HTMLFormMethod_3446" [label=2; weight=2; penwidth=0.3; color = 3]
-	"dom.ts_2498" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"errors.ts_2621" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2541" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"history.ts_2656" -> "History_2628" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index-react-server.ts_2459" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "server.rsc.ts_3649" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ErrorResponseImpl_3441" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "DataWithResponseInit_3438" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "DataStrategyInitiator_3434" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "Action_2627" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "entry.ts_2517" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "dom.ts_2498" [label=2; weight=2; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"matcher.ts_3286" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"route-discovery.ts_2584" -> "DiscoveryCancelledError_3439" [label=2; weight=2; penwidth=0.3; color = 3]
-	"server.ts_3758" -> "routeMatching.ts_3740" [label=2; weight=2; penwidth=0.3; color = 3]
-	"server.ts_3758" -> "instrumentation.ts_2688" [label=2; weight=2; penwidth=0.3; color = 3]
-	"single-fetch.ts_3808" -> "utils.ts_3605" [label=2; weight=2; penwidth=0.3; color = 3]
-	"utils.ts_3605" -> "Action_2627" [label=2; weight=2; penwidth=0.3; color = 3]
-	"utils.ts_3605" -> "history.ts_2656" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ActionFunction_3426" -> "ActionFunctionArgs_3427" [label=1; weight=1; penwidth=0.3; color = 3]
-	"BaseSubmissionOptions_3293" -> "HTMLFormMethod_3446" [label=1; weight=1; penwidth=0.3; color = 3]
-	"BaseSubmissionOptions_3293" -> "FormEncType_3444" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ClientInstrumentation_2667" -> "InstrumentRouterFunction_2670" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ClientInstrumentation_2667" -> "InstrumentRouteFunction_2669" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataResult_3429" -> "ErrorResult_3443" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataRouteMatcher_3277" -> "DataRouteObject_3431" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataRouteMatcher_3277" -> "DataRouteMatch_3430" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyFunction_3432" -> "DataStrategyResult_3437" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyFunction_3432" -> "DataStrategyFunctionArgs_3433" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyFunctionArgs_3433" -> "DataStrategyResult_3437" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyFunctionArgs_3433" -> "DataStrategyMatch_3435" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyFunctionArgs_3433" -> "DataStrategyInitiator_3434" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyFunctionArgs_3433" -> "DataStrategyFunction_3432" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyFunctionArgs_3433" -> "Action_2627" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyMatch_3435" -> "DataStrategyResult_3437" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataStrategyMatch_3435" -> "DataRouteObject_3431" [label=1; weight=1; penwidth=0.3; color = 3]
-	"History_2628" -> "Action_2627" [label=1; weight=1; penwidth=0.3; color = 3]
-	"InstrumentationMetaReceiver_2673" -> "InstrumentationResultMeta_2674" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RouterState_3328" -> "DataRouteMatch_3430" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RouterState_3328" -> "Fetcher_3304" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RouterState_3328" -> "Action_2627" [label=1; weight=1; penwidth=0.3; color = 3]
-	"context.ts_2487" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"context.ts_2487" -> "History_2628" [label=1; weight=1; penwidth=0.3; color = 3]
-	"context.ts_2487" -> "history.ts_2656" [label=1; weight=1; penwidth=0.3; color = 3]
-	"data.ts_3704" -> "ActionFunctionArgs_3427" [label=1; weight=1; penwidth=0.3; color = 3]
-	"data.ts_3704" -> "ActionFunction_3426" [label=1; weight=1; penwidth=0.3; color = 3]
-	"data.ts_3704" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"dom.ts_2498" -> "history.ts_2656" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2517" -> "DataRouteObject_3431" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2517" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2517" -> "route-discovery.ts_2584" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_3716" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_2621" -> "ErrorResponseImpl_3441" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_2621" -> "DataWithResponseInit_3438" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2541" -> "entry.ts_2517" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2541" -> "history.ts_2656" [label=1; weight=1; penwidth=0.3; color = 3]
-	"global.ts_2505" -> "entry.ts_2517" [label=1; weight=1; penwidth=0.3; color = 3]
-	"headers.ts_3724" -> "DataRouteMatch_3430" [label=1; weight=1; penwidth=0.3; color = 3]
-	"headers.ts_3724" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"history.ts_2656" -> "Action_2627" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "HTMLFormMethod_3446" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "FormMethod_3445" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "FormEncType_3444" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "DataStrategyResult_3437" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "DataStrategyMatch_3435" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "DataStrategyFunctionArgs_3433" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "DataStrategyFunction_3432" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "DataRouteObject_3431" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "DataRouteMatch_3430" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ActionFunctionArgs_3427" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ActionFunction_3426" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "RouterState_3328" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "NavigationStates_3313" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "Fetcher_3304" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "InstrumentRouterFunction_2670" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "InstrumentRouteFunction_2669" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "ClientInstrumentation_2667" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "instrumentation.ts_2688" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2461" -> "fog-of-war.ts_2541" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "server.ts_3758" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "HTMLFormMethod_3446" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "FormEncType_3444" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "DataRouteObject_3431" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "ActionFunctionArgs_3427" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "InstrumentationResultMeta_2674" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "InstrumentationMetaReceiver_2673" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2688" -> "history.ts_2656" [label=1; weight=1; penwidth=0.3; color = 3]
-	"matcher.ts_3286" -> "DataRouteObject_3431" [label=1; weight=1; penwidth=0.3; color = 3]
-	"matcher.ts_3286" -> "DataRouteMatch_3430" [label=1; weight=1; penwidth=0.3; color = 3]
-	"route-discovery.ts_2584" -> "history.ts_2656" [label=1; weight=1; penwidth=0.3; color = 3]
-	"route-discovery.ts_2584" -> "fog-of-war.ts_2541" [label=1; weight=1; penwidth=0.3; color = 3]
-	"route-discovery.ts_2584" -> "entry.ts_2517" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routeMatching.ts_3740" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"server.rsc.ts_3649" -> "headers.ts_3724" [label=1; weight=1; penwidth=0.3; color = 3]
-	"server.rsc.ts_3649" -> "ActionFunction_3426" [label=1; weight=1; penwidth=0.3; color = 3]
-	"server.rsc.ts_3649" -> "utils.ts_3605" [label=1; weight=1; penwidth=0.3; color = 3]
-	"server.rsc.ts_3649" -> "history.ts_2656" [label=1; weight=1; penwidth=0.3; color = 3]
-	"server.rsc.ts_3649" -> "fog-of-war.ts_2541" [label=1; weight=1; penwidth=0.3; color = 3]
-	"server.rsc.ts_3649" -> "errors.ts_2621" [label=1; weight=1; penwidth=0.3; color = 3]
-	"server.ts_3758" -> "single-fetch.ts_3808" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486"  [label = "index.ts\n(639.01)"; penwidth = 2; ]; "index.ts_2486" -> central [label=3; weight=3; penwidth=0.5];
+	"server.ts_4341"  [label = "server.ts\n(7642.79)"; penwidth = 5; ]; "server.ts_4341" -> central [label=2; weight=2; penwidth=0.4];
+	"single-fetch.ts_4392"  [label = "single-fetch.ts\n(3235.07)"; penwidth = 5; ]; "single-fetch.ts_4392" -> central [label=2; weight=2; penwidth=0.4];
+	"context.ts_2512"  [label = "context.ts\n(5238.62)"; penwidth = 5; ]; "context.ts_2512" -> central [label=1; weight=1; penwidth=0.4];
+	"data.ts_4287"  [label = "data.ts\n(488.12)"; penwidth = 2; ]; "data.ts_4287" -> central [label=1; weight=1; penwidth=0.4];
+	"dom.ts_2523"  [label = "dom.ts\n(6.13)"; penwidth = 2; ]; "dom.ts_2523" -> central [label=1; weight=1; penwidth=0.4];
+	"entry.ts_2542"  [label = "entry.ts\n(2065.77)"; penwidth = 5; ]; "entry.ts_2542" -> central [label=1; weight=1; penwidth=0.4];
+	"errors.ts_4299"  [label = "errors.ts\n(155.35)"; penwidth = 2; ]; "errors.ts_4299" -> central [label=1; weight=1; penwidth=0.4];
+	"errors.ts_2648"  [label = "errors.ts\n(2.77)"; penwidth = 2; ]; "errors.ts_2648" -> central [label=1; weight=1; penwidth=0.4];
+	"fog-of-war.ts_2568"  [label = "fog-of-war.ts\n(438.93)"; penwidth = 2; ]; "fog-of-war.ts_2568" -> central [label=1; weight=1; penwidth=0.4];
+	"global.ts_2530"  [label = "global.ts\n(536.0)"; penwidth = 2; ]; "global.ts_2530" -> central [label=1; weight=1; penwidth=0.4];
+	"headers.ts_4307"  [label = "headers.ts\n(475.53)"; penwidth = 2; ]; "headers.ts_4307" -> central [label=1; weight=1; penwidth=0.4];
+	"index-react-server.ts_2484"  [label = "index-react-server.ts\n(0.0)"; penwidth = 2; ]; "index-react-server.ts_2484" -> central [label=1; weight=1; penwidth=0.4];
+	"instrumentation.ts_2715"  [label = "instrumentation.ts\n(7633.53)"; penwidth = 5; ]; "instrumentation.ts_2715" -> central [label=1; weight=1; penwidth=0.4];
+	"route-discovery.ts_2611"  [label = "route-discovery.ts\n(339.08)"; penwidth = 2; ]; "route-discovery.ts_2611" -> central [label=1; weight=1; penwidth=0.4];
+	"routeMatching.ts_4323"  [label = "routeMatching.ts\n(0.0)"; penwidth = 2; ]; "routeMatching.ts_4323" -> central [label=1; weight=1; penwidth=0.4];
+	"server.rsc.ts_4232"  [label = "server.rsc.ts\n(1083.13)"; penwidth = 5; ]; "server.rsc.ts_4232" -> central [label=1; weight=1; penwidth=0.4];
+	"RouterState_3902"  [label = "RouterState\n(260.62)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouterState_3902" [label=5; weight=5; penwidth=0.5; color = 5];
+	"DataRouteObject_4006"  [label = "DataRouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteObject_4006" [label=4; weight=4; penwidth=0.5; color = 5];
+	"FetcherStates_3879"  [label = "FetcherStates\n(15.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FetcherStates_3879" [label=3; weight=3; penwidth=0.5; color = 5];
+	"FormMethod_4020"  [label = "FormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FormMethod_4020" [label=3; weight=3; penwidth=0.5; color = 5];
+	"MutationFormMethod_4031"  [label = "MutationFormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "MutationFormMethod_4031" [label=3; weight=3; penwidth=0.5; color = 5];
+	"NavigationStates_3887"  [label = "NavigationStates\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NavigationStates_3887" [label=3; weight=3; penwidth=0.5; color = 5];
+	"RouteData_4045"  [label = "RouteData\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteData_4045" [label=3; weight=3; penwidth=0.5; color = 5];
+	"Action_2654"  [label = "Action\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Action_2654" [label=2; weight=2; penwidth=0.4; color = 5];
+	"BaseNavigateOptions_3866"  [label = "BaseNavigateOptions\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BaseNavigateOptions_3866" [label=2; weight=2; penwidth=0.4; color = 5];
+	"BaseSubmissionOptions_3867"  [label = "BaseSubmissionOptions\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BaseSubmissionOptions_3867" [label=2; weight=2; penwidth=0.4; color = 5];
+	"history.ts_2683"  [label = "history.ts\n(286.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "history.ts_2683" [label=2; weight=2; penwidth=0.4; color = 5];
+	"instrumentation.ts_2715"  [label = "instrumentation.ts\n(7633.53)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.4; color = 5];
+	"matcher.ts_3860"  [label = "matcher.ts\n(193.03)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "matcher.ts_3860" [label=2; weight=2; penwidth=0.4; color = 5];
+	"matches_3970"  [label = "matches\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "matches_3970" [label=2; weight=2; penwidth=0.4; color = 5];
+	"utils.ts_4183"  [label = "utils.ts\n(4956.28)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "utils.ts_4183" [label=2; weight=2; penwidth=0.4; color = 5];
+	"ActionFunction_4001"  [label = "ActionFunction\n(40.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ActionFunction_4001" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ActionFunctionArgs_4002"  [label = "ActionFunctionArgs\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ActionFunctionArgs_4002" [label=1; weight=1; penwidth=0.4; color = 5];
+	"BlockerBlocked_3869"  [label = "BlockerBlocked\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BlockerBlocked_3869" [label=1; weight=1; penwidth=0.4; color = 5];
+	"BlockerProceeding_3871"  [label = "BlockerProceeding\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BlockerProceeding_3871" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ClientInstrumentation_2694"  [label = "ClientInstrumentation\n(146.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ClientInstrumentation_2694" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataResult_4004"  [label = "DataResult\n(37.6)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataResult_4004" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataRouteMatch_4005"  [label = "DataRouteMatch\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteMatch_4005" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataRouteMatcher_3851"  [label = "DataRouteMatcher\n(13.31)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteMatcher_3851" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataStrategyFunction_4007"  [label = "DataStrategyFunction\n(301.37)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyFunction_4007" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataStrategyFunctionArgs_4008"  [label = "DataStrategyFunctionArgs\n(270.47)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyFunctionArgs_4008" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataStrategyInitiator_4009"  [label = "DataStrategyInitiator\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyInitiator_4009" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataStrategyMatch_4010"  [label = "DataStrategyMatch\n(240.9)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyMatch_4010" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataStrategyResult_4012"  [label = "DataStrategyResult\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataStrategyResult_4012" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DataWithResponseInit_4013"  [label = "DataWithResponseInit\n(96.52)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataWithResponseInit_4013" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DiscoveryCancelledError_4014"  [label = "DiscoveryCancelledError\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DiscoveryCancelledError_4014" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ErrorResponseImpl_4016"  [label = "ErrorResponseImpl\n(22.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrorResponseImpl_4016" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ErrorResult_4018"  [label = "ErrorResult\n(42.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ErrorResult_4018" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Fetcher_3878"  [label = "Fetcher\n(101.89)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Fetcher_3878" [label=1; weight=1; penwidth=0.4; color = 5];
+	"FormEncType_4019"  [label = "FormEncType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FormEncType_4019" [label=1; weight=1; penwidth=0.4; color = 5];
+	"HTMLFormMethod_4021"  [label = "HTMLFormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "HTMLFormMethod_4021" [label=1; weight=1; penwidth=0.4; color = 5];
+	"History_2655"  [label = "History\n(34.16)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "History_2655" [label=1; weight=1; penwidth=0.4; color = 5];
+	"InstrumentRouteFunction_2696"  [label = "InstrumentRouteFunction\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentRouteFunction_2696" [label=1; weight=1; penwidth=0.4; color = 5];
+	"InstrumentRouterFunction_2697"  [label = "InstrumentRouterFunction\n(87.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentRouterFunction_2697" [label=1; weight=1; penwidth=0.4; color = 5];
+	"InstrumentationMetaReceiver_2700"  [label = "InstrumentationMetaReceiver\n(9.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentationMetaReceiver_2700" [label=1; weight=1; penwidth=0.4; color = 5];
+	"InstrumentationResultMeta_2701"  [label = "InstrumentationResultMeta\n(92.31)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "InstrumentationResultMeta_2701" [label=1; weight=1; penwidth=0.4; color = 5];
+	"utils.ts_4183" -> "DataRouteObject_4006" [label=5; weight=5; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "utils.ts_4183" [label=4; weight=4; penwidth=0.3; color = 3]
+	"RouterState_3902" -> "RouteData_4045" [label=3; weight=3; penwidth=0.3; color = 3]
+	"dom.ts_2523" -> "FormEncType_4019" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index-react-server.ts_2484" -> "server.rsc.ts_4232" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "server.ts_4341" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "history.ts_2683" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "route-discovery.ts_2611" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "context.ts_2512" [label=3; weight=3; penwidth=0.3; color = 3]
+	"route-discovery.ts_2611" -> "utils.ts_4183" [label=3; weight=3; penwidth=0.3; color = 3]
+	"server.ts_4341" -> "utils.ts_4183" [label=3; weight=3; penwidth=0.3; color = 3]
+	"Fetcher_3878" -> "FetcherStates_3879" [label=2; weight=2; penwidth=0.3; color = 3]
+	"NavigationStates_3887" -> "DataRouteMatch_4005" [label=2; weight=2; penwidth=0.3; color = 3]
+	"NavigationStates_3887" -> "Action_2654" [label=2; weight=2; penwidth=0.3; color = 3]
+	"context.ts_2512" -> "Action_2654" [label=2; weight=2; penwidth=0.3; color = 3]
+	"dom.ts_2523" -> "HTMLFormMethod_4021" [label=2; weight=2; penwidth=0.3; color = 3]
+	"dom.ts_2523" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"errors.ts_2648" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"history.ts_2683" -> "History_2655" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index-react-server.ts_2484" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "server.rsc.ts_4232" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ErrorResponseImpl_4016" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataWithResponseInit_4013" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataStrategyInitiator_4009" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "Action_2654" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "entry.ts_2542" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "dom.ts_2523" [label=2; weight=2; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"matcher.ts_3860" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"route-discovery.ts_2611" -> "DiscoveryCancelledError_4014" [label=2; weight=2; penwidth=0.3; color = 3]
+	"server.ts_4341" -> "routeMatching.ts_4323" [label=2; weight=2; penwidth=0.3; color = 3]
+	"server.ts_4341" -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.3; color = 3]
+	"single-fetch.ts_4392" -> "utils.ts_4183" [label=2; weight=2; penwidth=0.3; color = 3]
+	"utils.ts_4183" -> "Action_2654" [label=2; weight=2; penwidth=0.3; color = 3]
+	"utils.ts_4183" -> "history.ts_2683" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ActionFunction_4001" -> "ActionFunctionArgs_4002" [label=1; weight=1; penwidth=0.3; color = 3]
+	"BaseSubmissionOptions_3867" -> "HTMLFormMethod_4021" [label=1; weight=1; penwidth=0.3; color = 3]
+	"BaseSubmissionOptions_3867" -> "FormEncType_4019" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ClientInstrumentation_2694" -> "InstrumentRouterFunction_2697" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ClientInstrumentation_2694" -> "InstrumentRouteFunction_2696" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataResult_4004" -> "ErrorResult_4018" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataRouteMatcher_3851" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataRouteMatcher_3851" -> "DataRouteMatch_4005" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyFunction_4007" -> "DataStrategyResult_4012" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyFunction_4007" -> "DataStrategyFunctionArgs_4008" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyFunctionArgs_4008" -> "DataStrategyResult_4012" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyFunctionArgs_4008" -> "DataStrategyMatch_4010" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyFunctionArgs_4008" -> "DataStrategyInitiator_4009" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyFunctionArgs_4008" -> "DataStrategyFunction_4007" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyFunctionArgs_4008" -> "Action_2654" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyMatch_4010" -> "DataStrategyResult_4012" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataStrategyMatch_4010" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"History_2655" -> "Action_2654" [label=1; weight=1; penwidth=0.3; color = 3]
+	"InstrumentationMetaReceiver_2700" -> "InstrumentationResultMeta_2701" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RouterState_3902" -> "DataRouteMatch_4005" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RouterState_3902" -> "Fetcher_3878" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RouterState_3902" -> "Action_2654" [label=1; weight=1; penwidth=0.3; color = 3]
+	"context.ts_2512" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"context.ts_2512" -> "History_2655" [label=1; weight=1; penwidth=0.3; color = 3]
+	"context.ts_2512" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
+	"data.ts_4287" -> "ActionFunctionArgs_4002" [label=1; weight=1; penwidth=0.3; color = 3]
+	"data.ts_4287" -> "ActionFunction_4001" [label=1; weight=1; penwidth=0.3; color = 3]
+	"data.ts_4287" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"dom.ts_2523" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "route-discovery.ts_2611" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_4299" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_2648" -> "ErrorResponseImpl_4016" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_2648" -> "DataWithResponseInit_4013" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
+	"global.ts_2530" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
+	"headers.ts_4307" -> "DataRouteMatch_4005" [label=1; weight=1; penwidth=0.3; color = 3]
+	"headers.ts_4307" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"history.ts_2683" -> "Action_2654" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "HTMLFormMethod_4021" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "FormMethod_4020" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "FormEncType_4019" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataStrategyResult_4012" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataStrategyMatch_4010" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataStrategyFunctionArgs_4008" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataStrategyFunction_4007" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataRouteMatch_4005" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ActionFunctionArgs_4002" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ActionFunction_4001" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "RouterState_3902" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "NavigationStates_3887" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "Fetcher_3878" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "InstrumentRouterFunction_2697" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "InstrumentRouteFunction_2696" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ClientInstrumentation_2694" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "instrumentation.ts_2715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "fog-of-war.ts_2568" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "server.ts_4341" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "HTMLFormMethod_4021" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "FormEncType_4019" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "ActionFunctionArgs_4002" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "InstrumentationResultMeta_2701" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "InstrumentationMetaReceiver_2700" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
+	"matcher.ts_3860" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"matcher.ts_3860" -> "DataRouteMatch_4005" [label=1; weight=1; penwidth=0.3; color = 3]
+	"route-discovery.ts_2611" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
+	"route-discovery.ts_2611" -> "fog-of-war.ts_2568" [label=1; weight=1; penwidth=0.3; color = 3]
+	"route-discovery.ts_2611" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routeMatching.ts_4323" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"server.rsc.ts_4232" -> "headers.ts_4307" [label=1; weight=1; penwidth=0.3; color = 3]
+	"server.rsc.ts_4232" -> "errors.ts_4299" [label=1; weight=1; penwidth=0.3; color = 3]
+	"server.rsc.ts_4232" -> "ActionFunction_4001" [label=1; weight=1; penwidth=0.3; color = 3]
+	"server.rsc.ts_4232" -> "utils.ts_4183" [label=1; weight=1; penwidth=0.3; color = 3]
+	"server.rsc.ts_4232" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
+	"server.rsc.ts_4232" -> "fog-of-war.ts_2568" [label=1; weight=1; penwidth=0.3; color = 3]
+	"server.rsc.ts_4232" -> "errors.ts_2648" [label=1; weight=1; penwidth=0.3; color = 3]
 }

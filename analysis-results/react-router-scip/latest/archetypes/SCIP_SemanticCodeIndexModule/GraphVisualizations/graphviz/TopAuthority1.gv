@@ -14,27 +14,27 @@ strict digraph TopAuthority1 {
 
 	graph   [label="Top Rank #1 SCIP SemanticCodeIndexModule Authority\npackages/react-router-dev/vite\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #1\nvite"];
-	"rsc_1557"  [label = "rsc\n(3.56%)"; penwidth = 2; ]; "rsc_1557" -> central [label=115; weight=115; penwidth=1.3];
-	"cli_1551"  [label = "cli\n(12.06%)"; penwidth = 2; ]; "cli_1551" -> central [label=31; weight=31; penwidth=0.6];
-	"config_1553"  [shape = "circle"; height=2; label = "config\n(53.44%)"; penwidth = 2; ]; "config_1553" -> central [label=14; weight=14; penwidth=0.5];
-	"typegen_1554"  [label = "typegen\n(3.6%)"; penwidth = 2; ]; "typegen_1554" -> central [label=7; weight=7; penwidth=0.5];
-	"react-router-dev_1552"  [label = "react-router-dev\n(32.33%)"; penwidth = 5; ]; "react-router-dev_1552" -> central [label=3; weight=3; penwidth=0.4];
-	"config_1553"  [shape = "circle"; height=2; label = "config\n(53.44%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "config_1553" [label=234; weight=234; penwidth=2.2; color = 5];
-	"react-router-dev_1552"  [label = "react-router-dev\n(32.33%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router-dev_1552" [label=170; weight=170; penwidth=1.7; color = 5];
-	"plugins_1556"  [label = "plugins\n(3.48%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "plugins_1556" [label=30; weight=30; penwidth=0.6; color = 5];
-	"typegen_1554"  [label = "typegen\n(3.6%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "typegen_1554" [label=10; weight=10; penwidth=0.5; color = 5];
-	"rsc_1557" -> "config_1553" [label=68; weight=68; penwidth=0.3; color = 3]
-	"typegen_1554" -> "config_1553" [label=50; weight=50; penwidth=0.3; color = 3]
-	"cli_1551" -> "config_1553" [label=16; weight=16; penwidth=0.3; color = 3]
-	"react-router-dev_1552" -> "config_1553" [label=16; weight=16; penwidth=0.3; color = 3]
-	"rsc_1557" -> "plugins_1556" [label=16; weight=16; penwidth=0.3; color = 3]
-	"cli_1551" -> "typegen_1554" [label=11; weight=11; penwidth=0.3; color = 3]
-	"rsc_1557" -> "typegen_1554" [label=10; weight=10; penwidth=0.3; color = 3]
-	"cli_1551" -> "react-router-dev_1552" [label=7; weight=7; penwidth=0.3; color = 3]
-	"rsc_1557" -> "react-router-dev_1552" [label=6; weight=6; penwidth=0.3; color = 3]
-	"react-router-dev_1552" -> "cli_1551" [label=4; weight=4; penwidth=0.3; color = 3]
-	"config_1553" -> "cli_1551" [label=3; weight=3; penwidth=0.3; color = 3]
-	"config_1553" -> "react-router-dev_1552" [label=3; weight=3; penwidth=0.3; color = 3]
-	"plugins_1556" -> "react-router-dev_1552" [label=3; weight=3; penwidth=0.3; color = 3]
-	"react-router-dev_1552" -> "rsc_1557" [label=3; weight=3; penwidth=0.3; color = 3]
+	"rsc_1571"  [label = "rsc\n(3.56%)"; penwidth = 2; ]; "rsc_1571" -> central [label=115; weight=115; penwidth=1.3];
+	"cli_1565"  [label = "cli\n(12.08%)"; penwidth = 2; ]; "cli_1565" -> central [label=31; weight=31; penwidth=0.6];
+	"config_1567"  [shape = "circle"; height=2; label = "config\n(53.61%)"; penwidth = 2; ]; "config_1567" -> central [label=14; weight=14; penwidth=0.5];
+	"typegen_1568"  [label = "typegen\n(3.61%)"; penwidth = 2; ]; "typegen_1568" -> central [label=7; weight=7; penwidth=0.5];
+	"react-router-dev_1566"  [label = "react-router-dev\n(32.3%)"; penwidth = 5; ]; "react-router-dev_1566" -> central [label=3; weight=3; penwidth=0.4];
+	"config_1567"  [shape = "circle"; height=2; label = "config\n(53.61%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "config_1567" [label=234; weight=234; penwidth=2.2; color = 5];
+	"react-router-dev_1566"  [label = "react-router-dev\n(32.3%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router-dev_1566" [label=169; weight=169; penwidth=1.7; color = 5];
+	"plugins_1570"  [label = "plugins\n(3.49%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "plugins_1570" [label=30; weight=30; penwidth=0.6; color = 5];
+	"typegen_1568"  [label = "typegen\n(3.61%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "typegen_1568" [label=10; weight=10; penwidth=0.5; color = 5];
+	"rsc_1571" -> "config_1567" [label=71; weight=71; penwidth=0.3; color = 3]
+	"typegen_1568" -> "config_1567" [label=50; weight=50; penwidth=0.3; color = 3]
+	"cli_1565" -> "config_1567" [label=16; weight=16; penwidth=0.3; color = 3]
+	"react-router-dev_1566" -> "config_1567" [label=16; weight=16; penwidth=0.3; color = 3]
+	"rsc_1571" -> "plugins_1570" [label=16; weight=16; penwidth=0.3; color = 3]
+	"cli_1565" -> "typegen_1568" [label=11; weight=11; penwidth=0.3; color = 3]
+	"rsc_1571" -> "typegen_1568" [label=10; weight=10; penwidth=0.3; color = 3]
+	"cli_1565" -> "react-router-dev_1566" [label=7; weight=7; penwidth=0.3; color = 3]
+	"rsc_1571" -> "react-router-dev_1566" [label=5; weight=5; penwidth=0.3; color = 3]
+	"react-router-dev_1566" -> "cli_1565" [label=4; weight=4; penwidth=0.3; color = 3]
+	"config_1567" -> "cli_1565" [label=3; weight=3; penwidth=0.3; color = 3]
+	"config_1567" -> "react-router-dev_1566" [label=3; weight=3; penwidth=0.3; color = 3]
+	"plugins_1570" -> "react-router-dev_1566" [label=3; weight=3; penwidth=0.3; color = 3]
+	"react-router-dev_1566" -> "rsc_1571" [label=3; weight=3; penwidth=0.3; color = 3]
 }

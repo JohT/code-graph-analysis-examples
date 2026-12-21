@@ -14,9 +14,9 @@ digraph MinimumFeedbackArcSet_Cycle_group_react-router-dev_SCC_11_Rank_nr2 {
     "packages/react-router-dev/vite/rsc" [label="rsc"; tooltip="packages/react-router-dev/vite/rsc"; fillcolor="#B3E5FC"; color="#0277BD"; penwidth=1.5];
 
     "packages/react-router-dev/vite" -> "packages/react-router-dev/config" [color="#B0BEC5"; penwidth=0.7; label="234"];
-    "packages/react-router-dev/vite" -> "packages/react-router-dev" [color="#B0BEC5"; penwidth=0.7; label="170"];
+    "packages/react-router-dev/vite" -> "packages/react-router-dev" [color="#B0BEC5"; penwidth=0.7; label="169"];
     "packages/react-router-dev/vite/rsc" -> "packages/react-router-dev/vite" [color="#B0BEC5"; penwidth=0.7; label="115"];
-    "packages/react-router-dev/vite/rsc" -> "packages/react-router-dev/config" [color="#B0BEC5"; penwidth=0.7; label="68"];
+    "packages/react-router-dev/vite/rsc" -> "packages/react-router-dev/config" [color="#B0BEC5"; penwidth=0.7; label="71"];
     "packages/react-router-dev/typegen" -> "packages/react-router-dev/config" [color="#B0BEC5"; penwidth=0.7; label="50"];
     "packages/react-router-dev/cli" -> "packages/react-router-dev/vite" [color="#B0BEC5"; penwidth=0.7; label="31"];
     "packages/react-router-dev/vite" -> "packages/react-router-dev/vite/plugins" [color="#B0BEC5"; penwidth=0.7; label="30"];
@@ -27,7 +27,7 @@ digraph MinimumFeedbackArcSet_Cycle_group_react-router-dev_SCC_11_Rank_nr2 {
     "packages/react-router-dev/vite" -> "packages/react-router-dev/typegen" [color="#B0BEC5"; penwidth=0.7; label="10"];
     "packages/react-router-dev/vite/rsc" -> "packages/react-router-dev/typegen" [color="#B0BEC5"; penwidth=0.7; label="10"];
     "packages/react-router-dev/cli" -> "packages/react-router-dev" [color="#B0BEC5"; penwidth=0.7; label="7"];
-    "packages/react-router-dev/vite/rsc" -> "packages/react-router-dev" [color="#B0BEC5"; penwidth=0.7; label="6"];
+    "packages/react-router-dev/vite/rsc" -> "packages/react-router-dev" [color="#B0BEC5"; penwidth=0.7; label="5"];
     "packages/react-router-dev/vite/plugins" -> "packages/react-router-dev" [color="#B0BEC5"; penwidth=0.7; label="3"];
 
     "packages/react-router-dev" -> "packages/react-router-dev/cli" [style=dashed; color="#E91E63"; penwidth=2.5; label="4 refs\n(3 symbols)"];
