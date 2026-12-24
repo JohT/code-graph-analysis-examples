@@ -16,7 +16,7 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Analyzed Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- |
-| 1200 | 12 | 10 | 0 |
+| 1201 | 12 | 10 | 0 |
 
 ### 1.2 Overview of Analyzed Structures
 
@@ -29,7 +29,7 @@ The goal is to identify code that plays a distinctive structural role — such a
 | SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexTypeAlias,_SemanticCodeIndexTypeAlias | 32 | 1 | 0 | 0 |
 | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 697 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexMethod,SemanticCodeIndexInternalExecutable | 98 | 0 | 3 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 48 | 0 | 1 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 49 | 0 | 1 | 0 |
 | SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexFile | 43 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalFile | 43 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexEnumMember | 42 | 0 | 0 | 0 |
@@ -60,7 +60,7 @@ The goal is to identify code that plays a distinctive structural role — such a
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
 | Authority | 10 | 10 | Command, Metric, MetricSelection |
-| Bottleneck | 10 | 10 | crate, run, benchmark |
+| Bottleneck | 10 | 10 | hyperfine, run, benchmark |
 
 #### Graph Visualizations
 

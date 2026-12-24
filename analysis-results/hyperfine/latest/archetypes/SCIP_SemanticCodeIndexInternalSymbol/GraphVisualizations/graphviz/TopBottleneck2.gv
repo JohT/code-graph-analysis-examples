@@ -14,50 +14,50 @@ strict digraph TopBottleneck2 {
 
 	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bottleneck\nrun\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #2\nrun"];
-	"crate_219"  [label = "crate\n(9180.53)"; penwidth = 5; ]; "crate_219" -> central [label=1; weight=1; penwidth=0.5];
-	"shell_syntax_375"  [label = "shell_syntax\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "shell_syntax_375" [label=2; weight=2; penwidth=0.6; color = 5];
-	"Commands_104"  [label = "Commands\n(26.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Commands_104" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ExecutorKind_274"  [label = "ExecutorKind\n(49.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind_274" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ExecutorKind#Raw_276"  [label = "ExecutorKind#Raw\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind#Raw_276" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ExportManager_196"  [label = "ExportManager\n(50.66)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExportManager_196" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Options_278"  [label = "Options\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Options_278" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Scheduler_86"  [label = "Scheduler\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Scheduler_86" [label=1; weight=1; penwidth=0.5; color = 5];
-	"executor_kind_292"  [label = "executor_kind\n(0.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "executor_kind_292" [label=1; weight=1; penwidth=0.5; color = 5];
-	"first_unquoted_operator_374"  [label = "first_unquoted_operator\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "first_unquoted_operator_374" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Command<'a>]get_command_line()_109"  [label = "impl#[Command<'a>]get_command_line()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Command<'a>]get_command_line()_109" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Commands<'a>]from_cli_arguments()_120"  [label = "impl#[Commands<'a>]from_cli_arguments()\n(617.84)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Commands<'a>]from_cli_arguments()_120" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Commands<'a>]iter()_122"  [label = "impl#[Commands<'a>]iter()\n(0.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Commands<'a>]iter()_122" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[ExportManager]from_cli_arguments()_202"  [label = "impl#[ExportManager]from_cli_arguments()\n(78.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[ExportManager]from_cli_arguments()_202" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Options]from_cli_arguments()_298"  [label = "impl#[Options]from_cli_arguments()\n(1740.84)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Options]from_cli_arguments()_298" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Options]validate_against_command_list()_299"  [label = "impl#[Options]validate_against_command_list()\n(209.1)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Options]validate_against_command_list()_299" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Scheduler<'a>]final_export()_91"  [label = "impl#[Scheduler<'a>]final_export()\n(78.84)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Scheduler<'a>]final_export()_91" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Scheduler<'a>]new()_92"  [label = "impl#[Scheduler<'a>]new()\n(122.48)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Scheduler<'a>]new()_92" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Scheduler<'a>]run_benchmarks()_93"  [label = "impl#[Scheduler<'a>]run_benchmarks()\n(3263.83)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "impl#[Scheduler<'a>]run_benchmarks()_93" [label=1; weight=1; penwidth=0.5; color = 5];
-	"metrics_304"  [label = "metrics\n(6.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "metrics_304" [label=1; weight=1; penwidth=0.5; color = 5];
-	"starts_with_assignment_377"  [label = "starts_with_assignment\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "starts_with_assignment_377" [label=1; weight=1; penwidth=0.5; color = 5];
-	"shell_syntax_375" -> "starts_with_assignment_377" [label=19; weight=19; penwidth=0.3; color = 3]
-	"shell_syntax_375" -> "first_unquoted_operator_374" [label=12; weight=12; penwidth=0.3; color = 3]
-	"impl#[Options]from_cli_arguments()_298" -> "ExecutorKind_274" [label=10; weight=10; penwidth=0.3; color = 3]
-	"impl#[Options]from_cli_arguments()_298" -> "metrics_304" [label=3; weight=3; penwidth=0.3; color = 3]
-	"impl#[Scheduler<'a>]run_benchmarks()_93" -> "ExecutorKind_274" [label=3; weight=3; penwidth=0.3; color = 3]
-	"impl#[Options]from_cli_arguments()_298" -> "executor_kind_292" [label=2; weight=2; penwidth=0.3; color = 3]
-	"impl#[Options]from_cli_arguments()_298" -> "ExecutorKind#Raw_276" [label=2; weight=2; penwidth=0.3; color = 3]
-	"impl#[Options]validate_against_command_list()_299" -> "executor_kind_292" [label=2; weight=2; penwidth=0.3; color = 3]
-	"impl#[Options]validate_against_command_list()_299" -> "ExecutorKind_274" [label=2; weight=2; penwidth=0.3; color = 3]
-	"crate_219" -> "shell_syntax_375" [label=1; weight=1; penwidth=0.3; color = 3]
-	"crate_219" -> "Options_278" [label=1; weight=1; penwidth=0.3; color = 3]
-	"crate_219" -> "ExecutorKind_274" [label=1; weight=1; penwidth=0.3; color = 3]
-	"crate_219" -> "ExportManager_196" [label=1; weight=1; penwidth=0.3; color = 3]
-	"crate_219" -> "Commands_104" [label=1; weight=1; penwidth=0.3; color = 3]
-	"crate_219" -> "Scheduler_86" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_kind_292" -> "ExecutorKind_274" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Commands<'a>]from_cli_arguments()_120" -> "Commands_104" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Options]validate_against_command_list()_299" -> "metrics_304" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Options]validate_against_command_list()_299" -> "Commands_104" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Scheduler<'a>]new()_92" -> "Options_278" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Scheduler<'a>]new()_92" -> "ExportManager_196" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Scheduler<'a>]new()_92" -> "Commands_104" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Scheduler<'a>]run_benchmarks()_93" -> "executor_kind_292" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Scheduler<'a>]run_benchmarks()_93" -> "ExecutorKind#Raw_276" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Scheduler<'a>]run_benchmarks()_93" -> "impl#[Commands<'a>]iter()_122" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766"  [label = "hyperfine\n(9180.53)"; penwidth = 5; ]; "hyperfine_766" -> central [label=1; weight=1; penwidth=0.5];
+	"shell_syntax_922"  [label = "shell_syntax\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "shell_syntax_922" [label=2; weight=2; penwidth=0.6; color = 5];
+	"Commands_651"  [label = "Commands\n(26.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Commands_651" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ExecutorKind_821"  [label = "ExecutorKind\n(49.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ExecutorKind#Raw_823"  [label = "ExecutorKind#Raw\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind#Raw_823" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ExportManager_743"  [label = "ExportManager\n(50.66)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExportManager_743" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Options_825"  [label = "Options\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Options_825" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Scheduler_633"  [label = "Scheduler\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Scheduler_633" [label=1; weight=1; penwidth=0.5; color = 5];
+	"executor_kind_839"  [label = "executor_kind\n(0.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "executor_kind_839" [label=1; weight=1; penwidth=0.5; color = 5];
+	"first_unquoted_operator_921"  [label = "first_unquoted_operator\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "first_unquoted_operator_921" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Command<'a>]get_command_line()_656"  [label = "impl#[Command<'a>]get_command_line()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Command<'a>]get_command_line()_656" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Commands<'a>]from_cli_arguments()_667"  [label = "impl#[Commands<'a>]from_cli_arguments()\n(617.84)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Commands<'a>]from_cli_arguments()_667" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Commands<'a>]iter()_669"  [label = "impl#[Commands<'a>]iter()\n(0.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Commands<'a>]iter()_669" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[ExportManager]from_cli_arguments()_749"  [label = "impl#[ExportManager]from_cli_arguments()\n(78.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[ExportManager]from_cli_arguments()_749" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Options]from_cli_arguments()_845"  [label = "impl#[Options]from_cli_arguments()\n(1740.84)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Options]from_cli_arguments()_845" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Options]validate_against_command_list()_846"  [label = "impl#[Options]validate_against_command_list()\n(209.1)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Options]validate_against_command_list()_846" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Scheduler<'a>]final_export()_638"  [label = "impl#[Scheduler<'a>]final_export()\n(78.84)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Scheduler<'a>]final_export()_638" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Scheduler<'a>]new()_639"  [label = "impl#[Scheduler<'a>]new()\n(122.48)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Scheduler<'a>]new()_639" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Scheduler<'a>]run_benchmarks()_640"  [label = "impl#[Scheduler<'a>]run_benchmarks()\n(3263.83)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "impl#[Scheduler<'a>]run_benchmarks()_640" [label=1; weight=1; penwidth=0.5; color = 5];
+	"metrics_851"  [label = "metrics\n(6.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "metrics_851" [label=1; weight=1; penwidth=0.5; color = 5];
+	"starts_with_assignment_924"  [label = "starts_with_assignment\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "starts_with_assignment_924" [label=1; weight=1; penwidth=0.5; color = 5];
+	"shell_syntax_922" -> "starts_with_assignment_924" [label=19; weight=19; penwidth=0.3; color = 3]
+	"shell_syntax_922" -> "first_unquoted_operator_921" [label=12; weight=12; penwidth=0.3; color = 3]
+	"impl#[Options]from_cli_arguments()_845" -> "ExecutorKind_821" [label=10; weight=10; penwidth=0.3; color = 3]
+	"impl#[Options]from_cli_arguments()_845" -> "metrics_851" [label=3; weight=3; penwidth=0.3; color = 3]
+	"impl#[Scheduler<'a>]run_benchmarks()_640" -> "ExecutorKind_821" [label=3; weight=3; penwidth=0.3; color = 3]
+	"impl#[Options]from_cli_arguments()_845" -> "executor_kind_839" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Options]from_cli_arguments()_845" -> "ExecutorKind#Raw_823" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Options]validate_against_command_list()_846" -> "executor_kind_839" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Options]validate_against_command_list()_846" -> "ExecutorKind_821" [label=2; weight=2; penwidth=0.3; color = 3]
+	"executor_kind_839" -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "shell_syntax_922" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "Options_825" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "ExportManager_743" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "Commands_651" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "Scheduler_633" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]from_cli_arguments()_667" -> "Commands_651" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Options]validate_against_command_list()_846" -> "metrics_851" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Options]validate_against_command_list()_846" -> "Commands_651" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Scheduler<'a>]new()_639" -> "Options_825" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Scheduler<'a>]new()_639" -> "ExportManager_743" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Scheduler<'a>]new()_639" -> "Commands_651" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Scheduler<'a>]run_benchmarks()_640" -> "executor_kind_839" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Scheduler<'a>]run_benchmarks()_640" -> "ExecutorKind#Raw_823" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Scheduler<'a>]run_benchmarks()_640" -> "impl#[Commands<'a>]iter()_669" [label=1; weight=1; penwidth=0.3; color = 3]
 }

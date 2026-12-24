@@ -1,7 +1,7 @@
 ---
 title: "Node Embeddings Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -40,7 +40,7 @@ Shows which embedding properties exist and on how many nodes per label.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | 104 | 104 | 104 | 104 | 64 | 128 | 64 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | 89 | 89 | 89 | 89 | 64 | 128 | 64 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | 48 | 48 | 48 | 48 | 64 | 128 | 64 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | 49 | 49 | 49 | 49 | 64 | 128 | 64 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnumMember"] | 42 | 42 | 42 | 42 | 64 | 128 | 64 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | 30 | 30 | 30 | 30 | 64 | 128 | 64 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | 13 | 13 | 13 | 13 | 64 | 128 | 64 |
@@ -58,15 +58,15 @@ Useful to verify that the embedding pipeline ran end-to-end and that the propert
 
 | nodeLabels | nodeName | embeddingDimensions | communityLeidenId | pageRankScore |
 | --- | --- | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Command | 64 | 0 | 1.6122522972945696 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | crate | 64 | 2 | 1.3214531893803214 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Command | 64 | 1 | 1.6122522972945696 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | hyperfine | 64 | 3 | 1.3214531893803214 |
 | ["SCIP","SemanticCodeIndexModule"] | src | 32 | 0 | 1.3021275000256278 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Metric | 64 | 3 | 1.259041185828191 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Measurement | 64 | 1 | 1.1610241304497981 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Alignment | 64 | 8 | 1.1471162264786687 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | MetricSelection | 64 | 3 | 1.1406284007648202 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Unit | 64 | 7 | 1.080263891594503 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | ParameterValue | 64 | 0 | 1.0356342696198786 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Metric | 64 | 4 | 1.259041185828191 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Measurement | 64 | 2 | 1.1610241304497981 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Alignment | 64 | 9 | 1.1471162264786687 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | MetricSelection | 64 | 4 | 1.1406284007648202 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Unit | 64 | 8 | 1.080263891594503 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | ParameterValue | 64 | 1 | 1.0356342696198786 |
 | ["SCIP","SemanticCodeIndexModule"] | src/benchmark | 32 | 0 | 0.9780282625205661 |
 
 ---

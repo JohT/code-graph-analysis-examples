@@ -14,66 +14,66 @@ strict digraph TopAuthority3 {
 
 	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Authority\nMetricSelection\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #3\nMetricSelection"];
-	"impl#[Options]from_cli_arguments()_298"  [label = "impl#[Options]from_cli_arguments()\n(1.03%)"; penwidth = 2; ]; "impl#[Options]from_cli_arguments()_298" -> central [label=3; weight=3; penwidth=0.7];
-	"tests_265"  [label = "tests\n(0.0%)"; penwidth = 5; ]; "tests_265" -> central [label=3; weight=3; penwidth=0.7];
-	"get_output_211"  [label = "get_output\n(1.28%)"; penwidth = 2; ]; "get_output_211" -> central [label=2; weight=2; penwidth=0.6];
-	"metric_257"  [label = "metric\n(13.39%)"; penwidth = 2; ]; "metric_257" -> central [label=2; weight=2; penwidth=0.6];
-	"test_csv_166"  [label = "test_csv\n(0.0%)"; penwidth = 5; ]; "test_csv_166" -> central [label=2; weight=2; penwidth=0.6];
-	"ExportManager_196"  [label = "ExportManager\n(19.17%)"; penwidth = 5; ]; "ExportManager_196" -> central [label=1; weight=1; penwidth=0.5];
-	"Exporter#serialize()_199"  [label = "Exporter#serialize()\n(4.13%)"; penwidth = 2; ]; "Exporter#serialize()_199" -> central [label=1; weight=1; penwidth=0.5];
-	"MarkupExporter#table_results()_192"  [label = "MarkupExporter#table_results()\n(0.73%)"; penwidth = 2; ]; "MarkupExporter#table_results()_192" -> central [label=1; weight=1; penwidth=0.5];
-	"Warnings#InitialRunOutlier_335"  [label = "Warnings#InitialRunOutlier\n(0.94%)"; penwidth = 2; ]; "Warnings#InitialRunOutlier_335" -> central [label=1; weight=1; penwidth=0.5];
-	"cpu_time_statistics_use_per_run_totals_238"  [label = "cpu_time_statistics_use_per_run_totals\n(0.0%)"; penwidth = 5; ]; "cpu_time_statistics_use_per_run_totals_238" -> central [label=1; weight=1; penwidth=0.5];
-	"csv_162"  [label = "csv\n(1.69%)"; penwidth = 2; ]; "csv_162" -> central [label=1; weight=1; penwidth=0.5];
-	"export_200"  [label = "export\n(18.5%)"; penwidth = 2; ]; "export_200" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[CsvExporter][Exporter]serialize()_165"  [label = "impl#[CsvExporter][Exporter]serialize()\n(0.19%)"; penwidth = 2; ]; "impl#[CsvExporter][Exporter]serialize()_165" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[ExportManager]from_cli_arguments()_202"  [label = "impl#[ExportManager]from_cli_arguments()\n(1.03%)"; penwidth = 2; ]; "impl#[ExportManager]from_cli_arguments()_202" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[JsonExporter][Exporter]serialize()_169"  [label = "impl#[JsonExporter][Exporter]serialize()\n(0.0%)"; penwidth = 5; ]; "impl#[JsonExporter][Exporter]serialize()_169" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Options][Default]default()_297"  [label = "impl#[Options][Default]default()\n(0.08%)"; penwidth = 2; ]; "impl#[Options][Default]default()_297" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[T][Exporter]serialize()_193"  [label = "impl#[T][Exporter]serialize()\n(0.0%)"; penwidth = 5; ]; "impl#[T][Exporter]serialize()_193" -> central [label=1; weight=1; penwidth=0.5];
-	"json_171"  [shape = "circle"; height=2; label = "json\n(51.24%)"; penwidth = 5; ]; "json_171" -> central [label=1; weight=1; penwidth=0.5];
-	"markup_194"  [label = "markup\n(6.91%)"; penwidth = 2; ]; "markup_194" -> central [label=1; weight=1; penwidth=0.5];
-	"metrics_304"  [label = "metrics\n(3.53%)"; penwidth = 2; ]; "metrics_304" -> central [label=1; weight=1; penwidth=0.5];
-	"options_307"  [label = "options\n(10.61%)"; penwidth = 2; ]; "options_307" -> central [label=1; weight=1; penwidth=0.5];
-	"print_329"  [label = "print\n(0.07%)"; penwidth = 2; ]; "print_329" -> central [label=1; weight=1; penwidth=0.5];
-	"report_330"  [label = "report\n(3.49%)"; penwidth = 2; ]; "report_330" -> central [label=1; weight=1; penwidth=0.5];
-	"tests_216"  [label = "tests\n(0.84%)"; penwidth = 2; ]; "tests_216" -> central [label=1; weight=1; penwidth=0.5];
-	"warnings_340"  [label = "warnings\n(3.43%)"; penwidth = 2; ]; "warnings_340" -> central [label=1; weight=1; penwidth=0.5];
-	"Metric_223"  [shape = "circle"; height=2; label = "Metric\n(75.84%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Metric_223" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Unit_234"  [shape = "circle"; height=2; label = "Unit\n(63.62%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Unit_234" [label=1; weight=1; penwidth=0.5; color = 5];
-	"metric_257" -> "Unit_234" [label=30; weight=30; penwidth=0.3; color = 3]
-	"tests_265" -> "Metric_223" [label=8; weight=8; penwidth=0.3; color = 3]
-	"impl#[Options]from_cli_arguments()_298" -> "Metric_223" [label=5; weight=5; penwidth=0.3; color = 3]
-	"tests_216" -> "export_200" [label=4; weight=4; penwidth=0.3; color = 3]
-	"impl#[Options]from_cli_arguments()_298" -> "metrics_304" [label=3; weight=3; penwidth=0.3; color = 3]
-	"export_200" -> "json_171" [label=2; weight=2; penwidth=0.3; color = 3]
-	"export_200" -> "csv_162" [label=2; weight=2; penwidth=0.3; color = 3]
-	"test_csv_166" -> "impl#[CsvExporter][Exporter]serialize()_165" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MarkupExporter#table_results()_192" -> "Unit_234" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_162" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_162" -> "export_200" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_200" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_200" -> "tests_216" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_200" -> "markup_194" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_200" -> "ExportManager_196" [label=1; weight=1; penwidth=0.3; color = 3]
-	"get_output_211" -> "Unit_234" [label=1; weight=1; penwidth=0.3; color = 3]
-	"get_output_211" -> "Exporter#serialize()_199" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[JsonExporter][Exporter]serialize()_169" -> "Metric_223" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Options][Default]default()_297" -> "metrics_304" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Options]from_cli_arguments()_298" -> "impl#[Options][Default]default()_297" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[T][Exporter]serialize()_193" -> "MarkupExporter#table_results()_192" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_171" -> "Metric_223" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_171" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_171" -> "export_200" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_194" -> "Unit_234" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_194" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_194" -> "export_200" [label=1; weight=1; penwidth=0.3; color = 3]
-	"options_307" -> "Metric_223" [label=1; weight=1; penwidth=0.3; color = 3]
-	"options_307" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_330" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_265" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_216" -> "Unit_234" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_216" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
-	"warnings_340" -> "Metric_223" [label=1; weight=1; penwidth=0.3; color = 3]
-	"warnings_340" -> "metric_257" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Options]from_cli_arguments()_845"  [label = "impl#[Options]from_cli_arguments()\n(1.03%)"; penwidth = 2; ]; "impl#[Options]from_cli_arguments()_845" -> central [label=3; weight=3; penwidth=0.7];
+	"tests_812"  [label = "tests\n(0.0%)"; penwidth = 5; ]; "tests_812" -> central [label=3; weight=3; penwidth=0.7];
+	"get_output_758"  [label = "get_output\n(1.28%)"; penwidth = 2; ]; "get_output_758" -> central [label=2; weight=2; penwidth=0.6];
+	"metric_804"  [label = "metric\n(13.39%)"; penwidth = 2; ]; "metric_804" -> central [label=2; weight=2; penwidth=0.6];
+	"test_csv_713"  [label = "test_csv\n(0.0%)"; penwidth = 5; ]; "test_csv_713" -> central [label=2; weight=2; penwidth=0.6];
+	"ExportManager_743"  [label = "ExportManager\n(19.17%)"; penwidth = 5; ]; "ExportManager_743" -> central [label=1; weight=1; penwidth=0.5];
+	"Exporter#serialize()_746"  [label = "Exporter#serialize()\n(4.13%)"; penwidth = 2; ]; "Exporter#serialize()_746" -> central [label=1; weight=1; penwidth=0.5];
+	"MarkupExporter#table_results()_739"  [label = "MarkupExporter#table_results()\n(0.73%)"; penwidth = 2; ]; "MarkupExporter#table_results()_739" -> central [label=1; weight=1; penwidth=0.5];
+	"Warnings#InitialRunOutlier_882"  [label = "Warnings#InitialRunOutlier\n(0.94%)"; penwidth = 2; ]; "Warnings#InitialRunOutlier_882" -> central [label=1; weight=1; penwidth=0.5];
+	"cpu_time_statistics_use_per_run_totals_785"  [label = "cpu_time_statistics_use_per_run_totals\n(0.0%)"; penwidth = 5; ]; "cpu_time_statistics_use_per_run_totals_785" -> central [label=1; weight=1; penwidth=0.5];
+	"csv_709"  [label = "csv\n(1.69%)"; penwidth = 2; ]; "csv_709" -> central [label=1; weight=1; penwidth=0.5];
+	"export_747"  [label = "export\n(18.5%)"; penwidth = 2; ]; "export_747" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[CsvExporter][Exporter]serialize()_712"  [label = "impl#[CsvExporter][Exporter]serialize()\n(0.19%)"; penwidth = 2; ]; "impl#[CsvExporter][Exporter]serialize()_712" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[ExportManager]from_cli_arguments()_749"  [label = "impl#[ExportManager]from_cli_arguments()\n(1.03%)"; penwidth = 2; ]; "impl#[ExportManager]from_cli_arguments()_749" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[JsonExporter][Exporter]serialize()_716"  [label = "impl#[JsonExporter][Exporter]serialize()\n(0.0%)"; penwidth = 5; ]; "impl#[JsonExporter][Exporter]serialize()_716" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[Options][Default]default()_844"  [label = "impl#[Options][Default]default()\n(0.08%)"; penwidth = 2; ]; "impl#[Options][Default]default()_844" -> central [label=1; weight=1; penwidth=0.5];
+	"impl#[T][Exporter]serialize()_740"  [label = "impl#[T][Exporter]serialize()\n(0.0%)"; penwidth = 5; ]; "impl#[T][Exporter]serialize()_740" -> central [label=1; weight=1; penwidth=0.5];
+	"json_718"  [shape = "circle"; height=2; label = "json\n(51.24%)"; penwidth = 5; ]; "json_718" -> central [label=1; weight=1; penwidth=0.5];
+	"markup_741"  [label = "markup\n(6.91%)"; penwidth = 2; ]; "markup_741" -> central [label=1; weight=1; penwidth=0.5];
+	"metrics_851"  [label = "metrics\n(3.53%)"; penwidth = 2; ]; "metrics_851" -> central [label=1; weight=1; penwidth=0.5];
+	"options_854"  [label = "options\n(10.61%)"; penwidth = 2; ]; "options_854" -> central [label=1; weight=1; penwidth=0.5];
+	"print_876"  [label = "print\n(0.07%)"; penwidth = 2; ]; "print_876" -> central [label=1; weight=1; penwidth=0.5];
+	"report_877"  [label = "report\n(3.49%)"; penwidth = 2; ]; "report_877" -> central [label=1; weight=1; penwidth=0.5];
+	"tests_763"  [label = "tests\n(0.84%)"; penwidth = 2; ]; "tests_763" -> central [label=1; weight=1; penwidth=0.5];
+	"warnings_887"  [label = "warnings\n(3.43%)"; penwidth = 2; ]; "warnings_887" -> central [label=1; weight=1; penwidth=0.5];
+	"Metric_770"  [shape = "circle"; height=2; label = "Metric\n(75.84%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Metric_770" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Unit_781"  [shape = "circle"; height=2; label = "Unit\n(63.62%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Unit_781" [label=1; weight=1; penwidth=0.5; color = 5];
+	"metric_804" -> "Unit_781" [label=30; weight=30; penwidth=0.3; color = 3]
+	"tests_812" -> "Metric_770" [label=8; weight=8; penwidth=0.3; color = 3]
+	"impl#[Options]from_cli_arguments()_845" -> "Metric_770" [label=5; weight=5; penwidth=0.3; color = 3]
+	"tests_763" -> "export_747" [label=4; weight=4; penwidth=0.3; color = 3]
+	"impl#[Options]from_cli_arguments()_845" -> "metrics_851" [label=3; weight=3; penwidth=0.3; color = 3]
+	"export_747" -> "json_718" [label=2; weight=2; penwidth=0.3; color = 3]
+	"export_747" -> "csv_709" [label=2; weight=2; penwidth=0.3; color = 3]
+	"test_csv_713" -> "impl#[CsvExporter][Exporter]serialize()_712" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MarkupExporter#table_results()_739" -> "Unit_781" [label=1; weight=1; penwidth=0.3; color = 3]
+	"csv_709" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"csv_709" -> "export_747" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_747" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_747" -> "tests_763" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_747" -> "markup_741" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_747" -> "ExportManager_743" [label=1; weight=1; penwidth=0.3; color = 3]
+	"get_output_758" -> "Unit_781" [label=1; weight=1; penwidth=0.3; color = 3]
+	"get_output_758" -> "Exporter#serialize()_746" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[JsonExporter][Exporter]serialize()_716" -> "Metric_770" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Options][Default]default()_844" -> "metrics_851" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Options]from_cli_arguments()_845" -> "impl#[Options][Default]default()_844" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[T][Exporter]serialize()_740" -> "MarkupExporter#table_results()_739" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_718" -> "Metric_770" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_718" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_718" -> "export_747" [label=1; weight=1; penwidth=0.3; color = 3]
+	"markup_741" -> "Unit_781" [label=1; weight=1; penwidth=0.3; color = 3]
+	"markup_741" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"markup_741" -> "export_747" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_854" -> "Metric_770" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_854" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"report_877" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tests_812" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tests_763" -> "Unit_781" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tests_763" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"warnings_887" -> "Metric_770" [label=1; weight=1; penwidth=0.3; color = 3]
+	"warnings_887" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
 }

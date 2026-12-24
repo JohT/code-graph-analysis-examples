@@ -1,7 +1,7 @@
 ---
 title: "External Dependencies Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -123,76 +123,76 @@ External artifacts ranked by the number of distinct internal caller modules.
 
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| alloc | 10 | 134 | 334 | 853 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["String","Vec","vec!","BTreeMap","impl#[Vec<T,","impl#[Box<T>]new()","impl#[Box<T,","Box","format!"] |
-| core | 10 | 199 | 1157 | 2421 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[[T]]iter()","Iterator#map()","Option","derive:","Clone:","Debug:","Default:","PartialEq:","Copy:"] |
-| std | 10 | 68 | 278 | 565 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["ExitStatus","crate","collections","process","os","impl#[Instant]now()","Instant","impl#[ExitStatus]success()","stdout"] |
-| uom | 6 | 52 | 188 | 798 | ["benchmark","src","export","output","quantity","timer"] | [] | ["Time","second","byte","Information","impl#[super::Quantity<dyn","impl#[Quantity<D,","ratio","impl#[Quantity<Dl,","Ratio"] |
-| anyhow | 5 | 55 | 104 | 123 | ["benchmark","src","export","output","timer"] | [] | ["anyhow!","Result","crate","ensure!","bail!","Context","impl#[Result<T,","impl#[Error]downcast_ref()","Error"] |
-| serde | 5 | 8 | 8 | 10 | ["benchmark","export","json","quantity","util"] | [] | ["crate"] |
-| serde_core | 5 | 10 | 33 | 35 | ["benchmark","export","json","quantity","util"] | [] | ["Serializer#serialize_unit()","Serializer#serialize_i32()","Serializer#Ok","Serializer#Error","Serializer","Serialize","impl#[Option<T>][Serialize]serialize()","Serializer#serialize_none()","Serializer#serialize_struct()"] |
-| num-traits | 4 | 8 | 11 | 11 | ["benchmark","export","quantity","util"] | [] | ["Zero","crate","Zero#zero()","ToPrimitive"] |
+| alloc | 10 | 134 | 334 | 853 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["String","BTreeMap","Vec","format!","impl#[Vec<T,","impl#[T][ToString]to_string()","impl#[String][Clone]clone()","impl#[str][ToOwned]to_owned()","vec!"] |
+| core | 10 | 199 | 1157 | 2421 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[Result<T,","Result#Ok","Option#Some","Option","impl#[&T][Deref]deref()","cfg!","Result","Option#None","derive:"] |
+| std | 10 | 68 | 278 | 565 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[Command]envs()","impl#[Command]arg()","ExitStatus","process","os","lib","collections","impl#[process::ExitStatus][ExitStatusExt]from_raw()","ExitStatusExt"] |
+| uom | 6 | 52 | 188 | 798 | ["benchmark","src","export","output","quantity","timer"] | [] | ["impl#[Quantity<D,","Time","Information","second","impl#[super::Quantity<dyn","byte","ratio","impl#[Quantity<Dl,","Ratio"] |
+| anyhow | 5 | 55 | 104 | 123 | ["benchmark","src","export","output","timer"] | [] | ["Result","anyhow!","ensure!","bail!","Context","lib","impl#[Result<T,","impl#[Option<T>][Context<T,","impl#[Error]downcast_ref()"] |
+| serde | 5 | 8 | 8 | 10 | ["benchmark","export","json","quantity","util"] | [] | ["lib"] |
+| serde_core | 5 | 10 | 33 | 35 | ["benchmark","export","json","quantity","util"] | [] | ["Serializer#serialize_none()","Serializer#Ok","Serializer#Error","Serializer","Serialize","Serializer#serialize_unit()","Serializer#serialize_i32()","impl#[Option<T>][Serialize]serialize()","SerializeStruct"] |
+| num-traits | 4 | 8 | 11 | 11 | ["benchmark","export","quantity","util"] | [] | ["Zero","Zero#zero()","lib","ToPrimitive"] |
 | serde_derive | 4 | 29 | 33 | 35 | ["benchmark","export","json","util"] | [] | ["serde:","Serialize:"] |
-| colored | 3 | 7 | 24 | 32 | ["benchmark","src","output"] | [] | ["impl#[&str][Colorize]bold()","impl#[ColoredString][Colorize]bold()","Colorize#yellow()","Colorize#white()","Colorize#green()","crate","control","set_override","Colorize#red()"] |
-| insta | 3 | 7 | 18 | 51 | ["benchmark","export","tests"] | [] | ["assert_yaml_snapshot!","crate","assert_snapshot!","impl#[Settings]clone_current()","impl#[Settings]bind_to_scope()","impl#[Settings]add_filter()","Settings"] |
-| rust_decimal | 3 | 7 | 19 | 54 | ["src","parameter","util"] | [] | ["Error","crate","impl#[Decimal][FromStr]from_str()","Decimal","impl#[Decimal][From<i32>]from()","[Decimal]ZERO","prelude","impl#[Decimal][ToPrimitive]to_u64()","impl#[Decimal][Display]fmt()"] |
-| serde_json | 3 | 4 | 13 | 24 | ["src","export","tests"] | [] | ["to_value","impl#[Value][Index<I>]index()","impl#[Value]as_array()","crate","to_vec_pretty","impl#[Value]as_str()","Value","from_slice"] |
-| approx | 2 | 3 | 6 | 14 | ["src","quantity"] | [] | ["assert_relative_eq!","crate"] |
-| clap | 2 | 5 | 5 | 8 | ["src","export"] | [] | ["crate"] |
-| clap_builder | 2 | 11 | 81 | 429 | ["src","export"] | [] | ["impl#[ArgMatches]get_flag()","impl#[ArgMatches]get_one()","impl#[ArgMatches]get_many()","ArgMatches","ValuesRef","parser","impl#[ValuesRef<'a,","crate_version!","value_parser!"] |
-| csv | 2 | 4 | 19 | 23 | ["export","tests"] | [] | ["WriterBuilder","crate","impl#[StringRecord][Index<usize>]index()","impl#[StringRecordsIter<'r,","impl#[Reader<R>]records()","impl#[Reader<R>]from_reader()","Reader","impl#[WriterBuilder]from_writer()","impl#[WriterBuilder]new()"] |
+| colored | 3 | 7 | 24 | 32 | ["benchmark","src","output"] | [] | ["impl#[&str][Colorize]bold()","impl#[ColoredString][Colorize]bold()","Colorize#yellow()","Colorize#white()","Colorize#green()","lib","control","Colorize#red()","set_override"] |
+| insta | 3 | 7 | 18 | 51 | ["benchmark","export","tests"] | [] | ["assert_yaml_snapshot!","lib","assert_snapshot!","impl#[Settings]clone_current()","impl#[Settings]bind_to_scope()","impl#[Settings]add_filter()","Settings"] |
+| rust_decimal | 3 | 7 | 19 | 54 | ["src","parameter","util"] | [] | ["impl#[Decimal][FromStr]from_str()","Decimal","lib","Error","impl#[Decimal][From<i32>]from()","[Decimal]ZERO","prelude","impl#[Decimal][ToPrimitive]to_u64()","impl#[Decimal][Display]fmt()"] |
+| serde_json | 3 | 4 | 13 | 24 | ["src","export","tests"] | [] | ["to_value","impl#[Value][Index<I>]index()","impl#[Value]as_array()","lib","to_vec_pretty","impl#[Value]as_str()","Value","from_slice"] |
+| approx | 2 | 3 | 6 | 14 | ["src","quantity"] | [] | ["assert_relative_eq!","lib"] |
+| clap | 2 | 5 | 5 | 8 | ["src","export"] | [] | ["lib"] |
+| clap_builder | 2 | 11 | 81 | 429 | ["src","export"] | [] | ["ArgMatches","impl#[ArgMatches]get_many()","impl#[ArgMatches]get_flag()","impl#[ArgMatches]get_one()","ValuesRef","parser","crate_version!","value_parser!","impl#[RangedU64ValueParser<T>]range()"] |
+| csv | 2 | 4 | 19 | 23 | ["export","tests"] | [] | ["WriterBuilder","lib","impl#[WriterBuilder]from_writer()","impl#[WriterBuilder]new()","impl#[Writer<W>]into_inner()","impl#[Writer<W>]write_record()","impl#[StringRecord][Index<usize>]index()","impl#[StringRecordsIter<'r,","impl#[Reader<R>]records()"] |
 | indicatif | 2 | 7 | 36 | 44 | ["benchmark","output"] | [] | ["impl#[ProgressBar]set_message()","impl#[ProgressBar]set_length()","impl#[ProgressBar]inc()","impl#[ProgressBar]finish_and_clear()","impl#[ProgressStyle]tick_chars()","impl#[ProgressStyle]template()","impl#[ProgressStyle]default_spinner()","impl#[ProgressStyle]default_bar()","ProgressStyle"] |
 | anstyle | 1 | 1 | 7 | 23 | ["src"] | [] | ["impl#[Style]effects()","[Effects]BOLD","Effects","impl#[AnsiColor]on_default()","AnsiColor#Green","AnsiColor#Cyan","AnsiColor"] |
-| assert_cmd | 1 | 3 | 24 | 401 | ["tests"] | [] | ["crate","impl#[Command]assert()","impl#[Command]arg()","Command","impl#[Assert]success()","cargo_bin!","impl#[Command]from_std()","cargo","impl#[Command]current_dir()"] |
-| humantime | 1 | 1 | 2 | 2 | ["json"] | [] | ["format_rfc3339_seconds","crate"] |
-| insta-cmd | 1 | 1 | 2 | 13 | ["tests"] | [] | ["assert_cmd_snapshot!","crate"] |
-| libc | 1 | 2 | 10 | 13 | ["timer"] | [] | ["wait4","tv_usec","tv_sec","timeval","ru_utime","ru_stime","ru_maxrss","crate","pid_t"] |
-| nix | 1 | 1 | 5 | 7 | ["timer"] | [] | ["splice","impl#[SpliceFFlags]empty()","SpliceFFlags","fcntl","crate"] |
-| perf-event-open-sys | 1 | 1 | 20 | 31 | ["timer"] | [] | ["perf_event_open","crate","type_","size","config","perf_event_attr","impl#[perf_event_attr]set_inherit()","impl#[perf_event_attr]set_exclude_kernel()","impl#[perf_event_attr]set_exclude_hv()"] |
-| platform-info | 1 | 1 | 7 | 8 | ["json"] | [] | ["impl#[PlatformInfo][UNameAPI]sysname()","impl#[PlatformInfo][UNameAPI]machine()","impl#[PlatformInfo][PlatformInfoAPI]new()","PlatformInfo","crate","UNameAPI","PlatformInfoAPI"] |
-| predicates | 1 | 1 | 11 | 172 | ["tests"] | [] | ["is_match","is_empty","impl#[ContainsPredicate]count()","contains","str","predicate","prelude","crate","PredicateBooleanExt#or()"] |
-| rand | 1 | 1 | 2 | 2 | ["util"] | [] | ["random_range","crate"] |
-| shell-words | 1 | 6 | 12 | 12 | ["src"] | [] | ["crate","ParseError","split","quote","join"] |
-| tempfile | 1 | 2 | 7 | 36 | ["tests"] | [] | ["tempdir","impl#[TempDir]path()","TempDir","crate"] |
-| terminal_size | 1 | 1 | 3 | 4 | ["output"] | [] | ["terminal_size","crate","Width"] |
-| thiserror | 1 | 1 | 1 | 1 | ["src"] | [] | ["crate"] |
+| assert_cmd | 1 | 3 | 24 | 401 | ["tests"] | [] | ["impl#[Command]assert()","impl#[Command]arg()","Command","impl#[Assert]success()","lib","cargo_bin!","impl#[Command]from_std()","cargo","impl#[Command]current_dir()"] |
+| humantime | 1 | 1 | 2 | 2 | ["json"] | [] | ["format_rfc3339_seconds","lib"] |
+| insta-cmd | 1 | 1 | 2 | 13 | ["tests"] | [] | ["assert_cmd_snapshot!","lib"] |
+| libc | 1 | 2 | 10 | 13 | ["timer"] | [] | ["wait4","tv_usec","tv_sec","timeval","ru_utime","ru_stime","ru_maxrss","lib","pid_t"] |
+| nix | 1 | 1 | 5 | 7 | ["timer"] | [] | ["splice","impl#[SpliceFFlags]empty()","SpliceFFlags","fcntl","lib"] |
+| perf-event-open-sys | 1 | 1 | 20 | 31 | ["timer"] | [] | ["perf_event_open","type_","size","config","perf_event_attr","impl#[perf_event_attr]set_inherit()","impl#[perf_event_attr]set_exclude_kernel()","impl#[perf_event_attr]set_exclude_hv()","impl#[perf_event_attr]set_enable_on_exec()"] |
+| platform-info | 1 | 1 | 7 | 8 | ["json"] | [] | ["impl#[PlatformInfo][UNameAPI]sysname()","impl#[PlatformInfo][UNameAPI]machine()","impl#[PlatformInfo][PlatformInfoAPI]new()","PlatformInfo","UNameAPI","PlatformInfoAPI","lib"] |
+| predicates | 1 | 1 | 11 | 172 | ["tests"] | [] | ["is_match","is_empty","impl#[ContainsPredicate]count()","contains","str","predicate","prelude","PredicateBooleanExt#or()","PredicateBooleanExt#not()"] |
+| rand | 1 | 1 | 2 | 2 | ["util"] | [] | ["random_range","lib"] |
+| shell-words | 1 | 6 | 12 | 12 | ["src"] | [] | ["split","lib","join","quote","ParseError"] |
+| tempfile | 1 | 2 | 7 | 36 | ["tests"] | [] | ["tempdir","impl#[TempDir]path()","TempDir","lib"] |
+| terminal_size | 1 | 1 | 3 | 4 | ["output"] | [] | ["terminal_size","Width","lib"] |
+| thiserror | 1 | 1 | 1 | 1 | ["src"] | [] | ["lib"] |
 | thiserror-impl | 1 | 20 | 22 | 23 | ["src"] | [] | ["error:","Error:"] |
 
 #### 5.1.1 Most Used External Artifacts - Excluding Tests
 
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| alloc | 10 | 134 | 334 | 853 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["String","Vec","vec!","BTreeMap","impl#[Vec<T,","impl#[Box<T>]new()","impl#[Box<T,","Box","format!"] |
-| core | 10 | 199 | 1157 | 2421 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[[T]]iter()","Iterator#map()","Option","derive:","Clone:","Debug:","Default:","PartialEq:","Copy:"] |
-| std | 10 | 68 | 278 | 565 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["ExitStatus","crate","collections","process","os","impl#[Instant]now()","Instant","impl#[ExitStatus]success()","stdout"] |
-| uom | 6 | 52 | 188 | 798 | ["benchmark","src","export","output","quantity","timer"] | [] | ["Time","second","byte","Information","impl#[super::Quantity<dyn","impl#[Quantity<D,","ratio","impl#[Quantity<Dl,","Ratio"] |
-| anyhow | 5 | 55 | 104 | 123 | ["benchmark","src","export","output","timer"] | [] | ["anyhow!","Result","crate","ensure!","bail!","Context","impl#[Result<T,","impl#[Error]downcast_ref()","Error"] |
-| serde | 5 | 8 | 8 | 10 | ["benchmark","export","json","quantity","util"] | [] | ["crate"] |
-| serde_core | 5 | 10 | 33 | 35 | ["benchmark","export","json","quantity","util"] | [] | ["Serializer#serialize_unit()","Serializer#serialize_i32()","Serializer#Ok","Serializer#Error","Serializer","Serialize","impl#[Option<T>][Serialize]serialize()","Serializer#serialize_none()","Serializer#serialize_struct()"] |
-| num-traits | 4 | 8 | 11 | 11 | ["benchmark","export","quantity","util"] | [] | ["Zero","crate","Zero#zero()","ToPrimitive"] |
+| alloc | 10 | 134 | 334 | 853 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["String","BTreeMap","Vec","format!","impl#[Vec<T,","impl#[T][ToString]to_string()","impl#[String][Clone]clone()","impl#[str][ToOwned]to_owned()","vec!"] |
+| core | 10 | 199 | 1157 | 2421 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[Result<T,","Result#Ok","Option#Some","Option","impl#[&T][Deref]deref()","cfg!","Result","Option#None","derive:"] |
+| std | 10 | 68 | 278 | 565 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[Command]envs()","impl#[Command]arg()","ExitStatus","process","os","lib","collections","impl#[process::ExitStatus][ExitStatusExt]from_raw()","ExitStatusExt"] |
+| uom | 6 | 52 | 188 | 798 | ["benchmark","src","export","output","quantity","timer"] | [] | ["impl#[Quantity<D,","Time","Information","second","impl#[super::Quantity<dyn","byte","ratio","impl#[Quantity<Dl,","Ratio"] |
+| anyhow | 5 | 55 | 104 | 123 | ["benchmark","src","export","output","timer"] | [] | ["Result","anyhow!","ensure!","bail!","Context","lib","impl#[Result<T,","impl#[Option<T>][Context<T,","impl#[Error]downcast_ref()"] |
+| serde | 5 | 8 | 8 | 10 | ["benchmark","export","json","quantity","util"] | [] | ["lib"] |
+| serde_core | 5 | 10 | 33 | 35 | ["benchmark","export","json","quantity","util"] | [] | ["Serializer#serialize_none()","Serializer#Ok","Serializer#Error","Serializer","Serialize","Serializer#serialize_unit()","Serializer#serialize_i32()","impl#[Option<T>][Serialize]serialize()","SerializeStruct"] |
+| num-traits | 4 | 8 | 11 | 11 | ["benchmark","export","quantity","util"] | [] | ["Zero","Zero#zero()","lib","ToPrimitive"] |
 | serde_derive | 4 | 29 | 33 | 35 | ["benchmark","export","json","util"] | [] | ["serde:","Serialize:"] |
-| colored | 3 | 7 | 24 | 32 | ["benchmark","src","output"] | [] | ["impl#[&str][Colorize]bold()","impl#[ColoredString][Colorize]bold()","Colorize#yellow()","Colorize#white()","Colorize#green()","crate","control","set_override","Colorize#red()"] |
-| insta | 3 | 7 | 18 | 51 | ["benchmark","export","tests"] | [] | ["assert_yaml_snapshot!","crate","assert_snapshot!","impl#[Settings]clone_current()","impl#[Settings]bind_to_scope()","impl#[Settings]add_filter()","Settings"] |
-| rust_decimal | 3 | 7 | 19 | 54 | ["src","parameter","util"] | [] | ["Error","crate","impl#[Decimal][FromStr]from_str()","Decimal","impl#[Decimal][From<i32>]from()","[Decimal]ZERO","prelude","impl#[Decimal][ToPrimitive]to_u64()","impl#[Decimal][Display]fmt()"] |
-| serde_json | 3 | 4 | 13 | 24 | ["src","export","tests"] | [] | ["to_value","impl#[Value][Index<I>]index()","impl#[Value]as_array()","crate","to_vec_pretty","impl#[Value]as_str()","Value","from_slice"] |
-| approx | 2 | 3 | 6 | 14 | ["src","quantity"] | [] | ["assert_relative_eq!","crate"] |
-| clap | 2 | 5 | 5 | 8 | ["src","export"] | [] | ["crate"] |
-| clap_builder | 2 | 11 | 81 | 429 | ["src","export"] | [] | ["impl#[ArgMatches]get_flag()","impl#[ArgMatches]get_one()","impl#[ArgMatches]get_many()","ArgMatches","ValuesRef","parser","impl#[ValuesRef<'a,","crate_version!","value_parser!"] |
-| csv | 2 | 4 | 19 | 23 | ["export","tests"] | [] | ["WriterBuilder","crate","impl#[StringRecord][Index<usize>]index()","impl#[StringRecordsIter<'r,","impl#[Reader<R>]records()","impl#[Reader<R>]from_reader()","Reader","impl#[WriterBuilder]from_writer()","impl#[WriterBuilder]new()"] |
+| colored | 3 | 7 | 24 | 32 | ["benchmark","src","output"] | [] | ["impl#[&str][Colorize]bold()","impl#[ColoredString][Colorize]bold()","Colorize#yellow()","Colorize#white()","Colorize#green()","lib","control","Colorize#red()","set_override"] |
+| insta | 3 | 7 | 18 | 51 | ["benchmark","export","tests"] | [] | ["assert_yaml_snapshot!","lib","assert_snapshot!","impl#[Settings]clone_current()","impl#[Settings]bind_to_scope()","impl#[Settings]add_filter()","Settings"] |
+| rust_decimal | 3 | 7 | 19 | 54 | ["src","parameter","util"] | [] | ["impl#[Decimal][FromStr]from_str()","Decimal","lib","Error","impl#[Decimal][From<i32>]from()","[Decimal]ZERO","prelude","impl#[Decimal][ToPrimitive]to_u64()","impl#[Decimal][Display]fmt()"] |
+| serde_json | 3 | 4 | 13 | 24 | ["src","export","tests"] | [] | ["to_value","impl#[Value][Index<I>]index()","impl#[Value]as_array()","lib","to_vec_pretty","impl#[Value]as_str()","Value","from_slice"] |
+| approx | 2 | 3 | 6 | 14 | ["src","quantity"] | [] | ["assert_relative_eq!","lib"] |
+| clap | 2 | 5 | 5 | 8 | ["src","export"] | [] | ["lib"] |
+| clap_builder | 2 | 11 | 81 | 429 | ["src","export"] | [] | ["ArgMatches","impl#[ArgMatches]get_many()","impl#[ArgMatches]get_flag()","impl#[ArgMatches]get_one()","ValuesRef","parser","crate_version!","value_parser!","impl#[RangedU64ValueParser<T>]range()"] |
+| csv | 2 | 4 | 19 | 23 | ["export","tests"] | [] | ["WriterBuilder","lib","impl#[WriterBuilder]from_writer()","impl#[WriterBuilder]new()","impl#[Writer<W>]into_inner()","impl#[Writer<W>]write_record()","impl#[StringRecord][Index<usize>]index()","impl#[StringRecordsIter<'r,","impl#[Reader<R>]records()"] |
 | indicatif | 2 | 7 | 36 | 44 | ["benchmark","output"] | [] | ["impl#[ProgressBar]set_message()","impl#[ProgressBar]set_length()","impl#[ProgressBar]inc()","impl#[ProgressBar]finish_and_clear()","impl#[ProgressStyle]tick_chars()","impl#[ProgressStyle]template()","impl#[ProgressStyle]default_spinner()","impl#[ProgressStyle]default_bar()","ProgressStyle"] |
 | anstyle | 1 | 1 | 7 | 23 | ["src"] | [] | ["impl#[Style]effects()","[Effects]BOLD","Effects","impl#[AnsiColor]on_default()","AnsiColor#Green","AnsiColor#Cyan","AnsiColor"] |
-| assert_cmd | 1 | 3 | 24 | 401 | ["tests"] | [] | ["crate","impl#[Command]assert()","impl#[Command]arg()","Command","impl#[Assert]success()","cargo_bin!","impl#[Command]from_std()","cargo","impl#[Command]current_dir()"] |
-| humantime | 1 | 1 | 2 | 2 | ["json"] | [] | ["format_rfc3339_seconds","crate"] |
-| insta-cmd | 1 | 1 | 2 | 13 | ["tests"] | [] | ["assert_cmd_snapshot!","crate"] |
-| libc | 1 | 2 | 10 | 13 | ["timer"] | [] | ["wait4","tv_usec","tv_sec","timeval","ru_utime","ru_stime","ru_maxrss","crate","pid_t"] |
-| nix | 1 | 1 | 5 | 7 | ["timer"] | [] | ["splice","impl#[SpliceFFlags]empty()","SpliceFFlags","fcntl","crate"] |
-| perf-event-open-sys | 1 | 1 | 20 | 31 | ["timer"] | [] | ["perf_event_open","crate","type_","size","config","perf_event_attr","impl#[perf_event_attr]set_inherit()","impl#[perf_event_attr]set_exclude_kernel()","impl#[perf_event_attr]set_exclude_hv()"] |
-| platform-info | 1 | 1 | 7 | 8 | ["json"] | [] | ["impl#[PlatformInfo][UNameAPI]sysname()","impl#[PlatformInfo][UNameAPI]machine()","impl#[PlatformInfo][PlatformInfoAPI]new()","PlatformInfo","crate","UNameAPI","PlatformInfoAPI"] |
-| predicates | 1 | 1 | 11 | 172 | ["tests"] | [] | ["is_match","is_empty","impl#[ContainsPredicate]count()","contains","str","predicate","prelude","crate","PredicateBooleanExt#or()"] |
-| rand | 1 | 1 | 2 | 2 | ["util"] | [] | ["random_range","crate"] |
-| shell-words | 1 | 6 | 12 | 12 | ["src"] | [] | ["crate","ParseError","split","quote","join"] |
-| tempfile | 1 | 2 | 7 | 36 | ["tests"] | [] | ["tempdir","impl#[TempDir]path()","TempDir","crate"] |
-| terminal_size | 1 | 1 | 3 | 4 | ["output"] | [] | ["terminal_size","crate","Width"] |
-| thiserror | 1 | 1 | 1 | 1 | ["src"] | [] | ["crate"] |
+| assert_cmd | 1 | 3 | 24 | 401 | ["tests"] | [] | ["impl#[Command]assert()","impl#[Command]arg()","Command","impl#[Assert]success()","lib","cargo_bin!","impl#[Command]from_std()","cargo","impl#[Command]current_dir()"] |
+| humantime | 1 | 1 | 2 | 2 | ["json"] | [] | ["format_rfc3339_seconds","lib"] |
+| insta-cmd | 1 | 1 | 2 | 13 | ["tests"] | [] | ["assert_cmd_snapshot!","lib"] |
+| libc | 1 | 2 | 10 | 13 | ["timer"] | [] | ["wait4","tv_usec","tv_sec","timeval","ru_utime","ru_stime","ru_maxrss","lib","pid_t"] |
+| nix | 1 | 1 | 5 | 7 | ["timer"] | [] | ["splice","impl#[SpliceFFlags]empty()","SpliceFFlags","fcntl","lib"] |
+| perf-event-open-sys | 1 | 1 | 20 | 31 | ["timer"] | [] | ["perf_event_open","type_","size","config","perf_event_attr","impl#[perf_event_attr]set_inherit()","impl#[perf_event_attr]set_exclude_kernel()","impl#[perf_event_attr]set_exclude_hv()","impl#[perf_event_attr]set_enable_on_exec()"] |
+| platform-info | 1 | 1 | 7 | 8 | ["json"] | [] | ["impl#[PlatformInfo][UNameAPI]sysname()","impl#[PlatformInfo][UNameAPI]machine()","impl#[PlatformInfo][PlatformInfoAPI]new()","PlatformInfo","UNameAPI","PlatformInfoAPI","lib"] |
+| predicates | 1 | 1 | 11 | 172 | ["tests"] | [] | ["is_match","is_empty","impl#[ContainsPredicate]count()","contains","str","predicate","prelude","PredicateBooleanExt#or()","PredicateBooleanExt#not()"] |
+| rand | 1 | 1 | 2 | 2 | ["util"] | [] | ["random_range","lib"] |
+| shell-words | 1 | 6 | 12 | 12 | ["src"] | [] | ["split","lib","join","quote","ParseError"] |
+| tempfile | 1 | 2 | 7 | 36 | ["tests"] | [] | ["tempdir","impl#[TempDir]path()","TempDir","lib"] |
+| terminal_size | 1 | 1 | 3 | 4 | ["output"] | [] | ["terminal_size","Width","lib"] |
+| thiserror | 1 | 1 | 1 | 1 | ["src"] | [] | ["lib"] |
 | thiserror-impl | 1 | 20 | 22 | 23 | ["src"] | [] | ["error:","Error:"] |
 
 #### 5.1.2 Most Used External Artifacts - Normalized Names
@@ -201,38 +201,38 @@ Groups by `packageId` (slashes replaced with dots) instead of `module`. Resolves
 
 | externalArtifactName | numberOfInternalCallerModules | numberOfInternalCallerSymbols | numberOfSymbolCalls | totalReferenceCount | allInternalModules | allInternalSymbols | tenExternalTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| alloc | 10 | 134 | 334 | 853 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["String","Vec","vec!","BTreeMap","impl#[Vec<T,","impl#[Box<T>]new()","impl#[Box<T,","Box","format!"] |
-| core | 10 | 199 | 1157 | 2421 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[[T]]iter()","Iterator#map()","Option","derive:","Clone:","Debug:","Default:","PartialEq:","Copy:"] |
-| std | 10 | 68 | 278 | 565 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["ExitStatus","crate","collections","process","os","impl#[Instant]now()","Instant","impl#[ExitStatus]success()","stdout"] |
-| uom | 6 | 52 | 188 | 798 | ["benchmark","src","export","output","quantity","timer"] | [] | ["Time","second","byte","Information","impl#[super::Quantity<dyn","impl#[Quantity<D,","ratio","impl#[Quantity<Dl,","Ratio"] |
-| anyhow | 5 | 55 | 104 | 123 | ["benchmark","src","export","output","timer"] | [] | ["anyhow!","Result","crate","ensure!","bail!","Context","impl#[Result<T,","impl#[Error]downcast_ref()","Error"] |
-| serde | 5 | 8 | 8 | 10 | ["benchmark","export","json","quantity","util"] | [] | ["crate"] |
-| serde_core | 5 | 10 | 33 | 35 | ["benchmark","export","json","quantity","util"] | [] | ["Serializer#serialize_unit()","Serializer#serialize_i32()","Serializer#Ok","Serializer#Error","Serializer","Serialize","impl#[Option<T>][Serialize]serialize()","Serializer#serialize_none()","Serializer#serialize_struct()"] |
-| num-traits | 4 | 8 | 11 | 11 | ["benchmark","export","quantity","util"] | [] | ["Zero","crate","Zero#zero()","ToPrimitive"] |
+| alloc | 10 | 134 | 334 | 853 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["String","BTreeMap","Vec","format!","impl#[Vec<T,","impl#[T][ToString]to_string()","impl#[String][Clone]clone()","impl#[str][ToOwned]to_owned()","vec!"] |
+| core | 10 | 199 | 1157 | 2421 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[Result<T,","Result#Ok","Option#Some","Option","impl#[&T][Deref]deref()","cfg!","Result","Option#None","derive:"] |
+| std | 10 | 68 | 278 | 565 | ["benchmark","src","export","json","output","parameter","quantity","timer","util"] | [] | ["impl#[Command]envs()","impl#[Command]arg()","ExitStatus","process","os","lib","collections","impl#[process::ExitStatus][ExitStatusExt]from_raw()","ExitStatusExt"] |
+| uom | 6 | 52 | 188 | 798 | ["benchmark","src","export","output","quantity","timer"] | [] | ["impl#[Quantity<D,","Time","Information","second","impl#[super::Quantity<dyn","byte","ratio","impl#[Quantity<Dl,","Ratio"] |
+| anyhow | 5 | 55 | 104 | 123 | ["benchmark","src","export","output","timer"] | [] | ["Result","anyhow!","ensure!","bail!","Context","lib","impl#[Result<T,","impl#[Option<T>][Context<T,","impl#[Error]downcast_ref()"] |
+| serde | 5 | 8 | 8 | 10 | ["benchmark","export","json","quantity","util"] | [] | ["lib"] |
+| serde_core | 5 | 10 | 33 | 35 | ["benchmark","export","json","quantity","util"] | [] | ["Serializer#serialize_none()","Serializer#Ok","Serializer#Error","Serializer","Serialize","Serializer#serialize_unit()","Serializer#serialize_i32()","impl#[Option<T>][Serialize]serialize()","SerializeStruct"] |
+| num-traits | 4 | 8 | 11 | 11 | ["benchmark","export","quantity","util"] | [] | ["Zero","Zero#zero()","lib","ToPrimitive"] |
 | serde_derive | 4 | 29 | 33 | 35 | ["benchmark","export","json","util"] | [] | ["serde:","Serialize:"] |
-| colored | 3 | 7 | 24 | 32 | ["benchmark","src","output"] | [] | ["impl#[&str][Colorize]bold()","impl#[ColoredString][Colorize]bold()","Colorize#yellow()","Colorize#white()","Colorize#green()","crate","control","set_override","Colorize#red()"] |
-| insta | 3 | 7 | 18 | 51 | ["benchmark","export","tests"] | [] | ["assert_yaml_snapshot!","crate","assert_snapshot!","impl#[Settings]clone_current()","impl#[Settings]bind_to_scope()","impl#[Settings]add_filter()","Settings"] |
-| rust_decimal | 3 | 7 | 19 | 54 | ["src","parameter","util"] | [] | ["Error","crate","impl#[Decimal][FromStr]from_str()","Decimal","impl#[Decimal][From<i32>]from()","[Decimal]ZERO","prelude","impl#[Decimal][ToPrimitive]to_u64()","impl#[Decimal][Display]fmt()"] |
-| serde_json | 3 | 4 | 13 | 24 | ["src","export","tests"] | [] | ["to_value","impl#[Value][Index<I>]index()","impl#[Value]as_array()","crate","to_vec_pretty","impl#[Value]as_str()","Value","from_slice"] |
-| approx | 2 | 3 | 6 | 14 | ["src","quantity"] | [] | ["assert_relative_eq!","crate"] |
-| clap | 2 | 5 | 5 | 8 | ["src","export"] | [] | ["crate"] |
-| clap_builder | 2 | 11 | 81 | 429 | ["src","export"] | [] | ["impl#[ArgMatches]get_flag()","impl#[ArgMatches]get_one()","impl#[ArgMatches]get_many()","ArgMatches","ValuesRef","parser","impl#[ValuesRef<'a,","crate_version!","value_parser!"] |
-| csv | 2 | 4 | 19 | 23 | ["export","tests"] | [] | ["WriterBuilder","crate","impl#[StringRecord][Index<usize>]index()","impl#[StringRecordsIter<'r,","impl#[Reader<R>]records()","impl#[Reader<R>]from_reader()","Reader","impl#[WriterBuilder]from_writer()","impl#[WriterBuilder]new()"] |
+| colored | 3 | 7 | 24 | 32 | ["benchmark","src","output"] | [] | ["impl#[&str][Colorize]bold()","impl#[ColoredString][Colorize]bold()","Colorize#yellow()","Colorize#white()","Colorize#green()","lib","control","Colorize#red()","set_override"] |
+| insta | 3 | 7 | 18 | 51 | ["benchmark","export","tests"] | [] | ["assert_yaml_snapshot!","lib","assert_snapshot!","impl#[Settings]clone_current()","impl#[Settings]bind_to_scope()","impl#[Settings]add_filter()","Settings"] |
+| rust_decimal | 3 | 7 | 19 | 54 | ["src","parameter","util"] | [] | ["impl#[Decimal][FromStr]from_str()","Decimal","lib","Error","impl#[Decimal][From<i32>]from()","[Decimal]ZERO","prelude","impl#[Decimal][ToPrimitive]to_u64()","impl#[Decimal][Display]fmt()"] |
+| serde_json | 3 | 4 | 13 | 24 | ["src","export","tests"] | [] | ["to_value","impl#[Value][Index<I>]index()","impl#[Value]as_array()","lib","to_vec_pretty","impl#[Value]as_str()","Value","from_slice"] |
+| approx | 2 | 3 | 6 | 14 | ["src","quantity"] | [] | ["assert_relative_eq!","lib"] |
+| clap | 2 | 5 | 5 | 8 | ["src","export"] | [] | ["lib"] |
+| clap_builder | 2 | 11 | 81 | 429 | ["src","export"] | [] | ["ArgMatches","impl#[ArgMatches]get_many()","impl#[ArgMatches]get_flag()","impl#[ArgMatches]get_one()","ValuesRef","parser","crate_version!","value_parser!","impl#[RangedU64ValueParser<T>]range()"] |
+| csv | 2 | 4 | 19 | 23 | ["export","tests"] | [] | ["WriterBuilder","lib","impl#[WriterBuilder]from_writer()","impl#[WriterBuilder]new()","impl#[Writer<W>]into_inner()","impl#[Writer<W>]write_record()","impl#[StringRecord][Index<usize>]index()","impl#[StringRecordsIter<'r,","impl#[Reader<R>]records()"] |
 | indicatif | 2 | 7 | 36 | 44 | ["benchmark","output"] | [] | ["impl#[ProgressBar]set_message()","impl#[ProgressBar]set_length()","impl#[ProgressBar]inc()","impl#[ProgressBar]finish_and_clear()","impl#[ProgressStyle]tick_chars()","impl#[ProgressStyle]template()","impl#[ProgressStyle]default_spinner()","impl#[ProgressStyle]default_bar()","ProgressStyle"] |
 | anstyle | 1 | 1 | 7 | 23 | ["src"] | [] | ["impl#[Style]effects()","[Effects]BOLD","Effects","impl#[AnsiColor]on_default()","AnsiColor#Green","AnsiColor#Cyan","AnsiColor"] |
-| assert_cmd | 1 | 3 | 24 | 401 | ["tests"] | [] | ["crate","impl#[Command]assert()","impl#[Command]arg()","Command","impl#[Assert]success()","cargo_bin!","impl#[Command]from_std()","cargo","impl#[Command]current_dir()"] |
-| humantime | 1 | 1 | 2 | 2 | ["json"] | [] | ["format_rfc3339_seconds","crate"] |
-| insta-cmd | 1 | 1 | 2 | 13 | ["tests"] | [] | ["assert_cmd_snapshot!","crate"] |
-| libc | 1 | 2 | 10 | 13 | ["timer"] | [] | ["wait4","tv_usec","tv_sec","timeval","ru_utime","ru_stime","ru_maxrss","crate","pid_t"] |
-| nix | 1 | 1 | 5 | 7 | ["timer"] | [] | ["splice","impl#[SpliceFFlags]empty()","SpliceFFlags","fcntl","crate"] |
-| perf-event-open-sys | 1 | 1 | 20 | 31 | ["timer"] | [] | ["perf_event_open","crate","type_","size","config","perf_event_attr","impl#[perf_event_attr]set_inherit()","impl#[perf_event_attr]set_exclude_kernel()","impl#[perf_event_attr]set_exclude_hv()"] |
-| platform-info | 1 | 1 | 7 | 8 | ["json"] | [] | ["impl#[PlatformInfo][UNameAPI]sysname()","impl#[PlatformInfo][UNameAPI]machine()","impl#[PlatformInfo][PlatformInfoAPI]new()","PlatformInfo","crate","UNameAPI","PlatformInfoAPI"] |
-| predicates | 1 | 1 | 11 | 172 | ["tests"] | [] | ["is_match","is_empty","impl#[ContainsPredicate]count()","contains","str","predicate","prelude","crate","PredicateBooleanExt#or()"] |
-| rand | 1 | 1 | 2 | 2 | ["util"] | [] | ["random_range","crate"] |
-| shell-words | 1 | 6 | 12 | 12 | ["src"] | [] | ["crate","ParseError","split","quote","join"] |
-| tempfile | 1 | 2 | 7 | 36 | ["tests"] | [] | ["tempdir","impl#[TempDir]path()","TempDir","crate"] |
-| terminal_size | 1 | 1 | 3 | 4 | ["output"] | [] | ["terminal_size","crate","Width"] |
-| thiserror | 1 | 1 | 1 | 1 | ["src"] | [] | ["crate"] |
+| assert_cmd | 1 | 3 | 24 | 401 | ["tests"] | [] | ["impl#[Command]assert()","impl#[Command]arg()","Command","impl#[Assert]success()","lib","cargo_bin!","impl#[Command]from_std()","cargo","impl#[Command]current_dir()"] |
+| humantime | 1 | 1 | 2 | 2 | ["json"] | [] | ["format_rfc3339_seconds","lib"] |
+| insta-cmd | 1 | 1 | 2 | 13 | ["tests"] | [] | ["assert_cmd_snapshot!","lib"] |
+| libc | 1 | 2 | 10 | 13 | ["timer"] | [] | ["wait4","tv_usec","tv_sec","timeval","ru_utime","ru_stime","ru_maxrss","lib","pid_t"] |
+| nix | 1 | 1 | 5 | 7 | ["timer"] | [] | ["splice","impl#[SpliceFFlags]empty()","SpliceFFlags","fcntl","lib"] |
+| perf-event-open-sys | 1 | 1 | 20 | 31 | ["timer"] | [] | ["perf_event_open","type_","size","config","perf_event_attr","impl#[perf_event_attr]set_inherit()","impl#[perf_event_attr]set_exclude_kernel()","impl#[perf_event_attr]set_exclude_hv()","impl#[perf_event_attr]set_enable_on_exec()"] |
+| platform-info | 1 | 1 | 7 | 8 | ["json"] | [] | ["impl#[PlatformInfo][UNameAPI]sysname()","impl#[PlatformInfo][UNameAPI]machine()","impl#[PlatformInfo][PlatformInfoAPI]new()","PlatformInfo","UNameAPI","PlatformInfoAPI","lib"] |
+| predicates | 1 | 1 | 11 | 172 | ["tests"] | [] | ["is_match","is_empty","impl#[ContainsPredicate]count()","contains","str","predicate","prelude","PredicateBooleanExt#or()","PredicateBooleanExt#not()"] |
+| rand | 1 | 1 | 2 | 2 | ["util"] | [] | ["random_range","lib"] |
+| shell-words | 1 | 6 | 12 | 12 | ["src"] | [] | ["split","lib","join","quote","ParseError"] |
+| tempfile | 1 | 2 | 7 | 36 | ["tests"] | [] | ["tempdir","impl#[TempDir]path()","TempDir","lib"] |
+| terminal_size | 1 | 1 | 3 | 4 | ["output"] | [] | ["terminal_size","Width","lib"] |
+| thiserror | 1 | 1 | 1 | 1 | ["src"] | [] | ["lib"] |
 | thiserror-impl | 1 | 20 | 22 | 23 | ["src"] | [] | ["error:","Error:"] |
 
 ### 5.2 Most Spread External Artifacts
@@ -241,34 +241,34 @@ External artifacts referenced from the highest number of distinct internal artif
 
 | externalArtifactName | numberOfInternalArtifacts | sumNumberOfModules | sumNumberOfSymbols | sumReferenceCount |
 | --- | --- | --- | --- | --- |
+| std | 1 | 10 | 68 | 565 |
 | core | 1 | 10 | 199 | 2421 |
 | alloc | 1 | 10 | 134 | 853 |
-| std | 1 | 10 | 68 | 565 |
 | uom | 1 | 6 | 52 | 798 |
 | anyhow | 1 | 5 | 55 | 123 |
 | serde_core | 1 | 5 | 10 | 35 |
 | serde | 1 | 5 | 8 | 10 |
 | serde_derive | 1 | 4 | 29 | 35 |
 | num-traits | 1 | 4 | 8 | 11 |
-| insta | 1 | 3 | 7 | 51 |
 | colored | 1 | 3 | 7 | 32 |
+| insta | 1 | 3 | 7 | 51 |
 | serde_json | 1 | 3 | 4 | 24 |
 | rust_decimal | 1 | 3 | 7 | 54 |
 | indicatif | 1 | 2 | 7 | 44 |
 | clap_builder | 1 | 2 | 11 | 429 |
-| approx | 1 | 2 | 3 | 14 |
 | clap | 1 | 2 | 5 | 8 |
+| approx | 1 | 2 | 3 | 14 |
 | csv | 1 | 2 | 4 | 23 |
-| thiserror-impl | 1 | 1 | 20 | 23 |
 | shell-words | 1 | 1 | 6 | 12 |
+| thiserror-impl | 1 | 1 | 20 | 23 |
 | thiserror | 1 | 1 | 1 | 1 |
 | anstyle | 1 | 1 | 1 | 23 |
 | platform-info | 1 | 1 | 1 | 8 |
 | humantime | 1 | 1 | 1 | 2 |
 | terminal_size | 1 | 1 | 1 | 4 |
 | libc | 1 | 1 | 2 | 13 |
-| perf-event-open-sys | 1 | 1 | 1 | 31 |
 | nix | 1 | 1 | 1 | 7 |
+| perf-event-open-sys | 1 | 1 | 1 | 31 |
 | rand | 1 | 1 | 1 | 2 |
 | tempfile | 1 | 1 | 2 | 36 |
 | assert_cmd | 1 | 1 | 3 | 401 |
@@ -279,34 +279,34 @@ External artifacts referenced from the highest number of distinct internal artif
 
 | externalArtifactName | numberOfInternalArtifacts | sumNumberOfModules | sumNumberOfSymbols | sumReferenceCount |
 | --- | --- | --- | --- | --- |
+| std | 1 | 10 | 68 | 565 |
 | core | 1 | 10 | 199 | 2421 |
 | alloc | 1 | 10 | 134 | 853 |
-| std | 1 | 10 | 68 | 565 |
 | uom | 1 | 6 | 52 | 798 |
 | anyhow | 1 | 5 | 55 | 123 |
 | serde_core | 1 | 5 | 10 | 35 |
 | serde | 1 | 5 | 8 | 10 |
 | serde_derive | 1 | 4 | 29 | 35 |
 | num-traits | 1 | 4 | 8 | 11 |
-| insta | 1 | 3 | 7 | 51 |
 | colored | 1 | 3 | 7 | 32 |
+| insta | 1 | 3 | 7 | 51 |
 | serde_json | 1 | 3 | 4 | 24 |
 | rust_decimal | 1 | 3 | 7 | 54 |
 | indicatif | 1 | 2 | 7 | 44 |
 | clap_builder | 1 | 2 | 11 | 429 |
-| approx | 1 | 2 | 3 | 14 |
 | clap | 1 | 2 | 5 | 8 |
+| approx | 1 | 2 | 3 | 14 |
 | csv | 1 | 2 | 4 | 23 |
-| thiserror-impl | 1 | 1 | 20 | 23 |
 | shell-words | 1 | 1 | 6 | 12 |
+| thiserror-impl | 1 | 1 | 20 | 23 |
 | thiserror | 1 | 1 | 1 | 1 |
 | anstyle | 1 | 1 | 1 | 23 |
 | platform-info | 1 | 1 | 1 | 8 |
 | humantime | 1 | 1 | 1 | 2 |
 | terminal_size | 1 | 1 | 1 | 4 |
 | libc | 1 | 1 | 2 | 13 |
-| perf-event-open-sys | 1 | 1 | 1 | 31 |
 | nix | 1 | 1 | 1 | 7 |
+| perf-event-open-sys | 1 | 1 | 1 | 31 |
 | rand | 1 | 1 | 1 | 2 |
 | tempfile | 1 | 1 | 2 | 36 |
 | assert_cmd | 1 | 1 | 3 | 401 |
@@ -317,34 +317,34 @@ External artifacts referenced from the highest number of distinct internal artif
 
 | externalArtifactName | numberOfInternalArtifacts | sumNumberOfModules | sumNumberOfSymbols | sumReferenceCount |
 | --- | --- | --- | --- | --- |
+| std | 1 | 10 | 68 | 565 |
 | core | 1 | 10 | 199 | 2421 |
 | alloc | 1 | 10 | 134 | 853 |
-| std | 1 | 10 | 68 | 565 |
 | uom | 1 | 6 | 52 | 798 |
 | anyhow | 1 | 5 | 55 | 123 |
 | serde_core | 1 | 5 | 10 | 35 |
 | serde | 1 | 5 | 8 | 10 |
 | serde_derive | 1 | 4 | 29 | 35 |
 | num-traits | 1 | 4 | 8 | 11 |
-| insta | 1 | 3 | 7 | 51 |
 | colored | 1 | 3 | 7 | 32 |
+| insta | 1 | 3 | 7 | 51 |
 | serde_json | 1 | 3 | 4 | 24 |
 | rust_decimal | 1 | 3 | 7 | 54 |
 | indicatif | 1 | 2 | 7 | 44 |
 | clap_builder | 1 | 2 | 11 | 429 |
-| approx | 1 | 2 | 3 | 14 |
 | clap | 1 | 2 | 5 | 8 |
+| approx | 1 | 2 | 3 | 14 |
 | csv | 1 | 2 | 4 | 23 |
-| thiserror-impl | 1 | 1 | 20 | 23 |
 | shell-words | 1 | 1 | 6 | 12 |
+| thiserror-impl | 1 | 1 | 20 | 23 |
 | thiserror | 1 | 1 | 1 | 1 |
 | anstyle | 1 | 1 | 1 | 23 |
 | platform-info | 1 | 1 | 1 | 8 |
 | humantime | 1 | 1 | 1 | 2 |
 | terminal_size | 1 | 1 | 1 | 4 |
 | libc | 1 | 1 | 2 | 13 |
-| perf-event-open-sys | 1 | 1 | 1 | 31 |
 | nix | 1 | 1 | 1 | 7 |
+| perf-event-open-sys | 1 | 1 | 1 | 31 |
 | rand | 1 | 1 | 1 | 2 |
 | tempfile | 1 | 1 | 2 | 36 |
 | assert_cmd | 1 | 1 | 3 | 401 |

@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -36,7 +36,7 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | nodeLabels | nodeName | pageRankScore |
 | --- | --- | --- |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Command | 1.6122522972945696 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | crate | 1.3214531893803214 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | hyperfine | 1.3214531893803214 |
 | ["SCIP","SemanticCodeIndexModule"] | src | 1.3021275000256278 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Metric | 1.259041185828191 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Measurement | 1.1610241304497981 |
@@ -52,28 +52,28 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | --- | --- | --- |
 | ["SCIP","SemanticCodeIndexModule"] | src | 1.0924956982279332 |
 | ["SCIP","SemanticCodeIndexModule"] | src/benchmark | 0.8166307268248647 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | crate | 0.8100357030615355 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Command | 0.6206806246778714 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Alignment | 0.5577718279065439 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Measurement | 0.5458739568336275 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Unit | 0.4652473192573356 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Metric | 0.454360810051787 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | hyperfine | 0.810737822963204 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Command | 0.6214672711317906 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Alignment | 0.5583718386426048 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Measurement | 0.5463740399966197 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Unit | 0.46570862681174596 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexEnum"] | Metric | 0.45485572646342803 |
 | ["SCIP","SemanticCodeIndexModule"] | src/parameter | 0.447258565921562 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | MetricSelection | 0.4423892998955413 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | MetricSelection | 0.442851360466776 |
 
 ### 2.3 Top Nodes by Betweenness Centrality
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | crate | 9180.533658008655 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | run | 5288.054978354977 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | hyperfine | 9180.533658008655 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | run | 5288.054978354978 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | benchmark | 3388.6377705627715 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | impl#[Scheduler<'a>]run_benchmarks() | 3263.82683982684 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | scheduler | 3189.648593073593 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | impl#[Benchmark<'a>]run() | 2974.877380952382 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | executor | 2434.399999999999 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | json | 2156 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | impl#[Options]from_cli_arguments() | 1740.8369047619044 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexMethod","SemanticCodeIndexInternalExecutable"] | impl#[Options]from_cli_arguments() | 1740.8369047619046 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexStruct"] | Metadata | 1628.1666666666667 |
 
 ---
@@ -86,16 +86,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 4 | 65 |
-| 0 | 60 |
-| 3 | 54 |
-| 2 | 51 |
-| 1 | 35 |
-| 8 | 32 |
-| 5 | 20 |
-| 7 | 14 |
-| 6 | 8 |
-| 9 | 2 |
+| 5 | 65 |
+| 1 | 57 |
+| 4 | 54 |
+| 3 | 51 |
+| 2 | 33 |
+| 9 | 32 |
+| 6 | 20 |
+| 8 | 14 |
+| 0 | 8 |
+| 7 | 8 |
 
 ### 3.2 Strongly Connected Components (SCC)
 
@@ -103,16 +103,16 @@ Components with more than one member = circular dependencies.
 
 | componentId | componentSize |
 | --- | --- |
-| 3 | 47 |
+| 4 | 47 |
 | 0 | 8 |
 | 2 | 2 |
 | 1 | 2 |
-| 257 | 2 |
+| 258 | 2 |
 | 6 | 1 |
 | 11 | 1 |
 | 5 | 1 |
 | 10 | 1 |
-| 9 | 1 |
+| 19 | 1 |
 
 ### 3.3 Weakly Connected Components (WCC)
 
@@ -120,10 +120,11 @@ Weakly connected components identify isolated clusters of code units.
 
 | componentId | componentSize |
 | --- | --- |
-| 0 | 341 |
-| 1 | 1 |
+| 1 | 332 |
+| 0 | 10 |
 | 2 | 1 |
 | 3 | 1 |
+| 4 | 1 |
 
 ### 3.4 Local Clustering Coefficient
 
