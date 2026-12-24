@@ -54,17 +54,17 @@ strict digraph cycle {
 "MethodCommandHandlerDefinition" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "CommandDispatcherParameterResolverFactory" -> "ParameterResolver" [color="#90CAF9"; penwidth="0.7"];
 "CommandDispatcherParameterResolverFactoryConfigurationEnhancer" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
+"MethodCommandHandlerDefinition" -> "HandlerEnhancerDefinition" [color="#90CAF9"; penwidth="0.7"];
 "AnnotatedCommandHandlingComponent" -> "AnnotatedHandlerInspector" [color="#90CAF9"; penwidth="0.7"];
 "AnnotatedCommandHandlingComponent" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
-"MethodCommandHandlerDefinition" -> "HandlerEnhancerDefinition" [color="#90CAF9"; penwidth="0.7"];
 "Command" -> "Message" [color="#90CAF9"; penwidth="0.7"];
 "MethodCommandHandlerDefinition$MethodCommandHandlingMember" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "CommandHandler" -> "MessageHandler" [color="#90CAF9"; penwidth="0.7"];
 "AnnotatedCommandHandlingComponent" -> "HandlerDefinition" [color="#90CAF9"; penwidth="0.7"];
 "CommandHandlingMember" -> "MessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
-"AnnotatedCommandHandlingComponent" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
-"CommandDispatcherParameterResolverFactory" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
 "MethodCommandHandlerDefinition$MethodCommandHandlingMember" -> "WrappedMessageHandlingMember" [color="#90CAF9"; penwidth="0.7"];
 "CommandDispatcherParameterResolverFactory$1" -> "ParameterResolver" [color="#90CAF9"; penwidth="0.7"];
+"AnnotatedCommandHandlingComponent" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
+"CommandDispatcherParameterResolverFactory" -> "ParameterResolverFactory" [color="#90CAF9"; penwidth="0.7"];
 "HandlerTypeResolver" -> "CommandHandler" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }

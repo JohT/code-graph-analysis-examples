@@ -18,21 +18,21 @@ strict digraph TopBottleneck3 {
 	"DefaultEventStoreTransaction_47039"  [label = "DefaultEventStoreTransaction\n(137.42)"; penwidth = 2; ]; "DefaultEventStoreTransaction_47039" -> central [label=29; weight=29; penwidth=0.8];
 	"WorkPackage_8196"  [label = "WorkPackage\n(649.67)"; penwidth = 2; ]; "WorkPackage_8196" -> central [label=21; weight=21; penwidth=0.7];
 	"Span_4117"  [label = "Span\n(1504.48)"; penwidth = 5; ]; "Span_4117" -> central [label=19; weight=19; penwidth=0.7];
-	"EventSourcingRepository_43625"  [label = "EventSourcingRepository\n(79.67)"; penwidth = 2; ]; "EventSourcingRepository_43625" -> central [label=18; weight=18; penwidth=0.6];
+	"EventSourcingRepository_43624"  [label = "EventSourcingRepository\n(79.67)"; penwidth = 2; ]; "EventSourcingRepository_43624" -> central [label=18; weight=18; penwidth=0.6];
 	"ProcessingLifecycle_9379"  [label = "ProcessingLifecycle\n(2679.02)"; penwidth = 5; ]; "ProcessingLifecycle_9379" -> central [label=18; weight=18; penwidth=0.6];
 	"TracingQueryBus_14662"  [label = "TracingQueryBus\n(5.7)"; penwidth = 2; ]; "TracingQueryBus_14662" -> central [label=18; weight=18; penwidth=0.6];
 	"SimpleEventBus_5088"  [label = "SimpleEventBus\n(40.42)"; penwidth = 2; ]; "SimpleEventBus_5088" -> central [label=17; weight=17; penwidth=0.6];
 	"PooledStreamingEventProcessor_8183"  [label = "PooledStreamingEventProcessor\n(1414.19)"; penwidth = 5; ]; "PooledStreamingEventProcessor_8183" -> central [label=16; weight=16; penwidth=0.6];
 	"SimpleQueryBus_13570"  [label = "SimpleQueryBus\n(65.92)"; penwidth = 2; ]; "SimpleQueryBus_13570" -> central [label=16; weight=16; penwidth=0.6];
-	"MicrometerSpanFactory_49818"  [label = "MicrometerSpanFactory\n(305.07)"; penwidth = 2; ]; "MicrometerSpanFactory_49818" -> central [label=15; weight=15; penwidth=0.6];
+	"MicrometerSpanFactory_49817"  [label = "MicrometerSpanFactory\n(305.07)"; penwidth = 2; ]; "MicrometerSpanFactory_49817" -> central [label=15; weight=15; penwidth=0.6];
 	"JpaTokenStore_7144"  [label = "JpaTokenStore\n(0.0)"; penwidth = 2; ]; "JpaTokenStore_7144" -> central [label=14; weight=14; penwidth=0.6];
 	"StorageEngineBackedEventStore_47019"  [label = "StorageEngineBackedEventStore\n(89.5)"; penwidth = 2; ]; "StorageEngineBackedEventStore_47019" -> central [label=14; weight=14; penwidth=0.6];
 	"UnitOfWork$UnitOfWorkProcessingContext_20960"  [label = "UnitOfWork$\nUnitOfWorkProcessingContext\n(120.75)"; penwidth = 2; ]; "UnitOfWork$UnitOfWorkProcessingContext_20960" -> central [label=14; weight=14; penwidth=0.6];
 	"InMemoryTokenStore_6176"  [label = "InMemoryTokenStore\n(34.0)"; penwidth = 2; ]; "InMemoryTokenStore_6176" -> central [label=13; weight=13; penwidth=0.6];
 	"InterceptingEventStore_47025"  [label = "InterceptingEventStore\n(71.13)"; penwidth = 2; ]; "InterceptingEventStore_47025" -> central [label=13; weight=13; penwidth=0.6];
-	"ProcessingContextAccessor_49817"  [label = "ProcessingContextAccessor\n(0.0)"; penwidth = 2; ]; "ProcessingContextAccessor_49817" -> central [label=13; weight=13; penwidth=0.6];
+	"ProcessingContextAccessor_49816"  [label = "ProcessingContextAccessor\n(0.0)"; penwidth = 2; ]; "ProcessingContextAccessor_49816" -> central [label=13; weight=13; penwidth=0.6];
 	"QueryGateway_13627"  [label = "QueryGateway\n(4.83)"; penwidth = 2; ]; "QueryGateway_13627" -> central [label=13; weight=13; penwidth=0.6];
-	"SimpleRepository_54431"  [label = "SimpleRepository\n(43.5)"; penwidth = 2; ]; "SimpleRepository_54431" -> central [label=13; weight=13; penwidth=0.6];
+	"SimpleRepository_54430"  [label = "SimpleRepository\n(43.5)"; penwidth = 2; ]; "SimpleRepository_54430" -> central [label=13; weight=13; penwidth=0.6];
 	"InterceptingQueryBus_12510"  [label = "InterceptingQueryBus\n(53.17)"; penwidth = 2; ]; "InterceptingQueryBus_12510" -> central [label=12; weight=12; penwidth=0.6];
 	"InterceptorChainParameterResolverFactory_17793"  [label = "InterceptorChainParameterResolverFactory\n(106.47)"; penwidth = 2; ]; "InterceptorChainParameterResolverFactory_17793" -> central [label=12; weight=12; penwidth=0.6];
 	"JdbcTokenStore_6181"  [label = "JdbcTokenStore\n(0.0)"; penwidth = 2; ]; "JdbcTokenStore_6181" -> central [label=12; weight=12; penwidth=0.6];
@@ -44,11 +44,11 @@ strict digraph TopBottleneck3 {
 	"DefaultQueryGateway_13568"  [label = "DefaultQueryGateway\n(67.0)"; penwidth = 2; ]; "DefaultQueryGateway_13568" -> central [label=10; weight=10; penwidth=0.5];
 	"ProcessorEventHandlingComponents_9374"  [label = "ProcessorEventHandlingComponents\n(284.5)"; penwidth = 2; ]; "ProcessorEventHandlingComponents_9374" -> central [label=10; weight=10; penwidth=0.5];
 	"ConcreteEntityMetamodel_53532"  [label = "ConcreteEntityMetamodel\n(1226.25)"; penwidth = 5; ]; "ConcreteEntityMetamodel_53532" -> central [label=9; weight=9; penwidth=0.5];
-	"TracingRepository_54434"  [label = "TracingRepository\n(0.0)"; penwidth = 2; ]; "TracingRepository_54434" -> central [label=9; weight=9; penwidth=0.5];
+	"TracingRepository_54433"  [label = "TracingRepository\n(0.0)"; penwidth = 2; ]; "TracingRepository_54433" -> central [label=9; weight=9; penwidth=0.5];
 	"DefaultDispatchInterceptorRegistry_17395"  [label = "DefaultDispatchInterceptorRegistry\n(253.15)"; penwidth = 2; ]; "DefaultDispatchInterceptorRegistry_17395" -> central [label=8; weight=8; penwidth=0.5];
 	"QueryBus_12500"  [label = "QueryBus\n(365.08)"; penwidth = 2; ]; "QueryBus_12500" -> central [label=8; weight=8; penwidth=0.5];
-	"SnapshottingEntityLifecycleHandler_46047"  [label = "SnapshottingEntityLifecycleHandler\n(140.93)"; penwidth = 2; ]; "SnapshottingEntityLifecycleHandler_46047" -> central [label=8; weight=8; penwidth=0.5];
-	"TracingSnapshotStore_44531"  [label = "TracingSnapshotStore\n(3.5)"; penwidth = 2; ]; "TracingSnapshotStore_44531" -> central [label=8; weight=8; penwidth=0.5];
+	"SnapshottingEntityLifecycleHandler_46038"  [label = "SnapshottingEntityLifecycleHandler\n(140.93)"; penwidth = 2; ]; "SnapshottingEntityLifecycleHandler_46038" -> central [label=8; weight=8; penwidth=0.5];
+	"TracingSnapshotStore_44530"  [label = "TracingSnapshotStore\n(3.5)"; penwidth = 2; ]; "TracingSnapshotStore_44530" -> central [label=8; weight=8; penwidth=0.5];
 	"AnnotatedEventHandlingComponent_3719"  [label = "AnnotatedEventHandlingComponent\n(354.3)"; penwidth = 2; ]; "AnnotatedEventHandlingComponent_3719" -> central [label=7; weight=7; penwidth=0.5];
 	"CommandGateway_3060"  [label = "CommandGateway\n(2.0)"; penwidth = 2; ]; "CommandGateway_3060" -> central [label=7; weight=7; penwidth=0.5];
 	"ConflictDiagnosingEventStorageEngine_46133"  [label = "ConflictDiagnosingEventStorageEngine\n(84.5)"; penwidth = 2; ]; "ConflictDiagnosingEventStorageEngine_46133" -> central [label=7; weight=7; penwidth=0.5];
@@ -66,28 +66,28 @@ strict digraph TopBottleneck3 {
 	"UnitOfWork$UnitOfWorkProcessingContext_20960" -> "Context$ResourceKey_4143" [label=13; weight=13; penwidth=0.3; color = 3]
 	"ResourceOverridingProcessingContext_17392" -> "Context$ResourceKey_4143" [label=12; weight=12; penwidth=0.3; color = 3]
 	"DefaultEventStoreTransaction_47039" -> "Context$ResourceKey_4143" [label=11; weight=11; penwidth=0.3; color = 3]
-	"MicrometerSpanFactory_49818" -> "Span_4117" [label=8; weight=8; penwidth=0.3; color = 3]
+	"MicrometerSpanFactory_49817" -> "Span_4117" [label=8; weight=8; penwidth=0.3; color = 3]
 	"PooledStreamingEventProcessor_8183" -> "ProcessorEventHandlingComponents_9374" [label=8; weight=8; penwidth=0.3; color = 3]
 	"DefaultQueryGateway_13568" -> "QueryBus_12500" [label=7; weight=7; penwidth=0.3; color = 3]
 	"LoggingSpanFactory_24070" -> "Span_4117" [label=7; weight=7; penwidth=0.3; color = 3]
-	"TracingRepository_54434" -> "Span_4117" [label=7; weight=7; penwidth=0.3; color = 3]
+	"TracingRepository_54433" -> "Span_4117" [label=7; weight=7; penwidth=0.3; color = 3]
 	"Context_7136" -> "Context$ResourceKey_4143" [label=6; weight=6; penwidth=0.3; color = 3]
 	"PooledStreamingEventProcessor_8183" -> "TokenStore_6252" [label=6; weight=6; penwidth=0.3; color = 3]
-	"TracingSnapshotStore_44531" -> "Span_4117" [label=6; weight=6; penwidth=0.3; color = 3]
+	"TracingSnapshotStore_44530" -> "Span_4117" [label=6; weight=6; penwidth=0.3; color = 3]
 	"SimpleEventBus_5088" -> "Context$ResourceKey_4143" [label=5; weight=5; penwidth=0.3; color = 3]
 	"UnitOfWork$UnitOfWorkProcessingContext_20960" -> "ProcessingLifecycle_9379" [label=4; weight=4; penwidth=0.3; color = 3]
 	"UnitOfWork$UnitOfWorkProcessingContext_20960" -> "ApplicationContext_9378" [label=4; weight=4; penwidth=0.3; color = 3]
 	"WorkPackage_8196" -> "Context_7136" [label=4; weight=4; penwidth=0.3; color = 3]
-	"EventSourcingRepository_43625" -> "Context$ResourceKey_4143" [label=3; weight=3; penwidth=0.3; color = 3]
+	"EventSourcingRepository_43624" -> "Context$ResourceKey_4143" [label=3; weight=3; penwidth=0.3; color = 3]
 	"InterceptingEventStore_47025" -> "Context$ResourceKey_4143" [label=3; weight=3; penwidth=0.3; color = 3]
 	"InterceptorChainParameterResolverFactory_17793" -> "Context$ResourceKey_4143" [label=3; weight=3; penwidth=0.3; color = 3]
 	"SimpleQueryBus_13570" -> "Context$ResourceKey_4143" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SimpleRepository_54431" -> "Context$ResourceKey_4143" [label=3; weight=3; penwidth=0.3; color = 3]
+	"SimpleRepository_54430" -> "Context$ResourceKey_4143" [label=3; weight=3; penwidth=0.3; color = 3]
 	"StorageEngineBackedEventStore_47019" -> "Context$ResourceKey_4143" [label=3; weight=3; penwidth=0.3; color = 3]
 	"StorageEngineBackedEventStore_47019" -> "DefaultEventStoreTransaction_47039" [label=3; weight=3; penwidth=0.3; color = 3]
 	"WorkPackage_8196" -> "TokenStore_6252" [label=3; weight=3; penwidth=0.3; color = 3]
 	"PooledStreamingEventProcessor_8183" -> "WorkPackage_8196" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ProcessingContextAccessor_49817" -> "MicrometerSpanFactory_49818" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ProcessingContextAccessor_49816" -> "MicrometerSpanFactory_49817" [label=2; weight=2; penwidth=0.3; color = 3]
 	"ProcessorEventHandlingComponents_9374" -> "Context$ResourceKey_4143" [label=2; weight=2; penwidth=0.3; color = 3]
 	"SimpleQueryBus_13570" -> "QueryBus_12500" [label=2; weight=2; penwidth=0.3; color = 3]
 	"WorkPackage_8196" -> "Context$ResourceKey_4143" [label=2; weight=2; penwidth=0.3; color = 3]

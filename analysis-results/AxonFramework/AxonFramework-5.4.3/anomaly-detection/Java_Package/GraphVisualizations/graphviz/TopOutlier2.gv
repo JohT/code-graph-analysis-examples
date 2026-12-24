@@ -12,15 +12,28 @@ strict digraph TopOutlier2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Package Outlier\norg.axonframework.update.detection\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #2\ndetection"];
-	"update_19"  [label = "update\n(100.0%)"; penwidth = 2; ]; "update_19" -> central [label=8; weight=8; penwidth=0.5];
-	"api_22"  [label = "api\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "api_22" [label=8; weight=8; penwidth=0.5; color = 5];
-	"annotation_35707"  [shape = "circle"; height=1.8; label = "annotation\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_35707" [label=5; weight=5; penwidth=0.5; color = 5];
-	"common_35705"  [label = "common\n(91.44%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_35705" [label=1; weight=1; penwidth=0.4; color = 5];
-	"update_19" -> "api_22" [label=57; weight=57; penwidth=0.3; color = 3]
-	"api_22" -> "annotation_35707" [label=6; weight=6; penwidth=0.3; color = 3]
-	"annotation_35707" -> "common_35705" [label=5; weight=5; penwidth=0.3; color = 3]
-	"update_19" -> "annotation_35707" [label=4; weight=4; penwidth=0.3; color = 3]
-	"update_19" -> "common_35705" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Package Outlier\norg.axonframework.messaging.eventhandling.processing.streaming\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #2\nstreaming"];
+	"event_25037"  [label = "event\n(74.07%)"; penwidth = 2; ]; "event_25037" -> central [label=5; weight=5; penwidth=0.5];
+	"pooled_1019"  [label = "pooled\n(100.0%)"; penwidth = 2; ]; "pooled_1019" -> central [label=2; weight=2; penwidth=0.4];
+	"autoconfig_31496"  [label = "autoconfig\n(100.0%)"; penwidth = 2; ]; "autoconfig_31496" -> central [label=0; weight=0; penwidth=0.4];
+	"segmenting_1021"  [label = "segmenting\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "segmenting_1021" [label=1; weight=1; penwidth=0.4; color = 5];
+	"token_1013"  [label = "token\n(77.9%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "token_1013" [label=1; weight=1; penwidth=0.4; color = 5];
+	"eventstreaming_1027"  [label = "eventstreaming\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventstreaming_1027" [label=0; weight=0; penwidth=0.4; color = 5];
+	"processing_1011"  [label = "processing\n(78.8%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "processing_1011" [label=0; weight=0; penwidth=0.4; color = 5];
+	"pooled_1019" -> "segmenting_1021" [label=174; weight=174; penwidth=0.3; color = 3]
+	"pooled_1019" -> "token_1013" [label=42; weight=42; penwidth=0.3; color = 3]
+	"event_25037" -> "token_1013" [label=32; weight=32; penwidth=0.3; color = 3]
+	"segmenting_1021" -> "token_1013" [label=26; weight=26; penwidth=0.3; color = 3]
+	"event_25037" -> "eventstreaming_1027" [label=16; weight=16; penwidth=0.3; color = 3]
+	"pooled_1019" -> "processing_1011" [label=16; weight=16; penwidth=0.3; color = 3]
+	"pooled_1019" -> "eventstreaming_1027" [label=8; weight=8; penwidth=0.3; color = 3]
+	"processing_1011" -> "segmenting_1021" [label=7; weight=7; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "pooled_1019" [label=4; weight=4; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "event_25037" [label=4; weight=4; penwidth=0.3; color = 3]
+	"event_25037" -> "segmenting_1021" [label=4; weight=4; penwidth=0.3; color = 3]
+	"event_25037" -> "processing_1011" [label=3; weight=3; penwidth=0.3; color = 3]
+	"eventstreaming_1027" -> "token_1013" [label=3; weight=3; penwidth=0.3; color = 3]
+	"processing_1011" -> "token_1013" [label=3; weight=3; penwidth=0.3; color = 3]
+	"autoconfig_31496" -> "processing_1011" [label=0; weight=0; penwidth=0.3; color = 3]
 }

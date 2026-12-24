@@ -12,16 +12,13 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Type Bridge\nio.axoniq.framework.springboot.autoconfig.DistributedTracingAutoConfiguration\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nDistributedTracingAutoConfiguration"];
-	"DistributedTracingProperties_30960" [label = "DistributedTracingProperties"; color = 5; fillcolor = 1; ]; central -> "DistributedTracingProperties_30960" [label=6; weight=6; penwidth=0.5; color = 5];
-	"ComponentRegistry_38285" [label = "ComponentRegistry"; color = 5; fillcolor = 1; ]; central -> "ComponentRegistry_38285" [label=2; weight=2; penwidth=0.4; color = 5];
-	"DistributedTracingProperties$CommandBusConnector_30998" [label = "DistributedTracingProperties$\nCommandBusConnector"; color = 5; fillcolor = 1; ]; central -> "DistributedTracingProperties$CommandBusConnector_30998" [label=2; weight=2; penwidth=0.4; color = 5];
-	"DistributedTracingProperties$QueryBusConnector_30996" [label = "DistributedTracingProperties$\nQueryBusConnector"; color = 5; fillcolor = 1; ]; central -> "DistributedTracingProperties$QueryBusConnector_30996" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Configuration_38287" [label = "Configuration"; color = 5; fillcolor = 1; ]; central -> "Configuration_38287" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ConfigurationEnhancer_39436" [label = "ConfigurationEnhancer"; color = 5; fillcolor = 1; ]; central -> "ConfigurationEnhancer_39436" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DistributedTracingProperties_30960" -> "DistributedTracingProperties$QueryBusConnector_30996" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DistributedTracingProperties_30960" -> "DistributedTracingProperties$CommandBusConnector_30998" [label=5; weight=5; penwidth=0.3; color = 3]
-	"ComponentRegistry_38285" -> "ConfigurationEnhancer_39436" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ConfigurationEnhancer_39436" -> "ComponentRegistry_38285" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Type Bridge\nio.axoniq.framework.axonserver.connector.util.GrpcMessageSizeInterceptor$1$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nGrpcMessageSizeInterceptor$1$1"];
+	"GrpcMessageSizeInterceptor$1_25597" [label = "GrpcMessageSizeInterceptor$\n1"; ]; "GrpcMessageSizeInterceptor$1_25597" -> central [label=2; weight=2; penwidth=0.4];
+	"GrpcMessageSizeInterceptor$1_25597" [label = "GrpcMessageSizeInterceptor$\n1"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeInterceptor$1_25597" [label=9; weight=9; penwidth=0.5; color = 5];
+	"GrpcMessageSizeInterceptor_25771" [label = "GrpcMessageSizeInterceptor"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeInterceptor_25771" [label=6; weight=6; penwidth=0.5; color = 5];
+	"GrpcMessageSizeWarningThresholdReachedException_25786" [label = "GrpcMessageSizeWarningThresholdReachedException"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeWarningThresholdReachedException_25786" [label=2; weight=2; penwidth=0.4; color = 5];
+	"GrpcMessageSizeInterceptor$1_25597" -> "GrpcMessageSizeInterceptor_25771" [label=11; weight=11; penwidth=0.3; color = 3]
+	"GrpcMessageSizeInterceptor_25771" -> "GrpcMessageSizeInterceptor$1_25597" [label=2; weight=2; penwidth=0.3; color = 3]
+	"GrpcMessageSizeInterceptor$1_25597" -> "GrpcMessageSizeWarningThresholdReachedException_25786" [label=2; weight=2; penwidth=0.3; color = 3]
 }

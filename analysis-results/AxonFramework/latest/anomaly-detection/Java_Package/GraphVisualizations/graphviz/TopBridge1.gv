@@ -14,7 +14,7 @@ strict digraph TopBridge1 {
 
 	graph   [label="Top Rank #1 Java Package Bridge\norg.axonframework.common.util\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
 	central [label="🌉 bridge #1\nutil"];
-	"util_25033" [label = "util"; ]; "util_25033" -> central [label=10; weight=10; penwidth=0.5];
+	"util_25032" [label = "util"; ]; "util_25032" -> central [label=10; weight=10; penwidth=0.5];
 	"annotation_1029" [label = "annotation"; ]; "annotation_1029" -> central [label=1; weight=1; penwidth=0.4];
 	"annotation_1036" [label = "annotation"; ]; "annotation_1036" -> central [label=1; weight=1; penwidth=0.4];
 	"io_35706" [label = "io"; color = 5; fillcolor = 1; ]; central -> "io_35706" [label=2; weight=2; penwidth=0.4; color = 5];

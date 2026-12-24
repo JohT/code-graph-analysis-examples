@@ -12,181 +12,73 @@ strict digraph TopOutlier1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Package Outlier\norg.axonframework.conversion\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #1\nconversion"];
-	"avro_33165"  [label = "avro\n(100.0%)"; penwidth = 2; ]; "avro_33165" -> central [label=66; weight=66; penwidth=1.3];
-	"jackson_33162"  [label = "jackson\n(100.0%)"; penwidth = 2; ]; "jackson_33162" -> central [label=31; weight=31; penwidth=0.8];
-	"jackson2_33164"  [label = "jackson2\n(100.0%)"; penwidth = 2; ]; "jackson2_33164" -> central [label=28; weight=28; penwidth=0.8];
-	"core_1035"  [label = "core\n(100.0%)"; penwidth = 2; ]; "core_1035" -> central [label=14; weight=14; penwidth=0.6];
-	"inmemory_43610"  [shape = "circle"; height=1.8; label = "inmemory\n(44.3%)"; penwidth = 5; ]; "inmemory_43610" -> central [label=10; weight=10; penwidth=0.5];
-	"queryhandling_1028"  [label = "queryhandling\n(100.0%)"; penwidth = 2; ]; "queryhandling_1028" -> central [label=10; weight=10; penwidth=0.5];
-	"jpa_43621"  [label = "jpa\n(100.0%)"; penwidth = 2; ]; "jpa_43621" -> central [label=8; weight=8; penwidth=0.5];
-	"converter_33163"  [label = "converter\n(100.0%)"; penwidth = 2; ]; "converter_33163" -> central [label=7; weight=7; penwidth=0.5];
-	"commandhandling_995"  [shape = "circle"; height=1.8; label = "commandhandling\n(57.71%)"; penwidth = 5; ]; "commandhandling_995" -> central [label=6; weight=6; penwidth=0.5];
-	"configuration_1050"  [label = "configuration\n(92.44%)"; penwidth = 2; ]; "configuration_1050" -> central [label=4; weight=4; penwidth=0.5];
-	"eventhandling_1003"  [label = "eventhandling\n(60.39%)"; penwidth = 5; ]; "eventhandling_1003" -> central [label=4; weight=4; penwidth=0.5];
-	"replay_1005"  [label = "replay\n(100.0%)"; penwidth = 2; ]; "replay_1005" -> central [label=4; weight=4; penwidth=0.5];
-	"gateway_999"  [label = "gateway\n(100.0%)"; penwidth = 2; ]; "gateway_999" -> central [label=3; weight=3; penwidth=0.4];
-	"shared_25031"  [label = "shared\n(60.17%)"; penwidth = 5; ]; "shared_25031" -> central [label=3; weight=3; penwidth=0.4];
-	"jdbc_1017"  [label = "jdbc\n(100.0%)"; penwidth = 2; ]; "jdbc_1017" -> central [label=2; weight=2; penwidth=0.4];
-	"jpa_1018"  [label = "jpa\n(100.0%)"; penwidth = 2; ]; "jpa_1018" -> central [label=2; weight=2; penwidth=0.4];
-	"query_25034"  [label = "query\n(100.0%)"; penwidth = 2; ]; "query_25034" -> central [label=2; weight=2; penwidth=0.4];
-	"autoconfig_31496"  [label = "autoconfig\n(100.0%)"; penwidth = 2; ]; "autoconfig_31496" -> central [label=1; weight=1; penwidth=0.4];
-	"command_25040"  [label = "command\n(60.17%)"; penwidth = 5; ]; "command_25040" -> central [label=1; weight=1; penwidth=0.4];
-	"conversion_1042"  [shape = "circle"; height=1.8; label = "conversion\n(0.0%)"; penwidth = 2; ]; "conversion_1042" -> central [label=1; weight=1; penwidth=0.4];
-	"handler_43614"  [shape = "circle"; height=1.8; label = "handler\n(54.98%)"; penwidth = 2; ]; "handler_43614" -> central [label=1; weight=1; penwidth=0.4];
-	"jpa_1048"  [shape = "circle"; height=1.8; label = "jpa\n(0.0%)"; penwidth = 2; ]; "jpa_1048" -> central [label=1; weight=1; penwidth=0.4];
-	"modelling_51435"  [label = "modelling\n(100.0%)"; penwidth = 2; ]; "modelling_51435" -> central [label=1; weight=1; penwidth=0.4];
-	"pooled_1019"  [label = "pooled\n(100.0%)"; penwidth = 2; ]; "pooled_1019" -> central [label=1; weight=1; penwidth=0.4];
-	"snapshot_25032"  [shape = "circle"; height=1.8; label = "snapshot\n(49.08%)"; penwidth = 5; ]; "snapshot_25032" -> central [label=1; weight=1; penwidth=0.4];
-	"store_1015"  [label = "store\n(100.0%)"; penwidth = 2; ]; "store_1015" -> central [label=1; weight=1; penwidth=0.4];
-	"token_1013"  [label = "token\n(74.32%)"; penwidth = 2; ]; "token_1013" -> central [label=1; weight=1; penwidth=0.4];
-	"annotation_1006"  [label = "annotation\n(76.51%)"; penwidth = 5; ]; "annotation_1006" -> central [label=0; weight=0; penwidth=0.4];
-	"configuration_43624"  [shape = "circle"; height=1.8; label = "configuration\n(57.4%)"; penwidth = 2; ]; "configuration_43624" -> central [label=0; weight=0; penwidth=0.4];
-	"configuration_25039"  [shape = "circle"; height=1.8; label = "configuration\n(0.0%)"; penwidth = 2; ]; "configuration_25039" -> central [label=0; weight=0; penwidth=0.4];
-	"conversion_1010"  [shape = "circle"; height=1.8; label = "conversion\n(52.85%)"; penwidth = 2; ]; "conversion_1010" -> central [label=0; weight=0; penwidth=0.4];
-	"sequencing_1041"  [label = "sequencing\n(100.0%)"; penwidth = 2; ]; "sequencing_1041" -> central [label=0; weight=0; penwidth=0.4];
-	"common_35705"  [label = "common\n(91.44%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_35705" [label=6; weight=6; penwidth=0.5; color = 5];
+	graph   [label="Top Rank #1 Java Package Outlier\norg.axonframework.eventsourcing.snapshot.store\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #1\nstore"];
+	"tracing_43611"  [shape = "circle"; height=1.8; label = "tracing\n(61.46%)"; penwidth = 5; ]; "tracing_43611" -> central [label=2; weight=2; penwidth=0.4];
+	"configuration_43623"  [shape = "circle"; height=1.8; label = "configuration\n(60.96%)"; penwidth = 2; ]; "configuration_43623" -> central [label=1; weight=1; penwidth=0.4];
+	"configuration_43622"  [shape = "circle"; height=1.8; label = "configuration\n(60.11%)"; penwidth = 5; ]; "configuration_43622" -> central [label=1; weight=1; penwidth=0.4];
+	"eventstore_43616"  [label = "eventstore\n(79.81%)"; penwidth = 2; ]; "eventstore_43616" -> central [label=1; weight=1; penwidth=0.4];
+	"handler_43613"  [label = "handler\n(70.01%)"; penwidth = 2; ]; "handler_43613" -> central [label=1; weight=1; penwidth=0.4];
+	"configuration_25038"  [shape = "circle"; height=1.8; label = "configuration\n(0.0%)"; penwidth = 2; ]; "configuration_25038" -> central [label=0; weight=0; penwidth=0.4];
+	"event_25037"  [label = "event\n(74.07%)"; penwidth = 2; ]; "event_25037" -> central [label=0; weight=0; penwidth=0.4];
+	"inmemory_43609"  [shape = "circle"; height=1.8; label = "inmemory\n(0.0%)"; penwidth = 2; ]; "inmemory_43609" -> central [label=0; weight=0; penwidth=0.4];
+	"snapshot_25031"  [shape = "circle"; height=1.8; label = "snapshot\n(60.25%)"; penwidth = 5; ]; "snapshot_25031" -> central [label=0; weight=0; penwidth=0.4];
+	"api_43612"  [shape = "circle"; height=1.8; label = "api\n(60.25%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "api_43612" [label=18; weight=18; penwidth=0.7; color = 5];
+	"core_1035"  [label = "core\n(91.05%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "core_1035" [label=2; weight=2; penwidth=0.4; color = 5];
 	"annotation_35707"  [shape = "circle"; height=1.8; label = "annotation\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_35707" [label=1; weight=1; penwidth=0.4; color = 5];
-	"infra_35715"  [label = "infra\n(75.57%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_35715" [label=1; weight=1; penwidth=0.4; color = 5];
-	"queryhandling_1028" -> "core_1035" [label=137; weight=137; penwidth=0.3; color = 3]
-	"commandhandling_995" -> "core_1035" [label=72; weight=72; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "core_1035" [label=62; weight=62; penwidth=0.3; color = 3]
-	"pooled_1019" -> "common_35705" [label=61; weight=61; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "store_1015" [label=55; weight=55; penwidth=0.3; color = 3]
-	"core_1035" -> "common_35705" [label=48; weight=48; penwidth=0.3; color = 3]
-	"pooled_1019" -> "core_1035" [label=47; weight=47; penwidth=0.3; color = 3]
-	"query_25034" -> "core_1035" [label=45; weight=45; penwidth=0.3; color = 3]
-	"pooled_1019" -> "token_1013" [label=42; weight=42; penwidth=0.3; color = 3]
-	"queryhandling_1028" -> "common_35705" [label=40; weight=40; penwidth=0.3; color = 3]
-	"jpa_1018" -> "store_1015" [label=39; weight=39; penwidth=0.3; color = 3]
-	"jpa_43621" -> "token_1013" [label=34; weight=34; penwidth=0.3; color = 3]
-	"query_25034" -> "queryhandling_1028" [label=28; weight=28; penwidth=0.3; color = 3]
-	"replay_1005" -> "core_1035" [label=28; weight=28; penwidth=0.3; color = 3]
-	"jpa_43621" -> "common_35705" [label=26; weight=26; penwidth=0.3; color = 3]
-	"configuration_43624" -> "common_35705" [label=23; weight=23; penwidth=0.3; color = 3]
-	"gateway_999" -> "core_1035" [label=23; weight=23; penwidth=0.3; color = 3]
-	"jpa_1018" -> "common_35705" [label=23; weight=23; penwidth=0.3; color = 3]
-	"command_25040" -> "core_1035" [label=19; weight=19; penwidth=0.3; color = 3]
-	"pooled_1019" -> "eventhandling_1003" [label=18; weight=18; penwidth=0.3; color = 3]
-	"query_25034" -> "shared_25031" [label=18; weight=18; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "common_35705" [label=17; weight=17; penwidth=0.3; color = 3]
-	"jpa_43621" -> "core_1035" [label=17; weight=17; penwidth=0.3; color = 3]
-	"gateway_999" -> "commandhandling_995" [label=16; weight=16; penwidth=0.3; color = 3]
-	"commandhandling_995" -> "common_35705" [label=15; weight=15; penwidth=0.3; color = 3]
-	"query_25034" -> "common_35705" [label=14; weight=14; penwidth=0.3; color = 3]
-	"command_25040" -> "commandhandling_995" [label=13; weight=13; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "common_35705" [label=12; weight=12; penwidth=0.3; color = 3]
-	"pooled_1019" -> "store_1015" [label=12; weight=12; penwidth=0.3; color = 3]
-	"replay_1005" -> "common_35705" [label=11; weight=11; penwidth=0.3; color = 3]
-	"snapshot_25032" -> "core_1035" [label=11; weight=11; penwidth=0.3; color = 3]
-	"configuration_1050" -> "queryhandling_1028" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_1050" -> "commandhandling_995" [label=10; weight=10; penwidth=0.3; color = 3]
-	"shared_25031" -> "common_35705" [label=10; weight=10; penwidth=0.3; color = 3]
-	"command_25040" -> "shared_25031" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_1050" -> "core_1035" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_43624" -> "core_1035" [label=9; weight=9; penwidth=0.3; color = 3]
+	"unitofwork_1044"  [label = "unitofwork\n(99.09%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_1044" [label=1; weight=1; penwidth=0.4; color = 5];
+	"infra_35715"  [label = "infra\n(71.03%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_35715" [label=0; weight=0; penwidth=0.4; color = 5];
+	"event_25037" -> "eventstore_43616" [label=95; weight=95; penwidth=0.3; color = 3]
+	"event_25037" -> "core_1035" [label=72; weight=72; penwidth=0.3; color = 3]
+	"eventstore_43616" -> "core_1035" [label=61; weight=61; penwidth=0.3; color = 3]
+	"snapshot_25031" -> "api_43612" [label=60; weight=60; penwidth=0.3; color = 3]
+	"unitofwork_1044" -> "core_1035" [label=50; weight=50; penwidth=0.3; color = 3]
+	"eventstore_43616" -> "unitofwork_1044" [label=24; weight=24; penwidth=0.3; color = 3]
+	"eventstore_43616" -> "api_43612" [label=23; weight=23; penwidth=0.3; color = 3]
+	"inmemory_43609" -> "api_43612" [label=23; weight=23; penwidth=0.3; color = 3]
+	"event_25037" -> "api_43612" [label=17; weight=17; penwidth=0.3; color = 3]
+	"event_25037" -> "snapshot_25031" [label=16; weight=16; penwidth=0.3; color = 3]
+	"handler_43613" -> "eventstore_43616" [label=16; weight=16; penwidth=0.3; color = 3]
+	"configuration_43623" -> "eventstore_43616" [label=15; weight=15; penwidth=0.3; color = 3]
+	"event_25037" -> "unitofwork_1044" [label=15; weight=15; penwidth=0.3; color = 3]
+	"configuration_25038" -> "event_25037" [label=14; weight=14; penwidth=0.3; color = 3]
+	"handler_43613" -> "api_43612" [label=12; weight=12; penwidth=0.3; color = 3]
+	"eventstore_43616" -> "annotation_35707" [label=11; weight=11; penwidth=0.3; color = 3]
+	"snapshot_25031" -> "core_1035" [label=11; weight=11; penwidth=0.3; color = 3]
+	"tracing_43611" -> "api_43612" [label=11; weight=11; penwidth=0.3; color = 3]
+	"event_25037" -> "annotation_35707" [label=10; weight=10; penwidth=0.3; color = 3]
+	"snapshot_25031" -> "eventstore_43616" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_43623" -> "core_1035" [label=9; weight=9; penwidth=0.3; color = 3]
 	"core_1035" -> "annotation_35707" [label=9; weight=9; penwidth=0.3; color = 3]
-	"store_1015" -> "common_35705" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_25039" -> "query_25034" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_25039" -> "command_25040" [label=8; weight=8; penwidth=0.3; color = 3]
-	"handler_43614" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
-	"modelling_51435" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
-	"modelling_51435" -> "common_35705" [label=8; weight=8; penwidth=0.3; color = 3]
-	"pooled_1019" -> "annotation_35707" [label=8; weight=8; penwidth=0.3; color = 3]
-	"sequencing_1041" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
-	"store_1015" -> "token_1013" [label=8; weight=8; penwidth=0.3; color = 3]
-	"annotation_1006" -> "replay_1005" [label=7; weight=7; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "sequencing_1041" [label=7; weight=7; penwidth=0.3; color = 3]
-	"jpa_43621" -> "eventhandling_1003" [label=7; weight=7; penwidth=0.3; color = 3]
-	"pooled_1019" -> "infra_35715" [label=7; weight=7; penwidth=0.3; color = 3]
-	"token_1013" -> "common_35705" [label=7; weight=7; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "common_35705" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_43624" -> "annotation_35707" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_43624" -> "handler_43614" [label=6; weight=6; penwidth=0.3; color = 3]
-	"configuration_43624" -> "modelling_51435" [label=6; weight=6; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "annotation_35707" [label=6; weight=6; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "infra_35715" [label=6; weight=6; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "token_1013" [label=6; weight=6; penwidth=0.3; color = 3]
-	"shared_25031" -> "queryhandling_1028" [label=6; weight=6; penwidth=0.3; color = 3]
-	"shared_25031" -> "commandhandling_995" [label=6; weight=6; penwidth=0.3; color = 3]
-	"token_1013" -> "core_1035" [label=6; weight=6; penwidth=0.3; color = 3]
-	"annotation_35707" -> "common_35705" [label=5; weight=5; penwidth=0.3; color = 3]
-	"configuration_1050" -> "conversion_1010" [label=5; weight=5; penwidth=0.3; color = 3]
-	"configuration_1050" -> "gateway_999" [label=5; weight=5; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "replay_1005" [label=5; weight=5; penwidth=0.3; color = 3]
-	"handler_43614" -> "infra_35715" [label=5; weight=5; penwidth=0.3; color = 3]
-	"modelling_51435" -> "infra_35715" [label=5; weight=5; penwidth=0.3; color = 3]
-	"query_25034" -> "annotation_35707" [label=5; weight=5; penwidth=0.3; color = 3]
-	"annotation_1006" -> "token_1013" [label=4; weight=4; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "annotation_35707" [label=4; weight=4; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "pooled_1019" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_1050" -> "conversion_1042" [label=4; weight=4; penwidth=0.3; color = 3]
-	"conversion_1010" -> "conversion_1042" [label=4; weight=4; penwidth=0.3; color = 3]
-	"handler_43614" -> "annotation_35707" [label=4; weight=4; penwidth=0.3; color = 3]
-	"inmemory_43610" -> "core_1035" [label=4; weight=4; penwidth=0.3; color = 3]
-	"jpa_1018" -> "token_1013" [label=4; weight=4; penwidth=0.3; color = 3]
-	"jpa_1048" -> "core_1035" [label=4; weight=4; penwidth=0.3; color = 3]
-	"queryhandling_1028" -> "infra_35715" [label=4; weight=4; penwidth=0.3; color = 3]
-	"replay_1005" -> "annotation_35707" [label=4; weight=4; penwidth=0.3; color = 3]
-	"shared_25031" -> "core_1035" [label=4; weight=4; penwidth=0.3; color = 3]
-	"shared_25031" -> "modelling_51435" [label=4; weight=4; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "jpa_1048" [label=3; weight=3; penwidth=0.3; color = 3]
-	"command_25040" -> "common_35705" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_1050" -> "sequencing_1041" [label=3; weight=3; penwidth=0.3; color = 3]
-	"configuration_25039" -> "snapshot_25032" [label=3; weight=3; penwidth=0.3; color = 3]
-	"gateway_999" -> "infra_35715" [label=3; weight=3; penwidth=0.3; color = 3]
-	"handler_43614" -> "eventhandling_1003" [label=3; weight=3; penwidth=0.3; color = 3]
-	"infra_35715" -> "common_35705" [label=3; weight=3; penwidth=0.3; color = 3]
-	"replay_1005" -> "eventhandling_1003" [label=3; weight=3; penwidth=0.3; color = 3]
-	"annotation_1006" -> "annotation_35707" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_1006" -> "core_1035" [label=2; weight=2; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "conversion_1042" [label=2; weight=2; penwidth=0.3; color = 3]
-	"commandhandling_995" -> "infra_35715" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_1050" -> "eventhandling_1003" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_1050" -> "jackson_33162" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_43624" -> "commandhandling_995" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_43624" -> "conversion_1042" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_43624" -> "eventhandling_1003" [label=2; weight=2; penwidth=0.3; color = 3]
-	"configuration_25039" -> "conversion_1042" [label=2; weight=2; penwidth=0.3; color = 3]
-	"conversion_1042" -> "core_1035" [label=2; weight=2; penwidth=0.3; color = 3]
-	"conversion_1010" -> "eventhandling_1003" [label=2; weight=2; penwidth=0.3; color = 3]
-	"jpa_43621" -> "annotation_35707" [label=2; weight=2; penwidth=0.3; color = 3]
-	"pooled_1019" -> "replay_1005" [label=2; weight=2; penwidth=0.3; color = 3]
-	"queryhandling_1028" -> "annotation_35707" [label=2; weight=2; penwidth=0.3; color = 3]
-	"sequencing_1041" -> "common_35705" [label=2; weight=2; penwidth=0.3; color = 3]
-	"shared_25031" -> "annotation_35707" [label=2; weight=2; penwidth=0.3; color = 3]
-	"store_1015" -> "annotation_35707" [label=2; weight=2; penwidth=0.3; color = 3]
-	"annotation_1006" -> "eventhandling_1003" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "core_1035" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "conversion_1010" [label=1; weight=1; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "configuration_25039" [label=1; weight=1; penwidth=0.3; color = 3]
-	"avro_33165" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"avro_33165" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
-	"avro_33165" -> "common_35705" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_25040" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_25040" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
-	"commandhandling_995" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43624" -> "conversion_1010" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43624" -> "configuration_1050" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_43624" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_25039" -> "common_35705" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_1042" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_1010" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"gateway_999" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"gateway_999" -> "conversion_1042" [label=1; weight=1; penwidth=0.3; color = 3]
-	"handler_43614" -> "common_35705" [label=1; weight=1; penwidth=0.3; color = 3]
-	"handler_43614" -> "modelling_51435" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jackson_33162" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jackson_33162" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jackson2_33164" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jackson2_33164" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_43621" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_43621" -> "conversion_1010" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_1018" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"modelling_51435" -> "eventhandling_1003" [label=1; weight=1; penwidth=0.3; color = 3]
-	"pooled_1019" -> "sequencing_1041" [label=1; weight=1; penwidth=0.3; color = 3]
-	"query_25034" -> "conversion_1042" [label=1; weight=1; penwidth=0.3; color = 3]
-	"query_25034" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"handler_43613" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
+	"tracing_43611" -> "core_1035" [label=7; weight=7; penwidth=0.3; color = 3]
+	"api_43612" -> "core_1035" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_43623" -> "handler_43613" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_43623" -> "annotation_35707" [label=6; weight=6; penwidth=0.3; color = 3]
+	"core_1035" -> "unitofwork_1044" [label=5; weight=5; penwidth=0.3; color = 3]
+	"handler_43613" -> "infra_35715" [label=5; weight=5; penwidth=0.3; color = 3]
+	"handler_43613" -> "unitofwork_1044" [label=5; weight=5; penwidth=0.3; color = 3]
+	"configuration_43623" -> "api_43612" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_43622" -> "annotation_35707" [label=4; weight=4; penwidth=0.3; color = 3]
+	"event_25037" -> "infra_35715" [label=4; weight=4; penwidth=0.3; color = 3]
+	"handler_43613" -> "annotation_35707" [label=4; weight=4; penwidth=0.3; color = 3]
+	"inmemory_43609" -> "core_1035" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_25038" -> "snapshot_25031" [label=3; weight=3; penwidth=0.3; color = 3]
+	"eventstore_43616" -> "infra_35715" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_43622" -> "eventstore_43616" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_43622" -> "tracing_43611" [label=2; weight=2; penwidth=0.3; color = 3]
+	"tracing_43611" -> "unitofwork_1044" [label=2; weight=2; penwidth=0.3; color = 3]
+	"unitofwork_1044" -> "annotation_35707" [label=2; weight=2; penwidth=0.3; color = 3]
+	"api_43612" -> "eventstore_43616" [label=1; weight=1; penwidth=0.3; color = 3]
+	"api_43612" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43623" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"inmemory_43609" -> "unitofwork_1044" [label=1; weight=1; penwidth=0.3; color = 3]
+	"snapshot_25031" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
+	"snapshot_25031" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"snapshot_25031" -> "unitofwork_1044" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tracing_43611" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tracing_43611" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_43623" -> "unitofwork_1044" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_25038" -> "eventstore_43616" [label=0; weight=0; penwidth=0.3; color = 3]
+	"inmemory_43609" -> "infra_35715" [label=0; weight=0; penwidth=0.3; color = 3]
 }

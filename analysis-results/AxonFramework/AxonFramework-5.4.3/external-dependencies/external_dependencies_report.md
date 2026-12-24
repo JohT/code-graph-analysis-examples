@@ -1,7 +1,7 @@
 ---
 title: "External Dependencies Report"
-generated: "2026-12-21"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "AxonFramework-5.4.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -36,38 +36,38 @@ External Java packages by internal caller type count. High `numberOfExternalCall
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | org.jspecify.annotations | 143 | 507 | 512 | 1260 | 143 | 1473 | ["Nullable","NullMarked","NonNull"] |
 | org.slf4j | 47 | 104 | 189 | 606 | 143 | 1473 | ["Logger","LoggerFactory"] |
-| io.axoniq.axonserver.grpc | 8 | 17 | 38 | 247 | 143 | 1473 | ["ErrorMessage$Builder","SerializedObject$Builder","SerializedObject","ErrorMessage","MetaDataValue$DataCase","MetaDataValue$Builder","MetaDataValue","ProcessingKey","ProcessingInstruction$Builder"] |
+| io.axoniq.axonserver.grpc | 8 | 17 | 38 | 247 | 143 | 1473 | ["SerializedObject","MetaDataValue","MetaDataValue$Builder","MetaDataValue$DataCase","SerializedObject$Builder","ErrorMessage","ErrorMessage$Builder","ProcessingKey","ProcessingInstruction$Builder"] |
 | com.google.protobuf | 6 | 12 | 12 | 52 | 143 | 1473 | ["ByteString","MessageLite"] |
-| io.axoniq.axonserver.connector | 6 | 19 | 28 | 168 | 143 | 1473 | ["AxonServerConnection","ResultStream","ReplyChannel","FlowControl","Registration","AxonServerConnectionFactory","AxonServerConnectionFactory$Builder"] |
-| io.grpc | 6 | 10 | 31 | 76 | 143 | 1473 | ["StatusRuntimeException","Status","Status$Code","Metadata$Key","Metadata","Metadata$AsciiMarshaller","ClientCall","CallOptions","MethodDescriptor"] |
-| jakarta.persistence | 5 | 16 | 41 | 189 | 143 | 1473 | ["LockModeType","Entity","Id","Lob","IdClass","Column","Basic","Query","PersistenceException"] |
-| reactor.core.publisher | 5 | 9 | 18 | 63 | 143 | 1473 | ["MonoSink","SignalType","Sinks","Sinks$EmitResult","Flux","Sinks$Empty","Mono","FluxSink"] |
+| io.axoniq.axonserver.connector | 6 | 19 | 28 | 168 | 143 | 1473 | ["AxonServerConnection","FlowControl","ReplyChannel","ResultStream","Registration","AxonServerConnectionFactory","AxonServerConnectionFactory$Builder"] |
+| io.grpc | 6 | 10 | 31 | 76 | 143 | 1473 | ["Metadata$Key","Status","Metadata$AsciiMarshaller","Status$Code","StatusRuntimeException","Metadata","ClientCall","ForwardingClientCall$SimpleForwardingClientCall","ClientCall$Listener"] |
+| jakarta.persistence | 5 | 16 | 41 | 189 | 143 | 1473 | ["Entity","Id","Lob","IdClass","Column","Basic","Query","PersistenceException","TypedQuery"] |
+| reactor.core.publisher | 5 | 9 | 18 | 63 | 143 | 1473 | ["SignalType","Sinks","Sinks$EmitResult","Flux","Sinks$Empty","MonoSink","Mono","FluxSink"] |
 | org.reactivestreams | 4 | 8 | 9 | 35 | 143 | 1473 | ["Publisher","Subscription","Subscriber"] |
 | com.fasterxml.jackson.annotation | 3 | 6 | 19 | 33 | 143 | 1473 | ["JsonCreator","JsonTypeInfo$Id","JsonGetter","JsonTypeInfo","JsonProperty","JsonIgnore"] |
 | io.axoniq.axonserver.connector.control | 3 | 4 | 4 | 5 | 143 | 1473 | ["ControlChannel","ProcessorInstructionHandler"] |
-| io.axoniq.axonserver.connector.event | 3 | 14 | 21 | 91 | 143 | 1473 | ["SnapshotChannel","AppendEventsTransaction","EventChannel","AggregateEventStream","EventStream","PersistentStreamProperties","PersistentStreamSegment","DcbEventChannel$AppendEventsTransaction","DcbEventChannel"] |
-| io.axoniq.axonserver.grpc.control | 3 | 6 | 13 | 86 | 143 | 1473 | ["NodeInfo","NodeInfo$Builder","EventProcessorInfo$Builder","EventProcessorInfo","EventProcessorInfo$SegmentStatus$Builder","EventProcessorInfo$SegmentStatus","TopologyChange","CommandSubscription","UpdateType"] |
-| io.axoniq.framework.messaging.commandhandling.distributed | 3 | 4 | 7 | 27 | 143 | 1473 | ["CommandBusConnector","PayloadConvertingCommandBusConnector","CommandBusConnector$Handler","CommandBusConnector$ResultCallback","DistributedCommandBusConfiguration"] |
+| io.axoniq.axonserver.connector.event | 3 | 14 | 21 | 91 | 143 | 1473 | ["SnapshotChannel","AggregateEventStream","AppendEventsTransaction","EventChannel","PersistentStreamProperties","EventStream","PersistentStreamSegment","DcbEventChannel$AppendEventsTransaction","DcbEventChannel"] |
+| io.axoniq.axonserver.grpc.control | 3 | 6 | 13 | 86 | 143 | 1473 | ["NodeInfo$Builder","NodeInfo","EventProcessorInfo$SegmentStatus","EventProcessorInfo$SegmentStatus$Builder","EventProcessorInfo","EventProcessorInfo$Builder","TopologyChange","UpdateType","CommandSubscription"] |
+| io.axoniq.framework.messaging.commandhandling.distributed | 3 | 4 | 7 | 27 | 143 | 1473 | ["PayloadConvertingCommandBusConnector","CommandBusConnector","CommandBusConnector$ResultCallback","CommandBusConnector$Handler","DistributedCommandBusConfiguration"] |
 | io.axoniq.framework.messaging.queryhandling.distributed | 3 | 5 | 8 | 28 | 143 | 1473 | ["QueryBusConnector$UpdateCallback","QueryBusConnector$Handler","QueryBusConnector","PayloadConvertingQueryBusConnector","DistributedQueryBusConfiguration"] |
-| io.micrometer.tracing | 3 | 8 | 22 | 109 | 143 | 1473 | ["Tracer","Span","Span$Builder","TraceContext","Span$Kind","CurrentTraceContext","TraceContext$Builder","Link","Tracer$SpanInScope"] |
-| org.hamcrest | 3 | 22 | 44 | 196 | 143 | 1473 | ["Matcher","StringDescription","CoreMatchers","Description","BaseMatcher","TypeSafeMatcher"] |
-| org.springframework.boot.actuate.health | 3 | 4 | 7 | 24 | 143 | 1473 | ["Status","Health$Builder","AbstractHealthIndicator","SimpleStatusAggregator"] |
+| io.micrometer.tracing | 3 | 8 | 22 | 109 | 143 | 1473 | ["Tracer","Span","Tracer$SpanInScope","Span$Kind","Span$Builder","CurrentTraceContext","TraceContext$Builder","Link","TraceContext"] |
+| org.hamcrest | 3 | 22 | 44 | 196 | 143 | 1473 | ["Matcher","Description","StringDescription","CoreMatchers","BaseMatcher","TypeSafeMatcher"] |
+| org.springframework.boot.actuate.health | 3 | 4 | 7 | 24 | 143 | 1473 | ["Status","AbstractHealthIndicator","Health$Builder","SimpleStatusAggregator"] |
 | org.springframework.boot.context.properties | 3 | 15 | 15 | 15 | 143 | 1473 | ["ConfigurationProperties","EnableConfigurationProperties"] |
 | com.fasterxml.jackson.databind | 2 | 6 | 11 | 56 | 143 | 1473 | ["ObjectMapper","JsonNode","JavaType","SerializationFeature"] |
 | com.fasterxml.jackson.databind.node | 2 | 3 | 5 | 28 | 143 | 1473 | ["ObjectNode","JsonNodeType","ArrayNode"] |
 | io.axoniq.axonserver.connector.impl | 2 | 2 | 2 | 4 | 143 | 1473 | ["ServerAddress","StreamClosedException"] |
-| io.axoniq.axonserver.grpc.event.dcb | 2 | 9 | 55 | 197 | 143 | 1473 | ["SnapshotQuery","SequencedSnapshot","LegacySnapshotQuery$Builder","Snapshot","LegacySnapshotQuery","SnapshotQuery$Builder","AddSnapshotResponse","SequencedSnapshot$Builder","AddSnapshotRequest"] |
-| io.axoniq.framework.postgresql | 2 | 3 | 4 | 8 | 143 | 1473 | ["SchemaInitialization","PostgresqlConfigurationEnhancer","PostgresqlEventStorageEngine"] |
-| io.axoniq.framework.springcloud.command | 2 | 3 | 6 | 12 | 143 | 1473 | ["HttpRemoteCommandDispatcher","SpringCloudCommandBusConnector","IncomingCommandInvoker","SpringCloudCommandController","RemoteCommandDispatcher"] |
+| io.axoniq.axonserver.grpc.event.dcb | 2 | 9 | 55 | 197 | 143 | 1473 | ["SequencedSnapshot","LegacySnapshotQuery","SnapshotQuery$Builder","SnapshotQuery","Snapshot","LegacySnapshotQuery$Builder","AddSnapshotResponse","SequencedSnapshot$Builder","FindLastSnapshotResponse"] |
+| io.axoniq.framework.postgresql | 2 | 3 | 4 | 8 | 143 | 1473 | ["SchemaInitialization","PostgresqlEventStorageEngine","PostgresqlConfigurationEnhancer"] |
+| io.axoniq.framework.springcloud.command | 2 | 3 | 6 | 12 | 143 | 1473 | ["HttpRemoteCommandDispatcher","SpringCloudCommandBusConnector","RemoteCommandDispatcher","SpringCloudCommandController","IncomingCommandInvoker"] |
 | io.axoniq.framework.springcloud.discovery | 2 | 2 | 6 | 12 | 143 | 1473 | ["RestCapabilityDiscoveryMode","IgnoreListingDiscoveryMode","MemberCapabilitiesController","CapabilityDiscoveryMode"] |
-| io.axoniq.framework.springcloud.query | 2 | 3 | 8 | 22 | 143 | 1473 | ["SpringCloudQueryControllerConfiguration","HttpRemoteQueryDispatcher","SpringCloudQueryController","IncomingQueryInvoker","RemoteQueryDispatcher"] |
+| io.axoniq.framework.springcloud.query | 2 | 3 | 8 | 22 | 143 | 1473 | ["HttpRemoteQueryDispatcher","SpringCloudQueryControllerConfiguration","IncomingQueryInvoker","RemoteQueryDispatcher","SpringCloudQueryController"] |
 | io.axoniq.framework.springcloud.shared | 2 | 2 | 2 | 14 | 143 | 1473 | ["SpringCloudMemberDiscovery"] |
-| io.micrometer.context | 2 | 5 | 11 | 44 | 143 | 1473 | ["ContextRegistry","ContextAccessor","ContextSnapshotFactory","ContextSnapshot","ContextSnapshot$Scope","ThreadLocalAccessor","ContextSnapshotFactory$Builder"] |
+| io.micrometer.context | 2 | 5 | 11 | 44 | 143 | 1473 | ["ContextAccessor","ContextRegistry","ContextSnapshotFactory","ContextSnapshotFactory$Builder","ThreadLocalAccessor","ContextSnapshot","ContextSnapshot$Scope"] |
 | io.micrometer.observation | 2 | 3 | 5 | 13 | 143 | 1473 | ["ObservationRegistry","Observation$Context","Observation"] |
-| io.micrometer.tracing.propagation | 2 | 5 | 7 | 20 | 143 | 1473 | ["Propagator","Propagator$Setter","Propagator$Getter"] |
+| io.micrometer.tracing.propagation | 2 | 5 | 7 | 20 | 143 | 1473 | ["Propagator","Propagator$Getter","Propagator$Setter"] |
 | org.springframework.beans | 2 | 4 | 4 | 5 | 143 | 1473 | ["BeansException"] |
 | org.springframework.beans.factory.config | 2 | 4 | 5 | 10 | 143 | 1473 | ["BeanPostProcessor","ConfigurableListableBeanFactory","BeanDefinition"] |
-| org.springframework.context | 2 | 5 | 9 | 15 | 143 | 1473 | ["ApplicationContextAware","ApplicationContext","SmartLifecycle","ApplicationEvent","ApplicationListener"] |
+| org.springframework.context | 2 | 5 | 9 | 15 | 143 | 1473 | ["ApplicationContext","ApplicationContextAware","SmartLifecycle","ApplicationListener","ApplicationEvent"] |
 | reactor.core.scheduler | 2 | 2 | 4 | 7 | 143 | 1473 | ["Schedulers","Scheduler"] |
 | IdTypeParameterResolver | 1 | 1 | 1 | 1 | 143 | 1473 | ["IdTypeParameterResolver"] |
 | ScannedEntityCreator | 1 | 1 | 1 | 4 | 143 | 1473 | ["ScannedEntityCreator"] |
@@ -75,17 +75,17 @@ External Java packages by internal caller type count. High `numberOfExternalCall
 | com.fasterxml.jackson.core | 1 | 1 | 1 | 2 | 143 | 1473 | ["JsonProcessingException"] |
 | io.axoniq.axonserver.connector.admin | 1 | 1 | 1 | 3 | 143 | 1473 | ["AdminChannel"] |
 | io.axoniq.axonserver.connector.command | 1 | 1 | 1 | 3 | 143 | 1473 | ["CommandChannel"] |
-| io.axoniq.axonserver.connector.query | 1 | 3 | 6 | 19 | 143 | 1473 | ["QueryHandler","QueryHandler$UpdateHandler","SubscriptionQueryResult","QueryChannel","QueryDefinition"] |
+| io.axoniq.axonserver.connector.query | 1 | 3 | 6 | 19 | 143 | 1473 | ["QueryHandler$UpdateHandler","QueryHandler","QueryDefinition","QueryChannel","SubscriptionQueryResult"] |
 | io.axoniq.axonserver.grpc.command | 1 | 3 | 7 | 61 | 143 | 1473 | ["Command","CommandResponse","CommandResponse$Builder","Command$Builder"] |
-| io.axoniq.axonserver.grpc.event | 1 | 4 | 7 | 47 | 143 | 1473 | ["Event$Builder","Event","ConfirmationWithConsistencyMarker","EventWithToken"] |
-| io.axoniq.axonserver.grpc.query | 1 | 6 | 14 | 114 | 143 | 1473 | ["QueryResponse","QueryUpdate","QueryUpdate$Builder","QueryRequest$Builder","QueryResponse$Builder","QueryRequest","SubscriptionQuery"] |
+| io.axoniq.axonserver.grpc.event | 1 | 4 | 7 | 47 | 143 | 1473 | ["Event$Builder","Event","EventWithToken","ConfirmationWithConsistencyMarker"] |
+| io.axoniq.axonserver.grpc.query | 1 | 6 | 14 | 114 | 143 | 1473 | ["QueryResponse","QueryRequest","SubscriptionQuery","QueryUpdate","QueryResponse$Builder","QueryRequest$Builder","QueryUpdate$Builder"] |
 | io.axoniq.axonserver.grpc.streams | 1 | 3 | 3 | 24 | 143 | 1473 | ["PersistentStreamEvent"] |
 | io.axoniq.framework.messaging.deadletter | 1 | 2 | 2 | 2 | 143 | 1473 | ["SequencedDeadLetterQueue"] |
 | io.axoniq.framework.messaging.distributed | 1 | 1 | 1 | 1 | 143 | 1473 | ["CallbackHandOff"] |
 | io.axoniq.framework.messaging.distributed.tracing | 1 | 1 | 1 | 6 | 143 | 1473 | ["DistributedTracingSettings"] |
-| io.axoniq.framework.messaging.eventhandling.deadletter | 1 | 3 | 4 | 15 | 143 | 1473 | ["SequencedDeadLetterQueueFactory","DeadLetterQueueConfiguration"] |
+| io.axoniq.framework.messaging.eventhandling.deadletter | 1 | 3 | 4 | 15 | 143 | 1473 | ["DeadLetterQueueConfiguration","SequencedDeadLetterQueueFactory"] |
 | io.axoniq.framework.messaging.eventhandling.deadletter.jdbc | 1 | 1 | 3 | 12 | 143 | 1473 | ["DeadLetterSchema","JdbcSequencedDeadLetterQueue","JdbcSequencedDeadLetterQueue$Builder"] |
-| io.axoniq.framework.messaging.eventhandling.deadletter.jpa | 1 | 1 | 2 | 7 | 143 | 1473 | ["JpaSequencedDeadLetterQueue$Builder","JpaSequencedDeadLetterQueue"] |
+| io.axoniq.framework.messaging.eventhandling.deadletter.jpa | 1 | 1 | 2 | 7 | 143 | 1473 | ["JpaSequencedDeadLetterQueue","JpaSequencedDeadLetterQueue$Builder"] |
 | io.axoniq.framework.messaging.multitenancy | 1 | 1 | 1 | 1 | 143 | 1473 | ["MultiTenancyUtils"] |
 | io.axoniq.framework.messaging.multitenancy.api | 1 | 1 | 1 | 2 | 143 | 1473 | ["TenantConnectPredicate"] |
 | io.axoniq.framework.messaging.multitenancy.axonserver.eventstreaming | 1 | 1 | 1 | 2 | 143 | 1473 | ["MultiTenantPersistentStreamEventSourceFactory"] |
@@ -93,11 +93,11 @@ External Java packages by internal caller type count. High `numberOfExternalCall
 | io.axoniq.framework.springcloud | 1 | 1 | 1 | 1 | 143 | 1473 | ["SpringCloudConfigurationEnhancer"] |
 | io.axoniq.framework.springcloud.routing | 1 | 1 | 1 | 2 | 143 | 1473 | ["Member"] |
 | io.axoniq.framework.testcontainer | 1 | 2 | 2 | 6 | 143 | 1473 | ["AxonServerContainer"] |
-| io.axoniq.framework.workflow.configuration | 1 | 2 | 7 | 20 | 143 | 1473 | ["AutoDetectionUtils","AutoDetectionUtils$MethodWithWorkflowAttributes","WorkflowModule","WorkflowModule$WorkflowDefinitionPhase","WorkflowModule$WorkflowDefinitionPhase$DetectionPhase","WorkflowModule$WorkflowDefinitionPhase$FinalizedPhase","WorkflowModule$OptionalPhase"] |
+| io.axoniq.framework.workflow.configuration | 1 | 2 | 7 | 20 | 143 | 1473 | ["WorkflowModule$WorkflowDefinitionPhase$DetectionPhase","WorkflowModule$WorkflowDefinitionPhase","WorkflowModule$OptionalPhase","WorkflowModule$WorkflowDefinitionPhase$FinalizedPhase","WorkflowModule","AutoDetectionUtils","AutoDetectionUtils$MethodWithWorkflowAttributes"] |
 | io.axoniq.framework.workflow.dsl.api | 1 | 2 | 2 | 4 | 143 | 1473 | ["WorkflowContext"] |
 | io.axoniq.framework.workflow.runtime.api.execution.context | 1 | 1 | 1 | 3 | 143 | 1473 | ["WorkflowContextFactory"] |
 | io.axoniq.framework.workflow.runtime.execution | 1 | 1 | 1 | 1 | 143 | 1473 | ["WorkflowEngine"] |
-| io.axoniq.license.entitlement | 1 | 2 | 2 | 3 | 143 | 1473 | ["EntitlementManager","AxoniqAddon"] |
+| io.axoniq.license.entitlement | 1 | 2 | 2 | 3 | 143 | 1473 | ["AxoniqAddon","EntitlementManager"] |
 | io.grpc.netty.shaded.io.grpc.netty | 1 | 1 | 1 | 1 | 143 | 1473 | ["GrpcSslContexts"] |
 | io.grpc.netty.shaded.io.netty.handler.ssl | 1 | 1 | 1 | 3 | 143 | 1473 | ["SslContextBuilder"] |
 | io.grpc.stub | 1 | 1 | 2 | 5 | 143 | 1473 | ["ClientResponseObserver","ClientCallStreamObserver"] |
@@ -105,45 +105,45 @@ External Java packages by internal caller type count. High `numberOfExternalCall
 | jakarta.validation | 1 | 2 | 5 | 16 | 143 | 1473 | ["ConstraintViolation","Validation","Validator","ValidatorFactory"] |
 | javax.cache | 1 | 1 | 1 | 13 | 143 | 1473 | ["Cache"] |
 | javax.cache.configuration | 1 | 2 | 3 | 9 | 143 | 1473 | ["CacheEntryListenerConfiguration","Factory"] |
-| javax.cache.event | 1 | 1 | 8 | 26 | 143 | 1473 | ["CacheEntryListener","CacheEntryListenerException","CacheEntryEventFilter","CacheEntryUpdatedListener","CacheEntryExpiredListener","CacheEntryRemovedListener","CacheEntryEvent","CacheEntryCreatedListener"] |
-| org.apache.avro | 1 | 4 | 16 | 61 | 143 | 1473 | ["AvroRuntimeException","InvalidAvroMagicException","SchemaCompatibility$SchemaCompatibilityType","SchemaCompatibility","SchemaCompatibility$SchemaCompatibilityResult","Schema","SchemaCompatibility$SchemaPairCompatibility","SchemaCompatibility$Incompatibility","SchemaCompatibility$SchemaIncompatibilityType"] |
-| org.apache.avro.generic | 1 | 6 | 7 | 29 | 143 | 1473 | ["GenericRecord","GenericData","GenericDatumReader"] |
+| javax.cache.event | 1 | 1 | 8 | 26 | 143 | 1473 | ["CacheEntryListener","CacheEntryEvent","CacheEntryRemovedListener","CacheEntryExpiredListener","CacheEntryListenerException","CacheEntryUpdatedListener","CacheEntryCreatedListener","CacheEntryEventFilter"] |
+| org.apache.avro | 1 | 4 | 16 | 61 | 143 | 1473 | ["SchemaCompatibility$SchemaCompatibilityType","AvroRuntimeException","SchemaCompatibility$SchemaIncompatibilityType","SchemaCompatibility$Incompatibility","InvalidAvroMagicException","SchemaCompatibility$SchemaPairCompatibility","SchemaNormalization","InvalidNumberEncodingException","Schema"] |
+| org.apache.avro.generic | 1 | 6 | 7 | 29 | 143 | 1473 | ["GenericData","GenericDatumReader","GenericRecord"] |
 | org.apache.avro.io | 1 | 1 | 1 | 3 | 143 | 1473 | ["DecoderFactory"] |
-| org.apache.avro.message | 1 | 6 | 8 | 30 | 143 | 1473 | ["BinaryMessageEncoder","SchemaStore","BinaryMessageDecoder","BadHeaderException"] |
+| org.apache.avro.message | 1 | 6 | 8 | 30 | 143 | 1473 | ["BadHeaderException","SchemaStore","BinaryMessageEncoder","BinaryMessageDecoder"] |
 | org.apache.avro.specific | 1 | 2 | 4 | 14 | 143 | 1473 | ["SpecificData","SpecificRecordBase"] |
 | org.apache.commons.lang3.tuple | 1 | 1 | 1 | 4 | 143 | 1473 | ["Pair"] |
 | org.awaitility | 1 | 1 | 1 | 1 | 143 | 1473 | ["Awaitility"] |
 | org.awaitility.core | 1 | 1 | 1 | 2 | 143 | 1473 | ["ConditionFactory"] |
 | org.axonframework.extension.spring.config | 1 | 1 | 2 | 5 | 143 | 1473 | ["EventProcessorSettings","EventProcessorSettings$MapWrapper"] |
-| org.axonframework.extension.springboot | 1 | 1 | 2 | 6 | 143 | 1473 | ["EventProcessorProperties$Mode","EventProcessorProperties$ProcessorSettings"] |
+| org.axonframework.extension.springboot | 1 | 1 | 2 | 6 | 143 | 1473 | ["EventProcessorProperties$ProcessorSettings","EventProcessorProperties$Mode"] |
 | org.axonframework.extension.springboot.autoconfig | 1 | 1 | 1 | 1 | 143 | 1473 | ["EventProcessingAutoConfiguration"] |
 | org.axonframework.extension.springboot.util | 1 | 1 | 1 | 1 | 143 | 1473 | ["RegisterDefaultEntities"] |
 | org.ehcache.config | 1 | 1 | 1 | 2 | 143 | 1473 | ["CacheRuntimeConfiguration"] |
 | org.ehcache.core | 1 | 1 | 1 | 13 | 143 | 1473 | ["Ehcache"] |
-| org.ehcache.event | 1 | 3 | 8 | 30 | 143 | 1473 | ["EventOrdering","EventFiring","CacheEventListener","EventType","CacheEvent"] |
-| org.junit.jupiter.api.extension | 1 | 1 | 8 | 29 | 143 | 1473 | ["ExtensionContext$Store","AfterEachCallback","ParameterResolver","ParameterResolutionException","ExtensionContext","ParameterContext","BeforeEachCallback","ExtensionContext$Namespace"] |
-| org.springframework.beans.factory | 1 | 5 | 6 | 27 | 143 | 1473 | ["DisposableBean","ObjectProvider","InitializingBean"] |
+| org.ehcache.event | 1 | 3 | 8 | 30 | 143 | 1473 | ["CacheEvent","EventType","CacheEventListener","EventFiring","EventOrdering"] |
+| org.junit.jupiter.api.extension | 1 | 1 | 8 | 29 | 143 | 1473 | ["ExtensionContext$Store","ParameterResolver","AfterEachCallback","ParameterResolutionException","ExtensionContext$Namespace","ExtensionContext","BeforeEachCallback","ParameterContext"] |
+| org.springframework.beans.factory | 1 | 5 | 6 | 27 | 143 | 1473 | ["ObjectProvider","DisposableBean","InitializingBean"] |
 | org.springframework.beans.factory.annotation | 1 | 1 | 1 | 10 | 143 | 1473 | ["Qualifier"] |
-| org.springframework.beans.factory.support | 1 | 1 | 3 | 10 | 143 | 1473 | ["BeanDefinitionBuilder","BeanDefinitionRegistry","BeanDefinitionRegistryPostProcessor"] |
+| org.springframework.beans.factory.support | 1 | 1 | 3 | 10 | 143 | 1473 | ["BeanDefinitionBuilder","BeanDefinitionRegistryPostProcessor","BeanDefinitionRegistry"] |
 | org.springframework.boot.autoconfigure | 1 | 13 | 14 | 14 | 143 | 1473 | ["AutoConfiguration","AutoConfigureBefore"] |
-| org.springframework.boot.autoconfigure.condition | 1 | 23 | 49 | 91 | 143 | 1473 | ["ConditionalOnBean","ConditionalOnProperty","ConditionalOnWebApplication$Type","ConditionalOnWebApplication","ConditionalOnNotWebApplication","ConditionalOnClass","NoneNestedConditions","ConditionalOnMissingBean","AnyNestedCondition"] |
+| org.springframework.boot.autoconfigure.condition | 1 | 23 | 49 | 91 | 143 | 1473 | ["ConditionalOnClass","ConditionalOnProperty","ConditionalOnWebApplication","ConditionalOnWebApplication$Type","ConditionalOnBean","NoneNestedConditions","AnyNestedCondition","ConditionalOnMissingBean","ConditionalOnNotWebApplication"] |
 | org.springframework.boot.autoconfigure.service.connection | 1 | 3 | 3 | 3 | 143 | 1473 | ["ConnectionDetails"] |
-| org.springframework.boot.docker.compose.core | 1 | 1 | 2 | 5 | 143 | 1473 | ["ConnectionPorts","RunningService"] |
-| org.springframework.boot.docker.compose.service.connection | 1 | 1 | 2 | 5 | 143 | 1473 | ["DockerComposeConnectionSource","DockerComposeConnectionDetailsFactory"] |
-| org.springframework.boot.testcontainers.service.connection | 1 | 2 | 4 | 9 | 143 | 1473 | ["ContainerConnectionSource","ContainerConnectionDetailsFactory$ContainerConnectionDetails","ContainerConnectionDetailsFactory"] |
+| org.springframework.boot.docker.compose.core | 1 | 1 | 2 | 5 | 143 | 1473 | ["RunningService","ConnectionPorts"] |
+| org.springframework.boot.docker.compose.service.connection | 1 | 1 | 2 | 5 | 143 | 1473 | ["DockerComposeConnectionDetailsFactory","DockerComposeConnectionSource"] |
+| org.springframework.boot.testcontainers.service.connection | 1 | 2 | 4 | 9 | 143 | 1473 | ["ContainerConnectionSource","ContainerConnectionDetailsFactory","ContainerConnectionDetailsFactory$ContainerConnectionDetails"] |
 | org.springframework.cloud.client | 1 | 1 | 1 | 2 | 143 | 1473 | ["ServiceInstance"] |
 | org.springframework.cloud.client.discovery | 1 | 2 | 2 | 4 | 143 | 1473 | ["DiscoveryClient"] |
-| org.springframework.cloud.client.discovery.event | 1 | 1 | 2 | 2 | 143 | 1473 | ["InstanceRegisteredEvent","HeartbeatEvent"] |
-| org.springframework.context.annotation | 1 | 20 | 24 | 59 | 143 | 1473 | ["Bean","Configuration","Conditional","ConfigurationCondition$ConfigurationPhase","Role"] |
+| org.springframework.cloud.client.discovery.event | 1 | 1 | 2 | 2 | 143 | 1473 | ["HeartbeatEvent","InstanceRegisteredEvent"] |
+| org.springframework.context.annotation | 1 | 20 | 24 | 59 | 143 | 1473 | ["Bean","Configuration","ConfigurationCondition$ConfigurationPhase","Conditional","Role"] |
 | org.springframework.core.env | 1 | 1 | 1 | 6 | 143 | 1473 | ["Environment"] |
 | org.springframework.http.client | 1 | 1 | 2 | 6 | 143 | 1473 | ["ClientHttpRequestFactory","JdkClientHttpRequestFactory"] |
 | org.springframework.lang | 1 | 1 | 1 | 1 | 143 | 1473 | ["Nullable"] |
 | org.springframework.web.client | 1 | 2 | 3 | 24 | 143 | 1473 | ["RestClient","RestClient$Builder"] |
 | reactor.util.concurrent | 1 | 2 | 2 | 4 | 143 | 1473 | ["Queues"] |
 | tools.jackson.core | 1 | 3 | 3 | 12 | 143 | 1473 | ["JacksonException"] |
-| tools.jackson.databind | 1 | 5 | 8 | 39 | 143 | 1473 | ["JsonNode","ObjectMapper","JavaType"] |
+| tools.jackson.databind | 1 | 5 | 8 | 39 | 143 | 1473 | ["ObjectMapper","JavaType","JsonNode"] |
 | tools.jackson.databind.json | 1 | 1 | 2 | 5 | 143 | 1473 | ["JsonMapper$Builder","JsonMapper"] |
-| tools.jackson.databind.node | 1 | 2 | 3 | 12 | 143 | 1473 | ["ObjectNode","JsonNodeType"] |
+| tools.jackson.databind.node | 1 | 2 | 3 | 12 | 143 | 1473 | ["JsonNodeType","ObjectNode"] |
 
 ### 2.2 Most Used External Packages - Second-Level Grouping
 
@@ -153,28 +153,28 @@ Second-level package names (e.g. `javax.xml` from `javax.xml.stream`) reveal **f
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | org.jspecify | 143 | 507 | 512 | 1260 | 143 | 1473 | ["Nullable","NullMarked","NonNull"] |
 | org.slf4j | 47 | 104 | 189 | 606 | 143 | 1473 | ["Logger","LoggerFactory"] |
-| io.axoniq | 15 | 76 | 277 | 1283 | 143 | 1473 | ["ErrorMessage$Builder","SerializedObject$Builder","SerializedObject","ErrorMessage","MetaDataValue$DataCase","MetaDataValue$Builder","MetaDataValue","SnapshotQuery","SequencedSnapshot"] |
-| org.springframework | 7 | 46 | 160 | 347 | 143 | 1473 | ["ConfigurationProperties","ContainerConnectionSource","ContainerConnectionDetailsFactory$ContainerConnectionDetails","ConnectionDetails","DockerComposeConnectionSource","ConnectionPorts","DockerComposeConnectionDetailsFactory","RunningService","ContainerConnectionDetailsFactory"] |
+| io.axoniq | 15 | 76 | 277 | 1283 | 143 | 1473 | ["SerializedObject","MetaDataValue","MetaDataValue$Builder","MetaDataValue$DataCase","SerializedObject$Builder","ErrorMessage","ErrorMessage$Builder","SequencedSnapshot","LegacySnapshotQuery"] |
+| org.springframework | 7 | 46 | 160 | 347 | 143 | 1473 | ["ConfigurationProperties","ConnectionDetails","ContainerConnectionSource","ContainerConnectionDetailsFactory","ContainerConnectionDetailsFactory$ContainerConnectionDetails","RunningService","ConnectionPorts","DockerComposeConnectionDetailsFactory","DockerComposeConnectionSource"] |
 | com.google | 6 | 12 | 12 | 52 | 143 | 1473 | ["ByteString","MessageLite"] |
-| io.grpc | 6 | 11 | 35 | 85 | 143 | 1473 | ["StatusRuntimeException","Status","Status$Code","Metadata$Key","Metadata","Metadata$AsciiMarshaller","ClientResponseObserver","ClientCallStreamObserver","ClientCall"] |
-| reactor.core | 6 | 10 | 22 | 70 | 143 | 1473 | ["MonoSink","SignalType","Sinks","Sinks$EmitResult","Flux","Sinks$Empty","Mono","FluxSink","Schedulers"] |
-| com.fasterxml | 5 | 12 | 36 | 119 | 143 | 1473 | ["JsonCreator","JsonTypeInfo$Id","JsonGetter","JsonTypeInfo","JsonProperty","JsonIgnore","ObjectMapper","JsonProcessingException","JsonNode"] |
-| jakarta.persistence | 5 | 16 | 41 | 189 | 143 | 1473 | ["LockModeType","Entity","Id","Lob","IdClass","Column","Basic","Query","PersistenceException"] |
-| io.micrometer | 4 | 12 | 46 | 190 | 143 | 1473 | ["Tracer","Span","ContextRegistry","ObservationRegistry","Propagator","ContextAccessor","Span$Builder","Propagator$Setter","TraceContext"] |
+| io.grpc | 6 | 11 | 35 | 85 | 143 | 1473 | ["Metadata$Key","Status","Metadata$AsciiMarshaller","Status$Code","StatusRuntimeException","Metadata","ClientCall","ForwardingClientCall$SimpleForwardingClientCall","ClientCall$Listener"] |
+| reactor.core | 6 | 10 | 22 | 70 | 143 | 1473 | ["SignalType","Sinks","Sinks$EmitResult","Flux","Sinks$Empty","MonoSink","Mono","FluxSink","Schedulers"] |
+| com.fasterxml | 5 | 12 | 36 | 119 | 143 | 1473 | ["JsonCreator","JsonTypeInfo$Id","JsonGetter","JsonTypeInfo","JsonProperty","JsonIgnore","ObjectMapper","JsonNode","JavaType"] |
+| jakarta.persistence | 5 | 16 | 41 | 189 | 143 | 1473 | ["Entity","Id","Lob","IdClass","Column","Basic","Query","PersistenceException","TypedQuery"] |
+| io.micrometer | 4 | 12 | 46 | 190 | 143 | 1473 | ["Tracer","Span","ContextAccessor","Tracer$SpanInScope","Propagator","ObservationRegistry","ContextRegistry","Propagator$Getter","Span$Kind"] |
 | org.reactivestreams | 4 | 8 | 9 | 35 | 143 | 1473 | ["Publisher","Subscription","Subscriber"] |
-| org.hamcrest | 3 | 22 | 44 | 196 | 143 | 1473 | ["Matcher","StringDescription","CoreMatchers","Description","BaseMatcher","TypeSafeMatcher"] |
+| org.hamcrest | 3 | 22 | 44 | 196 | 143 | 1473 | ["Matcher","Description","StringDescription","CoreMatchers","BaseMatcher","TypeSafeMatcher"] |
 | IdTypeParameterResolver | 1 | 1 | 1 | 1 | 143 | 1473 | ["IdTypeParameterResolver"] |
 | ScannedEntityCreator | 1 | 1 | 1 | 4 | 143 | 1473 | ["ScannedEntityCreator"] |
 | WrappedEventCriteriaBuilderMethod | 1 | 1 | 1 | 1 | 143 | 1473 | ["WrappedEventCriteriaBuilderMethod"] |
 | jakarta.validation | 1 | 2 | 5 | 16 | 143 | 1473 | ["ConstraintViolation","Validation","Validator","ValidatorFactory"] |
-| javax.cache | 1 | 2 | 12 | 48 | 143 | 1473 | ["Cache","CacheEntryListenerConfiguration","CacheEntryListener","CacheEntryListenerException","Factory","CacheEntryEventFilter","CacheEntryUpdatedListener","CacheEntryExpiredListener","CacheEntryRemovedListener"] |
-| org.apache | 1 | 9 | 37 | 141 | 143 | 1473 | ["GenericRecord","BinaryMessageEncoder","SpecificData","SchemaStore","AvroRuntimeException","SpecificRecordBase","BinaryMessageDecoder","InvalidAvroMagicException","SchemaCompatibility$SchemaCompatibilityType"] |
+| javax.cache | 1 | 2 | 12 | 48 | 143 | 1473 | ["CacheEntryListener","CacheEntryEvent","CacheEntryRemovedListener","CacheEntryExpiredListener","CacheEntryListenerConfiguration","Factory","CacheEntryListenerException","CacheEntryUpdatedListener","CacheEntryCreatedListener"] |
+| org.apache | 1 | 9 | 37 | 141 | 143 | 1473 | ["BadHeaderException","SchemaCompatibility$SchemaCompatibilityType","AvroRuntimeException","SchemaCompatibility$SchemaIncompatibilityType","SchemaCompatibility$Incompatibility","GenericData","SpecificData","InvalidAvroMagicException","SpecificRecordBase"] |
 | org.awaitility | 1 | 1 | 2 | 3 | 143 | 1473 | ["ConditionFactory","Awaitility"] |
-| org.axonframework | 1 | 3 | 6 | 13 | 143 | 1473 | ["EventProcessorProperties$Mode","EventProcessorSettings","EventProcessorProperties$ProcessorSettings","EventProcessorSettings$MapWrapper","RegisterDefaultEntities","EventProcessingAutoConfiguration"] |
-| org.ehcache | 1 | 3 | 10 | 45 | 143 | 1473 | ["CacheRuntimeConfiguration","EventOrdering","EventFiring","CacheEventListener","EventType","Ehcache","CacheEvent"] |
-| org.junit | 1 | 1 | 8 | 29 | 143 | 1473 | ["ExtensionContext$Store","AfterEachCallback","ParameterResolver","ParameterResolutionException","ExtensionContext","ParameterContext","BeforeEachCallback","ExtensionContext$Namespace"] |
+| org.axonframework | 1 | 3 | 6 | 13 | 143 | 1473 | ["EventProcessingAutoConfiguration","EventProcessorProperties$ProcessorSettings","EventProcessorSettings","EventProcessorProperties$Mode","EventProcessorSettings$MapWrapper","RegisterDefaultEntities"] |
+| org.ehcache | 1 | 3 | 10 | 45 | 143 | 1473 | ["CacheEvent","EventType","CacheEventListener","EventFiring","EventOrdering","Ehcache","CacheRuntimeConfiguration"] |
+| org.junit | 1 | 1 | 8 | 29 | 143 | 1473 | ["ExtensionContext$Store","ParameterResolver","AfterEachCallback","ParameterResolutionException","ExtensionContext$Namespace","ExtensionContext","BeforeEachCallback","ParameterContext"] |
 | reactor.util | 1 | 2 | 2 | 4 | 143 | 1473 | ["Queues"] |
-| tools.jackson | 1 | 5 | 16 | 68 | 143 | 1473 | ["JsonNode","ObjectNode","JsonNodeType","JacksonException","ObjectMapper","JsonMapper$Builder","JavaType","JsonMapper"] |
+| tools.jackson | 1 | 5 | 16 | 68 | 143 | 1473 | ["ObjectMapper","JsonMapper$Builder","JavaType","JsonMapper","JacksonException","JsonNode","JsonNodeType","ObjectNode"] |
 
 ### 2.3 Most Spread External Packages
 
@@ -294,15 +294,15 @@ Artifacts ranked by number of internal packages with external dependencies.
 
 | artifactName | numberOfTypesInArtifact | numberOfExternalTypesInArtifact | numberOfExternalPackagesInArtifact | externalTypeRate | numberOfExternalTypeCaller | numberOfExternalTypeCalls | numberOfExternalPackages | top5ExternalPackages | someExternalTypes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| axoniq-tracing-micrometer-5.4.3.jar | 15 | 29 | 8 | 193.33333333333334 | 64 | 244 | 8 | ["io.micrometer.tracing","io.micrometer.context","org.jspecify.annotations","org.slf4j"] | ["Tracer","Tracer$SpanInScope","Span","TraceContext","Span$Kind","CurrentTraceContext","TraceContext$Builder","Link","Span$Builder"] |
-| axoniq-spring-boot-autoconfigure-5.4.3.jar | 64 | 117 | 54 | 182.8125 | 246 | 557 | 54 | ["org.springframework.boot.autoconfigure.condition","org.springframework.context.annotation","org.springframework.boot.autoconfigure","org.springframework.boot.context.properties"] | ["ConditionalOnBean","ConditionalOnClass","ConditionalOnMissingBean","ConditionalOnProperty","AnyNestedCondition","ConditionalOnWebApplication","ConditionalOnWebApplication$Type","ConditionalOnNotWebApplication","NoneNestedConditions"] |
-| axon-server-connector-5.4.3.jar | 96 | 145 | 26 | 151.04166666666669 | 331 | 1459 | 26 | ["io.axoniq.axonserver.grpc.event.dcb","io.axoniq.axonserver.grpc","org.slf4j","org.jspecify.annotations"] | ["StreamEventsResponse","SequencedEvent","AddSnapshotResponse","SequencedSnapshot$Builder","AddSnapshotRequest","Snapshot","FindLastSnapshotRequest$Builder","GetLastSnapshotRequest$Builder","GetLastSnapshotRequest"] |
-| axon-conversion-5.4.3.jar | 42 | 40 | 15 | 95.23809523809524 | 104 | 391 | 15 | ["org.jspecify.annotations","org.apache.avro","tools.jackson.databind","org.apache.avro.message"] | ["Nullable","NullMarked","Schema","SchemaCompatibility$Incompatibility","AvroRuntimeException","InvalidAvroMagicException","SchemaCompatibility$SchemaCompatibilityType","SchemaCompatibility","SchemaCompatibility$SchemaCompatibilityResult"] |
-| axon-test-5.4.3.jar | 79 | 21 | 6 | 26.58227848101266 | 73 | 265 | 6 | ["org.hamcrest","org.jspecify.annotations","org.junit.jupiter.api.extension","org.slf4j"] | ["Matcher","BaseMatcher","Description","StringDescription","TypeSafeMatcher","CoreMatchers","NonNull","Nullable","NullMarked"] |
-| axon-common-5.4.3.jar | 185 | 29 | 11 | 15.675675675675677 | 102 | 319 | 11 | ["org.jspecify.annotations","org.slf4j","org.ehcache.event","javax.cache.event"] | ["Nullable","NullMarked","LoggerFactory","Logger","EventOrdering","EventFiring","CacheEventListener","EventType","CacheEvent"] |
+| axoniq-tracing-micrometer-5.4.3.jar | 15 | 29 | 8 | 193.33333333333334 | 64 | 244 | 8 | ["io.micrometer.tracing","io.micrometer.context","org.jspecify.annotations","org.slf4j"] | ["Tracer","Tracer$SpanInScope","Span","TraceContext","Span$Builder","Span$Kind","CurrentTraceContext","TraceContext$Builder","Link"] |
+| axoniq-spring-boot-autoconfigure-5.4.3.jar | 64 | 117 | 54 | 182.8125 | 246 | 557 | 54 | ["org.springframework.boot.autoconfigure.condition","org.springframework.context.annotation","org.springframework.boot.autoconfigure","org.springframework.boot.context.properties"] | ["ConditionalOnClass","ConditionalOnBean","ConditionalOnMissingBean","ConditionalOnProperty","AnyNestedCondition","ConditionalOnWebApplication$Type","ConditionalOnWebApplication","NoneNestedConditions","ConditionalOnNotWebApplication"] |
+| axon-server-connector-5.4.3.jar | 96 | 145 | 26 | 151.04166666666669 | 331 | 1459 | 26 | ["io.axoniq.axonserver.grpc.event.dcb","io.axoniq.axonserver.grpc","org.slf4j","org.jspecify.annotations"] | ["Event","Tag","Event$Builder","TaggedEvent","Tag$Builder","TaggedEvent$Builder","SequencedEvent","StreamEventsResponse","AddSnapshotResponse"] |
+| axon-conversion-5.4.3.jar | 42 | 40 | 15 | 95.23809523809524 | 104 | 391 | 15 | ["org.jspecify.annotations","org.apache.avro","org.apache.avro.message","org.slf4j"] | ["NullMarked","Nullable","AvroRuntimeException","Schema","SchemaCompatibility$Incompatibility","SchemaCompatibility$SchemaCompatibilityType","SchemaCompatibility$SchemaIncompatibilityType","InvalidAvroMagicException","SchemaCompatibility$SchemaPairCompatibility"] |
+| axon-test-5.4.3.jar | 79 | 21 | 6 | 26.58227848101266 | 73 | 265 | 6 | ["org.hamcrest","org.jspecify.annotations","org.junit.jupiter.api.extension","org.slf4j"] | ["BaseMatcher","Matcher","Description","TypeSafeMatcher","StringDescription","CoreMatchers","Nullable","NonNull","NullMarked"] |
+| axon-common-5.4.3.jar | 185 | 29 | 11 | 15.675675675675677 | 102 | 319 | 11 | ["org.jspecify.annotations","org.slf4j","org.ehcache.event","javax.cache.event"] | ["Nullable","NullMarked","Logger","LoggerFactory","EventType","EventFiring","EventOrdering","CacheEventListener","CacheEvent"] |
 | axon-update-5.4.3.jar | 29 | 4 | 2 | 13.793103448275861 | 26 | 60 | 2 | ["org.slf4j","org.jspecify.annotations"] | ["Logger","LoggerFactory","Nullable","NullMarked"] |
-| axon-eventsourcing-5.4.3.jar | 157 | 20 | 6 | 12.738853503184712 | 89 | 247 | 6 | ["org.jspecify.annotations","org.slf4j","jakarta.persistence","WrappedEventCriteriaBuilderMethod"] | ["Nullable","NullMarked","Logger","LoggerFactory","TypedQuery","EntityManager","EntityExistsException","Entity","Id"] |
-| axon-messaging-5.4.3.jar | 686 | 42 | 9 | 6.122448979591837 | 408 | 1189 | 9 | ["org.jspecify.annotations","org.slf4j","jakarta.persistence","com.fasterxml.jackson.annotation"] | ["Nullable","NullMarked","NonNull","Logger","LoggerFactory","EntityTransaction","Query","PersistenceException","TypedQuery"] |
+| axon-eventsourcing-5.4.3.jar | 157 | 20 | 6 | 12.738853503184712 | 89 | 247 | 6 | ["org.jspecify.annotations","org.slf4j","jakarta.persistence","IdTypeParameterResolver"] | ["Nullable","NullMarked","Logger","LoggerFactory","SequenceGenerator","Basic","Id","GenerationType","Entity"] |
+| axon-messaging-5.4.3.jar | 686 | 42 | 9 | 6.122448979591837 | 408 | 1189 | 9 | ["org.jspecify.annotations","org.slf4j","jakarta.persistence","com.fasterxml.jackson.annotation"] | ["Nullable","NullMarked","NonNull","Logger","LoggerFactory","EntityManager","EntityTransaction","LockModeType","Entity"] |
 | axon-modelling-5.4.3.jar | 120 | 4 | 2 | 3.3333333333333335 | 41 | 74 | 2 | ["org.jspecify.annotations","org.slf4j"] | ["Nullable","NullMarked","LoggerFactory","Logger"] |
 
 ### 2.5 Aggregated External Package Usage per Artifact
@@ -311,16 +311,16 @@ Per-artifact: how many internal packages use external ones and their percentage.
 
 | artifactName | leidenCommunityId | artifactPackages | artifactTypes | numberOfExternalPackages | minNumberOfPackages | maxNumberOfPackages | medNumberOfPackages | avgNumberOfPackages | stdNumberOfPackages | minNumberOfPackagesPercentage | maxNumberOfPackagesPercentage | medNumberOfPackagesPercentage | avgNumberOfPackagesPercentage | stdNumberOfPackagesPercentage | minNumberOfTypes | maxNumberOfTypes | medNumberOfTypes | avgNumberOfTypes | stdNumberOfTypes | minNumberOfTypesPercentage | maxNumberOfTypesPercentage | medNumberOfTypesPercentage | avgNumberOfTypesPercentage | stdNumberOfTypesPercentage | top10ExternalPackageNamesByUsageDescending | somePackageNames | someTypeNames |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| axon-messaging-5.4.3.jar | 0 | 65 | 686 | 8 | 1 | 17 | 1.5 | 4 | 5.477225575051661 | 1.5384615384615385 | 26.153846153846157 | 2.307692307692308 | 6.153846153846153 | 8.426500884694866 | 1 | 36 | 4 | 8.25 | 11.622023428449479 | 0.1457725947521866 | 5.247813411078718 | 0.5830903790087464 | 1.2026239067055393 | 1.694172511435784 | ["org.slf4j","reactor.core.publisher","org.reactivestreams","jakarta.persistence","com.fasterxml.jackson.annotation","reactor.util.concurrent","reactor.core.scheduler","jakarta.validation"] | ["org.axonframework.messaging.commandhandling","org.axonframework.messaging.commandhandling.interception","org.axonframework.messaging.eventhandling","org.axonframework.messaging.eventhandling.processing.streaming.token.store","org.axonframework.messaging.eventhandling.processing.streaming.token.store.inmemory","org.axonframework.messaging.eventhandling.processing.streaming.token.store.jdbc","org.axonframework.messaging.eventhandling.processing.streaming.token.store.jpa","org.axonframework.messaging.eventhandling.processing.streaming.pooled","org.axonframework.messaging.eventhandling.processing.streaming.segmenting"] | ["org.axonframework.messaging.commandhandling.SimpleCommandBus","org.axonframework.messaging.commandhandling.interception.CommandSequencingInterceptor","org.axonframework.messaging.eventhandling.EventSubscribers","org.axonframework.messaging.eventhandling.SimpleEventHandlingComponent","org.axonframework.messaging.eventhandling.processing.streaming.token.store.LegacyTokenTypes","org.axonframework.messaging.eventhandling.processing.streaming.token.store.inmemory.InMemoryTokenStore","org.axonframework.messaging.eventhandling.processing.streaming.token.store.jdbc.JdbcTokenStore","org.axonframework.messaging.eventhandling.processing.streaming.token.store.jpa.JpaTokenStore","org.axonframework.messaging.eventhandling.processing.streaming.pooled.CoordinatorTask"] |
-| axon-server-connector-5.4.3.jar | 0 | 10 | 96 | 24 | 1 | 8 | 1.5 | 2.500000000000001 | 2.1669453555438465 | 10 | 80 | 15 | 25 | 21.669453555438455 | 1 | 23 | 3.5 | 6.166666666666667 | 6.349711850132267 | 1.0416666666666667 | 23.958333333333336 | 3.6458333333333335 | 6.423611111111113 | 6.614283177221115 | ["io.axoniq.axonserver.grpc","org.slf4j","com.google.protobuf","io.grpc","io.axoniq.axonserver.connector","io.axoniq.axonserver.connector.control","io.axoniq.axonserver.grpc.control","io.axoniq.axonserver.grpc.event.dcb","io.axoniq.axonserver.connector.event"] | ["io.axoniq.framework.axonserver.connector.shared","io.axoniq.framework.axonserver.connector.util","io.axoniq.framework.axonserver.connector.query","io.axoniq.framework.axonserver.connector.api","io.axoniq.framework.axonserver.connector.api.query","io.axoniq.framework.axonserver.connector.api.command","io.axoniq.framework.axonserver.connector.event","io.axoniq.framework.axonserver.connector.command"] | ["io.axoniq.framework.axonserver.connector.shared.ExceptionConverter","io.axoniq.framework.axonserver.connector.shared.ExceptionFactory","io.axoniq.framework.axonserver.connector.shared.MetadataConverter$1","io.axoniq.framework.axonserver.connector.shared.MetadataConverter","io.axoniq.framework.axonserver.connector.util.ProcessingInstructionUtils","io.axoniq.framework.axonserver.connector.query.QueryConverter","io.axoniq.framework.axonserver.connector.query.QueryResponseMessageStream","io.axoniq.framework.axonserver.connector.api.AxonServerException","io.axoniq.framework.axonserver.connector.api.query.AxonServerQueryDispatchException"] |
-| axon-common-5.4.3.jar | 0 | 16 | 185 | 10 | 1 | 5 | 1 | 1.4 | 1.2649110640673518 | 6.25 | 31.25 | 6.25 | 8.75 | 7.905694150420948 | 1 | 10 | 1 | 2.5 | 2.838231060987734 | 0.5405405405405406 | 5.405405405405405 | 0.5405405405405406 | 1.3513513513513515 | 1.5341789518852613 | ["org.slf4j","org.ehcache.config","org.ehcache.event","org.ehcache.core","javax.cache","javax.cache.configuration","javax.cache.event","com.fasterxml.jackson.databind","com.fasterxml.jackson.databind.node"] | ["org.axonframework.common","org.axonframework.common.property","org.axonframework.common.nullability","org.axonframework.common.lifecycle","org.axonframework.common.configuration"] | ["org.axonframework.common.IdentifierFactory","org.axonframework.common.ProcessUtils","org.axonframework.common.TypeReflectionUtils","org.axonframework.common.TypeReflectionUtils$VarMap","org.axonframework.common.property.AbstractMethodPropertyAccessStrategy","org.axonframework.common.nullability.NullabilityResolverChain","org.axonframework.common.lifecycle.ShutdownLatch","org.axonframework.common.configuration.DefaultAxonApplication$AxonConfigurationImpl","org.axonframework.common.configuration.DefaultComponentRegistry"] |
-| axon-conversion-5.4.3.jar | 0 | 5 | 42 | 14 | 1 | 4 | 1 | 1.2142857142857142 | 0.8017837257372732 | 20 | 80 | 20 | 24.28571428571429 | 16.035674514745462 | 1 | 6 | 2.5 | 3.0714285714285716 | 1.8999710813299528 | 2.380952380952381 | 14.285714285714285 | 5.9523809523809526 | 7.312925170068028 | 4.523740669833221 | ["org.slf4j","tools.jackson.databind","tools.jackson.databind.node","tools.jackson.core","tools.jackson.databind.json","com.fasterxml.jackson.databind","com.fasterxml.jackson.core","com.fasterxml.jackson.databind.node","org.apache.avro.generic"] | ["org.axonframework.conversion","org.axonframework.conversion.jackson","org.axonframework.conversion.jackson2","org.axonframework.conversion.avro"] | ["org.axonframework.conversion.ChainingContentTypeConverter","org.axonframework.conversion.jackson.JacksonConverter","org.axonframework.conversion.jackson2.Jackson2Converter","org.axonframework.conversion.avro.AvroConverter"] |
-| axon-eventsourcing-5.4.3.jar | 0 | 18 | 157 | 5 | 1 | 4 | 1 | 1.6 | 1.3416407864998738 | 5.555555555555555 | 22.22222222222222 | 5.555555555555555 | 8.888888888888888 | 7.453559924999299 | 1 | 10 | 1 | 3.4 | 3.9115214431215892 | 0.6369426751592356 | 6.369426751592356 | 0.6369426751592356 | 2.1656050955414012 | 2.491414931924579 | ["org.slf4j","WrappedEventCriteriaBuilderMethod","IdTypeParameterResolver","ScannedEntityCreator","jakarta.persistence"] | ["org.axonframework.eventsourcing.handler","org.axonframework.eventsourcing.eventstore","org.axonframework.eventsourcing.eventstore.inmemory","org.axonframework.eventsourcing.eventstore.jpa"] | ["org.axonframework.eventsourcing.handler.SnapshottingEntityLifecycleHandler","org.axonframework.eventsourcing.eventstore.SnapshotCapableEventStorageEngine","org.axonframework.eventsourcing.eventstore.DefaultEventStoreTransaction","org.axonframework.eventsourcing.eventstore.inmemory.InMemoryEventStorageEngine$1","org.axonframework.eventsourcing.eventstore.inmemory.InMemoryEventStorageEngine","org.axonframework.eventsourcing.eventstore.jpa.JpaPollingEventCoordinator","org.axonframework.eventsourcing.eventstore.jpa.AggregateBasedJpaEventStorageEngine","org.axonframework.eventsourcing.eventstore.jpa.GapAwareTrackingTokenOperations","org.axonframework.eventsourcing.eventstore.jpa.SQLErrorCodesResolver"] |
-| axon-test-5.4.3.jar | 0 | 5 | 79 | 5 | 1 | 3 | 1 | 1.4 | 0.8944271909999159 | 20 | 60 | 20 | 28 | 17.88854381999832 | 1 | 22 | 1 | 5.2 | 9.391485505499118 | 1.2658227848101267 | 27.848101265822788 | 1.2658227848101267 | 6.582278481012659 | 11.887956336074833 | ["org.hamcrest","org.awaitility.core","org.awaitility","org.junit.jupiter.api.extension","org.slf4j"] | ["org.axonframework.test.fixture","org.axonframework.test.util","org.axonframework.test.matchers"] | ["org.axonframework.test.fixture.AxonTestThenMessage","org.axonframework.test.fixture.AxonTestThenEvent","org.axonframework.test.fixture.AxonTestThenCommand","org.axonframework.test.fixture.Reporter","org.axonframework.test.fixture.CommandValidator","org.axonframework.test.util.DescriptionUtils","org.axonframework.test.matchers.EmptyCollectionMatcher","org.axonframework.test.matchers.NullOrVoidMatcher","org.axonframework.test.matchers.ListMatcher"] |
+| axon-messaging-5.4.3.jar | 0 | 65 | 686 | 8 | 1 | 17 | 1.5 | 4 | 5.477225575051661 | 1.5384615384615385 | 26.153846153846157 | 2.307692307692308 | 6.153846153846153 | 8.426500884694866 | 1 | 36 | 4 | 8.25 | 11.622023428449479 | 0.1457725947521866 | 5.247813411078718 | 0.5830903790087464 | 1.2026239067055393 | 1.694172511435784 | ["org.slf4j","reactor.core.publisher","org.reactivestreams","jakarta.persistence","com.fasterxml.jackson.annotation","reactor.util.concurrent","reactor.core.scheduler","jakarta.validation"] | ["org.axonframework.messaging.commandhandling","org.axonframework.messaging.commandhandling.interception","org.axonframework.messaging.eventhandling","org.axonframework.messaging.eventhandling.processing.streaming.token.store","org.axonframework.messaging.eventhandling.processing.streaming.token.store.inmemory","org.axonframework.messaging.eventhandling.processing.streaming.token.store.jdbc","org.axonframework.messaging.eventhandling.processing.streaming.token.store.jpa","org.axonframework.messaging.eventhandling.processing.streaming.pooled","org.axonframework.messaging.eventhandling.processing.streaming.segmenting"] | ["org.axonframework.messaging.commandhandling.SimpleCommandBus","org.axonframework.messaging.commandhandling.interception.CommandSequencingInterceptor","org.axonframework.messaging.eventhandling.SimpleEventHandlingComponent","org.axonframework.messaging.eventhandling.EventSubscribers","org.axonframework.messaging.eventhandling.processing.streaming.token.store.LegacyTokenTypes","org.axonframework.messaging.eventhandling.processing.streaming.token.store.inmemory.InMemoryTokenStore","org.axonframework.messaging.eventhandling.processing.streaming.token.store.jdbc.JdbcTokenStore","org.axonframework.messaging.eventhandling.processing.streaming.token.store.jpa.JpaTokenStore","org.axonframework.messaging.eventhandling.processing.streaming.pooled.DefaultWorkPackageEventFilter"] |
+| axon-server-connector-5.4.3.jar | 0 | 10 | 96 | 24 | 1 | 8 | 1.5 | 2.500000000000001 | 2.1669453555438465 | 10 | 80 | 15 | 25 | 21.669453555438455 | 1 | 23 | 3.5 | 6.166666666666666 | 6.349711850132267 | 1.0416666666666667 | 23.958333333333336 | 3.6458333333333335 | 6.423611111111112 | 6.614283177221114 | ["io.axoniq.axonserver.grpc","org.slf4j","com.google.protobuf","io.grpc","io.axoniq.axonserver.connector","io.axoniq.axonserver.connector.control","io.axoniq.axonserver.grpc.control","io.axoniq.axonserver.grpc.event.dcb","io.axoniq.axonserver.connector.event"] | ["io.axoniq.framework.axonserver.connector.shared","io.axoniq.framework.axonserver.connector.util","io.axoniq.framework.axonserver.connector.query","io.axoniq.framework.axonserver.connector.api","io.axoniq.framework.axonserver.connector.api.query","io.axoniq.framework.axonserver.connector.api.command","io.axoniq.framework.axonserver.connector.event","io.axoniq.framework.axonserver.connector.command"] | ["io.axoniq.framework.axonserver.connector.shared.MetadataConverter","io.axoniq.framework.axonserver.connector.shared.ExceptionConverter","io.axoniq.framework.axonserver.connector.shared.MetadataConverter$1","io.axoniq.framework.axonserver.connector.shared.ExceptionFactory","io.axoniq.framework.axonserver.connector.util.ProcessingInstructionUtils","io.axoniq.framework.axonserver.connector.query.QueryResponseMessageStream","io.axoniq.framework.axonserver.connector.query.QueryConverter","io.axoniq.framework.axonserver.connector.api.AxonServerException","io.axoniq.framework.axonserver.connector.api.query.AxonServerRemoteQueryHandlingException"] |
+| axon-common-5.4.3.jar | 0 | 16 | 185 | 10 | 1 | 5 | 1 | 1.4 | 1.2649110640673518 | 6.25 | 31.25 | 6.25 | 8.75 | 7.905694150420948 | 1 | 10 | 1 | 2.5 | 2.8382310609877335 | 0.5405405405405406 | 5.405405405405405 | 0.5405405405405406 | 1.3513513513513515 | 1.5341789518852615 | ["org.slf4j","javax.cache.event","javax.cache.configuration","org.ehcache.event","javax.cache","org.ehcache.core","org.ehcache.config","com.fasterxml.jackson.databind","com.fasterxml.jackson.databind.node"] | ["org.axonframework.common","org.axonframework.common.property","org.axonframework.common.nullability","org.axonframework.common.lifecycle","org.axonframework.common.configuration"] | ["org.axonframework.common.ProcessUtils","org.axonframework.common.IdentifierFactory","org.axonframework.common.TypeReflectionUtils","org.axonframework.common.TypeReflectionUtils$VarMap","org.axonframework.common.property.AbstractMethodPropertyAccessStrategy","org.axonframework.common.nullability.NullabilityResolverChain","org.axonframework.common.lifecycle.ShutdownLatch","org.axonframework.common.configuration.DefaultAxonApplication","org.axonframework.common.configuration.DefaultComponentRegistry"] |
+| axon-conversion-5.4.3.jar | 0 | 5 | 42 | 14 | 1 | 4 | 1 | 1.2142857142857142 | 0.8017837257372732 | 20 | 80 | 20 | 24.28571428571429 | 16.035674514745462 | 1 | 6 | 2.5 | 3.0714285714285716 | 1.8999710813299528 | 2.380952380952381 | 14.285714285714285 | 5.9523809523809526 | 7.312925170068026 | 4.52374066983322 | ["org.slf4j","tools.jackson.databind","tools.jackson.databind.json","tools.jackson.core","tools.jackson.databind.node","com.fasterxml.jackson.databind","com.fasterxml.jackson.databind.node","com.fasterxml.jackson.core","org.apache.avro.message"] | ["org.axonframework.conversion","org.axonframework.conversion.jackson","org.axonframework.conversion.jackson2","org.axonframework.conversion.avro"] | ["org.axonframework.conversion.ChainingContentTypeConverter","org.axonframework.conversion.jackson.JacksonConverter","org.axonframework.conversion.jackson2.Jackson2Converter","org.axonframework.conversion.avro.AvroConverter"] |
+| axon-eventsourcing-5.4.3.jar | 0 | 18 | 157 | 5 | 1 | 4 | 1 | 1.6 | 1.3416407864998738 | 5.555555555555555 | 22.22222222222222 | 5.555555555555555 | 8.888888888888888 | 7.453559924999299 | 1 | 10 | 1 | 3.4 | 3.9115214431215892 | 0.6369426751592356 | 6.369426751592356 | 0.6369426751592356 | 2.1656050955414012 | 2.491414931924579 | ["org.slf4j","WrappedEventCriteriaBuilderMethod","IdTypeParameterResolver","ScannedEntityCreator","jakarta.persistence"] | ["org.axonframework.eventsourcing.handler","org.axonframework.eventsourcing.eventstore","org.axonframework.eventsourcing.eventstore.inmemory","org.axonframework.eventsourcing.eventstore.jpa"] | ["org.axonframework.eventsourcing.handler.SnapshottingEntityLifecycleHandler","org.axonframework.eventsourcing.eventstore.SnapshotCapableEventStorageEngine","org.axonframework.eventsourcing.eventstore.DefaultEventStoreTransaction","org.axonframework.eventsourcing.eventstore.inmemory.InMemoryEventStorageEngine","org.axonframework.eventsourcing.eventstore.inmemory.InMemoryEventStorageEngine$1","org.axonframework.eventsourcing.eventstore.jpa.GapAwareTrackingTokenOperations","org.axonframework.eventsourcing.eventstore.jpa.JpaPollingEventCoordinator$1","org.axonframework.eventsourcing.eventstore.jpa.JpaPollingEventCoordinator","org.axonframework.eventsourcing.eventstore.jpa.SQLErrorCodesResolver"] |
+| axon-test-5.4.3.jar | 0 | 5 | 79 | 5 | 1 | 3 | 1 | 1.4 | 0.8944271909999159 | 20 | 60 | 20 | 28 | 17.88854381999832 | 1 | 22 | 1 | 5.2 | 9.391485505499118 | 1.2658227848101267 | 27.848101265822788 | 1.2658227848101267 | 6.582278481012659 | 11.887956336074833 | ["org.hamcrest","org.awaitility.core","org.awaitility","org.junit.jupiter.api.extension","org.slf4j"] | ["org.axonframework.test.fixture","org.axonframework.test.util","org.axonframework.test.matchers"] | ["org.axonframework.test.fixture.AxonTestThenMessage","org.axonframework.test.fixture.Reporter","org.axonframework.test.fixture.AxonTestThenEvent","org.axonframework.test.fixture.AxonTestThenCommand","org.axonframework.test.fixture.CommandValidator","org.axonframework.test.util.DescriptionUtils","org.axonframework.test.matchers.MapStringEntryMatcher$Matching","org.axonframework.test.matchers.EmptyCollectionMatcher","org.axonframework.test.matchers.NullOrVoidMatcher"] |
 | axon-update-5.4.3.jar | 0 | 5 | 29 | 1 | 3 | 3 | 3 | 3 | 0 | 60 | 60 | 60 | 60 | 0 | 8 | 8 | 8 | 8 | 0 | 27.586206896551722 | 27.586206896551722 | 27.586206896551722 | 27.586206896551722 | 0 | ["org.slf4j"] | ["org.axonframework.update","org.axonframework.update.detection","org.axonframework.update.configuration"] | ["org.axonframework.update.LoggingUpdateCheckerReporter","org.axonframework.update.UpdateChecker","org.axonframework.update.UpdateCheckerConfigurationEnhancer","org.axonframework.update.UpdateCheckerHttpClient","org.axonframework.update.detection.MachineUserName","org.axonframework.update.detection.AxonVersionDetector","org.axonframework.update.detection.MachineId","org.axonframework.update.configuration.PropertyFileUsagePropertyProvider"] |
-| axoniq-spring-boot-autoconfigure-5.4.3.jar | 0 | 6 | 64 | 48 | 1 | 3 | 1 | 1.25 | 0.5259237061407778 | 16.666666666666668 | 50 | 16.666666666666668 | 20.833333333333336 | 8.765395102346297 | 1 | 5 | 1 | 1.9791666666666676 | 1.2963054429487058 | 1.5625 | 7.8125 | 1.5625 | 3.0924479166666674 | 2.0254772546073525 | ["org.slf4j","org.springframework.boot.actuate.health","io.axoniq.framework.postgresql","io.axoniq.framework.springcloud.discovery","io.axoniq.framework.springcloud.command","io.axoniq.framework.springcloud.query","io.axoniq.framework.springcloud.shared","org.springframework.context","org.springframework.beans"] | ["io.axoniq.framework.springboot.service.connection","io.axoniq.framework.springboot.autoconfig","io.axoniq.framework.springboot.workflow"] | ["io.axoniq.framework.springboot.service.connection.AxonServerDockerComposeConnectionDetailsFactory","io.axoniq.framework.springboot.autoconfig.PersistentStreamConfigurationEnhancer","io.axoniq.framework.springboot.autoconfig.SpringCloudShutdownLifecycle","io.axoniq.framework.springboot.autoconfig.MultiTenancyAutoConfiguration","io.axoniq.framework.springboot.workflow.WorkflowDefinitionLookup"] |
-| axon-modelling-5.4.3.jar | 0 | 10 | 120 | 1 | 2 | 2 | 2 | 2 | 0 | 20 | 20 | 20 | 20 | 0 | 3 | 3 | 3 | 3 | 0 | 2.5 | 2.5 | 2.5 | 2.5 | 0 | ["org.slf4j"] | ["org.axonframework.modelling","org.axonframework.modelling.entity.annotation"] | ["org.axonframework.modelling.FallbackEntityIdResolver","org.axonframework.modelling.SimpleEntityEvolvingComponent","org.axonframework.modelling.entity.annotation.AnnotatedEntityMetamodel"] |
-| axoniq-tracing-micrometer-5.4.3.jar | 0 | 3 | 15 | 7 | 1 | 2 | 2 | 1.7142857142857142 | 0.48795003647426655 | 33.333333333333336 | 66.66666666666667 | 66.66666666666667 | 57.142857142857146 | 16.265001215808887 | 1 | 7 | 4 | 3.8571428571428568 | 2.0354009783964293 | 6.666666666666667 | 46.66666666666667 | 26.666666666666668 | 25.714285714285715 | 13.569339855976198 | ["io.micrometer.tracing","io.micrometer.context","org.slf4j","io.micrometer.observation","io.micrometer.tracing.propagation","io.axoniq.license.entitlement","io.micrometer.tracing.handler"] | ["io.axoniq.framework.tracing.micrometer","io.axoniq.framework.tracing.micrometer.threadlocal"] | ["io.axoniq.framework.tracing.micrometer.RawSpanCarrier","io.axoniq.framework.tracing.micrometer.MicrometerTracingConfigurationEnhancer","io.axoniq.framework.tracing.micrometer.MicrometerSpan","io.axoniq.framework.tracing.micrometer.MicrometerSpanFactory","io.axoniq.framework.tracing.micrometer.MicrometerSpan$MicrometerSpanScope","io.axoniq.framework.tracing.micrometer.threadlocal.MicrometerSpanThreadLocalAccessor","io.axoniq.framework.tracing.micrometer.threadlocal.MicrometerThreadLocalContextPropagationConfigurationEnhancer"] |
+| axoniq-spring-boot-autoconfigure-5.4.3.jar | 0 | 6 | 64 | 48 | 1 | 3 | 1 | 1.25 | 0.5259237061407778 | 16.666666666666668 | 50 | 16.666666666666668 | 20.833333333333336 | 8.765395102346297 | 1 | 5 | 1 | 1.9791666666666676 | 1.2963054429487058 | 1.5625 | 7.8125 | 1.5625 | 3.0924479166666656 | 2.025477254607352 | ["org.slf4j","org.springframework.boot.actuate.health","io.axoniq.framework.springcloud.discovery","io.axoniq.framework.springcloud.shared","io.axoniq.framework.springcloud.query","io.axoniq.framework.springcloud.command","io.axoniq.framework.postgresql","org.springframework.beans.factory.config","org.springframework.context"] | ["io.axoniq.framework.springboot.service.connection","io.axoniq.framework.springboot.autoconfig","io.axoniq.framework.springboot.workflow"] | ["io.axoniq.framework.springboot.service.connection.AxonServerDockerComposeConnectionDetailsFactory","io.axoniq.framework.springboot.autoconfig.SpringCloudShutdownLifecycle","io.axoniq.framework.springboot.autoconfig.PersistentStreamConfigurationEnhancer","io.axoniq.framework.springboot.autoconfig.MultiTenancyAutoConfiguration","io.axoniq.framework.springboot.workflow.WorkflowDefinitionLookup"] |
+| axon-modelling-5.4.3.jar | 0 | 10 | 120 | 1 | 2 | 2 | 2 | 2 | 0 | 20 | 20 | 20 | 20 | 0 | 3 | 3 | 3 | 3 | 0 | 2.5 | 2.5 | 2.5 | 2.5 | 0 | ["org.slf4j"] | ["org.axonframework.modelling","org.axonframework.modelling.entity.annotation"] | ["org.axonframework.modelling.SimpleEntityEvolvingComponent","org.axonframework.modelling.FallbackEntityIdResolver","org.axonframework.modelling.entity.annotation.AnnotatedEntityMetamodel"] |
+| axoniq-tracing-micrometer-5.4.3.jar | 0 | 3 | 15 | 7 | 1 | 2 | 2 | 1.7142857142857142 | 0.48795003647426655 | 33.333333333333336 | 66.66666666666667 | 66.66666666666667 | 57.142857142857146 | 16.265001215808887 | 1 | 7 | 4 | 3.8571428571428568 | 2.0354009783964293 | 6.666666666666667 | 46.66666666666667 | 26.666666666666668 | 25.714285714285715 | 13.569339855976196 | ["io.micrometer.tracing","io.micrometer.context","io.micrometer.tracing.propagation","org.slf4j","io.micrometer.observation","io.axoniq.license.entitlement","io.micrometer.tracing.handler"] | ["io.axoniq.framework.tracing.micrometer","io.axoniq.framework.tracing.micrometer.threadlocal"] | ["io.axoniq.framework.tracing.micrometer.RawSpanCarrier","io.axoniq.framework.tracing.micrometer.MicrometerSpan$MicrometerSpanScope","io.axoniq.framework.tracing.micrometer.MicrometerTracingConfigurationEnhancer","io.axoniq.framework.tracing.micrometer.MicrometerSpanFactory","io.axoniq.framework.tracing.micrometer.MicrometerSpan","io.axoniq.framework.tracing.micrometer.threadlocal.MicrometerThreadLocalContextPropagationConfigurationEnhancer","io.axoniq.framework.tracing.micrometer.threadlocal.MicrometerSpanThreadLocalAccessor"] |
 
 ### 2.6 Java Charts
 
@@ -397,188 +397,188 @@ Java dependencies declared in Maven `pom.xml` files.
 | --- | --- | --- | --- | --- | --- |
 | axon-common | Axon Framework - Common | test | false | org.springframework | spring-test |
 | axon-common | Axon Framework - Common | test | false | org.springframework.security | spring-security-config |
-| axon-common | Axon Framework - Common | default | true | jakarta.annotation | jakarta.annotation-api |
-| axon-common | Axon Framework - Common | default | false | com.fasterxml.jackson.core | jackson-databind |
-| axon-common | Axon Framework - Common | default | false | com.fasterxml.jackson.core | jackson-core |
+| axon-common | Axon Framework - Common | default | true | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
+| axon-common | Axon Framework - Common | default | true | io.projectreactor | reactor-core |
 | axon-common | Axon Framework - Common | default | true | javax.cache | cache-api |
+| axon-common | Axon Framework - Common | default | false | com.fasterxml.jackson.core | jackson-core |
+| axon-common | Axon Framework - Common | default | false | com.fasterxml.jackson.core | jackson-databind |
 | axon-common | Axon Framework - Common | default | false | org.slf4j | slf4j-api |
 | axon-common | Axon Framework - Common | default | true | jakarta.validation | jakarta.validation-api |
 | axon-common | Axon Framework - Common | test | false | io.projectreactor | reactor-test |
-| axon-common | Axon Framework - Common | test | false | org.hibernate.validator | hibernate-validator |
-| axon-common | Axon Framework - Common | provided | false | com.google.code.findbugs | jsr305 |
-| axon-common | Axon Framework - Common | default | true | jakarta.persistence | jakarta.persistence-api |
-| axon-common | Axon Framework - Common | test | false | org.glassfish.expressly | expressly |
-| axon-common | Axon Framework - Common | default | true | io.projectreactor | reactor-core |
-| axon-common | Axon Framework - Common | default | false | org.reactivestreams | reactive-streams |
-| axon-common | Axon Framework - Common | default | true | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
+| axon-common | Axon Framework - Common | test | false | org.springframework | spring-tx |
 | axon-common | Axon Framework - Common | test | false | org.springframework | spring-orm |
+| axon-common | Axon Framework - Common | default | true | jakarta.annotation | jakarta.annotation-api |
+| axon-common | Axon Framework - Common | provided | false | com.google.code.findbugs | jsr305 |
+| axon-common | Axon Framework - Common | default | false | org.reactivestreams | reactive-streams |
+| axon-common | Axon Framework - Common | default | true | jakarta.persistence | jakarta.persistence-api |
+| axon-common | Axon Framework - Common | test | false | org.hibernate.validator | hibernate-validator |
 | axon-common | Axon Framework - Common | default | true | org.hibernate.orm | hibernate-core |
 | axon-common | Axon Framework - Common | default | true | org.ehcache | ehcache |
-| axon-common | Axon Framework - Common | test | false | org.springframework | spring-tx |
+| axon-common | Axon Framework - Common | test | false | org.glassfish.expressly | expressly |
 | axon-common | Axon Framework - Common | test | false | org.springframework | spring-context-support |
+| axon-conversion | Axon Framework - Conversion | default | false | com.fasterxml.jackson.core | jackson-databind |
+| axon-conversion | Axon Framework - Conversion | default | false | com.fasterxml.jackson.core | jackson-core |
+| axon-conversion | Axon Framework - Conversion | default | false | tools.jackson.core | jackson-core |
+| axon-conversion | Axon Framework - Conversion | test | false | org.axonframework | axon-common |
 | axon-conversion | Axon Framework - Conversion | default | true | jakarta.annotation | jakarta.annotation-api |
-| axon-conversion | Axon Framework - Conversion | default | false | tools.jackson.core | jackson-databind |
+| axon-conversion | Axon Framework - Conversion | test | false | com.fasterxml.jackson.module | jackson-module-parameter-names |
+| axon-conversion | Axon Framework - Conversion | default | true | org.apache.avro | avro |
+| axon-conversion | Axon Framework - Conversion | default | false | org.axonframework | axon-common |
 | axon-conversion | Axon Framework - Conversion | default | true | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
 | axon-conversion | Axon Framework - Conversion | test | false | com.fasterxml.jackson.dataformat | jackson-dataformat-cbor |
-| axon-conversion | Axon Framework - Conversion | default | false | org.axonframework | axon-common |
-| axon-conversion | Axon Framework - Conversion | default | false | tools.jackson.core | jackson-core |
-| axon-conversion | Axon Framework - Conversion | default | false | com.fasterxml.jackson.core | jackson-core |
-| axon-conversion | Axon Framework - Conversion | default | true | org.apache.avro | avro |
-| axon-conversion | Axon Framework - Conversion | default | false | com.fasterxml.jackson.core | jackson-databind |
+| axon-conversion | Axon Framework - Conversion | default | false | tools.jackson.core | jackson-databind |
 | axon-conversion | Axon Framework - Conversion | test | false | tools.jackson.dataformat | jackson-dataformat-cbor |
-| axon-conversion | Axon Framework - Conversion | test | false | org.axonframework | axon-common |
-| axon-conversion | Axon Framework - Conversion | test | false | com.fasterxml.jackson.module | jackson-module-parameter-names |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.hibernate.validator | hibernate-validator |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.testcontainers | testcontainers-junit-jupiter |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.hibernate.orm | hibernate-core |
 | axon-eventsourcing | Axon Framework - Event Sourcing | default | true | io.projectreactor | reactor-core |
-| axon-eventsourcing | Axon Framework - Event Sourcing | default | true | jakarta.validation | jakarta.validation-api |
+| axon-eventsourcing | Axon Framework - Event Sourcing | default | true | jakarta.persistence | jakarta.persistence-api |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | nl.jqno.equalsverifier | equalsverifier |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.hsqldb | hsqldb |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.springframework.security | spring-security-config |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.glassfish.expressly | expressly |
+| axon-eventsourcing | Axon Framework - Event Sourcing | provided | false | com.google.code.findbugs | jsr305 |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.springframework | spring-context-support |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.springframework | spring-tx |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
-| axon-eventsourcing | Axon Framework - Event Sourcing | provided | false | com.google.code.findbugs | jsr305 |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.springframework.security | spring-security-config |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.springframework | spring-test |
-| axon-eventsourcing | Axon Framework - Event Sourcing | default | false | org.axonframework | axon-modelling |
+| axon-eventsourcing | Axon Framework - Event Sourcing | default | false | org.reactivestreams | reactive-streams |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | com.fasterxml.jackson.core | jackson-core |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.springframework | spring-orm |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.hsqldb | hsqldb |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.glassfish.expressly | expressly |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | jakarta.el | jakarta.el-api |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | io.projectreactor | reactor-test |
-| axon-eventsourcing | Axon Framework - Event Sourcing | default | false | org.reactivestreams | reactive-streams |
+| axon-eventsourcing | Axon Framework - Event Sourcing | default | true | jakarta.validation | jakarta.validation-api |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | com.mysql | mysql-connector-j |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.testcontainers | testcontainers-mysql |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | jakarta.el | jakarta.el-api |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.axonframework | axon-common |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | com.fasterxml.jackson.core | jackson-databind |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | io.projectreactor | reactor-test |
 | axon-eventsourcing | Axon Framework - Event Sourcing | default | false | org.axonframework | axon-messaging |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.axonframework | axon-messaging |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | com.tngtech.archunit | archunit-junit5 |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | com.fasterxml.jackson.dataformat | jackson-dataformat-cbor |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.testcontainers | testcontainers-mysql |
+| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.springframework | spring-test |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | tools.jackson.core | jackson-databind |
 | axon-eventsourcing | Axon Framework - Event Sourcing | test | false | org.ehcache | ehcache |
-| axon-eventsourcing | Axon Framework - Event Sourcing | test | false | com.fasterxml.jackson.core | jackson-databind |
-| axon-eventsourcing | Axon Framework - Event Sourcing | default | true | jakarta.persistence | jakarta.persistence-api |
-| axon-messaging | Axon Framework - Messaging | test | false | org.springframework | spring-test |
-| axon-messaging | Axon Framework - Messaging | test | false | io.projectreactor | reactor-test |
+| axon-eventsourcing | Axon Framework - Event Sourcing | default | false | org.axonframework | axon-modelling |
 | axon-messaging | Axon Framework - Messaging | test | false | org.springframework | spring-tx |
-| axon-messaging | Axon Framework - Messaging | test | false | org.hsqldb | hsqldb |
-| axon-messaging | Axon Framework - Messaging | provided | false | com.google.code.findbugs | jsr305 |
-| axon-messaging | Axon Framework - Messaging | test | false | com.fasterxml.jackson.dataformat | jackson-dataformat-cbor |
-| axon-messaging | Axon Framework - Messaging | test | false | com.fasterxml.jackson.module | jackson-module-parameter-names |
-| axon-messaging | Axon Framework - Messaging | test | false | org.springframework | spring-orm |
-| axon-messaging | Axon Framework - Messaging | test | false | org.springframework.security | spring-security-config |
-| axon-messaging | Axon Framework - Messaging | test | false | tools.jackson.dataformat | jackson-dataformat-cbor |
-| axon-messaging | Axon Framework - Messaging | default | false | org.axonframework | axon-conversion |
-| axon-messaging | Axon Framework - Messaging | default | true | org.ehcache | ehcache |
-| axon-messaging | Axon Framework - Messaging | default | false | org.slf4j | slf4j-api |
-| axon-messaging | Axon Framework - Messaging | test | false | org.hibernate.validator | hibernate-validator |
-| axon-messaging | Axon Framework - Messaging | default | true | jakarta.persistence | jakarta.persistence-api |
-| axon-messaging | Axon Framework - Messaging | default | true | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
 | axon-messaging | Axon Framework - Messaging | test | false | io.micrometer | context-propagation |
-| axon-messaging | Axon Framework - Messaging | default | false | org.axonframework | axon-update |
-| axon-messaging | Axon Framework - Messaging | test | false | org.axonframework | axon-conversion |
-| axon-messaging | Axon Framework - Messaging | test | false | org.glassfish.expressly | expressly |
-| axon-messaging | Axon Framework - Messaging | test | false | org.axonframework | axon-common |
-| axon-messaging | Axon Framework - Messaging | default | true | org.hibernate.orm | hibernate-core |
+| axon-messaging | Axon Framework - Messaging | test | false | org.springframework.security | spring-security-config |
 | axon-messaging | Axon Framework - Messaging | test | false | org.springframework | spring-context-support |
-| axon-messaging | Axon Framework - Messaging | default | false | org.axonframework | axon-common |
-| axon-messaging | Axon Framework - Messaging | default | true | javax.cache | cache-api |
+| axon-messaging | Axon Framework - Messaging | test | false | org.axonframework | axon-common |
+| axon-messaging | Axon Framework - Messaging | test | false | com.fasterxml.jackson.module | jackson-module-parameter-names |
+| axon-messaging | Axon Framework - Messaging | test | false | org.glassfish.expressly | expressly |
+| axon-messaging | Axon Framework - Messaging | test | false | org.springframework | spring-test |
+| axon-messaging | Axon Framework - Messaging | test | false | com.fasterxml.jackson.dataformat | jackson-dataformat-cbor |
 | axon-messaging | Axon Framework - Messaging | default | true | tools.jackson.core | jackson-databind |
-| axon-messaging | Axon Framework - Messaging | default | true | io.projectreactor | reactor-core |
 | axon-messaging | Axon Framework - Messaging | default | true | jakarta.validation | jakarta.validation-api |
+| axon-messaging | Axon Framework - Messaging | default | true | io.projectreactor | reactor-core |
+| axon-messaging | Axon Framework - Messaging | test | false | org.hibernate.validator | hibernate-validator |
+| axon-messaging | Axon Framework - Messaging | default | true | org.hibernate.orm | hibernate-core |
+| axon-messaging | Axon Framework - Messaging | default | true | javax.cache | cache-api |
+| axon-messaging | Axon Framework - Messaging | test | false | org.hsqldb | hsqldb |
+| axon-messaging | Axon Framework - Messaging | default | false | org.axonframework | axon-conversion |
+| axon-messaging | Axon Framework - Messaging | test | false | tools.jackson.dataformat | jackson-dataformat-cbor |
+| axon-messaging | Axon Framework - Messaging | test | false | io.projectreactor | reactor-test |
+| axon-messaging | Axon Framework - Messaging | test | false | org.axonframework | axon-conversion |
+| axon-messaging | Axon Framework - Messaging | provided | false | com.google.code.findbugs | jsr305 |
+| axon-messaging | Axon Framework - Messaging | test | false | org.springframework | spring-orm |
+| axon-messaging | Axon Framework - Messaging | default | false | org.axonframework | axon-common |
+| axon-messaging | Axon Framework - Messaging | default | true | org.ehcache | ehcache |
+| axon-messaging | Axon Framework - Messaging | default | true | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
 | axon-messaging | Axon Framework - Messaging | default | false | org.reactivestreams | reactive-streams |
-| axon-modelling | Axon Framework - Modelling | test | false | org.hibernate.validator | hibernate-validator |
-| axon-modelling | Axon Framework - Modelling | test | false | com.mysql | mysql-connector-j |
-| axon-modelling | Axon Framework - Modelling | default | true | org.ehcache | ehcache |
-| axon-modelling | Axon Framework - Modelling | test | true | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
-| axon-modelling | Axon Framework - Modelling | default | false | org.axonframework | axon-messaging |
+| axon-messaging | Axon Framework - Messaging | default | false | org.slf4j | slf4j-api |
+| axon-messaging | Axon Framework - Messaging | default | true | jakarta.persistence | jakarta.persistence-api |
+| axon-messaging | Axon Framework - Messaging | default | false | org.axonframework | axon-update |
 | axon-modelling | Axon Framework - Modelling | test | false | org.axonframework | axon-common |
-| axon-modelling | Axon Framework - Modelling | test | false | org.axonframework | axon-messaging |
-| axon-modelling | Axon Framework - Modelling | provided | false | com.google.code.findbugs | jsr305 |
-| axon-modelling | Axon Framework - Modelling | test | false | org.glassfish.expressly | expressly |
-| axon-modelling | Axon Framework - Modelling | test | false | org.hsqldb | hsqldb |
 | axon-modelling | Axon Framework - Modelling | default | false | org.slf4j | slf4j-api |
-| axon-modelling | Axon Framework - Modelling | test | false | org.postgresql | postgresql |
-| axon-modelling | Axon Framework - Modelling | test | false | org.springframework | spring-tx |
-| axon-modelling | Axon Framework - Modelling | test | false | org.springframework | spring-context-support |
-| axon-modelling | Axon Framework - Modelling | test | false | org.springframework | spring-test |
-| axon-modelling | Axon Framework - Modelling | default | true | jakarta.persistence | jakarta.persistence-api |
-| axon-modelling | Axon Framework - Modelling | test | false | org.hibernate.orm | hibernate-core |
+| axon-modelling | Axon Framework - Modelling | test | false | org.hsqldb | hsqldb |
+| axon-modelling | Axon Framework - Modelling | default | true | org.ehcache | ehcache |
+| axon-modelling | Axon Framework - Modelling | test | false | org.axonframework | axon-messaging |
+| axon-modelling | Axon Framework - Modelling | default | false | org.axonframework | axon-messaging |
 | axon-modelling | Axon Framework - Modelling | default | true | javax.cache | cache-api |
-| axon-modelling | Axon Framework - Modelling | default | true | com.fasterxml.jackson.core | jackson-databind |
+| axon-modelling | Axon Framework - Modelling | test | false | org.springframework | spring-context-support |
+| axon-modelling | Axon Framework - Modelling | test | false | org.glassfish.expressly | expressly |
 | axon-modelling | Axon Framework - Modelling | test | false | org.springframework | spring-orm |
 | axon-modelling | Axon Framework - Modelling | test | false | org.springframework.security | spring-security-config |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.axonframework | axon-test |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.axonframework | axon-messaging |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | io.projectreactor | reactor-core |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.axonframework | axon-messaging |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.springframework.boot | spring-boot-starter |
+| axon-modelling | Axon Framework - Modelling | test | false | org.hibernate.validator | hibernate-validator |
+| axon-modelling | Axon Framework - Modelling | test | false | org.postgresql | postgresql |
+| axon-modelling | Axon Framework - Modelling | provided | false | com.google.code.findbugs | jsr305 |
+| axon-modelling | Axon Framework - Modelling | test | true | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
+| axon-modelling | Axon Framework - Modelling | test | false | org.hibernate.orm | hibernate-core |
+| axon-modelling | Axon Framework - Modelling | test | false | com.mysql | mysql-connector-j |
+| axon-modelling | Axon Framework - Modelling | default | true | com.fasterxml.jackson.core | jackson-databind |
+| axon-modelling | Axon Framework - Modelling | default | true | jakarta.persistence | jakarta.persistence-api |
+| axon-modelling | Axon Framework - Modelling | test | false | org.springframework | spring-tx |
+| axon-modelling | Axon Framework - Modelling | test | false | org.springframework | spring-test |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | io.projectreactor | reactor-test |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.axonframework | axon-eventsourcing |
 | axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.springframework | spring-context |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.axonframework | axon-common |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | default | false | io.axoniq.framework | axoniq-distributed-messaging |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.springframework.boot | spring-boot-configuration-processor |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.testcontainers | testcontainers-junit-jupiter |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.axonframework | axon-messaging |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.springframework.boot | spring-boot-starter |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | default | false | io.axoniq | axonserver-connector-java |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.axonframework | axon-test |
 | axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.testcontainers | testcontainers |
 | axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | io.axoniq.framework | axoniq-testcontainer |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.springframework.boot | spring-boot-configuration-processor |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | org.axonframework | axon-eventsourcing |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.axonframework | axon-common |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | io.projectreactor | reactor-test |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | default | false | io.axoniq.framework | axoniq-distributed-messaging |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.testcontainers | testcontainers-junit-jupiter |
-| axon-server-connector | Axoniq Framework - Axon Server Connector | default | false | io.axoniq | axonserver-connector-java |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.axonframework | axon-messaging |
+| axon-server-connector | Axoniq Framework - Axon Server Connector | default | true | io.projectreactor | reactor-core |
 | axon-server-connector | Axoniq Framework - Axon Server Connector | test | false | org.axonframework | axon-eventsourcing |
-| axon-test | Axon Framework - Test Fixtures | test | false | jakarta.inject | jakarta.inject-api |
+| axon-test | Axon Framework - Test Fixtures | test | false | com.fasterxml.jackson.module | jackson-module-parameter-names |
 | axon-test | Axon Framework - Test Fixtures | compile | false | org.hamcrest | hamcrest-library |
-| axon-test | Axon Framework - Test Fixtures | compile | false | org.hamcrest | hamcrest |
-| axon-test | Axon Framework - Test Fixtures | test | false | com.fasterxml.jackson.core | jackson-core |
+| axon-test | Axon Framework - Test Fixtures | test | false | jakarta.inject | jakarta.inject-api |
 | axon-test | Axon Framework - Test Fixtures | test | false | com.fasterxml.jackson.datatype | jackson-datatype-jsr310 |
 | axon-test | Axon Framework - Test Fixtures | test | false | org.axonframework | axon-common |
-| axon-test | Axon Framework - Test Fixtures | compile | false | org.junit.jupiter | junit-jupiter |
-| axon-test | Axon Framework - Test Fixtures | test | false | jakarta.persistence | jakarta.persistence-api |
 | axon-test | Axon Framework - Test Fixtures | default | false | org.axonframework | axon-eventsourcing |
+| axon-test | Axon Framework - Test Fixtures | test | false | jakarta.persistence | jakarta.persistence-api |
 | axon-test | Axon Framework - Test Fixtures | compile | false | org.awaitility | awaitility |
+| axon-test | Axon Framework - Test Fixtures | test | false | com.fasterxml.jackson.core | jackson-core |
 | axon-test | Axon Framework - Test Fixtures | test | false | com.fasterxml.jackson.core | jackson-databind |
-| axon-test | Axon Framework - Test Fixtures | test | false | com.fasterxml.jackson.module | jackson-module-parameter-names |
+| axon-test | Axon Framework - Test Fixtures | compile | false | org.junit.jupiter | junit-jupiter |
+| axon-test | Axon Framework - Test Fixtures | compile | false | org.hamcrest | hamcrest |
 | axon-update | Axon Framework - Update | default | false | org.axonframework | axon-common |
 | axon-update | Axon Framework - Update | test | false | org.axonframework | axon-common |
 | axon-update | Axon Framework - Update | default | false | jakarta.annotation | jakarta.annotation-api |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | jakarta.persistence | jakarta.persistence-api |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.hsqldb | hsqldb |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.springframework | spring-webflux |
 | axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.springframework.boot | spring-boot-starter-web |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.springframework.boot | spring-boot-starter-test |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.springframework.boot | spring-boot-starter-data-jpa |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-postgresql |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | false | org.axonframework.extensions.spring | axon-spring-boot-starter |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | io.axoniq.framework | axoniq-multi-tenancy |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.cloud | spring-cloud-commons |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-tracing-micrometer |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | io.axoniq.framework | axoniq-workflow-test |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.boot | spring-boot-actuator |
 | axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-multi-tenancy |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-dead-letter |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axon-server-connector |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.axonframework | axon-messaging |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.springframework.boot | spring-boot-starter-test |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.micrometer | micrometer-tracing |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | io.axoniq.framework | axoniq-multi-tenancy |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.boot | spring-boot-testcontainers |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.testcontainers | testcontainers-junit-jupiter |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.boot | spring-boot-autoconfigure |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.springframework.boot | spring-boot-starter-data-jpa |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-tracing-micrometer |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | compile | false | io.axoniq.framework | axoniq-testcontainer |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.cloud | spring-cloud-commons |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework | spring-web |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | io.axoniq.framework | axoniq-workflow-test |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.hibernate.orm | hibernate-core |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | jakarta.persistence | jakarta.persistence-api |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | false | org.axonframework.extensions.spring | axon-spring-boot-starter |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-workflow-engine |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-postgresql |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-springcloud |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.micrometer | context-propagation |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | io.axoniq.framework | axoniq-dead-letter |
+| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-distributed-messaging |
 | axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.boot | spring-boot-docker-compose |
 | axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.testcontainers | testcontainers |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.hibernate.orm | hibernate-core |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.springframework | spring-webflux |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-distributed-messaging |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.boot | spring-boot-actuator |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework | spring-web |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.boot | spring-boot-autoconfigure |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.testcontainers | testcontainers-junit-jupiter |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.hsqldb | hsqldb |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.micrometer | context-propagation |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.axonframework | axon-messaging |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-springcloud |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | io.axoniq.framework | axoniq-dead-letter |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axon-server-connector |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.micrometer | micrometer-tracing |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-dead-letter |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | io.axoniq.framework | axoniq-workflow-engine |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | compile | false | io.axoniq.framework | axoniq-testcontainer |
-| axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | default | true | org.springframework.boot | spring-boot-testcontainers |
 | axoniq-spring-boot-autoconfigure | Axoniq Framework - Spring Boot Autoconfigure | test | false | org.axonframework | axon-common |
-| axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | default | false | io.micrometer | micrometer-tracing |
+| axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | test | false | io.micrometer | micrometer-tracing-test |
+| axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | test | false | org.axonframework | axon-messaging |
 | axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | default | false | io.axoniq.license | entitlement-manager |
 | axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | test | false | io.opentelemetry | opentelemetry-sdk-testing |
-| axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | test | false | io.micrometer | micrometer-tracing-test |
-| axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | test | false | io.projectreactor | reactor-core |
 | axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | default | false | io.micrometer | context-propagation |
-| axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | test | false | org.axonframework | axon-messaging |
+| axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | default | false | io.micrometer | micrometer-tracing |
+| axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | test | false | io.projectreactor | reactor-core |
 | axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | test | false | io.micrometer | micrometer-tracing-bridge-otel |
 | axoniq-tracing-micrometer | Axoniq Framework - Tracing Micrometer | default | false | org.axonframework | axon-messaging |
 

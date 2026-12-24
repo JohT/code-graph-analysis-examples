@@ -23,23 +23,23 @@ strict digraph TopBottleneck5 {
 	"QueryUpdateEmitter_12558"  [label = "QueryUpdateEmitter\n(257.0)"; penwidth = 2; ]; "QueryUpdateEmitter_12558" -> central [label=7; weight=7; penwidth=0.5];
 	"SimpleCommandHandlingComponent_3061"  [label = "SimpleCommandHandlingComponent\n(19.89)"; penwidth = 2; ]; "SimpleCommandHandlingComponent_3061" -> central [label=7; weight=7; penwidth=0.5];
 	"SimpleEventHandlingComponent_4155"  [label = "SimpleEventHandlingComponent\n(149.83)"; penwidth = 2; ]; "SimpleEventHandlingComponent_4155" -> central [label=7; weight=7; penwidth=0.5];
-	"TracingSnapshotStore_44531"  [label = "TracingSnapshotStore\n(3.5)"; penwidth = 2; ]; "TracingSnapshotStore_44531" -> central [label=7; weight=7; penwidth=0.5];
+	"TracingSnapshotStore_44530"  [label = "TracingSnapshotStore\n(3.5)"; penwidth = 2; ]; "TracingSnapshotStore_44530" -> central [label=7; weight=7; penwidth=0.5];
 	"AnnotatedEventHandlingComponent_3719"  [label = "AnnotatedEventHandlingComponent\n(354.3)"; penwidth = 2; ]; "AnnotatedEventHandlingComponent_3719" -> central [label=6; weight=6; penwidth=0.5];
 	"AnnotationMessageTypeResolver$AnnotationSpecification_15713"  [label = "AnnotationMessageTypeResolver$\nAnnotationSpecification\n(4.0)"; penwidth = 2; ]; "AnnotationMessageTypeResolver$AnnotationSpecification_15713" -> central [label=6; weight=6; penwidth=0.5];
-	"AxonServerSnapshotLookup_25597"  [label = "AxonServerSnapshotLookup\n(5.0)"; penwidth = 2; ]; "AxonServerSnapshotLookup_25597" -> central [label=6; weight=6; penwidth=0.5];
+	"AxonServerSnapshotLookup_25596"  [label = "AxonServerSnapshotLookup\n(5.0)"; penwidth = 2; ]; "AxonServerSnapshotLookup_25596" -> central [label=6; weight=6; penwidth=0.5];
 	"PolymorphicEntityMetamodel_52472"  [label = "PolymorphicEntityMetamodel\n(653.05)"; penwidth = 2; ]; "PolymorphicEntityMetamodel_52472" -> central [label=6; weight=6; penwidth=0.5];
 	"PolymorphicEntityMetamodel$Builder_53572"  [label = "PolymorphicEntityMetamodel$\nBuilder\n(0.0)"; penwidth = 2; ]; "PolymorphicEntityMetamodel$Builder_53572" -> central [label=6; weight=6; penwidth=0.5];
 	"SimpleQueryHandlingComponent_12504"  [label = "SimpleQueryHandlingComponent\n(15.75)"; penwidth = 2; ]; "SimpleQueryHandlingComponent_12504" -> central [label=6; weight=6; penwidth=0.5];
 	"AxonServerCommandBusConnector_29186"  [label = "AxonServerCommandBusConnector\n(135.0)"; penwidth = 2; ]; "AxonServerCommandBusConnector_29186" -> central [label=5; weight=5; penwidth=0.5];
 	"AxonServerQueryBusConnector_27276"  [label = "AxonServerQueryBusConnector\n(479.5)"; penwidth = 2; ]; "AxonServerQueryBusConnector_27276" -> central [label=5; weight=5; penwidth=0.5];
-	"AxonServerSnapshotStore_25596"  [label = "AxonServerSnapshotStore\n(16.0)"; penwidth = 2; ]; "AxonServerSnapshotStore_25596" -> central [label=5; weight=5; penwidth=0.5];
+	"AxonServerSnapshotStore_25595"  [label = "AxonServerSnapshotStore\n(16.0)"; penwidth = 2; ]; "AxonServerSnapshotStore_25595" -> central [label=5; weight=5; penwidth=0.5];
 	"ConcreteEntityMetamodel$Builder_53567"  [label = "ConcreteEntityMetamodel$\nBuilder\n(66.0)"; penwidth = 2; ]; "ConcreteEntityMetamodel$Builder_53567" -> central [label=5; weight=5; penwidth=0.5];
-	"RecordingCommandBus_41149"  [label = "RecordingCommandBus\n(131.0)"; penwidth = 2; ]; "RecordingCommandBus_41149" -> central [label=5; weight=5; penwidth=0.5];
+	"RecordingCommandBus_40996"  [label = "RecordingCommandBus\n(131.0)"; penwidth = 2; ]; "RecordingCommandBus_40996" -> central [label=5; weight=5; penwidth=0.5];
 	"TagAndTypeFilteredEventCriteria_11533"  [label = "TagAndTypeFilteredEventCriteria\n(0.0)"; penwidth = 2; ]; "TagAndTypeFilteredEventCriteria_11533" -> central [label=5; weight=5; penwidth=0.5];
 	"TracingQueryBus_14662"  [label = "TracingQueryBus\n(5.7)"; penwidth = 2; ]; "TracingQueryBus_14662" -> central [label=5; weight=5; penwidth=0.5];
 	"AnnotatedCommandHandlingComponent_3033"  [label = "AnnotatedCommandHandlingComponent\n(225.89)"; penwidth = 2; ]; "AnnotatedCommandHandlingComponent_3033" -> central [label=4; weight=4; penwidth=0.5];
 	"AnnotatedQueryHandlingComponent_12579"  [label = "AnnotatedQueryHandlingComponent\n(227.39)"; penwidth = 2; ]; "AnnotatedQueryHandlingComponent_12579" -> central [label=4; weight=4; penwidth=0.5];
-	"InMemorySnapshotStore_44530"  [label = "InMemorySnapshotStore\n(0.0)"; penwidth = 2; ]; "InMemorySnapshotStore_44530" -> central [label=4; weight=4; penwidth=0.5];
+	"InMemorySnapshotStore_44529"  [label = "InMemorySnapshotStore\n(0.0)"; penwidth = 2; ]; "InMemorySnapshotStore_44529" -> central [label=4; weight=4; penwidth=0.5];
 	"PolymorphicEntityMetamodelBuilder_52500"  [label = "PolymorphicEntityMetamodelBuilder\n(170.38)"; penwidth = 2; ]; "PolymorphicEntityMetamodelBuilder_52500" -> central [label=4; weight=4; penwidth=0.5];
 	"ProcessorEventHandlingComponents_9374"  [label = "ProcessorEventHandlingComponents\n(284.5)"; penwidth = 2; ]; "ProcessorEventHandlingComponents_9374" -> central [label=4; weight=4; penwidth=0.5];
 	"SimpleCommandBus_3072"  [label = "SimpleCommandBus\n(46.5)"; penwidth = 2; ]; "SimpleCommandBus_3072" -> central [label=4; weight=4; penwidth=0.5];
@@ -56,9 +56,9 @@ strict digraph TopBottleneck5 {
 	"SimpleQueryBus_13570"  [label = "SimpleQueryBus\n(65.92)"; penwidth = 2; ]; "SimpleQueryBus_13570" -> central [label=3; weight=3; penwidth=0.4];
 	"StringUtils_35176"  [label = "StringUtils\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StringUtils_35176" [label=3; weight=3; penwidth=0.4; color = 5];
 	"Assert_35169"  [label = "Assert\n(687.75)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Assert_35169" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ReflectionUtils_34863"  [label = "ReflectionUtils\n(3185.18)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ReflectionUtils_34863" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ReflectionUtils_34861"  [label = "ReflectionUtils\n(3185.18)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ReflectionUtils_34861" [label=1; weight=1; penwidth=0.4; color = 5];
 	"PolymorphicEntityMetamodel_52472" -> "EntityMetamodel_51142" [label=34; weight=34; penwidth=0.3; color = 3]
-	"AxonServerSnapshotStore_25596" -> "AxonServerSnapshotLookup_25597" [label=15; weight=15; penwidth=0.3; color = 3]
+	"AxonServerSnapshotStore_25595" -> "AxonServerSnapshotLookup_25596" [label=15; weight=15; penwidth=0.3; color = 3]
 	"AnnotatedEventHandlingComponent_3719" -> "SimpleEventHandlingComponent_4155" [label=14; weight=14; penwidth=0.3; color = 3]
 	"PolymorphicEntityMetamodel$Builder_53572" -> "EntityMetamodel_51142" [label=14; weight=14; penwidth=0.3; color = 3]
 	"AnnotatedEntityMetamodel_52366" -> "EntityMetamodel_51142" [label=12; weight=12; penwidth=0.3; color = 3]
@@ -70,9 +70,9 @@ strict digraph TopBottleneck5 {
 	"SimpleCommandHandlingModule_4154" -> "SimpleCommandHandlingComponent_3061" [label=5; weight=5; penwidth=0.3; color = 3]
 	"SimpleQueryHandlingModule_14664" -> "SimpleQueryHandlingComponent_12504" [label=5; weight=5; penwidth=0.3; color = 3]
 	"PolymorphicEntityMetamodel_52472" -> "ConcreteEntityMetamodel_53532" [label=4; weight=4; penwidth=0.3; color = 3]
-	"ReflectionUtils_34863" -> "Assert_35169" [label=4; weight=4; penwidth=0.3; color = 3]
+	"ReflectionUtils_34861" -> "Assert_35169" [label=4; weight=4; penwidth=0.3; color = 3]
 	"AnnotatedEntityMetamodel_52366" -> "MessageType_2900" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AnnotatedEntityMetamodel_52366" -> "ReflectionUtils_34863" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AnnotatedEntityMetamodel_52366" -> "ReflectionUtils_34861" [label=3; weight=3; penwidth=0.3; color = 3]
 	"AnnotatedEntityMetamodel_52366" -> "PolymorphicEntityMetamodelBuilder_52500" [label=3; weight=3; penwidth=0.3; color = 3]
 	"ConcreteEntityMetamodel_53532" -> "ConcreteEntityMetamodel$Builder_53567" [label=3; weight=3; penwidth=0.3; color = 3]
 	"PolymorphicEntityMetamodel_52472" -> "PolymorphicEntityMetamodel$Builder_53572" [label=3; weight=3; penwidth=0.3; color = 3]
@@ -84,15 +84,15 @@ strict digraph TopBottleneck5 {
 	"TracingQueryBus_14662" -> "MessageType_2900" [label=3; weight=3; penwidth=0.3; color = 3]
 	"AnnotatedEntityMetamodel_52366" -> "Assert_35169" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AnnotatedEntityMetamodel_52366" -> "AnnotationBasedEntityEvolvingComponent_51451" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotationBasedEntityEvolvingComponent_51451" -> "ReflectionUtils_34861" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AnnotationBasedEntityEvolvingComponent_51451" -> "MessageType_2900" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotationBasedEntityEvolvingComponent_51451" -> "ReflectionUtils_34863" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_44084" -> "ReflectionUtils_34863" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ConcreteEntityMetamodel$Builder_53567" -> "ConcreteEntityMetamodel_53532" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AnnotationBasedEventSourcedEntityFactory$ScannedEntityCreator_44084" -> "ReflectionUtils_34861" [label=2; weight=2; penwidth=0.3; color = 3]
 	"ConcreteEntityMetamodel$Builder_53567" -> "EntityMetamodel_51142" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ConcreteEntityMetamodel$Builder_53567" -> "ConcreteEntityMetamodel_53532" [label=2; weight=2; penwidth=0.3; color = 3]
 	"PolymorphicEntityMetamodel$Builder_53572" -> "PolymorphicEntityMetamodel_52472" [label=2; weight=2; penwidth=0.3; color = 3]
 	"ProcessorEventHandlingComponents_9374" -> "MessageType_2900" [label=2; weight=2; penwidth=0.3; color = 3]
 	"QueryUpdateEmitter_12558" -> "SimpleQueryUpdateEmitter_13562" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RecordingCommandBus_41149" -> "MessageType_2900" [label=2; weight=2; penwidth=0.3; color = 3]
+	"RecordingCommandBus_40996" -> "MessageType_2900" [label=2; weight=2; penwidth=0.3; color = 3]
 	"SimpleEventHandlingComponent_4155" -> "MessageType_2900" [label=2; weight=2; penwidth=0.3; color = 3]
 	"SimpleQueryBus_13570" -> "MessageType_2900" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AnnotatedCommandHandlingComponent_3033" -> "StringUtils_35176" [label=1; weight=1; penwidth=0.3; color = 3]
@@ -107,16 +107,16 @@ strict digraph TopBottleneck5 {
 	"Assert_35169" -> "StringUtils_35176" [label=1; weight=1; penwidth=0.3; color = 3]
 	"AxonServerCommandBusConnector_29186" -> "Assert_35169" [label=1; weight=1; penwidth=0.3; color = 3]
 	"ConcreteEntityMetamodel_53532" -> "EntityMetamodel_51142" [label=1; weight=1; penwidth=0.3; color = 3]
+	"EntityMetamodel_51142" -> "PolymorphicEntityMetamodelBuilder_52500" [label=1; weight=1; penwidth=0.3; color = 3]
 	"EntityMetamodel_51142" -> "PolymorphicEntityMetamodel_52472" [label=1; weight=1; penwidth=0.3; color = 3]
 	"EntityMetamodel_51142" -> "ConcreteEntityMetamodel_53532" [label=1; weight=1; penwidth=0.3; color = 3]
-	"EntityMetamodel_51142" -> "PolymorphicEntityMetamodelBuilder_52500" [label=1; weight=1; penwidth=0.3; color = 3]
 	"EventTypeRestrictableEventCriteria_8189" -> "MessageType_2900" [label=1; weight=1; penwidth=0.3; color = 3]
 	"MessageType_2900" -> "SimpleVersionedType_17385" [label=1; weight=1; penwidth=0.3; color = 3]
 	"PolymorphicEntityMetamodel_52472" -> "PolymorphicEntityMetamodelBuilder_52500" [label=1; weight=1; penwidth=0.3; color = 3]
 	"PolymorphicEntityMetamodel$Builder_53572" -> "ConcreteEntityMetamodel_53532" [label=1; weight=1; penwidth=0.3; color = 3]
 	"PolymorphicEntityMetamodelBuilder_52500" -> "EntityMetamodel_51142" [label=1; weight=1; penwidth=0.3; color = 3]
 	"PooledStreamingEventProcessorConfiguration_8228" -> "EventTypeRestrictableEventCriteria_8189" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RecordingCommandBus_41149" -> "CommandHandlerRegistry_3104" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RecordingCommandBus_40996" -> "CommandHandlerRegistry_3104" [label=1; weight=1; penwidth=0.3; color = 3]
 	"SimpleCommandBus_3072" -> "CommandHandlerRegistry_3104" [label=1; weight=1; penwidth=0.3; color = 3]
 	"SimpleCommandHandlingComponent_3061" -> "Assert_35169" [label=1; weight=1; penwidth=0.3; color = 3]
 	"SimpleCommandHandlingComponent_3061" -> "MessageType_2900" [label=1; weight=1; penwidth=0.3; color = 3]

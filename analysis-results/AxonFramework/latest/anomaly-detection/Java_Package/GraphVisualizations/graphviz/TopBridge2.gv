@@ -12,34 +12,37 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Package Bridge\nio.axoniq.framework.axonserver.connector.api\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\napi"];
-	"configuration_25039" [label = "configuration"; ]; "configuration_25039" -> central [label=56; weight=56; penwidth=1.2];
-	"autoconfig_31496" [label = "autoconfig"; ]; "autoconfig_31496" -> central [label=44; weight=44; penwidth=1.0];
-	"event_25038" [label = "event"; ]; "event_25038" -> central [label=38; weight=38; penwidth=0.9];
-	"shared_25031" [label = "shared"; ]; "shared_25031" -> central [label=8; weight=8; penwidth=0.5];
-	"command_25040" [label = "command"; ]; "command_25040" -> central [label=4; weight=4; penwidth=0.5];
-	"query_25034" [label = "query"; ]; "query_25034" -> central [label=4; weight=4; penwidth=0.5];
-	"axonserver_31495" [label = "axonserver"; ]; "axonserver_31495" -> central [label=3; weight=3; penwidth=0.4];
-	"springboot_31491" [label = "springboot"; ]; "springboot_31491" -> central [label=3; weight=3; penwidth=0.4];
-	"common_35705" [label = "common"; color = 5; fillcolor = 1; ]; central -> "common_35705" [label=21; weight=21; penwidth=0.7; color = 5];
-	"util_25033" [label = "util"; color = 5; fillcolor = 1; ]; central -> "util_25033" [label=2; weight=2; penwidth=0.4; color = 5];
-	"autoconfig_31496" -> "springboot_31491" [label=69; weight=69; penwidth=0.3; color = 3]
-	"query_25034" -> "shared_25031" [label=18; weight=18; penwidth=0.3; color = 3]
-	"configuration_25039" -> "event_25038" [label=14; weight=14; penwidth=0.3; color = 3]
-	"query_25034" -> "common_35705" [label=14; weight=14; penwidth=0.3; color = 3]
-	"shared_25031" -> "common_35705" [label=10; weight=10; penwidth=0.3; color = 3]
-	"command_25040" -> "shared_25031" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_25039" -> "query_25034" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_25039" -> "command_25040" [label=8; weight=8; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "axonserver_31495" [label=7; weight=7; penwidth=0.3; color = 3]
-	"event_25038" -> "common_35705" [label=7; weight=7; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "common_35705" [label=6; weight=6; penwidth=0.3; color = 3]
-	"query_25034" -> "util_25033" [label=6; weight=6; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "event_25038" [label=4; weight=4; penwidth=0.3; color = 3]
-	"command_25040" -> "util_25033" [label=4; weight=4; penwidth=0.3; color = 3]
-	"command_25040" -> "common_35705" [label=3; weight=3; penwidth=0.3; color = 3]
-	"event_25038" -> "shared_25031" [label=2; weight=2; penwidth=0.3; color = 3]
-	"autoconfig_31496" -> "configuration_25039" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configuration_25039" -> "common_35705" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Package Bridge\norg.axonframework.common.tx\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\ntx"];
+	"jdbc_35708" [label = "jdbc"; ]; "jdbc_35708" -> central [label=5; weight=5; penwidth=0.5];
+	"jpa_35718" [label = "jpa"; ]; "jpa_35718" -> central [label=5; weight=5; penwidth=0.5];
+	"jdbc_1017" [label = "jdbc"; ]; "jdbc_1017" -> central [label=3; weight=3; penwidth=0.4];
+	"transaction_1046" [label = "transaction"; ]; "transaction_1046" -> central [label=3; weight=3; penwidth=0.4];
+	"jdbc_1047" [label = "jdbc"; ]; "jdbc_1047" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_43620" [label = "jpa"; ]; "jpa_43620" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_1048" [label = "jpa"; ]; "jpa_1048" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_1018" [label = "jpa"; ]; "jpa_1018" -> central [label=0; weight=0; penwidth=0.4];
+	"annotation_35707" [label = "annotation"; color = 5; fillcolor = 1; ]; central -> "annotation_35707" [label=2; weight=2; penwidth=0.4; color = 5];
+	"function_35720" [label = "function"; color = 5; fillcolor = 1; ]; central -> "function_35720" [label=1; weight=1; penwidth=0.4; color = 5];
+	"jdbc_1017" -> "jdbc_35708" [label=36; weight=36; penwidth=0.3; color = 3]
+	"jpa_1048" -> "jpa_35718" [label=6; weight=6; penwidth=0.3; color = 3]
+	"jdbc_1047" -> "jdbc_35708" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_43620" -> "annotation_35707" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_43620" -> "jdbc_35708" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_1048" -> "transaction_1046" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jdbc_35708" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_1017" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_1017" -> "transaction_1046" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_1047" -> "function_35720" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_43620" -> "transaction_1046" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_43620" -> "jpa_35718" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_1018" -> "transaction_1046" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_1018" -> "function_35720" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_1018" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
+	"transaction_1046" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_35708" -> "function_35720" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jdbc_1047" -> "transaction_1046" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jpa_35718" -> "function_35720" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jpa_1048" -> "function_35720" [label=0; weight=0; penwidth=0.3; color = 3]
+	"transaction_1046" -> "function_35720" [label=0; weight=0; penwidth=0.3; color = 3]
 }

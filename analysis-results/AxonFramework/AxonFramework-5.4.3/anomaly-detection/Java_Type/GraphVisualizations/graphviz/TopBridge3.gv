@@ -12,9 +12,10 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Type Bridge\nio.axoniq.framework.springboot.DistributedTracingProperties$QueryBusConnector\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\nDistributedTracingProperties$QueryBusConnector"];
-	"DistributedTracingProperties_30960" [label = "DistributedTracingProperties"; ]; "DistributedTracingProperties_30960" -> central [label=5; weight=5; penwidth=0.5];
-	"DistributedTracingAutoConfiguration_30971" [label = "DistributedTracingAutoConfiguration"; ]; "DistributedTracingAutoConfiguration_30971" -> central [label=2; weight=2; penwidth=0.4];
-	"DistributedTracingAutoConfiguration_30971" -> "DistributedTracingProperties_30960" [label=6; weight=6; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 Java Type Bridge\nio.axoniq.framework.axonserver.connector.util.GrpcMessageSizeWarningThresholdReachedException\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nGrpcMessageSizeWarningThresholdReachedException"];
+	"GrpcMessageSizeInterceptor$1_25597" [label = "GrpcMessageSizeInterceptor$\n1"; ]; "GrpcMessageSizeInterceptor$1_25597" -> central [label=2; weight=2; penwidth=0.4];
+	"GrpcMessageSizeInterceptor$1$1_25908" [label = "GrpcMessageSizeInterceptor$\n1$\n1"; ]; "GrpcMessageSizeInterceptor$1$1_25908" -> central [label=2; weight=2; penwidth=0.4];
+	"GrpcMessageSizeInterceptor$1$1_25908" -> "GrpcMessageSizeInterceptor$1_25597" [label=9; weight=9; penwidth=0.3; color = 3]
+	"GrpcMessageSizeInterceptor$1_25597" -> "GrpcMessageSizeInterceptor$1$1_25908" [label=2; weight=2; penwidth=0.3; color = 3]
 }
