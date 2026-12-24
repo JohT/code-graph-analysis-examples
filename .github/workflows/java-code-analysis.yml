@@ -48,7 +48,7 @@ jobs:
   analyze-code-graph:
     name: Analyze Code Graph
     needs: [prepare-code-to-analyze]
-    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.5
+    uses: JohT/code-graph-analysis-pipeline/.github/workflows/public-analyze-code-graph.yml@v6.0.6
     with:
       analysis-name: ${{ needs.prepare-code-to-analyze.outputs.analysis-name }}
       maven-artifacts: >
