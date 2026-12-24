@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "coredns-1.15.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -35,31 +35,31 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | pageRankScore |
 | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexVariable","_SemanticCodeIndexVariable"] | Namespace | 1.9595276087469085 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexVariable","_SemanticCodeIndexVariable"] | Namespace | 1.959527608746908 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexInterface"] | Handler | 1.172728435237956 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Error | 1.1163824615751126 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexStruct"] | Request | 1.106713733598976 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | GetConfig | 0.7497824751849288 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Register | 0.6253420798785333 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexStruct"] | Request | 1.1067137335989758 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | GetConfig | 0.7497824751849287 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Register | 0.6253420798785334 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Req | 0.5955001319811943 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | NextOrFailure | 0.5161508299344673 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexPackage"] | transport | 0.4710096049311104 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | NextOrFailure | 0.5161508299344671 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexPackage"] | transport | 0.4710096049311103 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexStruct"] | Zone | 0.46126801221303354 |
 
 ### 2.2 Top Nodes by ArticleRank
 
 | nodeLabels | nodeName | articleRankScore |
 | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexVariable","_SemanticCodeIndexVariable"] | Namespace | 1.1651490417997497 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Error | 0.9575665267291249 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexVariable","_SemanticCodeIndexVariable"] | Namespace | 1.1651490417997499 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Error | 0.9575665267291251 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexInterface"] | Handler | 0.9386540751504964 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexStruct"] | Request | 0.8805514757752185 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | GetConfig | 0.6351071155653728 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Req | 0.5441214367036095 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | Register | 0.5203836654814962 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | NextOrFailure | 0.4708030518883717 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | NextOrFailure | 0.4708030518883716 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexPackage"] | transport | 0.4370775146034225 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexStruct"] | Zone | 0.4039120914747752 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexStruct"] | Zone | 0.4039120914747753 |
 
 ### 2.3 Top Nodes by Betweenness Centrality
 
@@ -86,16 +86,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 1 | 261 |
-| 17 | 247 |
-| 47 | 215 |
-| 48 | 212 |
-| 3 | 195 |
-| 59 | 124 |
-| 89 | 94 |
-| 16 | 85 |
-| 2 | 84 |
-| 57 | 83 |
+| 18 | 245 |
+| 49 | 212 |
+| 4 | 200 |
+| 48 | 180 |
+| 2 | 174 |
+| 1 | 155 |
+| 60 | 124 |
+| 58 | 112 |
+| 90 | 94 |
+| 17 | 86 |
 
 ### 3.2 Strongly Connected Components (SCC)
 

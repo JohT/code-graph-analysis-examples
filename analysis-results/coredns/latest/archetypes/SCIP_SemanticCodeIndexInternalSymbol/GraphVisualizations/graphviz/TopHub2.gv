@@ -27,15 +27,15 @@ strict digraph TopHub2 {
 	"trace#Name()_6785"  [label = "trace#Name()\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "trace#Name()_6785" [label=4; weight=4; penwidth=0.4; color = 5];
 	"ClientWrite_6126"  [label = "ClientWrite\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ClientWrite_6126" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Endpoint_6768"  [label = "Endpoint\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Endpoint_6768" [label=2; weight=2; penwidth=0.4; color = 5];
-	"NewRecorder_5087"  [label = "NewRecorder\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "NewRecorder_5087" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Rcode_5088"  [label = "Rcode\n(0.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Rcode_5088" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Recorder_5089"  [label = "Recorder\n(0.1)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Recorder_5089" [label=2; weight=2; penwidth=0.4; color = 5];
+	"NewRecorder_5633"  [label = "NewRecorder\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "NewRecorder_5633" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Rcode_5634"  [label = "Rcode\n(0.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Rcode_5634" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Recorder_5635"  [label = "Recorder\n(0.1)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Recorder_5635" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Req_6899"  [label = "Req\n(0.01)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Req_6899" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Request#IP()_6905"  [label = "Request#IP()\n(0.03)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#IP()_6905" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Request#Name()_6911"  [label = "Request#Name()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Request#Name()_6911" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Request#Proto()_6914"  [label = "Request#Proto()\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Request#Proto()_6914" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Request#Type()_6922"  [label = "Request#Type()\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Request#Type()_6922" [label=2; weight=2; penwidth=0.4; color = 5];
-	"SetValueFunc_4334"  [label = "SetValueFunc\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "SetValueFunc_4334" [label=2; weight=2; penwidth=0.4; color = 5];
+	"SetValueFunc_4880"  [label = "SetValueFunc\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "SetValueFunc_4880" [label=2; weight=2; penwidth=0.4; color = 5];
 	"ToString_6021"  [label = "ToString\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "ToString_6021" [label=2; weight=2; penwidth=0.4; color = 5];
 	"W_6923"  [label = "W\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "W_6923" [label=2; weight=2; penwidth=0.4; color = 5];
 	"defaultTopLevelSpanName_6778"  [label = "defaultTopLevelSpanName\n(0.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "defaultTopLevelSpanName_6778" [label=2; weight=2; penwidth=0.4; color = 5];
@@ -61,18 +61,18 @@ strict digraph TopHub2 {
 	"TestTrace_DataDog_6795" -> "trace#Name()_6785" [label=4; weight=4; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "tagByProvider_6782" [label=4; weight=4; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "ToString_6021" [label=4; weight=4; penwidth=0.3; color = 3]
-	"TestTrace_DataDog_6795" -> "dnstest_5105" [label=4; weight=4; penwidth=0.3; color = 3]
+	"TestTrace_DataDog_6795" -> "dnstest_5651" [label=4; weight=4; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "request_6938" [label=3; weight=3; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "ClientWrite_6126" [label=3; weight=3; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "every_6779" [label=3; weight=3; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "Next_6771" [label=3; weight=3; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "trace_6784" [label=3; weight=3; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "defaultTopLevelSpanName_6778" [label=3; weight=3; penwidth=0.3; color = 3]
-	"TestTrace_DataDog_6795" -> "NewRecorder_5087" [label=3; weight=3; penwidth=0.3; color = 3]
+	"TestTrace_DataDog_6795" -> "NewRecorder_5633" [label=3; weight=3; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "W_6923" [label=2; weight=2; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "Req_6899" [label=2; weight=2; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "Request_6900" [label=2; weight=2; penwidth=0.3; color = 3]
-	"TestTrace_DataDog_6795" -> "dnsserver_1368" [label=2; weight=2; penwidth=0.3; color = 3]
+	"TestTrace_DataDog_6795" -> "dnsserver_276" [label=2; weight=2; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "trace#Tracer()_6789" [label=1; weight=1; penwidth=0.3; color = 3]
 	"TestTrace_DataDog_6795" -> "EndpointType_6769" [label=1; weight=1; penwidth=0.3; color = 3]
 }

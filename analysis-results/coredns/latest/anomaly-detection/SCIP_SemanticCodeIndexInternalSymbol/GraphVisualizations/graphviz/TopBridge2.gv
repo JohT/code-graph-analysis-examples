@@ -12,7 +12,10 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nType#String()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nType#String()"];
-	"NameScope_4274" [label = "NameScope"; ]; "NameScope_4274" -> central [label=1; weight=1; penwidth=0.4];
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nAddr\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nAddr"];
+	"init_6211" [label = "init"; ]; "init_6211" -> central [label=3; weight=3; penwidth=0.4];
+	"uniqAddr_6210" [label = "uniqAddr"; ]; "uniqAddr_6210" -> central [label=2; weight=2; penwidth=0.4];
+	"setup_6217" [label = "setup"; ]; "setup_6217" -> central [label=1; weight=1; penwidth=0.4];
+	"setup_6217" -> "uniqAddr_6210" [label=5; weight=5; penwidth=0.3; color = 3]
 }

@@ -14,8 +14,8 @@ strict digraph TopAuthority4 {
 
 	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Authority\nErratic\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #4\nErratic"];
-	"rrAAAA_2150"  [label = "rrAAAA\n(0.0%)"; penwidth = 5; ]; "rrAAAA_2150" -> central [label=2; weight=2; penwidth=0.4];
-	"setup_2159"  [label = "setup\n(0.0%)"; penwidth = 5; ]; "setup_2159" -> central [label=2; weight=2; penwidth=0.4];
-	"Erratic#AutoPath()_2139"  [label = "Erratic#AutoPath()\n(0.0%)"; penwidth = 5; ]; "Erratic#AutoPath()_2139" -> central [label=1; weight=1; penwidth=0.4];
-	"Erratic#Ready()_2156"  [label = "Erratic#Ready()\n(0.0%)"; penwidth = 5; ]; "Erratic#Ready()_2156" -> central [label=1; weight=1; penwidth=0.4];
+	"rrAAAA_2696"  [label = "rrAAAA\n(0.0%)"; penwidth = 5; ]; "rrAAAA_2696" -> central [label=2; weight=2; penwidth=0.4];
+	"setup_2705"  [label = "setup\n(0.0%)"; penwidth = 5; ]; "setup_2705" -> central [label=2; weight=2; penwidth=0.4];
+	"Erratic#AutoPath()_2685"  [label = "Erratic#AutoPath()\n(0.0%)"; penwidth = 5; ]; "Erratic#AutoPath()_2685" -> central [label=1; weight=1; penwidth=0.4];
+	"Erratic#Ready()_2702"  [label = "Erratic#Ready()\n(0.0%)"; penwidth = 5; ]; "Erratic#Ready()_2702" -> central [label=1; weight=1; penwidth=0.4];
 }
