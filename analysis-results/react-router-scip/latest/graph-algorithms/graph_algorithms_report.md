@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-21"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "react-router-scip-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -39,7 +39,7 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouteManifestEntry | 2.790063733817994 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexTypeAlias","_SemanticCodeIndexTypeAlias"] | RouteObject | 2.6731063801467503 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | invariant | 2.576687522285477 |
-| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Path | 2.3800036369661357 |
+| ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Path | 2.380003636966136 |
 | ["SCIP","SemanticCodeIndexModule"] | packages/react-router/lib/types | 2.340923683926796 |
 | ["SCIP","SemanticCodeIndexModule"] | packages/react-router-dev/config | 2.1792242188991566 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | RouterContext | 2.0754937383289693 |
@@ -65,16 +65,16 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | router.ts | 9769.20464519539 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | router.ts | 9769.204645195388 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | server.ts | 7642.792277167276 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | instrumentation.ts | 7633.526354201353 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | context.ts | 5238.617698999548 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | utils.ts | 4956.282201291454 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | navigation.ts | 4327.919286301135 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | createStaticHandler | 3828.4205128205126 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexFunction","_SemanticCodeIndexFunction","SemanticCodeIndexInternalExecutable"] | createStaticHandler | 3828.420512820513 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | single-fetch.ts | 3235.0666666666666 |
 | ["SCIP","SemanticCodeIndexInternalType","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexInterface"] | Router | 2536.471067821068 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | build.ts | 2397.4025948306435 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | build.ts | 2397.402594830644 |
 
 ---
 
@@ -86,14 +86,14 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 135 | 327 |
-| 148 | 251 |
+| 135 | 326 |
+| 148 | 275 |
 | 151 | 225 |
-| 149 | 164 |
+| 149 | 142 |
 | 130 | 135 |
 | 238 | 116 |
-| 152 | 103 |
-| 156 | 74 |
+| 152 | 99 |
+| 156 | 73 |
 | 157 | 52 |
 | 218 | 37 |
 

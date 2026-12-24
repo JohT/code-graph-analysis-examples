@@ -16,180 +16,180 @@ strict digraph TopBottleneck5 {
 	central [label="🔒 bottleneck #5\nutils.ts"];
 	"index.ts_2486"  [label = "index.ts\n(639.01)"; penwidth = 2; ]; "index.ts_2486" -> central [label=4; weight=4; penwidth=0.5];
 	"route-discovery.ts_2611"  [label = "route-discovery.ts\n(339.08)"; penwidth = 2; ]; "route-discovery.ts_2611" -> central [label=3; weight=3; penwidth=0.5];
-	"server.ts_4341"  [label = "server.ts\n(7642.79)"; penwidth = 5; ]; "server.ts_4341" -> central [label=3; weight=3; penwidth=0.5];
+	"server.ts_3795"  [label = "server.ts\n(7642.79)"; penwidth = 5; ]; "server.ts_3795" -> central [label=3; weight=3; penwidth=0.5];
 	"dom.ts_2523"  [label = "dom.ts\n(6.13)"; penwidth = 2; ]; "dom.ts_2523" -> central [label=2; weight=2; penwidth=0.4];
 	"errors.ts_2648"  [label = "errors.ts\n(2.77)"; penwidth = 2; ]; "errors.ts_2648" -> central [label=2; weight=2; penwidth=0.4];
 	"fog-of-war.ts_2568"  [label = "fog-of-war.ts\n(438.93)"; penwidth = 2; ]; "fog-of-war.ts_2568" -> central [label=2; weight=2; penwidth=0.4];
 	"index-react-server.ts_2484"  [label = "index-react-server.ts\n(0.0)"; penwidth = 2; ]; "index-react-server.ts_2484" -> central [label=2; weight=2; penwidth=0.4];
 	"instrumentation.ts_2715"  [label = "instrumentation.ts\n(7633.53)"; penwidth = 5; ]; "instrumentation.ts_2715" -> central [label=2; weight=2; penwidth=0.4];
-	"matcher-route-pattern.ts_3847"  [label = "matcher-route-pattern.ts\n(1177.45)"; penwidth = 5; ]; "matcher-route-pattern.ts_3847" -> central [label=2; weight=2; penwidth=0.4];
-	"matcher.ts_3860"  [label = "matcher.ts\n(193.03)"; penwidth = 2; ]; "matcher.ts_3860" -> central [label=2; weight=2; penwidth=0.4];
-	"router.ts_3986"  [label = "router.ts\n(9769.2)"; penwidth = 5; ]; "router.ts_3986" -> central [label=2; weight=2; penwidth=0.4];
-	"routes.ts_4329"  [label = "routes.ts\n(570.92)"; penwidth = 2; ]; "routes.ts_4329" -> central [label=2; weight=2; penwidth=0.4];
+	"matcher-route-pattern.ts_3301"  [label = "matcher-route-pattern.ts\n(1177.45)"; penwidth = 5; ]; "matcher-route-pattern.ts_3301" -> central [label=2; weight=2; penwidth=0.4];
+	"matcher.ts_3314"  [label = "matcher.ts\n(193.03)"; penwidth = 2; ]; "matcher.ts_3314" -> central [label=2; weight=2; penwidth=0.4];
+	"router.ts_3440"  [label = "router.ts\n(9769.2)"; penwidth = 5; ]; "router.ts_3440" -> central [label=2; weight=2; penwidth=0.4];
+	"routes.ts_3783"  [label = "routes.ts\n(570.92)"; penwidth = 2; ]; "routes.ts_3783" -> central [label=2; weight=2; penwidth=0.4];
 	"single-fetch.ts_4392"  [label = "single-fetch.ts\n(3235.07)"; penwidth = 5; ]; "single-fetch.ts_4392" -> central [label=2; weight=2; penwidth=0.4];
-	"build.ts_4247"  [label = "build.ts\n(2397.4)"; penwidth = 5; ]; "build.ts_4247" -> central [label=1; weight=1; penwidth=0.4];
+	"build.ts_3701"  [label = "build.ts\n(2397.4)"; penwidth = 5; ]; "build.ts_3701" -> central [label=1; weight=1; penwidth=0.4];
 	"context.ts_2512"  [label = "context.ts\n(5238.62)"; penwidth = 5; ]; "context.ts_2512" -> central [label=1; weight=1; penwidth=0.4];
-	"data.ts_4287"  [label = "data.ts\n(488.12)"; penwidth = 2; ]; "data.ts_4287" -> central [label=1; weight=1; penwidth=0.4];
+	"data.ts_3741"  [label = "data.ts\n(488.12)"; penwidth = 2; ]; "data.ts_3741" -> central [label=1; weight=1; penwidth=0.4];
 	"entry.ts_2542"  [label = "entry.ts\n(2065.77)"; penwidth = 5; ]; "entry.ts_2542" -> central [label=1; weight=1; penwidth=0.4];
-	"errors.ts_4299"  [label = "errors.ts\n(155.35)"; penwidth = 2; ]; "errors.ts_4299" -> central [label=1; weight=1; penwidth=0.4];
-	"headers.ts_4307"  [label = "headers.ts\n(475.53)"; penwidth = 2; ]; "headers.ts_4307" -> central [label=1; weight=1; penwidth=0.4];
+	"errors.ts_3753"  [label = "errors.ts\n(155.35)"; penwidth = 2; ]; "errors.ts_3753" -> central [label=1; weight=1; penwidth=0.4];
+	"headers.ts_3761"  [label = "headers.ts\n(475.53)"; penwidth = 2; ]; "headers.ts_3761" -> central [label=1; weight=1; penwidth=0.4];
 	"href.ts_2653"  [label = "href.ts\n(32.78)"; penwidth = 2; ]; "href.ts_2653" -> central [label=1; weight=1; penwidth=0.4];
 	"links.ts_2589"  [label = "links.ts\n(0.0)"; penwidth = 2; ]; "links.ts_2589" -> central [label=1; weight=1; penwidth=0.4];
 	"route-data.ts_4433"  [label = "route-data.ts\n(2256.1)"; penwidth = 5; ]; "route-data.ts_4433" -> central [label=1; weight=1; penwidth=0.4];
 	"route-module-annotations.ts_4453"  [label = "route-module-annotations.ts\n(33.03)"; penwidth = 2; ]; "route-module-annotations.ts_4453" -> central [label=1; weight=1; penwidth=0.4];
-	"routeMatching.ts_4323"  [label = "routeMatching.ts\n(0.0)"; penwidth = 2; ]; "routeMatching.ts_4323" -> central [label=1; weight=1; penwidth=0.4];
+	"routeMatching.ts_3777"  [label = "routeMatching.ts\n(0.0)"; penwidth = 2; ]; "routeMatching.ts_3777" -> central [label=1; weight=1; penwidth=0.4];
 	"routeModules.ts_2639"  [label = "routeModules.ts\n(2011.29)"; penwidth = 5; ]; "routeModules.ts_2639" -> central [label=1; weight=1; penwidth=0.4];
-	"server.rsc.ts_4232"  [label = "server.rsc.ts\n(1083.13)"; penwidth = 5; ]; "server.rsc.ts_4232" -> central [label=1; weight=1; penwidth=0.4];
+	"server.rsc.ts_3686"  [label = "server.rsc.ts\n(1083.13)"; penwidth = 5; ]; "server.rsc.ts_3686" -> central [label=1; weight=1; penwidth=0.4];
 	"turbo-stream.ts_4486"  [label = "turbo-stream.ts\n(1617.91)"; penwidth = 5; ]; "turbo-stream.ts_4486" -> central [label=1; weight=1; penwidth=0.4];
 	"unflatten.ts_4491"  [label = "unflatten.ts\n(292.5)"; penwidth = 2; ]; "unflatten.ts_4491" -> central [label=1; weight=1; penwidth=0.4];
-	"typeLiteral11:lazy_4165"  [label = "typeLiteral11:lazy\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "typeLiteral11:lazy_4165" [label=6; weight=6; penwidth=0.5; color = 5];
-	"DataRouteObject_4006"  [label = "DataRouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteObject_4006" [label=5; weight=5; penwidth=0.5; color = 5];
-	"Params_4034"  [label = "Params\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Params_4034" [label=4; weight=4; penwidth=0.5; color = 5];
-	"RouteObject_4049"  [label = "RouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteObject_4049" [label=4; weight=4; penwidth=0.5; color = 5];
-	"score_4145"  [label = "score\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "score_4145" [label=4; weight=4; penwidth=0.5; color = 5];
-	"IndexRouteObject_4022"  [label = "IndexRouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "IndexRouteObject_4022" [label=3; weight=3; penwidth=0.5; color = 5];
-	"RouteMatch_4047"  [label = "RouteMatch\n(103.72)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteMatch_4047" [label=3; weight=3; penwidth=0.5; color = 5];
-	"joinPaths_4108"  [label = "joinPaths\n(67.28)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "joinPaths_4108" [label=3; weight=3; penwidth=0.5; color = 5];
-	"pathnameBase_4123"  [label = "pathnameBase\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "pathnameBase_4123" [label=3; weight=3; penwidth=0.5; color = 5];
-	"removeTrailingSlash_4132"  [label = "removeTrailingSlash\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "removeTrailingSlash_4132" [label=3; weight=3; penwidth=0.5; color = 5];
-	"routesMeta_4143"  [label = "routesMeta\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routesMeta_4143" [label=3; weight=3; penwidth=0.5; color = 5];
-	"ABSOLUTE_URL_REGEX_3996"  [label = "ABSOLUTE_URL_REGEX\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ABSOLUTE_URL_REGEX_3996" [label=2; weight=2; penwidth=0.4; color = 5];
+	"typeLiteral11:lazy_3619"  [label = "typeLiteral11:lazy\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "typeLiteral11:lazy_3619" [label=6; weight=6; penwidth=0.5; color = 5];
+	"DataRouteObject_3460"  [label = "DataRouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouteObject_3460" [label=5; weight=5; penwidth=0.5; color = 5];
+	"Params_3488"  [label = "Params\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Params_3488" [label=4; weight=4; penwidth=0.5; color = 5];
+	"RouteObject_3503"  [label = "RouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteObject_3503" [label=4; weight=4; penwidth=0.5; color = 5];
+	"score_3599"  [label = "score\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "score_3599" [label=4; weight=4; penwidth=0.5; color = 5];
+	"IndexRouteObject_3476"  [label = "IndexRouteObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "IndexRouteObject_3476" [label=3; weight=3; penwidth=0.5; color = 5];
+	"RouteMatch_3501"  [label = "RouteMatch\n(103.72)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteMatch_3501" [label=3; weight=3; penwidth=0.5; color = 5];
+	"joinPaths_3562"  [label = "joinPaths\n(67.28)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "joinPaths_3562" [label=3; weight=3; penwidth=0.5; color = 5];
+	"pathnameBase_3577"  [label = "pathnameBase\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "pathnameBase_3577" [label=3; weight=3; penwidth=0.5; color = 5];
+	"removeTrailingSlash_3586"  [label = "removeTrailingSlash\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "removeTrailingSlash_3586" [label=3; weight=3; penwidth=0.5; color = 5];
+	"routesMeta_3597"  [label = "routesMeta\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "routesMeta_3597" [label=3; weight=3; penwidth=0.5; color = 5];
+	"ABSOLUTE_URL_REGEX_3450"  [label = "ABSOLUTE_URL_REGEX\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ABSOLUTE_URL_REGEX_3450" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Action_2654"  [label = "Action\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Action_2654" [label=2; weight=2; penwidth=0.4; color = 5];
-	"NonIndexRouteObject_4032"  [label = "NonIndexRouteObject\n(65.2)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NonIndexRouteObject_4032" [label=2; weight=2; penwidth=0.4; color = 5];
-	"RouteBranch_4044"  [label = "RouteBranch\n(90.37)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteBranch_4044" [label=2; weight=2; penwidth=0.4; color = 5];
-	"caseSensitive_4071"  [label = "caseSensitive\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "caseSensitive_4071" [label=2; weight=2; penwidth=0.4; color = 5];
-	"childrenIndex_4072"  [label = "childrenIndex\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "childrenIndex_4072" [label=2; weight=2; penwidth=0.4; color = 5];
+	"NonIndexRouteObject_3486"  [label = "NonIndexRouteObject\n(65.2)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NonIndexRouteObject_3486" [label=2; weight=2; penwidth=0.4; color = 5];
+	"RouteBranch_3498"  [label = "RouteBranch\n(90.37)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteBranch_3498" [label=2; weight=2; penwidth=0.4; color = 5];
+	"caseSensitive_3525"  [label = "caseSensitive\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "caseSensitive_3525" [label=2; weight=2; penwidth=0.4; color = 5];
+	"childrenIndex_3526"  [label = "childrenIndex\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "childrenIndex_3526" [label=2; weight=2; penwidth=0.4; color = 5];
 	"history.ts_2683"  [label = "history.ts\n(286.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "history.ts_2683" [label=2; weight=2; penwidth=0.4; color = 5];
-	"matchPath_4109"  [label = "matchPath\n(67.75)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "matchPath_4109" [label=2; weight=2; penwidth=0.4; color = 5];
-	"relativePath_4130"  [label = "relativePath\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "relativePath_4130" [label=2; weight=2; penwidth=0.4; color = 5];
-	"route_4142"  [label = "route\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "route_4142" [label=2; weight=2; penwidth=0.4; color = 5];
+	"matchPath_3563"  [label = "matchPath\n(67.75)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "matchPath_3563" [label=2; weight=2; penwidth=0.4; color = 5];
+	"relativePath_3584"  [label = "relativePath\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "relativePath_3584" [label=2; weight=2; penwidth=0.4; color = 5];
+	"route_3596"  [label = "route\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "route_3596" [label=2; weight=2; penwidth=0.4; color = 5];
 	"Equal_4465"  [label = "Equal\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Equal_4465" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Expect_4466"  [label = "Expect\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Expect_4466" [label=1; weight=1; penwidth=0.4; color = 5];
-	"FormMethod_4020"  [label = "FormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FormMethod_4020" [label=1; weight=1; penwidth=0.4; color = 5];
-	"LazyRouteFunction_4023"  [label = "LazyRouteFunction\n(4.37)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "LazyRouteFunction_4023" [label=1; weight=1; penwidth=0.4; color = 5];
-	"LazyRouteObject_4024"  [label = "LazyRouteObject\n(6.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "LazyRouteObject_4024" [label=1; weight=1; penwidth=0.4; color = 5];
+	"FormMethod_3474"  [label = "FormMethod\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "FormMethod_3474" [label=1; weight=1; penwidth=0.4; color = 5];
+	"LazyRouteFunction_3477"  [label = "LazyRouteFunction\n(4.37)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "LazyRouteFunction_3477" [label=1; weight=1; penwidth=0.4; color = 5];
+	"LazyRouteObject_3478"  [label = "LazyRouteObject\n(6.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "LazyRouteObject_3478" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Location_2664"  [label = "Location\n(49.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Location_2664" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MaybePromise_4028"  [label = "MaybePromise\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "MaybePromise_4028" [label=1; weight=1; penwidth=0.4; color = 5];
-	"PROTOCOL_RELATIVE_URL_REGEX_3997"  [label = "PROTOCOL_RELATIVE_URL_REGEX\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PROTOCOL_RELATIVE_URL_REGEX_3997" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ParamParseKey_4033"  [label = "ParamParseKey\n(42.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ParamParseKey_4033" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MaybePromise_3482"  [label = "MaybePromise\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "MaybePromise_3482" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PROTOCOL_RELATIVE_URL_REGEX_3451"  [label = "PROTOCOL_RELATIVE_URL_REGEX\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PROTOCOL_RELATIVE_URL_REGEX_3451" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ParamParseKey_3487"  [label = "ParamParseKey\n(42.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ParamParseKey_3487" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Path_2665"  [label = "Path\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Path_2665" [label=1; weight=1; penwidth=0.4; color = 5];
-	"PathMatch_4038"  [label = "PathMatch\n(8.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PathMatch_4038" [label=1; weight=1; penwidth=0.4; color = 5];
-	"PathPattern_4040"  [label = "PathPattern\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PathPattern_4040" [label=1; weight=1; penwidth=0.4; color = 5];
-	"RouterContextProvider_4051"  [label = "RouterContextProvider\n(144.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PathMatch_3492"  [label = "PathMatch\n(8.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PathMatch_3492" [label=1; weight=1; penwidth=0.4; color = 5];
+	"PathPattern_3494"  [label = "PathPattern\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "PathPattern_3494" [label=1; weight=1; penwidth=0.4; color = 5];
+	"RouterContextProvider_3505"  [label = "RouterContextProvider\n(144.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouterContextProvider_3505" [label=1; weight=1; penwidth=0.4; color = 5];
 	"To_2669"  [label = "To\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "To_2669" [label=1; weight=1; penwidth=0.4; color = 5];
 	"invariant_2684"  [label = "invariant\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "invariant_2684" [label=1; weight=1; penwidth=0.4; color = 5];
-	"navigation.ts_3863"  [label = "navigation.ts\n(4327.92)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "navigation.ts_3863" [label=1; weight=1; penwidth=0.4; color = 5];
-	"normalizePathname_4115"  [label = "normalizePathname\n(38.13)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "normalizePathname_4115" [label=1; weight=1; penwidth=0.4; color = 5];
-	"normalizeProtocolRelativeUrl_3998"  [label = "normalizeProtocolRelativeUrl\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "normalizeProtocolRelativeUrl_3998" [label=1; weight=1; penwidth=0.4; color = 5];
-	"params_4117"  [label = "params\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "params_4117" [label=1; weight=1; penwidth=0.4; color = 5];
+	"navigation.ts_3317"  [label = "navigation.ts\n(4327.92)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "navigation.ts_3317" [label=1; weight=1; penwidth=0.4; color = 5];
+	"normalizePathname_3569"  [label = "normalizePathname\n(38.13)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "normalizePathname_3569" [label=1; weight=1; penwidth=0.4; color = 5];
+	"normalizeProtocolRelativeUrl_3452"  [label = "normalizeProtocolRelativeUrl\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "normalizeProtocolRelativeUrl_3452" [label=1; weight=1; penwidth=0.4; color = 5];
+	"params_3571"  [label = "params\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "params_3571" [label=1; weight=1; penwidth=0.4; color = 5];
 	"history.ts_2683" -> "Location_2664" [label=4; weight=4; penwidth=0.3; color = 3]
-	"router.ts_3986" -> "DataRouteObject_4006" [label=4; weight=4; penwidth=0.3; color = 3]
-	"index-react-server.ts_2484" -> "server.rsc.ts_4232" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "server.ts_4341" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "router.ts_3986" [label=3; weight=3; penwidth=0.3; color = 3]
+	"router.ts_3440" -> "DataRouteObject_3460" [label=4; weight=4; penwidth=0.3; color = 3]
+	"index-react-server.ts_2484" -> "server.rsc.ts_3686" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "server.ts_3795" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "router.ts_3440" [label=3; weight=3; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "history.ts_2683" [label=3; weight=3; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "route-discovery.ts_2611" [label=3; weight=3; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "context.ts_2512" [label=3; weight=3; penwidth=0.3; color = 3]
-	"router.ts_3986" -> "FormMethod_4020" [label=3; weight=3; penwidth=0.3; color = 3]
-	"server.rsc.ts_4232" -> "invariant_2684" [label=3; weight=3; penwidth=0.3; color = 3]
+	"router.ts_3440" -> "FormMethod_3474" [label=3; weight=3; penwidth=0.3; color = 3]
+	"server.rsc.ts_3686" -> "invariant_2684" [label=3; weight=3; penwidth=0.3; color = 3]
 	"Location_2664" -> "Path_2665" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RouteBranch_4044" -> "RouteObject_4049" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RouteMatch_4047" -> "RouteObject_4049" [label=2; weight=2; penwidth=0.3; color = 3]
+	"RouteBranch_3498" -> "RouteObject_3503" [label=2; weight=2; penwidth=0.3; color = 3]
+	"RouteMatch_3501" -> "RouteObject_3503" [label=2; weight=2; penwidth=0.3; color = 3]
 	"context.ts_2512" -> "Action_2654" [label=2; weight=2; penwidth=0.3; color = 3]
 	"history.ts_2683" -> "Path_2665" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "server.rsc.ts_4232" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "server.rsc.ts_3686" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "invariant_2684" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "Action_2654" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "routeModules.ts_2639" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "entry.ts_2542" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "dom.ts_2523" [label=2; weight=2; penwidth=0.3; color = 3]
-	"instrumentation.ts_2715" -> "RouterContextProvider_4051" [label=2; weight=2; penwidth=0.3; color = 3]
-	"instrumentation.ts_2715" -> "MaybePromise_4028" [label=2; weight=2; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "RouterContextProvider_3505" [label=2; weight=2; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "MaybePromise_3482" [label=2; weight=2; penwidth=0.3; color = 3]
 	"links.ts_2589" -> "routeModules.ts_2639" [label=2; weight=2; penwidth=0.3; color = 3]
-	"matcher-route-pattern.ts_3847" -> "history.ts_2683" [label=2; weight=2; penwidth=0.3; color = 3]
+	"matcher-route-pattern.ts_3301" -> "history.ts_2683" [label=2; weight=2; penwidth=0.3; color = 3]
 	"route-data.ts_4433" -> "Equal_4465" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3986" -> "matcher.ts_3860" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3986" -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3986" -> "Action_2654" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3986" -> "history.ts_2683" [label=2; weight=2; penwidth=0.3; color = 3]
-	"server.ts_4341" -> "routes.ts_4329" [label=2; weight=2; penwidth=0.3; color = 3]
-	"server.ts_4341" -> "routeMatching.ts_4323" [label=2; weight=2; penwidth=0.3; color = 3]
-	"server.ts_4341" -> "router.ts_3986" [label=2; weight=2; penwidth=0.3; color = 3]
-	"server.ts_4341" -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.3; color = 3]
-	"single-fetch.ts_4392" -> "router.ts_3986" [label=2; weight=2; penwidth=0.3; color = 3]
-	"LazyRouteFunction_4023" -> "RouteObject_4049" [label=1; weight=1; penwidth=0.3; color = 3]
-	"LazyRouteObject_4024" -> "RouteObject_4049" [label=1; weight=1; penwidth=0.3; color = 3]
-	"NonIndexRouteObject_4032" -> "RouteObject_4049" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PathMatch_4038" -> "PathPattern_4040" [label=1; weight=1; penwidth=0.3; color = 3]
-	"PathMatch_4038" -> "Params_4034" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RouteMatch_4047" -> "Params_4034" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_4247" -> "routes.ts_4329" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_4247" -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_4247" -> "instrumentation.ts_2715" [label=1; weight=1; penwidth=0.3; color = 3]
-	"build.ts_4247" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
-	"context.ts_2512" -> "RouteMatch_4047" [label=1; weight=1; penwidth=0.3; color = 3]
-	"context.ts_2512" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_3440" -> "matcher.ts_3314" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_3440" -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_3440" -> "Action_2654" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_3440" -> "history.ts_2683" [label=2; weight=2; penwidth=0.3; color = 3]
+	"server.ts_3795" -> "routes.ts_3783" [label=2; weight=2; penwidth=0.3; color = 3]
+	"server.ts_3795" -> "routeMatching.ts_3777" [label=2; weight=2; penwidth=0.3; color = 3]
+	"server.ts_3795" -> "router.ts_3440" [label=2; weight=2; penwidth=0.3; color = 3]
+	"server.ts_3795" -> "instrumentation.ts_2715" [label=2; weight=2; penwidth=0.3; color = 3]
+	"single-fetch.ts_4392" -> "router.ts_3440" [label=2; weight=2; penwidth=0.3; color = 3]
+	"LazyRouteFunction_3477" -> "RouteObject_3503" [label=1; weight=1; penwidth=0.3; color = 3]
+	"LazyRouteObject_3478" -> "RouteObject_3503" [label=1; weight=1; penwidth=0.3; color = 3]
+	"NonIndexRouteObject_3486" -> "RouteObject_3503" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PathMatch_3492" -> "PathPattern_3494" [label=1; weight=1; penwidth=0.3; color = 3]
+	"PathMatch_3492" -> "Params_3488" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RouteMatch_3501" -> "Params_3488" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_3701" -> "routes.ts_3783" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_3701" -> "RouterContextProvider_3505" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_3701" -> "instrumentation.ts_2715" [label=1; weight=1; penwidth=0.3; color = 3]
+	"build.ts_3701" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
+	"context.ts_2512" -> "RouteMatch_3501" [label=1; weight=1; penwidth=0.3; color = 3]
+	"context.ts_2512" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
 	"context.ts_2512" -> "To_2669" [label=1; weight=1; penwidth=0.3; color = 3]
 	"context.ts_2512" -> "Location_2664" [label=1; weight=1; penwidth=0.3; color = 3]
 	"context.ts_2512" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
-	"data.ts_4287" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
-	"dom.ts_2523" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"data.ts_3741" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
+	"dom.ts_2523" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
 	"dom.ts_2523" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2542" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2542" -> "RouteBranch_4044" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2542" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
-	"entry.ts_2542" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "build.ts_3701" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "RouteBranch_3498" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "DataRouteObject_3460" [label=1; weight=1; penwidth=0.3; color = 3]
+	"entry.ts_2542" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
 	"entry.ts_2542" -> "routeModules.ts_2639" [label=1; weight=1; penwidth=0.3; color = 3]
 	"entry.ts_2542" -> "route-discovery.ts_2611" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_2648" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
-	"errors.ts_4299" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2568" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2568" -> "joinPaths_4108" [label=1; weight=1; penwidth=0.3; color = 3]
-	"fog-of-war.ts_2568" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_2648" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errors.ts_3753" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "build.ts_3701" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "joinPaths_3562" [label=1; weight=1; penwidth=0.3; color = 3]
+	"fog-of-war.ts_2568" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
 	"fog-of-war.ts_2568" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
 	"fog-of-war.ts_2568" -> "routeModules.ts_2639" [label=1; weight=1; penwidth=0.3; color = 3]
 	"fog-of-war.ts_2568" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
-	"headers.ts_4307" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
-	"headers.ts_4307" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
-	"headers.ts_4307" -> "routeModules.ts_2639" [label=1; weight=1; penwidth=0.3; color = 3]
-	"history.ts_2683" -> "PROTOCOL_RELATIVE_URL_REGEX_3997" [label=1; weight=1; penwidth=0.3; color = 3]
+	"headers.ts_3761" -> "build.ts_3701" [label=1; weight=1; penwidth=0.3; color = 3]
+	"headers.ts_3761" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
+	"headers.ts_3761" -> "routeModules.ts_2639" [label=1; weight=1; penwidth=0.3; color = 3]
+	"history.ts_2683" -> "PROTOCOL_RELATIVE_URL_REGEX_3451" [label=1; weight=1; penwidth=0.3; color = 3]
 	"history.ts_2683" -> "Action_2654" [label=1; weight=1; penwidth=0.3; color = 3]
 	"href.ts_2653" -> "Equal_4465" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index-react-server.ts_2484" -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index-react-server.ts_2484" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index-react-server.ts_2484" -> "RouterContextProvider_3505" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index-react-server.ts_2484" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index-react-server.ts_2484" -> "href.ts_2653" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "build.ts_4247" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "matchPath_4109" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "RouterContextProvider_4051" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "RouteObject_4049" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "RouteMatch_4047" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "PathPattern_4040" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "PathMatch_4038" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "Params_4034" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "ParamParseKey_4033" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "NonIndexRouteObject_4032" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "LazyRouteFunction_4023" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "IndexRouteObject_4022" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "FormMethod_4020" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2486" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "build.ts_3701" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "matchPath_3563" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "RouterContextProvider_3505" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "RouteObject_3503" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "RouteMatch_3501" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "PathPattern_3494" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "PathMatch_3492" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "Params_3488" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "ParamParseKey_3487" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "NonIndexRouteObject_3486" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "LazyRouteFunction_3477" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "IndexRouteObject_3476" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "FormMethod_3474" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2486" -> "DataRouteObject_3460" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "instrumentation.ts_2715" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "To_2669" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "Path_2665" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "Location_2664" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "fog-of-war.ts_2568" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2486" -> "href.ts_2653" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2715" -> "server.ts_4341" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2715" -> "LazyRouteObject_4024" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2715" -> "DataRouteObject_4006" [label=1; weight=1; penwidth=0.3; color = 3]
-	"instrumentation.ts_2715" -> "router.ts_3986" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "server.ts_3795" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "LazyRouteObject_3478" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "DataRouteObject_3460" [label=1; weight=1; penwidth=0.3; color = 3]
+	"instrumentation.ts_2715" -> "router.ts_3440" [label=1; weight=1; penwidth=0.3; color = 3]
 	"instrumentation.ts_2715" -> "invariant_2684" [label=1; weight=1; penwidth=0.3; color = 3]
 	"instrumentation.ts_2715" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
 	"links.ts_2589" -> "entry.ts_2542" [label=1; weight=1; penwidth=0.3; color = 3]
 	"links.ts_2589" -> "history.ts_2683" [label=1; weight=1; penwidth=0.3; color = 3]
 	"links.ts_2589" -> "Location_2664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"matchPath_4109" -> "PathPattern_4040" [label=1; weight=1; penwidth=0.3; color = 3]
-	"matchPath_4109" -> "PathMatch_4038" [label=1; weight=1; penwidth=0.3; color = 3]
-	"matchPath_4109" -> "ParamParseKey_4033" [label=1; weight=1; penwidth=0.3; color = 3]
-	"matcher-route-pattern.ts_3847" -> "normalizePathname_4115" [label=1; weight=1; penwidth=0.3; color = 3]
-	"matcher-route-pattern.ts_3847" -> "matchPath_4109" [label=1; weight=1; penwidth=0.3; color = 3]
+	"matchPath_3563" -> "PathPattern_3494" [label=1; weight=1; penwidth=0.3; color = 3]
+	"matchPath_3563" -> "PathMatch_3492" [label=1; weight=1; penwidth=0.3; color = 3]
+	"matchPath_3563" -> "ParamParseKey_3487" [label=1; weight=1; penwidth=0.3; color = 3]
+	"matcher-route-pattern.ts_3301" -> "normalizePathname_3569" [label=1; weight=1; penwidth=0.3; color = 3]
+	"matcher-route-pattern.ts_3301" -> "matchPath_3563" [label=1; weight=1; penwidth=0.3; color = 3]
 }

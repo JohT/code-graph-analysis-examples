@@ -12,9 +12,14 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nupdatePrComment\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nupdatePrComment"];
-	"comment_4815" [label = "comment"; ]; "comment_4815" -> central [label=1; weight=1; penwidth=0.4];
-	"pr.ts_4817" [label = "pr.ts"; ]; "pr.ts_4817" -> central [label=1; weight=1; penwidth=0.4];
-	"pr.ts_4817" -> "comment_4815" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\ncreateRequestHandler\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\ncreateRequestHandler"];
+	"createPagesFunctionHandler_364" [label = "createPagesFunctionHandler"; ]; "createPagesFunctionHandler_364" -> central [label=1; weight=1; penwidth=0.4];
+	"index.ts_356" [label = "index.ts"; ]; "index.ts_356" -> central [label=1; weight=1; penwidth=0.4];
+	"RequestHandler_363" [label = "RequestHandler"; color = 5; fillcolor = 1; ]; central -> "RequestHandler_363" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createPagesFunctionHandlerParams_365" [label = "createPagesFunctionHandlerParams"; color = 5; fillcolor = 1; ]; central -> "createPagesFunctionHandlerParams_365" [label=1; weight=1; penwidth=0.4; color = 5];
+	"createPagesFunctionHandler_364" -> "createPagesFunctionHandlerParams_365" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_356" -> "createPagesFunctionHandlerParams_365" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_356" -> "createPagesFunctionHandler_364" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_356" -> "RequestHandler_363" [label=1; weight=1; penwidth=0.3; color = 3]
 }
