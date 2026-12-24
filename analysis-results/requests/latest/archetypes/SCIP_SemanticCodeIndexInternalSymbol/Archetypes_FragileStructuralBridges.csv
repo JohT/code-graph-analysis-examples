@@ -11,4 +11,4 @@
 "ChunkedEncodingError","ChunkedEncodingError","requests","Moderate outlier (betweenness ≥ 0.9 IQRs)",72.39285714285715,0,5,4,1,1.3677140520967177,""
 "ContentDecodingError","ContentDecodingError","requests","Moderate outlier (betweenness ≥ 0.9 IQRs)",72.39285714285715,0,6,4,2,1.3677140520967177,""
 "RetryError","RetryError","requests","Moderate outlier (betweenness ≥ 0.9 IQRs)",70.56666666666666,0,3,2,1,1.3079858272008718,""
-"BodyType","BodyType","requests","Moderate outlier (betweenness ≥ 0.9 IQRs)",66.4,0,7,2,5,1.1717089125102207,""
+"BodyType","BodyType","requests","Moderate outlier (betweenness ≥ 0.9 IQRs)",66.39999999999999,0,7,2,5,1.1717089125102202,""

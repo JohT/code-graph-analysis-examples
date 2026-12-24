@@ -12,13 +12,12 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nHTTPError\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nHTTPError"];
-	"Response#ok()_760" [label = "Response#ok()"; ]; "Response#ok()_760" -> central [label=1; weight=1; penwidth=0.7];
-	"Response#raise_for_status()_761" [label = "Response#raise_for_status()"; ]; "Response#raise_for_status()_761" -> central [label=1; weight=1; penwidth=0.7];
-	"__init__:_762" [label = "__init__:"; ]; "__init__:_762" -> central [label=1; weight=1; penwidth=0.7];
-	"_check_cryptography().(cryptography_version)_550" [label = "_check_cryptography().(cryptography_version)"; ]; "_check_cryptography().(cryptography_version)_550" -> central [label=1; weight=1; penwidth=0.7];
-	"RequestException_689" [label = "RequestException"; color = 5; fillcolor = 1; ]; central -> "RequestException_689" [label=2; weight=2; penwidth=1.0; color = 5];
-	"Response#ok()_760" -> "Response#raise_for_status()_761" [label=1; weight=1; penwidth=0.3; color = 3]
-	"_check_cryptography().(cryptography_version)_550" -> "RequestException_689" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nchardet\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nchardet"];
+	"Response#apparent_encoding()_206" [label = "Response#apparent_encoding()"; ]; "Response#apparent_encoding()_206" -> central [label=2; weight=2; penwidth=1.0];
+	"__init__:_247" [label = "__init__:"; ]; "__init__:_247" -> central [label=1; weight=1; penwidth=0.7];
+	"__init__:_216" [label = "__init__:"; ]; "__init__:_216" -> central [label=1; weight=1; penwidth=0.7];
+	"mod_248" [label = "mod"; ]; "mod_248" -> central [label=1; weight=1; penwidth=0.7];
+	"target_250" [label = "target"; ]; "target_250" -> central [label=1; weight=1; penwidth=0.7];
+	"target_250" -> "mod_248" [label=8; weight=8; penwidth=0.3; color = 3]
 }

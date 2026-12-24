@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-15"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -68,10 +68,10 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | RequestException | 5742.6238095238095 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | Request | 5481.9793650793645 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Response | 3956.249999999999 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare() | 3553.1000000000017 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare() | 3553.1000000000013 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#request() | 2216.2666666666664 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | StreamConsumedError | 1872.0928571428574 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest | 1186.8595238095227 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | StreamConsumedError | 1872.092857142857 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest | 1186.859523809523 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | request | 1132.138888888889 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare_body() | 1026 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#send() | 702.9333333333333 |
@@ -86,16 +86,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 10 | 56 |
-| 5 | 48 |
-| 0 | 37 |
-| 4 | 33 |
-| 2 | 32 |
-| 7 | 30 |
-| 1 | 22 |
-| 6 | 22 |
-| 3 | 21 |
-| 8 | 16 |
+| 7 | 56 |
+| 1 | 53 |
+| 5 | 49 |
+| 3 | 41 |
+| 8 | 33 |
+| 0 | 32 |
+| 2 | 30 |
+| 4 | 13 |
+| 10 | 10 |
+| 6 | 1 |
 
 ### 3.2 Strongly Connected Components (SCC)
 
