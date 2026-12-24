@@ -1,7 +1,7 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-21"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "react-router-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -83,8 +83,8 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 | --- | --- | --- | --- | --- | --- |
 | 0 | 161 | 42.04 | 72 | 91 | ["./server.ts uses ./index.ts","./index.ts uses ./server.ts","./index.ts uses ./stream.ts","./server.ts uses ./binaryTypes.ts"] |
 | 3 | 50 | 13.05 | 26 | 38 | ["./index.ts uses ./sessions/fileStorage.ts","./__tests__/server-test.ts uses ./index.ts","./__tests__/server-test.ts uses ./server.ts","./index.ts uses ./sessions/arcTableSessionStorage.ts"] |
-| 4 | 118 | 30.81 | 44 | 42 | ["./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/server-runtime/errors.ts uses ./index-react-server.ts"] |
-| 5 | 51 | 13.32 | 21 | 19 | ["./lib/dom/ssr/fog-of-war.ts uses ./dom-export.ts","./lib/dom/ssr/route-discovery.ts uses ./dom-export.ts","./lib/server-runtime/sessions/memoryStorage.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts"] |
+| 4 | 118 | 30.81 | 44 | 42 | ["./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/router/instrumentation.ts uses ./index-react-server.ts"] |
+| 5 | 51 | 13.32 | 21 | 19 | ["./lib/dom/ssr/route-discovery.ts uses ./dom-export.ts","./lib/dom/ssr/fog-of-war.ts uses ./dom-export.ts","./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts"] |
 | 6 | 3 | 0.78 | 3 | 3 | ["./lib/rsc/html-stream/server.ts uses ./lib/dom/ssr/markup.ts","./vendor/turbo-stream-v2/unflatten.ts uses ./lib/router/utils.ts","./lib/server-runtime/single-fetch.ts uses ./vendor/turbo-stream-v2/turbo-stream.ts"] |
 
 [Full data](./Distance_distribution_between_dependent_files.csv)
@@ -235,12 +235,12 @@ Graph diameter = longest shortest path among module pairs. Higher = deeper trans
 | distance | pairCount | sourceNodeCount | targetNodeCount | examples |
 | --- | --- | --- | --- | --- |
 | 7 | 1 | 1 | 1 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/types/utils.ts"] |
-| 6 | 17 | 5 | 8 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/dom/ssr/markup.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/router/matcher-route-pattern.ts"] |
-| 5 | 161 | 43 | 27 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/actions.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/errors.ts"] |
-| 4 | 256 | 48 | 56 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./dom-export.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./index-react-server-client.ts"] |
+| 6 | 17 | 5 | 8 | ["./lib/href.ts ->./lib/types/utils.ts","./lib/router/matcher-route-pattern.preload.ts ->./lib/types/utils.ts"] |
+| 5 | 161 | 43 | 27 | ["./lib/href.ts ->./lib/dom/ssr/markup.ts","./lib/router/matcher-route-pattern.preload.ts ->./lib/dom/ssr/markup.ts"] |
+| 4 | 256 | 48 | 56 | ["./lib/href.ts ->./lib/actions.ts","./lib/router/matcher-route-pattern.preload.ts ->./lib/actions.ts"] |
 | 3 | 702 | 54 | 69 | ["./vite/rsc/plugin.ts ->./typegen/params.ts","./vite/rsc/plugin.ts ->./typegen/route.ts"] |
 | 2 | 1069 | 68 | 103 | ["./vite/rsc/plugin.ts ->./config.ts","./vite/rsc/plugin.ts ->./manifest.ts"] |
-| 1 | 364 | 92 | 124 | ["./vite/rsc/virtual-route-config.ts ->./routes.ts","./vite/rsc/plugin.ts ->./config/config.ts"] |
+| 1 | 364 | 92 | 124 | ["./vendor/turbo-stream-v2/unflatten.ts ->./lib/router/utils.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./vendor/turbo-stream-v2/flatten.ts"] |
 
 [Full data per project](./Typescript_Module/Module_all_pairs_shortest_paths_distribution_per_project.csv)
 

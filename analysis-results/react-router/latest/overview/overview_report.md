@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-21"
-model_version: "v6.0.5"
+generated: "2026-12-24"
+model_version: "v6.0.6"
 dataset: "react-router-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -104,12 +104,12 @@ Shows the number of relationships for each type and their share of the total rel
 Shows which node labels are connected by each relationship type, with count and percentage share.
 | sourceLabels | relationshipType | targetLabels | relationshipCount |
 | --- | --- | --- | --- |
+| ["Git","Update","Change"] | UPDATES | ["Git"] | 66425 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Update","Change"] | 66425 |
 | ["Git","Update","Change"] | MODIFIES | ["Git"] | 66425 |
-| ["Git","Update","Change"] | UPDATES | ["Git"] | 66425 |
 | ["TS","Union"] | CONTAINS | ["TS","NotIdentified"] | 53956 |
-| ["Git","Change","Create"] | MODIFIES | ["Git"] | 18790 |
 | ["Git","Change","Create"] | CREATES | ["Git"] | 18790 |
+| ["Git","Change","Create"] | MODIFIES | ["Git"] | 18790 |
 | ["Commit","Git"] | CONTAINS_CHANGE | ["Git","Change","Create"] | 18790 |
 | ["Commit","Git"] | HAS_PARENT | ["Commit","Git"] | 12599 |
 | ["Author","Person","Git","Committer"] | COMMITTED | ["Commit","Git"] | 11491 |

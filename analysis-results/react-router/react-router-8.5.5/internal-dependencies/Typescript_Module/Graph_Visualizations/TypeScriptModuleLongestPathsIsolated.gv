@@ -62,12 +62,12 @@ strict digraph TypeScriptModuleLongestPathsIsolated {
 	"virtual-route-modules\nreact-router-8.5.5\n(level 1/8)" -> "remove-exports\nreact-router-8.5.5\n(level 2/8)" [label=8; penwidth=1.0; ];
 	"plugin\nreact-router-8.5.5\n(level 0/8)" -> "virtual-route-modules\nreact-router-8.5.5\n(level 1/8)" [label=4; penwidth=1.0; ];
 	"virtual-route-modules\nreact-router-8.5.5\n(level 1/8)" -> "route-chunks\nreact-router-8.5.5\n(level 3/8)" [label=6; penwidth=1.0; ];
-	"links\nreact-router-8.5.5\n(level 0/8)" -> "react-router\nreact-router-8.5.5\n(level 1/8)" [label=152; penwidth=1.08; ];
+	"route-module-annotations\nreact-router-8.5.5\n(level 0/8)" -> "react-router\nreact-router-8.5.5\n(level 1/8)" [label=15; penwidth=1.01; ];
 	"links\nreact-router-8.5.5\n(level 0/8)" -> "entry\nreact-router-8.5.5\n(level 1/8)" [label=110; penwidth=1.06; ];
-	"links\nreact-router-8.5.5\n(level 0/8)" -> "routeModules\nreact-router-8.5.5\n(level 1/8)" [label=142; penwidth=1.08; ];
-	"links\nreact-router-8.5.5\n(level 0/8)" -> "history\nreact-router-8.5.5\n(level 1/8)" [label=2; penwidth=1.0; ];
-	"links\nreact-router-8.5.5\n(level 0/8)" -> "links\nreact-router-8.5.5\n(level 1/8)" [label=20; penwidth=1.01; ];
-	"links\nreact-router-8.5.5\n(level 0/8)" -> "utils\nreact-router-8.5.5\n(level 1/8)" [label=15; penwidth=1.01; ];
+	"route-module-annotations\nreact-router-8.5.5\n(level 0/8)" -> "routeModules\nreact-router-8.5.5\n(level 1/8)" [label=7; penwidth=1.0; ];
+	"route-module-annotations\nreact-router-8.5.5\n(level 0/8)" -> "history\nreact-router-8.5.5\n(level 1/8)" [label=2; penwidth=1.0; ];
+	"route-module-annotations\nreact-router-8.5.5\n(level 0/8)" -> "links\nreact-router-8.5.5\n(level 1/8)" [label=5; penwidth=1.0; ];
+	"route-module-annotations\nreact-router-8.5.5\n(level 0/8)" -> "utils\nreact-router-8.5.5\n(level 1/8)" [label=5; penwidth=1.0; ];
 	"route-module-annotations\nreact-router-8.5.5\n(level 0/8)" -> "route-data\nreact-router-8.5.5\n(level 2/8)" [label=15; penwidth=1.01; ];
 	"route-module-annotations\nreact-router-8.5.5\n(level 0/8)" -> "route-module\nreact-router-8.5.5\n(level 3/8)" [label=5; penwidth=1.0; ];
 	"react-router-fs-routes\nreact-router-8.5.5\n(level 0/8)" -> "flatRoutes\nreact-router-8.5.5\n(level 1/8)" [label=8; penwidth=1.0; ];

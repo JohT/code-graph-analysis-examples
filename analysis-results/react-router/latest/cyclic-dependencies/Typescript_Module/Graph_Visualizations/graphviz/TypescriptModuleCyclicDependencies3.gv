@@ -38,8 +38,8 @@ strict digraph cycle {
     }
 
 "useRouteDiscovery" -> "FrameworkContextObject" [color="#90CAF9"; penwidth="0.7"];
-"RouteDiscoveryRuntime" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
 "useRouteDiscovery" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
+"RouteDiscoveryRuntime" -> "AssetsManifest" [color="#90CAF9"; penwidth="0.7"];
 "useRouteDiscovery" -> "FutureConfig" [color="#90CAF9"; penwidth="0.7"];
 "FrameworkContextObject" -> "RouteDiscoveryRuntime" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }
