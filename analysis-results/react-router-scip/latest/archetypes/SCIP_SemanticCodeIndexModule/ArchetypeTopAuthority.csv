@@ -2,7 +2,7 @@
 "react-router-8.5.5","vite","packages/react-router-dev/vite","Strong authority (pageRank >= 1.5 IQRs + strong difference)",1.9854798865653345,1.4678875755704741,0.016713319433785123,6.1979603394719,1,""
 "react-router-8.5.5","ssr","packages/react-router/lib/dom/ssr","Strong authority (pageRank >= 1.5 IQRs + strong difference)",1.6015693639434878,1.0647723720626467,0.058501669343700935,4.692428878209756,2,""
 "react-router-8.5.5","react-router-dev","packages/react-router-dev","Strong authority (pageRank >= 1.5 IQRs + strong difference)",1.372580650113941,1.0025612945288396,0.02010661300176403,3.794433922015455,3,""
-"react-router-8.5.5","router","packages/react-router/lib/router","Moderate authority (pageRank >= 0.9 IQRs)",3.9351467895186407,2.9647774591225207,0,13.8437129000731,4,""
+"react-router-8.5.5","router","packages/react-router/lib/router","Moderate authority (pageRank >= 0.9 IQRs)",3.9351467895186407,2.9647774591225207,0.0,13.8437129000731,4,""
 "react-router-8.5.5","types","packages/react-router/lib/types","Moderate authority (pageRank >= 0.9 IQRs)",2.340923683926796,1.7626760577349858,0.005889333659223617,7.591857584026651,5,""
 "react-router-8.5.5","config","packages/react-router-dev/config","Moderate authority (pageRank >= 0.9 IQRs)",2.1792242188991566,1.6462870721344756,0.004519130896977641,6.957742034898653,6,""
 "react-router-8.5.5","html-stream","packages/react-router/lib/rsc/html-stream","Moderate authority (pageRank >= 0.9 IQRs)",0.8718055708988491,0.6808953711601858,0.0020841393178149537,1.830610081956271,7,""

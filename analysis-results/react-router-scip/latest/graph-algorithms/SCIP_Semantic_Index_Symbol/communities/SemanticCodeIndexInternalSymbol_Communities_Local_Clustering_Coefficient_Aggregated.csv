@@ -1,5 +1,5 @@
 "localClusteringCoefficient","memberCount","memberNameExamples","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_10d_LocalClusteringCoefficient_Stream_Aggregated.cypher"
-1,145,"cli.ts,CopyTemplateOptions#log(),CopyTemplateOptions#onError(),isGithubRepoShorthand,isValidGithubRepoUrl,GetLoadContextFunction,RequestHandler,createPagesFunctionHandler,transpile",""
+1.0,145,"cli.ts,CopyTemplateOptions#log(),CopyTemplateOptions#onError(),isGithubRepoShorthand,isValidGithubRepoUrl,GetLoadContextFunction,RequestHandler,createPagesFunctionHandler,transpile",""
 0.9,1,"codeToAst",""
 0.83,6,"rootDirsPath,warn-on-client-source-maps.ts,MetaMatches,url.ts,RedirectFunction,CreateRequestHandlerFunction",""
 0.8,2,"BlockerFunction,PathMatch",""
@@ -64,4 +64,4 @@
 0.03,11,"doneStep,PromptOptions,dim0:,createVirtualRouteConfig,index.ts,prefetchStyleLinks,getHandlerInfo,createStaticHandler,derive",""
 0.02,9,"resolveConfig,reactRouterVitePlugin,reactRouterRSCVitePlugin,index.ts,useRouteDiscovery,createRouter,pathname,handleDocumentRequest,flatten.ts",""
 0.01,1,"hydrate",""
-0,601,"abort-signal-test.ts,action-test.ts,await-hydration-test.ts,blocking-test.ts,browser-entry-test.ts,bug-report-test.ts,catch-boundary-data-test.ts,catch-boundary-test.ts,cli-test.ts",""
+0.0,601,"abort-signal-test.ts,action-test.ts,await-hydration-test.ts,blocking-test.ts,browser-entry-test.ts,bug-report-test.ts,catch-boundary-data-test.ts,catch-boundary-test.ts,cli-test.ts",""

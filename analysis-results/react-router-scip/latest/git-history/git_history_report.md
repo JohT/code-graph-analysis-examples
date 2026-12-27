@@ -1,7 +1,7 @@
 ---
 title: "Git History Report"
-generated: "2026-12-24"
-model_version: "v6.0.6"
+generated: "2026-12-27"
+model_version: "v6.0.7"
 dataset: "react-router-scip-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -131,16 +131,16 @@ Commit overlap counts and dependency info between file pairs.
 
 | firstFileName | secondFileName | filePairLineBreak | filePairWithRelativePathLineBreak | filePair | filePairWithRelativePath | firstFileExtension | secondFileExtension | fileExtensionPair | updateCommitCount | updateCommitMinConfidence | updateCommitSupport | updateCommitLift | updateCommitJaccardSimilarity |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| modules/__tests__/matchContext-test.js | modules/matchProvider.js | matchContext-test<br>matchProvider | modules/__tests__/matchContext-test.js<br>modules/matchProvider.js | matchContext-test↔matchProvider | modules/__tests__/matchContext-test.js↔modules/matchProvider.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
-| modules/__tests__/matchContext-test.js | modules/withMatch.js | matchContext-test<br>withMatch | modules/__tests__/matchContext-test.js<br>modules/withMatch.js | matchContext-test↔withMatch | modules/__tests__/matchContext-test.js↔modules/withMatch.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
-| modules/matchProvider.js | modules/withMatch.js | matchProvider<br>withMatch | modules/matchProvider.js<br>modules/withMatch.js | matchProvider↔withMatch | modules/matchProvider.js↔modules/withMatch.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
-| packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts | packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | serverAssetsPlugin<br>serverEntryModulesPlugin | packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts<br>packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | serverAssetsPlugin↔serverEntryModulesPlugin | packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts↔packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | ts | ts | ts↔ts | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
-| packages/react-router/lib/router/navigation.ts | packages/react-router/__tests__/external-navigation-test.tsx | navigation<br>external-navigation-test | packages/react-router/lib/router/navigation.ts<br>packages/react-router/__tests__/external-navigation-test.tsx | navigation↔external-navigation-test | packages/react-router/lib/router/navigation.ts↔packages/react-router/__tests__/external-navigation-test.tsx | ts | tsx | ts↔tsx | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
-| dist/react-nested-router.js | dist/react-nested-router.min.js | react-nested-router<br>react-nested-router.min | dist/react-nested-router.js<br>dist/react-nested-router.min.js | react-nested-router↔react-nested-router.min | dist/react-nested-router.js↔dist/react-nested-router.min.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
-| modules/__tests__/RenderTestSequences/RevertUndoesAPush.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPush<br>RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js<br>modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPush↔RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js↔modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | js | js | js↔js | 3 | 1 | 0.0003046922608165753 | 3282 | 1 |
-| example/components/Auth.js | example/components/Params.js | Auth<br>Params | example/components/Auth.js<br>example/components/Params.js | Auth↔Params | example/components/Auth.js↔example/components/Params.js | js | js | js↔js | 4 | 1 | 0.0004062563477554337 | 2461.5 | 1 |
-| example/components/Params.js | example/components/Recursive.js | Params<br>Recursive | example/components/Params.js<br>example/components/Recursive.js | Params↔Recursive | example/components/Params.js↔example/components/Recursive.js | js | js | js↔js | 4 | 1 | 0.0004062563477554337 | 2461.5 | 1 |
-| example/components/Auth.js | example/components/Recursive.js | Auth<br>Recursive | example/components/Auth.js<br>example/components/Recursive.js | Auth↔Recursive | example/components/Auth.js↔example/components/Recursive.js | js | js | js↔js | 4 | 1 | 0.0004062563477554337 | 2461.5 | 1 |
+| modules/__tests__/matchContext-test.js | modules/matchProvider.js | matchContext-test<br>matchProvider | modules/__tests__/matchContext-test.js<br>modules/matchProvider.js | matchContext-test↔matchProvider | modules/__tests__/matchContext-test.js↔modules/matchProvider.js | js | js | js↔js | 3 | 1.0 | 0.0003046922608165753 | 3282.0 | 1.0 |
+| modules/__tests__/matchContext-test.js | modules/withMatch.js | matchContext-test<br>withMatch | modules/__tests__/matchContext-test.js<br>modules/withMatch.js | matchContext-test↔withMatch | modules/__tests__/matchContext-test.js↔modules/withMatch.js | js | js | js↔js | 3 | 1.0 | 0.0003046922608165753 | 3282.0 | 1.0 |
+| modules/matchProvider.js | modules/withMatch.js | matchProvider<br>withMatch | modules/matchProvider.js<br>modules/withMatch.js | matchProvider↔withMatch | modules/matchProvider.js↔modules/withMatch.js | js | js | js↔js | 3 | 1.0 | 0.0003046922608165753 | 3282.0 | 1.0 |
+| packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts | packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | serverAssetsPlugin<br>serverEntryModulesPlugin | packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts<br>packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | serverAssetsPlugin↔serverEntryModulesPlugin | packages/remix-dev/compiler/plugins/serverAssetsPlugin.ts↔packages/remix-dev/compiler/plugins/serverEntryModulesPlugin.ts | ts | ts | ts↔ts | 3 | 1.0 | 0.0003046922608165753 | 3282.0 | 1.0 |
+| packages/react-router/lib/router/navigation.ts | packages/react-router/__tests__/external-navigation-test.tsx | navigation<br>external-navigation-test | packages/react-router/lib/router/navigation.ts<br>packages/react-router/__tests__/external-navigation-test.tsx | navigation↔external-navigation-test | packages/react-router/lib/router/navigation.ts↔packages/react-router/__tests__/external-navigation-test.tsx | ts | tsx | ts↔tsx | 3 | 1.0 | 0.0003046922608165753 | 3282.0 | 1.0 |
+| dist/react-nested-router.js | dist/react-nested-router.min.js | react-nested-router<br>react-nested-router.min | dist/react-nested-router.js<br>dist/react-nested-router.min.js | react-nested-router↔react-nested-router.min | dist/react-nested-router.js↔dist/react-nested-router.min.js | js | js | js↔js | 3 | 1.0 | 0.0003046922608165753 | 3282.0 | 1.0 |
+| modules/__tests__/RenderTestSequences/RevertUndoesAPush.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPush<br>RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js<br>modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | RevertUndoesAPush↔RevertUndoesAReplace | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js↔modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js | js | js | js↔js | 3 | 1.0 | 0.0003046922608165753 | 3282.0 | 1.0 |
+| example/components/Auth.js | example/components/Params.js | Auth<br>Params | example/components/Auth.js<br>example/components/Params.js | Auth↔Params | example/components/Auth.js↔example/components/Params.js | js | js | js↔js | 4 | 1.0 | 0.0004062563477554337 | 2461.5 | 1.0 |
+| example/components/Params.js | example/components/Recursive.js | Params<br>Recursive | example/components/Params.js<br>example/components/Recursive.js | Params↔Recursive | example/components/Params.js↔example/components/Recursive.js | js | js | js↔js | 4 | 1.0 | 0.0004062563477554337 | 2461.5 | 1.0 |
+| example/components/Auth.js | example/components/Recursive.js | Auth<br>Recursive | example/components/Auth.js<br>example/components/Recursive.js | Auth↔Recursive | example/components/Auth.js↔example/components/Recursive.js | js | js | js↔js | 4 | 1.0 | 0.0004062563477554337 | 2461.5 | 1.0 |
 
 [Full data](./List_pairwise_changed_files.csv)
 
@@ -150,16 +150,16 @@ File pairs that co-change more often than random chance (lift > 1).
 
 | fileExtensionPair | firstFileNameShort | secondFileNameShort | updateCommitCount | updateCommitMinConfidence | updateCommitLift | updateCommitJaccardSimilarity | updateCommitSupport | firstFileName | secondFileName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| js↔js | react-nested-router | react-nested-router.min | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | dist/react-nested-router.js | dist/react-nested-router.min.js |
-| js↔js | RevertUndoesAPush | RevertUndoesAReplace | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js |
-| js↔js | matchContext-test | matchProvider | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | modules/__tests__/matchContext-test.js | modules/matchProvider.js |
-| js↔js | matchContext-test | withMatch | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | modules/__tests__/matchContext-test.js | modules/withMatch.js |
-| js↔js | matchProvider | withMatch | 3 | 1 | 3282 | 1 | 0.0003046922608165753 | modules/matchProvider.js | modules/withMatch.js |
-| js↔js | Auth | NestedNoMatch | 3 | 1 | 2461.5 | 0.75 | 0.0003046922608165753 | example/components/Auth.js | example/components/NestedNoMatch.js |
-| js↔js | Auth | Params | 4 | 1 | 2461.5 | 1 | 0.0004062563477554337 | example/components/Auth.js | example/components/Params.js |
-| js↔js | Auth | Recursive | 4 | 1 | 2461.5 | 1 | 0.0004062563477554337 | example/components/Auth.js | example/components/Recursive.js |
-| js↔js | Params | NestedNoMatch | 3 | 1 | 2461.5 | 0.75 | 0.0003046922608165753 | example/components/Params.js | example/components/NestedNoMatch.js |
-| js↔js | Params | Recursive | 4 | 1 | 2461.5 | 1 | 0.0004062563477554337 | example/components/Params.js | example/components/Recursive.js |
+| js↔js | react-nested-router | react-nested-router.min | 3 | 1.0 | 3282.0 | 1.0 | 0.0003046922608165753 | dist/react-nested-router.js | dist/react-nested-router.min.js |
+| js↔js | RevertUndoesAPush | RevertUndoesAReplace | 3 | 1.0 | 3282.0 | 1.0 | 0.0003046922608165753 | modules/__tests__/RenderTestSequences/RevertUndoesAPush.js | modules/__tests__/RenderTestSequences/RevertUndoesAReplace.js |
+| js↔js | matchContext-test | matchProvider | 3 | 1.0 | 3282.0 | 1.0 | 0.0003046922608165753 | modules/__tests__/matchContext-test.js | modules/matchProvider.js |
+| js↔js | matchContext-test | withMatch | 3 | 1.0 | 3282.0 | 1.0 | 0.0003046922608165753 | modules/__tests__/matchContext-test.js | modules/withMatch.js |
+| js↔js | matchProvider | withMatch | 3 | 1.0 | 3282.0 | 1.0 | 0.0003046922608165753 | modules/matchProvider.js | modules/withMatch.js |
+| js↔js | Auth | NestedNoMatch | 3 | 1.0 | 2461.5 | 0.75 | 0.0003046922608165753 | example/components/Auth.js | example/components/NestedNoMatch.js |
+| js↔js | Auth | Params | 4 | 1.0 | 2461.5 | 1.0 | 0.0004062563477554337 | example/components/Auth.js | example/components/Params.js |
+| js↔js | Auth | Recursive | 4 | 1.0 | 2461.5 | 1.0 | 0.0004062563477554337 | example/components/Auth.js | example/components/Recursive.js |
+| js↔js | Params | NestedNoMatch | 3 | 1.0 | 2461.5 | 0.75 | 0.0003046922608165753 | example/components/Params.js | example/components/NestedNoMatch.js |
+| js↔js | Params | Recursive | 4 | 1.0 | 2461.5 | 1.0 | 0.0004062563477554337 | example/components/Params.js | example/components/Recursive.js |
 
 [Full data](./List_pairwise_changed_files_top_lift.csv)
 

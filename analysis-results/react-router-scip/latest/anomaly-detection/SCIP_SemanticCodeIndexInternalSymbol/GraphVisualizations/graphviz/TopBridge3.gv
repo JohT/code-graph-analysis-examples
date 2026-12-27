@@ -12,12 +12,26 @@ strict digraph TopBridge3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\ncreatePagesFunctionHandler\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #3\ncreatePagesFunctionHandler"];
-	"index.ts_356" [label = "index.ts"; ]; "index.ts_356" -> central [label=1; weight=1; penwidth=0.4];
-	"createPagesFunctionHandlerParams_365" [label = "createPagesFunctionHandlerParams"; color = 5; fillcolor = 1; ]; central -> "createPagesFunctionHandlerParams_365" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createRequestHandler_366" [label = "createRequestHandler"; color = 5; fillcolor = 1; ]; central -> "createRequestHandler_366" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createRequestHandler_366" -> "createPagesFunctionHandlerParams_365" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_356" -> "createRequestHandler_366" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_356" -> "createPagesFunctionHandlerParams_365" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\nroutes.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #3\nroutes.ts"];
+	"routes.ts_1016" [label = "routes.ts"; color = 5; fillcolor = 1; ]; central -> "routes.ts_1016" [label=2; weight=2; penwidth=0.4; color = 5];
+	"RouteConfig_992" [label = "RouteConfig"; color = 5; fillcolor = 1; ]; central -> "RouteConfig_992" [label=1; weight=1; penwidth=0.4; color = 5];
+	"RouteConfigEntry_993" [label = "RouteConfigEntry"; color = 5; fillcolor = 1; ]; central -> "RouteConfigEntry_993" [label=1; weight=1; penwidth=0.4; color = 5];
+	"getAppDirectory_1003" [label = "getAppDirectory"; color = 5; fillcolor = 1; ]; central -> "getAppDirectory_1003" [label=1; weight=1; penwidth=0.4; color = 5];
+	"index_1008" [label = "index"; color = 5; fillcolor = 1; ]; central -> "index_1008" [label=1; weight=1; penwidth=0.4; color = 5];
+	"layout_1009" [label = "layout"; color = 5; fillcolor = 1; ]; central -> "layout_1009" [label=1; weight=1; penwidth=0.4; color = 5];
+	"prefix_1013" [label = "prefix"; color = 5; fillcolor = 1; ]; central -> "prefix_1013" [label=1; weight=1; penwidth=0.4; color = 5];
+	"relative_1014" [label = "relative"; color = 5; fillcolor = 1; ]; central -> "relative_1014" [label=1; weight=1; penwidth=0.4; color = 5];
+	"route_1015" [label = "route"; color = 5; fillcolor = 1; ]; central -> "route_1015" [label=1; weight=1; penwidth=0.4; color = 5];
+	"routes.ts_1016" -> "RouteConfigEntry_993" [label=20; weight=20; penwidth=0.3; color = 3]
+	"prefix_1013" -> "RouteConfigEntry_993" [label=2; weight=2; penwidth=0.3; color = 3]
+	"route_1015" -> "RouteConfigEntry_993" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_1016" -> "index_1008" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_1016" -> "layout_1009" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_1016" -> "prefix_1013" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_1016" -> "route_1015" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index_1008" -> "RouteConfigEntry_993" [label=1; weight=1; penwidth=0.3; color = 3]
+	"relative_1014" -> "route_1015" [label=1; weight=1; penwidth=0.3; color = 3]
+	"relative_1014" -> "layout_1009" [label=1; weight=1; penwidth=0.3; color = 3]
+	"relative_1014" -> "index_1008" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -26,7 +26,7 @@ strict digraph TopAuthority2 {
 	"assertNodePathIsVariableDeclarator_2325"  [label = "assertNodePathIsVariableDeclarator\n(1.01%)"; penwidth = 2; ]; "assertNodePathIsVariableDeclarator_2325" -> central [label=1; weight=1; penwidth=0.4];
 	"fromNodeRequest_2229"  [label = "fromNodeRequest\n(0.1%)"; penwidth = 2; ]; "fromNodeRequest_2229" -> central [label=1; weight=1; penwidth=0.4];
 	"getAddressableRoutes_2248"  [label = "getAddressableRoutes\n(0.29%)"; penwidth = 2; ]; "getAddressableRoutes_2248" -> central [label=1; weight=1; penwidth=0.4];
-	"getAppDirectory_457"  [label = "getAppDirectory\n(0.48%)"; penwidth = 2; ]; "getAppDirectory_457" -> central [label=1; weight=1; penwidth=0.4];
+	"getAppDirectory_1003"  [label = "getAppDirectory\n(0.48%)"; penwidth = 2; ]; "getAppDirectory_1003" -> central [label=1; weight=1; penwidth=0.4];
 	"getClientEntryChunk_2251"  [label = "getClientEntryChunk\n(0.35%)"; penwidth = 2; ]; "getClientEntryChunk_2251" -> central [label=1; weight=1; penwidth=0.4];
 	"getCssCodeSplitDisabledFile_2252"  [label = "getCssCodeSplitDisabledFile\n(0.35%)"; penwidth = 2; ]; "getCssCodeSplitDisabledFile_2252" -> central [label=1; weight=1; penwidth=0.4];
 	"getReactRouterManifestBuildAssets_2258"  [label = "getReactRouterManifestBuildAssets\n(0.04%)"; penwidth = 5; ]; "getReactRouterManifestBuildAssets_2258" -> central [label=1; weight=1; penwidth=0.4];
@@ -39,7 +39,7 @@ strict digraph TopAuthority2 {
 	"plugin.ts_2346"  [label = "plugin.ts\n(0.8%)"; penwidth = 2; ]; "plugin.ts_2346" -> central [label=1; weight=1; penwidth=0.4];
 	"resolveRouteFileCode_2281"  [label = "resolveRouteFileCode\n(0.99%)"; penwidth = 2; ]; "resolveRouteFileCode_2281" -> central [label=1; weight=1; penwidth=0.4];
 	"route-chunks.ts_2339"  [label = "route-chunks.ts\n(1.41%)"; penwidth = 2; ]; "route-chunks.ts_2339" -> central [label=1; weight=1; penwidth=0.4];
-	"routes.ts_470"  [label = "routes.ts\n(9.66%)"; penwidth = 2; ]; "routes.ts_470" -> central [label=1; weight=1; penwidth=0.4];
+	"routes.ts_1016"  [label = "routes.ts\n(9.66%)"; penwidth = 2; ]; "routes.ts_1016" -> central [label=1; weight=1; penwidth=0.4];
 	"vite.ts_2402"  [label = "vite.ts\n(11.1%)"; penwidth = 2; ]; "vite.ts_2402" -> central [label=1; weight=1; penwidth=0.4];
 	"warn-on-client-source-maps.ts_2300"  [label = "warn-on-client-source-maps.ts\n(0.17%)"; penwidth = 2; ]; "warn-on-client-source-maps.ts_2300" -> central [label=1; weight=1; penwidth=0.4];
 	"warnOnClientSourceMaps_2302"  [label = "warnOnClientSourceMaps\n(0.24%)"; penwidth = 2; ]; "warnOnClientSourceMaps_2302" -> central [label=1; weight=1; penwidth=0.4];
@@ -62,7 +62,7 @@ strict digraph TopAuthority2 {
 	"plugin.ts_2277" -> "vite.ts_2402" [label=1; weight=1; penwidth=0.3; color = 3]
 	"plugin.ts_2277" -> "route-chunks.ts_2339" [label=1; weight=1; penwidth=0.3; color = 3]
 	"plugin.ts_2277" -> "fromNodeRequest_2229" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2277" -> "routes.ts_470" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2277" -> "routes.ts_1016" [label=1; weight=1; penwidth=0.3; color = 3]
 	"plugin.ts_2346" -> "warnOnClientSourceMaps_2302" [label=1; weight=1; penwidth=0.3; color = 3]
 	"plugin.ts_2346" -> "warn-on-client-source-maps.ts_2300" [label=1; weight=1; penwidth=0.3; color = 3]
 	"plugin.ts_2346" -> "getVite_2394" [label=1; weight=1; penwidth=0.3; color = 3]
