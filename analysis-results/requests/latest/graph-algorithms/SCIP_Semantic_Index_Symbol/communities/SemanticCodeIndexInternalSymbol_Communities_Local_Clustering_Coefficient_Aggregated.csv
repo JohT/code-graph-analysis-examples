@@ -1,5 +1,5 @@
 "localClusteringCoefficient","memberCount","memberNameExamples","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_10d_LocalClusteringCoefficient_Stream_Aggregated.cypher"
-1,36,"_check_cryptography,check_compatibility,to_native_string().(encoding),_ValidatedRequest,HTTPAdapter#add_headers(),HTTPBasicAuth#__init__(),HTTPDigestAuth#KD(),HTTPDigestAuth#__init__(),HTTPDigestAuth#md5_utf8()",""
+1.0,36,"_check_cryptography,check_compatibility,to_native_string().(encoding),_ValidatedRequest,HTTPAdapter#add_headers(),HTTPBasicAuth#__init__(),HTTPDigestAuth#KD(),HTTPDigestAuth#__init__(),HTTPDigestAuth#md5_utf8()",""
 0.67,11,"HEADER_VALIDATORS,is_prepared().(request),MockRequest#__init__(),__init__:,RequestHooksMixin,Response#close(),SessionRedirectMixin,address_in_network,get_environ_proxies().(no_proxy)",""
 0.5,5,"delete,head,options,Timeout,parse_dict_header",""
 0.47,2,"SessionRedirectMixin#rebuild_method(),get_environ_proxies",""
@@ -28,4 +28,4 @@
 0.03,2,"HookType.HookType,bytes",""
 0.02,2,"__init__:,str",""
 0.01,1,"__init__:",""
-0,111,"__all__,__init__:,__author__,__author_email__,__build__,__cake__,__copyright__,__description__,__license__",""
+0.0,111,"__all__,__init__:,__author__,__author_email__,__build__,__cake__,__copyright__,__description__,__license__",""

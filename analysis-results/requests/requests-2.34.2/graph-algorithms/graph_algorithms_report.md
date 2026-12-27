@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-24"
-model_version: "v6.0.6"
+generated: "2026-12-27"
+model_version: "v6.0.7"
 dataset: "requests-2.34.2"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -68,12 +68,12 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | RequestException | 5742.6238095238095 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | Request | 5481.9793650793645 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Response | 3956.249999999999 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare() | 3553.1000000000013 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#request() | 2216.2666666666664 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare() | 3553.1000000000017 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#request() | 2216.266666666667 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | StreamConsumedError | 1872.092857142857 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest | 1186.859523809523 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | request | 1132.138888888889 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare_body() | 1026 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | PreparedRequest#prepare_body() | 1026.0 |
 | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#send() | 702.9333333333333 |
 
 ---
@@ -86,16 +86,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 7 | 56 |
+| 2 | 56 |
 | 1 | 53 |
-| 5 | 49 |
-| 3 | 41 |
-| 8 | 33 |
-| 0 | 32 |
-| 2 | 30 |
-| 4 | 13 |
-| 10 | 10 |
-| 6 | 1 |
+| 6 | 52 |
+| 9 | 52 |
+| 3 | 23 |
+| 10 | 19 |
+| 4 | 16 |
+| 7 | 16 |
+| 0 | 13 |
+| 5 | 12 |
 
 ### 3.2 Strongly Connected Components (SCC)
 
@@ -142,13 +142,13 @@ Jaccard similarity: code units sharing common dependencies. High = potential dup
 
 | sourceNodeLabels | sourceNodeName | targetNodeLabels | targetNodeName | similarityScore |
 | --- | --- | --- | --- | --- |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPDigestAuth#KD() | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPDigestAuth#md5_utf8() | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | put | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | patch | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPBasicAuth#__init__() | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | extract_zipped_paths | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | head | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | options | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | options | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | head | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | patch | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | put | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | options | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | delete | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPBasicAuth#__init__() | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | dict_from_cookiejar | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | HTTPAdapter | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#mount() | 1 |
-| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPAdapter#add_headers() | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | _ValidatedRequest | 1 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPDigestAuth#KD() | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPDigestAuth#md5_utf8() | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | put | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | patch | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPBasicAuth#__init__() | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | extract_zipped_paths | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | head | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | options | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | options | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | head | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | patch | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | put | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | options | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | delete | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPBasicAuth#__init__() | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | dict_from_cookiejar | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","SemanticCodeIndexInternalType","_SemanticCodeIndexClass"] | HTTPAdapter | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | Session#mount() | 1.0 |
+| ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | HTTPAdapter#add_headers() | ["SCIP","SemanticCodeIndexInternalSymbol","_SemanticCodeIndexUnknown"] | _ValidatedRequest | 1.0 |
