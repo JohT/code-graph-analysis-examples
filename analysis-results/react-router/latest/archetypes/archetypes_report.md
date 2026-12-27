@@ -50,7 +50,7 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
-| Authority | 10 | 10 | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-dev/config/routes.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-dev/routes.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-dev/config/is-react-router-repo.ts |
+| Authority | 10 | 10 | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-dev/config/routes.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-dev/routes.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-dev/config/config.ts |
 | Bottleneck | 10 | 10 | /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/index.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/index-react-server.ts, /home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/dom-export.ts |
 
 #### Graph Visualizations

@@ -61,8 +61,8 @@ strict digraph cycle {
 "createSessionStorage" -> "SessionStorage_dep" [color="#90CAF9"; penwidth="0.7"];
 "SessionIdStorageStrategy_pkg" -> "CookieSignatureOptions" [color="#90CAF9"; penwidth="0.7"];
 "createSessionStorage" -> "createCookie" [color="#90CAF9"; penwidth="0.7"];
-"createMemorySessionStorage" -> "createSessionStorage" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 "createMemorySessionStorage" -> "createSession" [color="#E91E63"; penwidth="2.5"; style="dashed";];
+"createMemorySessionStorage" -> "createSessionStorage" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 "createCookieSessionStorage" -> "warnOnceAboutSigningSessionCookie" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 "createCookieSessionStorage" -> "createSession" [color="#E91E63"; penwidth="2.5"; style="dashed";];
 }

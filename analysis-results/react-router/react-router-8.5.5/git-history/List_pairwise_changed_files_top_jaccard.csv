@@ -18,7 +18,7 @@
 "ts↔ts","server.rsc","rsc-test",18,0.3050847457627119,8.001424298532973,0.1125,0.005767382249279077,"packages/react-router/lib/rsc/server.rsc.ts","integration/rsc/rsc-test.ts",""
 "ts↔ts","server-test","server",6,0.21428571428571427,20.899553571428573,0.1111111111111111,0.0019224607497596924,"packages/react-router-architect/__tests__/server-test.ts","packages/react-router-architect/server.ts",""
 "ts↔ts","turbo-stream-test","flatten",4,0.26666666666666666,33.29066666666667,0.1111111111111111,0.001281640499839795,"packages/react-router/__tests__/vendor/turbo-stream-test.ts","packages/react-router/vendor/turbo-stream-v2/flatten.ts",""
-"ts↔ts","server-test","server.rsc",13,1,26.22689075630252,0.1092436974789916,0.004165331624479333,"packages/react-router/__tests__/rsc/server-test.ts","packages/react-router/lib/rsc/server.rsc.ts",""
+"ts↔ts","server-test","server.rsc",13,1.0,26.22689075630252,0.1092436974789916,0.004165331624479333,"packages/react-router/__tests__/rsc/server-test.ts","packages/react-router/lib/rsc/server.rsc.ts",""
 "json↔json","package","package",17,0.3953488372093023,28.042811839323466,0.24285714285714285,0.005446972124319128,"integration/helpers/rsc-vite/package.json","playground/rsc-vite/package.json",""
 "json↔json","package","package",18,0.35294117647058826,18.99188640973631,0.1978021978021978,0.005767382249279077,"integration/helpers/rsc-vite-framework/package.json","playground/rsc-vite-framework/package.json",""
 "json↔json","package","package",15,0.3488372093023256,21.34746922024624,0.189873417721519,0.004806151874399231,"integration/helpers/rsc-vite-framework/package.json","integration/helpers/rsc-vite/package.json",""

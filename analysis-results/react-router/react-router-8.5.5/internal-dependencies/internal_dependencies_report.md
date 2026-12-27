@@ -1,7 +1,7 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-24"
-model_version: "v6.0.6"
+generated: "2026-12-27"
+model_version: "v6.0.7"
 dataset: "react-router-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -81,10 +81,10 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 
 | directoryDistance | numberOfDependencies | percentageOfDependencies | numberOfDependencyUsers | numberOfDependencyProviders | examples |
 | --- | --- | --- | --- | --- | --- |
-| 0 | 161 | 42.04 | 72 | 91 | ["./server.ts uses ./index.ts","./index.ts uses ./server.ts","./index.ts uses ./stream.ts","./server.ts uses ./binaryTypes.ts"] |
-| 3 | 50 | 13.05 | 26 | 38 | ["./index.ts uses ./sessions/fileStorage.ts","./__tests__/server-test.ts uses ./index.ts","./__tests__/server-test.ts uses ./server.ts","./index.ts uses ./sessions/arcTableSessionStorage.ts"] |
-| 4 | 118 | 30.81 | 44 | 42 | ["./lib/rsc/route-modules.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./dom-export.ts","./lib/rsc/server.rsc.ts uses ./index-react-server-client.ts","./lib/router/instrumentation.ts uses ./index-react-server.ts"] |
-| 5 | 51 | 13.32 | 21 | 19 | ["./lib/dom/ssr/route-discovery.ts uses ./dom-export.ts","./lib/dom/ssr/fog-of-war.ts uses ./dom-export.ts","./lib/dom/ssr/routeModules.ts uses ./index-react-server.ts","./lib/server-runtime/sessions/cookieStorage.ts uses ./index-react-server.ts"] |
+| 0 | 162 | 42.19 | 73 | 92 | ["./server.ts uses ./index.ts","./index.ts uses ./server.ts","./cli/run.ts uses ./cli/commands.ts","./config/format.ts uses ./config/routes.ts"] |
+| 3 | 50 | 13.02 | 26 | 38 | ["./vite/plugin.ts uses ./config.ts","./config/config.ts uses ./config.ts","./vite/plugin.ts uses ./manifest.ts","./cli/commands.ts uses ./restart-with-conditions.ts"] |
+| 4 | 118 | 30.73 | 44 | 42 | ["./vite/rsc/virtual-route-config.ts uses ./routes.ts","./config/config.ts uses ./cli/detectPackageManager.ts","./cli/commands.ts uses ./config/config.ts","./vite/plugin.ts uses ./config/config.ts"] |
+| 5 | 51 | 13.28 | 21 | 19 | ["./vite/rsc/plugin.ts uses ./config/config.ts","./vite/rsc/plugin.ts uses ./config/routes.ts","./vite/rsc/virtual-route-config.ts uses ./config/routes.ts","./vite/rsc/plugin.ts uses ./typegen/index.ts"] |
 | 6 | 3 | 0.78 | 3 | 3 | ["./lib/rsc/html-stream/server.ts uses ./lib/dom/ssr/markup.ts","./vendor/turbo-stream-v2/unflatten.ts uses ./lib/router/utils.ts","./lib/server-runtime/single-fetch.ts uses ./vendor/turbo-stream-v2/turbo-stream.ts"] |
 
 [Full data](./Distance_distribution_between_dependent_files.csv)
@@ -99,16 +99,16 @@ Modules by element count and dependency connectivity. Reveals central and comple
 
 | rootProjectName | moduleName | numberOfElements | numberOfGitCommits | incomingDependencies | outgoingDependencies |
 | --- | --- | --- | --- | --- | --- |
-| react-router-8.5.5 | react-router-node | 7 | 15 | 2 | 0 |
-| react-router-8.5.5 | server | 2 | 32 | 2 | 3 |
-| react-router-8.5.5 | stream | 4 | 40 | 4 | 16 |
-| react-router-8.5.5 | fileStorage | 2 | 21 | 1 | 15 |
-| react-router-8.5.5 | binaryTypes | 1 | 5 | 1 | 0 |
-| react-router-8.5.5 | react-router-architect | 4 | 5 | 4 | 0 |
-| react-router-8.5.5 | server | 6 | 37 | 7 | 21 |
-| react-router-8.5.5 | arcTableSessionStorage | 1 | 12 | 1 | 6 |
-| react-router-8.5.5 | dom-export | 8 | 16 | 21 | 1 |
-| react-router-8.5.5 | react-router | 5 | 10 | 6 | 4 |
+| react-router-8.5.5 | react-router-express | 3 | 9 | 3 | 0 |
+| react-router-8.5.5 | server | 6 | 45 | 3 | 25 |
+| react-router-8.5.5 | config | 4 | 15 | 5 | 0 |
+| react-router-8.5.5 | invariant | 1 | 17 | 0 | 0 |
+| react-router-8.5.5 | manifest | 2 | 24 | 2 | 0 |
+| react-router-8.5.5 | restart-with-conditions | 2 | 3 | 1 | 13 |
+| react-router-8.5.5 | routes | 8 | 7 | 9 | 0 |
+| react-router-8.5.5 | vite | 2 | 10 | 0 | 0 |
+| react-router-8.5.5 | commands | 5 | 81 | 5 | 20 |
+| react-router-8.5.5 | detectPackageManager | 1 | 10 | 1 | 1 |
 
 [Full data](./Typescript_Module/List_all_Typescript_modules.csv)
 
@@ -138,15 +138,15 @@ Low `usedElementsPercent` = public API wider than needed. Candidates for narrowe
 | sourceModuleName | dependentModuleName | dependentElementsCount | dependentModuleElementsCount | elementUsagePercentage | dependentElementFullNameExamples | dependentElementNameExamples |
 | --- | --- | --- | --- | --- | --- | --- |
 | memoryStorage | react-router | 1 | 190 | 0.005263157894736842 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/server-runtime/sessions\".SessionStorage"] | ["SessionStorage"] |
-| navigation | react-router | 1 | 181 | 0.0055248618784530384 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/context.ts\".Navigator"] | ["Navigator"] |
 | urls | react-router | 1 | 181 | 0.0055248618784530384 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/history.ts\".Path"] | ["Path"] |
+| navigation | react-router | 1 | 181 | 0.0055248618784530384 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/context.ts\".Navigator"] | ["Navigator"] |
 | mode | react-router | 1 | 181 | 0.0055248618784530384 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/server-runtime/mode.ts\".ServerMode"] | ["ServerMode"] |
-| links | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".DataRouteMatch"] | ["DataRouteMatch"] |
-| headers | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".DataRouteMatch"] | ["DataRouteMatch"] |
-| routeMatching | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".Params"] | ["Params"] |
-| dom | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".HTMLFormMethod"] | ["HTMLFormMethod"] |
 | href | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".encodePathParam"] | ["encodePathParam"] |
-| matcher | react-router | 2 | 181 | 0.011049723756906077 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".DataRouteMatch","\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".DataRouteObject"] | ["DataRouteMatch","DataRouteObject"] |
+| routeMatching | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".Params"] | ["Params"] |
+| headers | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".DataRouteMatch"] | ["DataRouteMatch"] |
+| links | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".DataRouteMatch"] | ["DataRouteMatch"] |
+| dom | utils | 1 | 102 | 0.00980392156862745 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".HTMLFormMethod"] | ["HTMLFormMethod"] |
+| routeMatching | react-router | 2 | 181 | 0.011049723756906077 | ["\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/router.ts\".StaticHandler","\"/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router/lib/router/utils.ts\".Params"] | ["StaticHandler","Params"] |
 
 [Full data](./Typescript_Module/ModuleElementsUsageTypescript.csv)
 
@@ -235,12 +235,12 @@ Graph diameter = longest shortest path among module pairs. Higher = deeper trans
 | distance | pairCount | sourceNodeCount | targetNodeCount | examples |
 | --- | --- | --- | --- | --- |
 | 7 | 1 | 1 | 1 | ["./vendor/turbo-stream-v2/turbo-stream.ts ->./lib/types/utils.ts"] |
-| 6 | 17 | 5 | 8 | ["./lib/href.ts ->./lib/types/utils.ts","./lib/router/matcher-route-pattern.preload.ts ->./lib/types/utils.ts"] |
-| 5 | 161 | 43 | 27 | ["./lib/href.ts ->./lib/dom/ssr/markup.ts","./lib/router/matcher-route-pattern.preload.ts ->./lib/dom/ssr/markup.ts"] |
-| 4 | 256 | 48 | 56 | ["./lib/href.ts ->./lib/actions.ts","./lib/router/matcher-route-pattern.preload.ts ->./lib/actions.ts"] |
-| 3 | 702 | 54 | 69 | ["./vite/rsc/plugin.ts ->./typegen/params.ts","./vite/rsc/plugin.ts ->./typegen/route.ts"] |
-| 2 | 1069 | 68 | 103 | ["./vite/rsc/plugin.ts ->./config.ts","./vite/rsc/plugin.ts ->./manifest.ts"] |
-| 1 | 364 | 92 | 124 | ["./vendor/turbo-stream-v2/unflatten.ts ->./lib/router/utils.ts","./vendor/turbo-stream-v2/turbo-stream.ts ->./vendor/turbo-stream-v2/flatten.ts"] |
+| 6 | 17 | 5 | 8 | ["./lib/href.ts ->./lib/types/utils.ts","./lib/href.ts ->./vendor/turbo-stream-v2/flatten.ts"] |
+| 5 | 161 | 43 | 27 | ["./typegen/generate.ts ->./config/is-react-router-repo.ts","./typegen/index.ts ->./config/is-react-router-repo.ts"] |
+| 4 | 256 | 48 | 56 | ["./cli/run.ts ->./routes.ts","./config.ts ->./config/is-react-router-repo.ts"] |
+| 3 | 702 | 54 | 69 | ["./cli/run.ts ->./config.ts","./typegen/generate.ts ->./config.ts"] |
+| 2 | 1070 | 69 | 104 | ["./server.ts ->./stream.ts","./server.ts ->./sessions/fileStorage.ts"] |
+| 1 | 367 | 94 | 127 | ["./prompts-select.ts ->./prompts-prompt-base.ts","./prompts-text.ts ->./prompts-prompt-base.ts"] |
 
 [Full data per project](./Typescript_Module/Module_all_pairs_shortest_paths_distribution_per_project.csv)
 
@@ -266,7 +266,7 @@ Deepest sequential TypeScript import chain.
 | 3 | 4 |
 | 2 | 17 |
 | 1 | 29 |
-| 0 | 14 |
+| 0 | 12 |
 
 [Full data per project](./Typescript_Module/Module_longest_paths_distribution.csv)
 
@@ -338,7 +338,7 @@ Max build level per abstraction. Higher = deeper sequential chain.
 | abstractionLevel | nodeCount | maxBuildLevel |
 | --- | --- | --- |
 | Java Package | 5 | 4 |
-| TypeScript Module | 138 | 8 |
+| TypeScript Module | 139 | 8 |
 
 Full topological sort results (node-level build order and level assignments) are in the abstraction-level CSV files under each subdirectory of `reports/internal-dependencies/`.
 

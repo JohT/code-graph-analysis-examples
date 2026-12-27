@@ -12,7 +12,20 @@ strict digraph TopAuthority3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-dev/config/is-react-router-repo.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
-	central [label="🏛️ authority #3\nis-react-router-repo"];
-	"vite_98967"  [label = "vite\n(9.21%)"; penwidth = 5; ]; "vite_98967" -> central [label=2; weight=2; penwidth=0.4];
+	graph   [label="Top Rank #3 Typescript Module Authority\n/home/runner/work/code-graph-analysis-examples/code-graph-analysis-examples/temp/react-router-8.5.5/source/react-router-8.5.5/packages/react-router-dev/config/config.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
+	central [label="🏛️ authority #3\nconfig"];
+	"optimize-deps-entries_9541"  [label = "optimize-deps-entries\n(0.05%)"; penwidth = 2; ]; "optimize-deps-entries_9541" -> central [label=726; weight=726; penwidth=0.6];
+	"plugin_9542"  [label = "plugin\n(0.14%)"; penwidth = 2; ]; "plugin_9542" -> central [label=52; weight=52; penwidth=0.4];
+	"commands_9513"  [label = "commands\n(1.43%)"; penwidth = 2; ]; "commands_9513" -> central [label=33; weight=33; penwidth=0.4];
+	"plugin_9559"  [label = "plugin\n(0.0%)"; penwidth = 2; ]; "plugin_9559" -> central [label=25; weight=25; penwidth=0.4];
+	"config_9505"  [label = "config\n(13.13%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "config_9505" [label=440; weight=440; penwidth=0.5; color = 5];
+	"routes_9523"  [shape = "circle"; height=2; label = "routes\n(49.24%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "routes_9523" [label=47; weight=47; penwidth=0.4; color = 5];
+	"vite-runner_9552"  [label = "vite-runner\n(0.42%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "vite-runner_9552" [label=14; weight=14; penwidth=0.4; color = 5];
+	"detectPackageManager_9515"  [label = "detectPackageManager\n(0.33%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "detectPackageManager_9515" [label=11; weight=11; penwidth=0.4; color = 5];
+	"plugin_9542" -> "routes_9523" [label=1776; weight=1776; penwidth=0.3; color = 3]
+	"plugin_9559" -> "routes_9523" [label=30; weight=30; penwidth=0.3; color = 3]
+	"plugin_9542" -> "optimize-deps-entries_9541" [label=11; weight=11; penwidth=0.3; color = 3]
+	"plugin_9559" -> "optimize-deps-entries_9541" [label=11; weight=11; penwidth=0.3; color = 3]
+	"plugin_9559" -> "plugin_9542" [label=11; weight=11; penwidth=0.3; color = 3]
+	"plugin_9542" -> "config_9505" [label=5; weight=5; penwidth=0.3; color = 3]
 }

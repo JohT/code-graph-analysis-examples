@@ -1,6 +1,6 @@
 "fileExtensionPair","firstFileNameShort","secondFileNameShort","updateCommitCount","updateCommitMinConfidence","updateCommitLift","updateCommitJaccardSimilarity","updateCommitSupport","firstFileName","secondFileName","Source Cypher File: domains/git-history/queries/statistics/List_pairwise_changed_files_top_selected_metric.cypher"
-"ts↔ts","stream","stream-test",3,1,100.6774193548387,0.0967741935483871,0.0009612303748798462,"packages/react-router-node/stream.ts","packages/react-router-node/__tests__/stream-test.ts",""
-"ts↔ts","server-test","server.rsc",13,1,26.22689075630252,0.1092436974789916,0.004165331624479333,"packages/react-router/__tests__/rsc/server-test.ts","packages/react-router/lib/rsc/server.rsc.ts",""
+"ts↔ts","stream","stream-test",3,1.0,100.6774193548387,0.0967741935483871,0.0009612303748798462,"packages/react-router-node/stream.ts","packages/react-router-node/__tests__/stream-test.ts",""
+"ts↔ts","server-test","server.rsc",13,1.0,26.22689075630252,0.1092436974789916,0.004165331624479333,"packages/react-router/__tests__/rsc/server-test.ts","packages/react-router/lib/rsc/server.rsc.ts",""
 "ts↔ts","fog-of-war","route-discovery",4,0.8,29.374117647058817,0.046511627906976744,0.001281640499839795,"packages/react-router/lib/dom/ssr/fog-of-war.ts","packages/react-router/lib/dom/ssr/route-discovery.ts",""
 "ts↔ts","routes","routes",3,0.75,48.765625,0.061224489795918366,0.0009612303748798462,"packages/react-router-dev/config/routes.ts","packages/react-router-dev/routes.ts",""
 "ts↔ts","route-pattern-matching-test","matcher-route-pattern",3,0.75,468.1500000000001,0.5,0.0009612303748798462,"packages/react-router/__tests__/router/route-pattern-matching-test.ts","packages/react-router/lib/router/matcher-route-pattern.ts",""
