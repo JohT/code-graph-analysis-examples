@@ -12,22 +12,11 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nZone#ClosestEncloser()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nZone#ClosestEncloser()"];
-	"TestClosestEncloserConcurrentSetData_3362" [label = "TestClosestEncloserConcurrentSetData"; ]; "TestClosestEncloserConcurrentSetData_3362" -> central [label=2; weight=2; penwidth=0.4];
-	"typeFromElem_3417" [label = "typeFromElem"; ]; "typeFromElem_3417" -> central [label=1; weight=1; penwidth=0.4];
-	"Tree#Search()_3498" [label = "Tree#Search()"; color = 5; fillcolor = 1; ]; central -> "Tree#Search()_3498" [label=2; weight=2; penwidth=0.4; color = 5];
-	"tree_3486" [label = "tree"; color = 5; fillcolor = 1; ]; central -> "tree_3486" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Elem_3459" [label = "Elem"; color = 5; fillcolor = 1; ]; central -> "Elem_3459" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Zone_3528" [label = "Zone"; color = 5; fillcolor = 1; ]; central -> "Zone_3528" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Zone#snapshot()_3537" [label = "Zone#snapshot()"; color = 5; fillcolor = 1; ]; central -> "Zone#snapshot()_3537" [label=1; weight=1; penwidth=0.4; color = 5];
-	"origin_3541" [label = "origin"; color = 5; fillcolor = 1; ]; central -> "origin_3541" [label=1; weight=1; penwidth=0.4; color = 5];
-	"typeFromElem_3417" -> "tree_3486" [label=12; weight=12; penwidth=0.3; color = 3]
-	"typeFromElem_3417" -> "Zone_3528" [label=6; weight=6; penwidth=0.3; color = 3]
-	"typeFromElem_3417" -> "Tree#Search()_3498" [label=6; weight=6; penwidth=0.3; color = 3]
-	"typeFromElem_3417" -> "Elem_3459" [label=5; weight=5; penwidth=0.3; color = 3]
-	"typeFromElem_3417" -> "origin_3541" [label=4; weight=4; penwidth=0.3; color = 3]
-	"TestClosestEncloserConcurrentSetData_3362" -> "Zone#snapshot()_3537" [label=1; weight=1; penwidth=0.3; color = 3]
-	"TestClosestEncloserConcurrentSetData_3362" -> "origin_3541" [label=1; weight=1; penwidth=0.3; color = 3]
-	"typeFromElem_3417" -> "Zone#snapshot()_3537" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nmaxDialTimeout\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nmaxDialTimeout"];
+	"TestYieldAfterStop_5922" [label = "TestYieldAfterStop"; ]; "TestYieldAfterStop_5922" -> central [label=5; weight=5; penwidth=0.5];
+	"truncateResponse_5829" [label = "truncateResponse"; ]; "truncateResponse_5829" -> central [label=1; weight=1; penwidth=0.4];
+	"used_5921" [label = "used"; ]; "used_5921" -> central [label=1; weight=1; penwidth=0.4];
+	"TestYieldAfterStop_5922" -> "used_5921" [label=5; weight=5; penwidth=0.3; color = 3]
+	"truncateResponse_5829" -> "used_5921" [label=1; weight=1; penwidth=0.3; color = 3]
 }

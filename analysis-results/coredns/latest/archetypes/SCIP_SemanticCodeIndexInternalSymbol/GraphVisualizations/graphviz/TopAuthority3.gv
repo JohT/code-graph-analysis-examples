@@ -16,7 +16,7 @@ strict digraph TopAuthority3 {
 	central [label="🏛️ authority #3\nWarningf"];
 	"control_6070"  [label = "control\n(0.0%)"; penwidth = 5; ]; "control_6070" -> central [label=2; weight=2; penwidth=0.4];
 	"recvErr_5958"  [label = "recvErr\n(0.15%)"; penwidth = 2; ]; "recvErr_5958" -> central [label=2; weight=2; penwidth=0.4];
-	"EndpointLatencyRecorder#record()_4642"  [label = "EndpointLatencyRecorder#record()\n(1.57%)"; penwidth = 2; ]; "EndpointLatencyRecorder#record()_4642" -> central [label=1; weight=1; penwidth=0.4];
+	"EndpointLatencyRecorder#record()_5188"  [label = "EndpointLatencyRecorder#record()\n(1.57%)"; penwidth = 2; ]; "EndpointLatencyRecorder#record()_5188" -> central [label=1; weight=1; penwidth=0.4];
 	"rawTLVs_5986"  [label = "rawTLVs\n(0.29%)"; penwidth = 2; ]; "rawTLVs_5986" -> central [label=1; weight=1; penwidth=0.4];
 	"setDefaultTimeout_5883"  [label = "setDefaultTimeout\n(0.0%)"; penwidth = 5; ]; "setDefaultTimeout_5883" -> central [label=1; weight=1; penwidth=0.4];
 	"versionString_306"  [label = "versionString\n(0.0%)"; penwidth = 5; ]; "versionString_306" -> central [label=1; weight=1; penwidth=0.4];

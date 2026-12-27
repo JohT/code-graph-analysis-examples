@@ -1,5 +1,5 @@
 "localClusteringCoefficient","memberCount","memberNameExamples","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_10d_LocalClusteringCoefficient_Stream_Aggregated.cypher"
-1,186,"Address,Port,Transport,Zone,zoneAddr,zoneOverlap#check(),DoQWriter,conn,localAddr",""
+1.0,186,"Address,Port,Transport,Zone,zoneAddr,zoneOverlap#check(),DoQWriter,conn,localAddr",""
 0.67,28,"DoHWriter,Msg,laddr,raddr,request,Zones,encoder,newEncoder,Zone",""
 0.6,2,"DynUpdate,names",""
 0.5,8,"Services,limits#defaults(),apex,headless,MaximumDefaultTTL,Transport,typeUDP,Secondary",""
@@ -29,4 +29,4 @@
 0.03,18,"zones,upstream,newItem,Dnstap#tapWithExtra(),validPolicyType,Zone#Insert(),canonicalEscape,static,probingIP",""
 0.02,11,"Server,setup,newListener,log,newGRPC,EndpointLatencyRecorder#record(),truncateResponse,writeDOQMessage,maxTimeout",""
 0.01,31,"serverType,loggerAdapter#Write(),newLimitQUICListener,tlsConfig,matches,setup,newAddress,zero,validPrerequisiteType",""
-0,1567,"core,SplitProtocolHostPort,newOverlapZone,zoneAddr#String(),AddPluginToAllServerBlocks,Config#SetTLSConfigIdentity(),Debug,FilterFunc,FilterFuncs",""
+0.0,1567,"core,SplitProtocolHostPort,newOverlapZone,zoneAddr#String(),AddPluginToAllServerBlocks,Config#SetTLSConfigIdentity(),Debug,FilterFunc,FilterFuncs",""
