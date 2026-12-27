@@ -14,174 +14,174 @@ strict digraph TopBottleneck3 {
 
 	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bottleneck\nbenchmark\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #3\nbenchmark"];
-	"scheduler_643"  [label = "scheduler\n(3189.65)"; penwidth = 5; ]; "scheduler_643" -> central [label=3; weight=3; penwidth=0.7];
-	"executor_576"  [label = "executor\n(2434.4)"; penwidth = 2; ]; "executor_576" -> central [label=2; weight=2; penwidth=0.6];
-	"hyperfine_766"  [label = "hyperfine\n(9180.53)"; penwidth = 5; ]; "hyperfine_766" -> central [label=2; weight=2; penwidth=0.6];
-	"test_csv_713"  [label = "test_csv\n(0.0)"; penwidth = 2; ]; "test_csv_713" -> central [label=2; weight=2; penwidth=0.6];
-	"tests_763"  [label = "tests\n(121.06)"; penwidth = 2; ]; "tests_763" -> central [label=2; weight=2; penwidth=0.6];
-	"benchmark_result_550"  [label = "benchmark_result\n(915.69)"; penwidth = 2; ]; "benchmark_result_550" -> central [label=1; weight=1; penwidth=0.5];
-	"csv_709"  [label = "csv\n(0.0)"; penwidth = 2; ]; "csv_709" -> central [label=1; weight=1; penwidth=0.5];
-	"export_747"  [label = "export\n(1011.68)"; penwidth = 2; ]; "export_747" -> central [label=1; weight=1; penwidth=0.5];
-	"json_718"  [label = "json\n(2156.0)"; penwidth = 2; ]; "json_718" -> central [label=1; weight=1; penwidth=0.5];
-	"linux_counters_929"  [label = "linux_counters\n(117.32)"; penwidth = 2; ]; "linux_counters_929" -> central [label=1; weight=1; penwidth=0.5];
-	"markup_741"  [label = "markup\n(72.36)"; penwidth = 2; ]; "markup_741" -> central [label=1; weight=1; penwidth=0.5];
-	"metric_804"  [label = "metric\n(1582.27)"; penwidth = 2; ]; "metric_804" -> central [label=1; weight=1; penwidth=0.5];
-	"report_877"  [label = "report\n(78.8)"; penwidth = 2; ]; "report_877" -> central [label=1; weight=1; penwidth=0.5];
-	"timer_933"  [label = "timer\n(871.7)"; penwidth = 2; ]; "timer_933" -> central [label=1; weight=1; penwidth=0.5];
-	"warnings_887"  [label = "warnings\n(86.27)"; penwidth = 2; ]; "warnings_887" -> central [label=1; weight=1; penwidth=0.5];
-	"hyperfine_766"  [label = "hyperfine\n(9180.53)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "hyperfine_766" [label=12; weight=12; penwidth=1.4; color = 5];
-	"output_869"  [label = "output\n(530.99)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "output_869" [label=4; weight=4; penwidth=0.7; color = 5];
-	"benchmark_result_550"  [label = "benchmark_result\n(915.69)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "benchmark_result_550" [label=3; weight=3; penwidth=0.7; color = 5];
-	"executor_576"  [label = "executor\n(2434.4)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "executor_576" [label=3; weight=3; penwidth=0.7; color = 5];
-	"measurement_608"  [label = "measurement\n(442.77)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "measurement_608" [label=2; weight=2; penwidth=0.6; color = 5];
-	"quantity_908"  [label = "quantity\n(29.11)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "quantity_908" [label=2; weight=2; penwidth=0.6; color = 5];
-	"Benchmark_620"  [label = "Benchmark\n(0.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Benchmark_620" [label=1; weight=1; penwidth=0.5; color = 5];
-	"BenchmarkIteration_560"  [label = "BenchmarkIteration\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BenchmarkIteration_560" [label=1; weight=1; penwidth=0.5; color = 5];
-	"BenchmarkResult_548"  [label = "BenchmarkResult\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BenchmarkResult_548" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Command_649"  [label = "Command\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Command_649" [label=1; weight=1; penwidth=0.5; color = 5];
-	"CommandOutputPolicy_818"  [label = "CommandOutputPolicy\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "CommandOutputPolicy_818" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Executor_564"  [label = "Executor\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Executor_564" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ExecutorKind_821"  [label = "ExecutorKind\n(49.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Measurement_589"  [label = "Measurement\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Measurement_589" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Measurements_590"  [label = "Measurements\n(9.98)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Measurements_590" [label=1; weight=1; penwidth=0.5; color = 5];
-	"OUTLIER_THRESHOLD_863"  [label = "OUTLIER_THRESHOLD\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "OUTLIER_THRESHOLD_863" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Options_825"  [label = "Options\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Options_825" [label=1; weight=1; penwidth=0.5; color = 5];
-	"OutlierWarningOptions_879"  [label = "OutlierWarningOptions\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "OutlierWarningOptions_879" [label=1; weight=1; penwidth=0.5; color = 5];
-	"OutputStyleOption_827"  [label = "OutputStyleOption\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "OutputStyleOption_827" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Parameter_549"  [label = "Parameter\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Parameter_549" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ParameterNameAndValue_889"  [label = "ParameterNameAndValue\n(20.12)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ParameterNameAndValue_889" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Warnings_880"  [label = "Warnings\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Warnings_880" [label=1; weight=1; penwidth=0.5; color = 5];
-	"command_653"  [label = "command\n(804.22)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "command_653" [label=1; weight=1; penwidth=0.5; color = 5];
-	"console_writeln!_867"  [label = "console_writeln!\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "console_writeln!_867" [label=1; weight=1; penwidth=0.5; color = 5];
-	"const_time_from_seconds_906"  [label = "const_time_from_seconds\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "const_time_from_seconds_906" [label=1; weight=1; penwidth=0.5; color = 5];
-	"finish_initial_measurement_870"  [label = "finish_initial_measurement\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "finish_initial_measurement_870" [label=1; weight=1; penwidth=0.5; color = 5];
-	"get_progress_bar_871"  [label = "get_progress_bar\n(88.04)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "get_progress_bar_871" [label=1; weight=1; penwidth=0.5; color = 5];
-	"options_854"  [label = "options\n(500.97)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "options_854" [label=1; weight=1; penwidth=0.5; color = 5];
-	"outlier_detection_865"  [label = "outlier_detection\n(58.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "outlier_detection_865" [label=1; weight=1; penwidth=0.5; color = 5];
-	"parameter_894"  [label = "parameter\n(193.08)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "parameter_894" [label=1; weight=1; penwidth=0.5; color = 5];
-	"progress_bar_872"  [label = "progress_bar\n(312.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "progress_bar_872" [label=1; weight=1; penwidth=0.5; color = 5];
-	"report_877"  [label = "report\n(78.8)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "report_877" [label=1; weight=1; penwidth=0.5; color = 5];
-	"scheduler_643"  [label = "scheduler\n(3189.65)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "scheduler_643" [label=1; weight=1; penwidth=0.5; color = 5];
-	"set_benchmark_header_874"  [label = "set_benchmark_header\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "set_benchmark_header_874" [label=1; weight=1; penwidth=0.5; color = 5];
-	"start_initial_measurement_875"  [label = "start_initial_measurement\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "start_initial_measurement_875" [label=1; weight=1; penwidth=0.5; color = 5];
-	"warnings_887"  [label = "warnings\n(86.27)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "warnings_887" [label=1; weight=1; penwidth=0.5; color = 5];
-	"executor_576" -> "hyperfine_766" [label=8; weight=8; penwidth=0.3; color = 3]
-	"test_csv_713" -> "Measurement_589" [label=7; weight=7; penwidth=0.3; color = 3]
-	"tests_763" -> "hyperfine_766" [label=7; weight=7; penwidth=0.3; color = 3]
-	"get_progress_bar_871" -> "OutputStyleOption_827" [label=5; weight=5; penwidth=0.3; color = 3]
-	"test_csv_713" -> "Parameter_549" [label=5; weight=5; penwidth=0.3; color = 3]
-	"executor_576" -> "BenchmarkIteration_560" [label=4; weight=4; penwidth=0.3; color = 3]
-	"measurement_608" -> "hyperfine_766" [label=4; weight=4; penwidth=0.3; color = 3]
-	"options_854" -> "hyperfine_766" [label=4; weight=4; penwidth=0.3; color = 3]
-	"tests_763" -> "export_747" [label=4; weight=4; penwidth=0.3; color = 3]
-	"command_653" -> "parameter_894" [label=3; weight=3; penwidth=0.3; color = 3]
-	"command_653" -> "hyperfine_766" [label=3; weight=3; penwidth=0.3; color = 3]
-	"executor_576" -> "Executor_564" [label=3; weight=3; penwidth=0.3; color = 3]
-	"export_747" -> "hyperfine_766" [label=3; weight=3; penwidth=0.3; color = 3]
-	"metric_804" -> "hyperfine_766" [label=3; weight=3; penwidth=0.3; color = 3]
-	"report_877" -> "hyperfine_766" [label=3; weight=3; penwidth=0.3; color = 3]
-	"scheduler_643" -> "hyperfine_766" [label=3; weight=3; penwidth=0.3; color = 3]
-	"test_csv_713" -> "Measurements_590" [label=3; weight=3; penwidth=0.3; color = 3]
-	"test_csv_713" -> "hyperfine_766" [label=3; weight=3; penwidth=0.3; color = 3]
-	"warnings_887" -> "hyperfine_766" [label=3; weight=3; penwidth=0.3; color = 3]
-	"command_653" -> "Command_649" [label=2; weight=2; penwidth=0.3; color = 3]
-	"csv_709" -> "hyperfine_766" [label=2; weight=2; penwidth=0.3; color = 3]
-	"executor_576" -> "measurement_608" [label=2; weight=2; penwidth=0.3; color = 3]
-	"export_747" -> "json_718" [label=2; weight=2; penwidth=0.3; color = 3]
-	"export_747" -> "csv_709" [label=2; weight=2; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "options_854" [label=2; weight=2; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "export_747" [label=2; weight=2; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "command_653" [label=2; weight=2; penwidth=0.3; color = 3]
-	"json_718" -> "hyperfine_766" [label=2; weight=2; penwidth=0.3; color = 3]
-	"markup_741" -> "hyperfine_766" [label=2; weight=2; penwidth=0.3; color = 3]
-	"measurement_608" -> "quantity_908" [label=2; weight=2; penwidth=0.3; color = 3]
-	"metric_804" -> "quantity_908" [label=2; weight=2; penwidth=0.3; color = 3]
-	"options_854" -> "Options_825" [label=2; weight=2; penwidth=0.3; color = 3]
-	"test_csv_713" -> "BenchmarkResult_548" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Benchmark_620" -> "Options_825" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Benchmark_620" -> "Command_649" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Benchmark_620" -> "Executor_564" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Measurements_590" -> "Measurement_589" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_result_550" -> "Measurements_590" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_result_550" -> "measurement_608" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_result_550" -> "BenchmarkResult_548" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_result_550" -> "hyperfine_766" [label=1; weight=1; penwidth=0.3; color = 3]
-	"command_653" -> "ParameterNameAndValue_889" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_709" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_709" -> "export_747" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_709" -> "BenchmarkResult_548" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_709" -> "benchmark_result_550" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "timer_933" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "quantity_908" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "get_progress_bar_871" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "progress_bar_872" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "output_869" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "OutputStyleOption_827" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "Options_825" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "CommandOutputPolicy_818" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "options_854" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "Command_649" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "command_653" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "Measurements_590" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_576" -> "Measurement_589" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_747" -> "console_writeln!_867" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_747" -> "output_869" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_747" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_747" -> "tests_763" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_747" -> "markup_741" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_747" -> "BenchmarkResult_548" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_747" -> "benchmark_result_550" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "timer_933" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "quantity_908" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "parameter_894" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "output_869" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "outlier_detection_865" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "Options_825" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_766" -> "scheduler_643" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_718" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_718" -> "export_747" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_718" -> "BenchmarkResult_548" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_718" -> "benchmark_result_550" [label=1; weight=1; penwidth=0.3; color = 3]
-	"linux_counters_929" -> "measurement_608" [label=1; weight=1; penwidth=0.3; color = 3]
-	"linux_counters_929" -> "hyperfine_766" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_741" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_741" -> "export_747" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_741" -> "BenchmarkResult_548" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_741" -> "benchmark_result_550" [label=1; weight=1; penwidth=0.3; color = 3]
-	"measurement_608" -> "Measurements_590" [label=1; weight=1; penwidth=0.3; color = 3]
-	"measurement_608" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"metric_804" -> "Measurements_590" [label=1; weight=1; penwidth=0.3; color = 3]
-	"metric_804" -> "Measurement_589" [label=1; weight=1; penwidth=0.3; color = 3]
-	"metric_804" -> "measurement_608" [label=1; weight=1; penwidth=0.3; color = 3]
-	"options_854" -> "quantity_908" [label=1; weight=1; penwidth=0.3; color = 3]
-	"options_854" -> "CommandOutputPolicy_818" [label=1; weight=1; penwidth=0.3; color = 3]
-	"options_854" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"options_854" -> "command_653" [label=1; weight=1; penwidth=0.3; color = 3]
-	"output_869" -> "warnings_887" [label=1; weight=1; penwidth=0.3; color = 3]
-	"output_869" -> "report_877" [label=1; weight=1; penwidth=0.3; color = 3]
-	"output_869" -> "progress_bar_872" [label=1; weight=1; penwidth=0.3; color = 3]
-	"output_869" -> "console_writeln!_867" [label=1; weight=1; penwidth=0.3; color = 3]
-	"output_869" -> "hyperfine_766" [label=1; weight=1; penwidth=0.3; color = 3]
-	"parameter_894" -> "hyperfine_766" [label=1; weight=1; penwidth=0.3; color = 3]
-	"progress_bar_872" -> "OutputStyleOption_827" [label=1; weight=1; penwidth=0.3; color = 3]
-	"progress_bar_872" -> "options_854" [label=1; weight=1; penwidth=0.3; color = 3]
-	"progress_bar_872" -> "hyperfine_766" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_877" -> "console_writeln!_867" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_877" -> "output_869" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_877" -> "metric_804" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_877" -> "Measurements_590" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_877" -> "measurement_608" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_877" -> "BenchmarkResult_548" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_877" -> "benchmark_result_550" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "Options_825" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "options_854" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "export_747" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "command_653" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "Executor_564" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "executor_576" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "BenchmarkResult_548" [label=1; weight=1; penwidth=0.3; color = 3]
-	"scheduler_643" -> "benchmark_result_550" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97"  [label = "scheduler\n(3189.65)"; penwidth = 5; ]; "scheduler_97" -> central [label=3; weight=3; penwidth=0.7];
+	"executor_30"  [label = "executor\n(2434.4)"; penwidth = 2; ]; "executor_30" -> central [label=2; weight=2; penwidth=0.6];
+	"hyperfine_220"  [label = "hyperfine\n(9180.53)"; penwidth = 5; ]; "hyperfine_220" -> central [label=2; weight=2; penwidth=0.6];
+	"test_csv_167"  [label = "test_csv\n(0.0)"; penwidth = 2; ]; "test_csv_167" -> central [label=2; weight=2; penwidth=0.6];
+	"tests_217"  [label = "tests\n(121.06)"; penwidth = 2; ]; "tests_217" -> central [label=2; weight=2; penwidth=0.6];
+	"benchmark_result_4"  [label = "benchmark_result\n(915.69)"; penwidth = 2; ]; "benchmark_result_4" -> central [label=1; weight=1; penwidth=0.5];
+	"csv_163"  [label = "csv\n(0.0)"; penwidth = 2; ]; "csv_163" -> central [label=1; weight=1; penwidth=0.5];
+	"export_201"  [label = "export\n(1011.68)"; penwidth = 2; ]; "export_201" -> central [label=1; weight=1; penwidth=0.5];
+	"json_172"  [label = "json\n(2156.0)"; penwidth = 2; ]; "json_172" -> central [label=1; weight=1; penwidth=0.5];
+	"linux_counters_383"  [label = "linux_counters\n(117.32)"; penwidth = 2; ]; "linux_counters_383" -> central [label=1; weight=1; penwidth=0.5];
+	"markup_195"  [label = "markup\n(72.36)"; penwidth = 2; ]; "markup_195" -> central [label=1; weight=1; penwidth=0.5];
+	"metric_258"  [label = "metric\n(1582.27)"; penwidth = 2; ]; "metric_258" -> central [label=1; weight=1; penwidth=0.5];
+	"report_331"  [label = "report\n(78.8)"; penwidth = 2; ]; "report_331" -> central [label=1; weight=1; penwidth=0.5];
+	"timer_387"  [label = "timer\n(871.7)"; penwidth = 2; ]; "timer_387" -> central [label=1; weight=1; penwidth=0.5];
+	"warnings_341"  [label = "warnings\n(86.27)"; penwidth = 2; ]; "warnings_341" -> central [label=1; weight=1; penwidth=0.5];
+	"hyperfine_220"  [label = "hyperfine\n(9180.53)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "hyperfine_220" [label=12; weight=12; penwidth=1.4; color = 5];
+	"output_323"  [label = "output\n(530.99)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "output_323" [label=4; weight=4; penwidth=0.7; color = 5];
+	"benchmark_result_4"  [label = "benchmark_result\n(915.69)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "benchmark_result_4" [label=3; weight=3; penwidth=0.7; color = 5];
+	"executor_30"  [label = "executor\n(2434.4)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "executor_30" [label=3; weight=3; penwidth=0.7; color = 5];
+	"measurement_62"  [label = "measurement\n(442.77)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "measurement_62" [label=2; weight=2; penwidth=0.6; color = 5];
+	"quantity_362"  [label = "quantity\n(29.11)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "quantity_362" [label=2; weight=2; penwidth=0.6; color = 5];
+	"Benchmark_74"  [label = "Benchmark\n(0.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Benchmark_74" [label=1; weight=1; penwidth=0.5; color = 5];
+	"BenchmarkIteration_14"  [label = "BenchmarkIteration\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BenchmarkIteration_14" [label=1; weight=1; penwidth=0.5; color = 5];
+	"BenchmarkResult_2"  [label = "BenchmarkResult\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "BenchmarkResult_2" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Command_103"  [label = "Command\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Command_103" [label=1; weight=1; penwidth=0.5; color = 5];
+	"CommandOutputPolicy_272"  [label = "CommandOutputPolicy\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "CommandOutputPolicy_272" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Executor_18"  [label = "Executor\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Executor_18" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ExecutorKind_275"  [label = "ExecutorKind\n(49.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind_275" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Measurement_43"  [label = "Measurement\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Measurement_43" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Measurements_44"  [label = "Measurements\n(9.98)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Measurements_44" [label=1; weight=1; penwidth=0.5; color = 5];
+	"OUTLIER_THRESHOLD_317"  [label = "OUTLIER_THRESHOLD\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "OUTLIER_THRESHOLD_317" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Options_279"  [label = "Options\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Options_279" [label=1; weight=1; penwidth=0.5; color = 5];
+	"OutlierWarningOptions_333"  [label = "OutlierWarningOptions\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "OutlierWarningOptions_333" [label=1; weight=1; penwidth=0.5; color = 5];
+	"OutputStyleOption_281"  [label = "OutputStyleOption\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "OutputStyleOption_281" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Parameter_3"  [label = "Parameter\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Parameter_3" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ParameterNameAndValue_343"  [label = "ParameterNameAndValue\n(20.12)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ParameterNameAndValue_343" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Warnings_334"  [label = "Warnings\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Warnings_334" [label=1; weight=1; penwidth=0.5; color = 5];
+	"command_107"  [label = "command\n(804.22)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "command_107" [label=1; weight=1; penwidth=0.5; color = 5];
+	"console_writeln!_321"  [label = "console_writeln!\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "console_writeln!_321" [label=1; weight=1; penwidth=0.5; color = 5];
+	"const_time_from_seconds_360"  [label = "const_time_from_seconds\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "const_time_from_seconds_360" [label=1; weight=1; penwidth=0.5; color = 5];
+	"finish_initial_measurement_324"  [label = "finish_initial_measurement\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "finish_initial_measurement_324" [label=1; weight=1; penwidth=0.5; color = 5];
+	"get_progress_bar_325"  [label = "get_progress_bar\n(88.04)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "get_progress_bar_325" [label=1; weight=1; penwidth=0.5; color = 5];
+	"options_308"  [label = "options\n(500.97)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "options_308" [label=1; weight=1; penwidth=0.5; color = 5];
+	"outlier_detection_319"  [label = "outlier_detection\n(58.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "outlier_detection_319" [label=1; weight=1; penwidth=0.5; color = 5];
+	"parameter_348"  [label = "parameter\n(193.08)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "parameter_348" [label=1; weight=1; penwidth=0.5; color = 5];
+	"progress_bar_326"  [label = "progress_bar\n(312.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "progress_bar_326" [label=1; weight=1; penwidth=0.5; color = 5];
+	"report_331"  [label = "report\n(78.8)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "report_331" [label=1; weight=1; penwidth=0.5; color = 5];
+	"scheduler_97"  [label = "scheduler\n(3189.65)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "scheduler_97" [label=1; weight=1; penwidth=0.5; color = 5];
+	"set_benchmark_header_328"  [label = "set_benchmark_header\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "set_benchmark_header_328" [label=1; weight=1; penwidth=0.5; color = 5];
+	"start_initial_measurement_329"  [label = "start_initial_measurement\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "start_initial_measurement_329" [label=1; weight=1; penwidth=0.5; color = 5];
+	"warnings_341"  [label = "warnings\n(86.27)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "warnings_341" [label=1; weight=1; penwidth=0.5; color = 5];
+	"executor_30" -> "hyperfine_220" [label=8; weight=8; penwidth=0.3; color = 3]
+	"test_csv_167" -> "Measurement_43" [label=7; weight=7; penwidth=0.3; color = 3]
+	"tests_217" -> "hyperfine_220" [label=7; weight=7; penwidth=0.3; color = 3]
+	"get_progress_bar_325" -> "OutputStyleOption_281" [label=5; weight=5; penwidth=0.3; color = 3]
+	"test_csv_167" -> "Parameter_3" [label=5; weight=5; penwidth=0.3; color = 3]
+	"executor_30" -> "BenchmarkIteration_14" [label=4; weight=4; penwidth=0.3; color = 3]
+	"measurement_62" -> "hyperfine_220" [label=4; weight=4; penwidth=0.3; color = 3]
+	"options_308" -> "hyperfine_220" [label=4; weight=4; penwidth=0.3; color = 3]
+	"tests_217" -> "export_201" [label=4; weight=4; penwidth=0.3; color = 3]
+	"command_107" -> "parameter_348" [label=3; weight=3; penwidth=0.3; color = 3]
+	"command_107" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
+	"executor_30" -> "Executor_18" [label=3; weight=3; penwidth=0.3; color = 3]
+	"export_201" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
+	"metric_258" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
+	"report_331" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
+	"scheduler_97" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
+	"test_csv_167" -> "Measurements_44" [label=3; weight=3; penwidth=0.3; color = 3]
+	"test_csv_167" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
+	"warnings_341" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
+	"command_107" -> "Command_103" [label=2; weight=2; penwidth=0.3; color = 3]
+	"csv_163" -> "hyperfine_220" [label=2; weight=2; penwidth=0.3; color = 3]
+	"executor_30" -> "measurement_62" [label=2; weight=2; penwidth=0.3; color = 3]
+	"export_201" -> "json_172" [label=2; weight=2; penwidth=0.3; color = 3]
+	"export_201" -> "csv_163" [label=2; weight=2; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "options_308" [label=2; weight=2; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "export_201" [label=2; weight=2; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "command_107" [label=2; weight=2; penwidth=0.3; color = 3]
+	"json_172" -> "hyperfine_220" [label=2; weight=2; penwidth=0.3; color = 3]
+	"markup_195" -> "hyperfine_220" [label=2; weight=2; penwidth=0.3; color = 3]
+	"measurement_62" -> "quantity_362" [label=2; weight=2; penwidth=0.3; color = 3]
+	"metric_258" -> "quantity_362" [label=2; weight=2; penwidth=0.3; color = 3]
+	"options_308" -> "Options_279" [label=2; weight=2; penwidth=0.3; color = 3]
+	"test_csv_167" -> "BenchmarkResult_2" [label=2; weight=2; penwidth=0.3; color = 3]
+	"Benchmark_74" -> "Options_279" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Benchmark_74" -> "Command_103" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Benchmark_74" -> "Executor_18" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Measurements_44" -> "Measurement_43" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_result_4" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_result_4" -> "measurement_62" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_result_4" -> "BenchmarkResult_2" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_result_4" -> "hyperfine_220" [label=1; weight=1; penwidth=0.3; color = 3]
+	"command_107" -> "ParameterNameAndValue_343" [label=1; weight=1; penwidth=0.3; color = 3]
+	"csv_163" -> "metric_258" [label=1; weight=1; penwidth=0.3; color = 3]
+	"csv_163" -> "export_201" [label=1; weight=1; penwidth=0.3; color = 3]
+	"csv_163" -> "BenchmarkResult_2" [label=1; weight=1; penwidth=0.3; color = 3]
+	"csv_163" -> "benchmark_result_4" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "timer_387" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "get_progress_bar_325" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "progress_bar_326" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "output_323" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "OutputStyleOption_281" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "Options_279" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "CommandOutputPolicy_272" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "options_308" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "Command_103" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "command_107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_30" -> "Measurement_43" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_201" -> "console_writeln!_321" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_201" -> "output_323" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_201" -> "metric_258" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_201" -> "tests_217" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_201" -> "markup_195" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_201" -> "BenchmarkResult_2" [label=1; weight=1; penwidth=0.3; color = 3]
+	"export_201" -> "benchmark_result_4" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "timer_387" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "parameter_348" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "output_323" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "outlier_detection_319" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "Options_279" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "ExecutorKind_275" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "metric_258" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_220" -> "scheduler_97" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_172" -> "metric_258" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_172" -> "export_201" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_172" -> "BenchmarkResult_2" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_172" -> "benchmark_result_4" [label=1; weight=1; penwidth=0.3; color = 3]
+	"linux_counters_383" -> "measurement_62" [label=1; weight=1; penwidth=0.3; color = 3]
+	"linux_counters_383" -> "hyperfine_220" [label=1; weight=1; penwidth=0.3; color = 3]
+	"markup_195" -> "metric_258" [label=1; weight=1; penwidth=0.3; color = 3]
+	"markup_195" -> "export_201" [label=1; weight=1; penwidth=0.3; color = 3]
+	"markup_195" -> "BenchmarkResult_2" [label=1; weight=1; penwidth=0.3; color = 3]
+	"markup_195" -> "benchmark_result_4" [label=1; weight=1; penwidth=0.3; color = 3]
+	"measurement_62" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
+	"measurement_62" -> "metric_258" [label=1; weight=1; penwidth=0.3; color = 3]
+	"metric_258" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
+	"metric_258" -> "Measurement_43" [label=1; weight=1; penwidth=0.3; color = 3]
+	"metric_258" -> "measurement_62" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_308" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_308" -> "CommandOutputPolicy_272" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_308" -> "metric_258" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_308" -> "command_107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"output_323" -> "warnings_341" [label=1; weight=1; penwidth=0.3; color = 3]
+	"output_323" -> "report_331" [label=1; weight=1; penwidth=0.3; color = 3]
+	"output_323" -> "progress_bar_326" [label=1; weight=1; penwidth=0.3; color = 3]
+	"output_323" -> "console_writeln!_321" [label=1; weight=1; penwidth=0.3; color = 3]
+	"output_323" -> "hyperfine_220" [label=1; weight=1; penwidth=0.3; color = 3]
+	"parameter_348" -> "hyperfine_220" [label=1; weight=1; penwidth=0.3; color = 3]
+	"progress_bar_326" -> "OutputStyleOption_281" [label=1; weight=1; penwidth=0.3; color = 3]
+	"progress_bar_326" -> "options_308" [label=1; weight=1; penwidth=0.3; color = 3]
+	"progress_bar_326" -> "hyperfine_220" [label=1; weight=1; penwidth=0.3; color = 3]
+	"report_331" -> "console_writeln!_321" [label=1; weight=1; penwidth=0.3; color = 3]
+	"report_331" -> "output_323" [label=1; weight=1; penwidth=0.3; color = 3]
+	"report_331" -> "metric_258" [label=1; weight=1; penwidth=0.3; color = 3]
+	"report_331" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
+	"report_331" -> "measurement_62" [label=1; weight=1; penwidth=0.3; color = 3]
+	"report_331" -> "BenchmarkResult_2" [label=1; weight=1; penwidth=0.3; color = 3]
+	"report_331" -> "benchmark_result_4" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "Options_279" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "ExecutorKind_275" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "options_308" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "export_201" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "command_107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "Executor_18" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "executor_30" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "BenchmarkResult_2" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_97" -> "benchmark_result_4" [label=1; weight=1; penwidth=0.3; color = 3]
 }

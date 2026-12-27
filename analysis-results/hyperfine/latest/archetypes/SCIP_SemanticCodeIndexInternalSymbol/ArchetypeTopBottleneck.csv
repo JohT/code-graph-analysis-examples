@@ -6,6 +6,6 @@
 "hyperfine","scheduler","scheduler","Strong bottleneck (>= 3.0 IQRs)",3189.6486,282.5243,5,""
 "hyperfine","impl#[Benchmark<'a>]run()","impl#[Benchmark<'a>]run()","Strong bottleneck (>= 3.0 IQRs)",2974.8774,263.4335,6,""
 "hyperfine","executor","executor","Strong bottleneck (>= 3.0 IQRs)",2434.4,215.3911,7,""
-"hyperfine","json","json","Strong bottleneck (>= 3.0 IQRs)",2156,190.6444,8,""
+"hyperfine","json","json","Strong bottleneck (>= 3.0 IQRs)",2156.0,190.6444,8,""
 "hyperfine","impl#[Options]from_cli_arguments()","impl#[Options]from_cli_arguments()","Strong bottleneck (>= 3.0 IQRs)",1740.8369,153.7411,9,""
 "hyperfine","Metadata","Metadata","Strong bottleneck (>= 3.0 IQRs)",1628.1667,143.7259,10,""

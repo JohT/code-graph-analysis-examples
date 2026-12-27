@@ -1,7 +1,7 @@
 ---
 title: "External Dependencies Report"
-generated: "2026-12-24"
-model_version: "v6.0.6"
+generated: "2026-12-27"
+model_version: "v6.0.7"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -357,7 +357,7 @@ Internal artifacts ranked by the rate of modules with external dependencies.
 
 | internalArtifactName | artifactModules | numberOfModulesUsingExternal | numberOfExternalArtifacts | modulesUsingExternalRate |
 | --- | --- | --- | --- | --- |
-| hyperfine | 10 | 10 | 33 | 1 |
+| hyperfine | 10 | 10 | 33 | 1.0 |
 
 ### 5.4 External Artifact Usage per Internal Module
 

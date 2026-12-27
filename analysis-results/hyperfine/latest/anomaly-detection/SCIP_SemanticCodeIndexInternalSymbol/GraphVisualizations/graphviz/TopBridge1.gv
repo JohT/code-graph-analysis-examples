@@ -14,11 +14,11 @@ strict digraph TopBridge1 {
 
 	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nmetadata\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
 	central [label="🌉 bridge #1\nmetadata"];
-	"json_718" [label = "json"; ]; "json_718" -> central [label=2; weight=2; penwidth=0.6];
-	"Platform_724" [label = "Platform"; color = 5; fillcolor = 1; ]; central -> "Platform_724" [label=2; weight=2; penwidth=0.6; color = 5];
-	"Metadata_723" [label = "Metadata"; color = 5; fillcolor = 1; ]; central -> "Metadata_723" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Metadata_723" -> "Platform_724" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Metadata_723" -> "json_718" [label=1; weight=1; penwidth=0.3; color = 3]
-	"Platform_724" -> "json_718" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_718" -> "Metadata_723" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_172" [label = "json"; ]; "json_172" -> central [label=2; weight=2; penwidth=0.6];
+	"Platform_178" [label = "Platform"; color = 5; fillcolor = 1; ]; central -> "Platform_178" [label=2; weight=2; penwidth=0.6; color = 5];
+	"Metadata_177" [label = "Metadata"; color = 5; fillcolor = 1; ]; central -> "Metadata_177" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Metadata_177" -> "Platform_178" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Metadata_177" -> "json_172" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Platform_178" -> "json_172" [label=1; weight=1; penwidth=0.3; color = 3]
+	"json_172" -> "Metadata_177" [label=1; weight=1; penwidth=0.3; color = 3]
 }

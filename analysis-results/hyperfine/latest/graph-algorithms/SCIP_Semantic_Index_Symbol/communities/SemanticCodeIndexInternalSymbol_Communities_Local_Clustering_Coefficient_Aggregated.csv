@@ -1,5 +1,5 @@
 "localClusteringCoefficient","memberCount","memberNameExamples","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_10d_LocalClusteringCoefficient_Stream_Aggregated.cypher"
-1,16,"impl#[MockExecutor]new(),impl#[Command<'a>]with_environment_from(),ConsoleOutputError,OptionsError#EmptyShell,OptionsError#ShellParseError,ParameterScanError#UnexpectedCommandNameCount,result,Platform,metadata",""
+1.0,16,"impl#[MockExecutor]new(),impl#[Command<'a>]with_environment_from(),ConsoleOutputError,OptionsError#EmptyShell,OptionsError#ShellParseError,ParameterScanError#UnexpectedCommandNameCount,result,Platform,metadata",""
 0.83,1,"number",""
 0.73,1,"progress_bar",""
 0.7,1,"error",""
@@ -47,4 +47,4 @@
 0.05,5,"impl#[ShellExecutor<'_>][Executor]calibrate(),impl#[JsonExporter][Exporter]serialize(),MarkupExporter#table_results(),impl#[Warnings][Display]fmt(),execute_and_measure",""
 0.03,5,"time_system,time_user,time_wall_clock,impl#[Metric]name(),impl#[Options]from_cli_arguments()",""
 0.02,9,"exit_status,time_cpu,impl#[Benchmark<'a>]run(),impl#[StatisticalSummary]new(),test_markup_export_auto_ms,test_markup_export_auto_s,test_markup_export_manual_ms,test_markup_export_manual_s,impl#[Metric]value()",""
-0,82,"build.rs,main,command,display_name,environment,impl#[BenchmarkResult]get_name(),name,BenchmarkIteration#NonBenchmarkRun,Executor#calibrate()",""
+0.0,82,"build.rs,main,command,display_name,environment,impl#[BenchmarkResult]get_name(),name,BenchmarkIteration#NonBenchmarkRun,Executor#calibrate()",""

@@ -14,30 +14,30 @@ strict digraph TopAuthority1 {
 
 	graph   [label="Top Rank #1 SCIP SemanticCodeIndexModule Authority\nsrc\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #1\nsrc"];
-	"benchmark_1005"  [shape = "circle"; height=2; label = "benchmark\n(71.8%)"; penwidth = 5; ]; "benchmark_1005" -> central [label=241; weight=241; penwidth=2.0];
-	"export_1007"  [label = "export\n(17.51%)"; penwidth = 5; ]; "export_1007" -> central [label=117; weight=117; penwidth=1.2];
-	"output_1009"  [label = "output\n(9.34%)"; penwidth = 2; ]; "output_1009" -> central [label=65; weight=65; penwidth=0.8];
-	"parameter_1010"  [label = "parameter\n(31.49%)"; penwidth = 2; ]; "parameter_1010" -> central [label=14; weight=14; penwidth=0.5];
-	"timer_1012"  [label = "timer\n(1.35%)"; penwidth = 2; ]; "timer_1012" -> central [label=4; weight=4; penwidth=0.4];
-	"benchmark_1005"  [shape = "circle"; height=2; label = "benchmark\n(71.8%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "benchmark_1005" [label=42; weight=42; penwidth=0.7; color = 5];
-	"parameter_1010"  [label = "parameter\n(31.49%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "parameter_1010" [label=33; weight=33; penwidth=0.6; color = 5];
-	"quantity_1011"  [label = "quantity\n(23.91%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "quantity_1011" [label=20; weight=20; penwidth=0.5; color = 5];
-	"export_1007"  [label = "export\n(17.51%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "export_1007" [label=5; weight=5; penwidth=0.4; color = 5];
-	"output_1009"  [label = "output\n(9.34%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "output_1009" [label=1; weight=1; penwidth=0.4; color = 5];
-	"timer_1012"  [label = "timer\n(1.35%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "timer_1012" [label=1; weight=1; penwidth=0.4; color = 5];
-	"util_1013"  [label = "util\n(18.25%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "util_1013" [label=1; weight=1; penwidth=0.4; color = 5];
-	"export_1007" -> "benchmark_1005" [label=382; weight=382; penwidth=0.3; color = 3]
-	"benchmark_1005" -> "output_1009" [label=38; weight=38; penwidth=0.3; color = 3]
-	"timer_1012" -> "benchmark_1005" [label=22; weight=22; penwidth=0.3; color = 3]
-	"benchmark_1005" -> "quantity_1011" [label=19; weight=19; penwidth=0.3; color = 3]
-	"output_1009" -> "benchmark_1005" [label=14; weight=14; penwidth=0.3; color = 3]
-	"benchmark_1005" -> "util_1013" [label=12; weight=12; penwidth=0.3; color = 3]
-	"parameter_1010" -> "util_1013" [label=9; weight=9; penwidth=0.3; color = 3]
-	"benchmark_1005" -> "export_1007" [label=8; weight=8; penwidth=0.3; color = 3]
-	"benchmark_1005" -> "parameter_1010" [label=4; weight=4; penwidth=0.3; color = 3]
-	"export_1007" -> "output_1009" [label=4; weight=4; penwidth=0.3; color = 3]
-	"benchmark_1005" -> "timer_1012" [label=3; weight=3; penwidth=0.3; color = 3]
-	"export_1007" -> "quantity_1011" [label=2; weight=2; penwidth=0.3; color = 3]
-	"timer_1012" -> "quantity_1011" [label=2; weight=2; penwidth=0.3; color = 3]
-	"output_1009" -> "quantity_1011" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_459"  [shape = "circle"; height=2; label = "benchmark\n(71.8%)"; penwidth = 5; ]; "benchmark_459" -> central [label=241; weight=241; penwidth=2.0];
+	"export_461"  [label = "export\n(17.51%)"; penwidth = 5; ]; "export_461" -> central [label=117; weight=117; penwidth=1.2];
+	"output_463"  [label = "output\n(9.34%)"; penwidth = 2; ]; "output_463" -> central [label=65; weight=65; penwidth=0.8];
+	"parameter_464"  [label = "parameter\n(31.49%)"; penwidth = 2; ]; "parameter_464" -> central [label=14; weight=14; penwidth=0.5];
+	"timer_466"  [label = "timer\n(1.35%)"; penwidth = 2; ]; "timer_466" -> central [label=4; weight=4; penwidth=0.4];
+	"benchmark_459"  [shape = "circle"; height=2; label = "benchmark\n(71.8%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "benchmark_459" [label=42; weight=42; penwidth=0.7; color = 5];
+	"parameter_464"  [label = "parameter\n(31.49%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "parameter_464" [label=33; weight=33; penwidth=0.6; color = 5];
+	"quantity_465"  [label = "quantity\n(23.91%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "quantity_465" [label=20; weight=20; penwidth=0.5; color = 5];
+	"export_461"  [label = "export\n(17.51%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "export_461" [label=5; weight=5; penwidth=0.4; color = 5];
+	"output_463"  [label = "output\n(9.34%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "output_463" [label=1; weight=1; penwidth=0.4; color = 5];
+	"timer_466"  [label = "timer\n(1.35%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "timer_466" [label=1; weight=1; penwidth=0.4; color = 5];
+	"util_467"  [label = "util\n(18.25%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "util_467" [label=1; weight=1; penwidth=0.4; color = 5];
+	"export_461" -> "benchmark_459" [label=382; weight=382; penwidth=0.3; color = 3]
+	"benchmark_459" -> "output_463" [label=38; weight=38; penwidth=0.3; color = 3]
+	"timer_466" -> "benchmark_459" [label=22; weight=22; penwidth=0.3; color = 3]
+	"benchmark_459" -> "quantity_465" [label=19; weight=19; penwidth=0.3; color = 3]
+	"output_463" -> "benchmark_459" [label=14; weight=14; penwidth=0.3; color = 3]
+	"benchmark_459" -> "util_467" [label=12; weight=12; penwidth=0.3; color = 3]
+	"parameter_464" -> "util_467" [label=9; weight=9; penwidth=0.3; color = 3]
+	"benchmark_459" -> "export_461" [label=8; weight=8; penwidth=0.3; color = 3]
+	"benchmark_459" -> "parameter_464" [label=4; weight=4; penwidth=0.3; color = 3]
+	"export_461" -> "output_463" [label=4; weight=4; penwidth=0.3; color = 3]
+	"benchmark_459" -> "timer_466" [label=3; weight=3; penwidth=0.3; color = 3]
+	"export_461" -> "quantity_465" [label=2; weight=2; penwidth=0.3; color = 3]
+	"timer_466" -> "quantity_465" [label=2; weight=2; penwidth=0.3; color = 3]
+	"output_463" -> "quantity_465" [label=1; weight=1; penwidth=0.3; color = 3]
 }

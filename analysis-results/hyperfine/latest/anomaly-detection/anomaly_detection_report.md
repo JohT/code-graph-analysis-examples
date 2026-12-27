@@ -1,7 +1,7 @@
 ---
 title: "Anomaly Detection Report"
-generated: "2026-12-24"
-model_version: "v6.0.6"
+generated: "2026-12-27"
+model_version: "v6.0.7"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -34,10 +34,10 @@ The goal is to detect potential **software quality, design, and architecture iss
 
 | Abstraction Level | Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- | --- |
-| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | 105 | 6 | 4 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | 105 | 8 | 5 | 0 |
 | SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexStruct | 30 | 5 | 3 | 0 |
-| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexEnum | 13 | 4 | 1 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 49 | 2 | 2 | 0 |
+| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexEnum | 13 | 3 | 1 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 49 | 1 | 1 | 0 |
 | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 697 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexMethod,SemanticCodeIndexInternalExecutable | 98 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexFile | 43 | 0 | 0 | 0 |
@@ -81,45 +81,45 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 | Feature | Mean absolute SHAP value |
 | --- | --- |
-| *Node embeddings aggregated* | 0.047400 |
-| pageToArticleRankDifference | 0.015532 |
-| pageRank | 0.013168 |
-| articleRank | 0.010223 |
-| betweenness | 0.008045 |
-| nodeEmbeddingPCA_19 | 0.005365 |
-| incomingDependencies | 0.005220 |
-| nodeEmbeddingPCA_15 | 0.005174 |
-| nodeEmbeddingPCA_11 | 0.004985 |
-| nodeEmbeddingPCA_12 | 0.003616 |
-| stronglyConnectedComponentSizeRatio | 0.002888 |
+| *Node embeddings aggregated* | 0.044727 |
+| pageToArticleRankDifference | 0.015099 |
+| pageRank | 0.014416 |
+| betweenness | 0.008859 |
+| articleRank | 0.007360 |
+| degree | 0.005878 |
+| nodeEmbeddingPCA_11 | 0.005734 |
+| outgoingDependencies | 0.005080 |
+| incomingDependencies | 0.004941 |
+| nodeEmbeddingPCA_19 | 0.004385 |
+| nodeEmbeddingPCA_7 | 0.003789 |
 
 #### Archetype Distribution
 
 | Archetype | Count | Max. Score | Model Status | Examples |
 | --- | --- | --- | --- | --- |
-| Bridge | 10 | 0.0525 | Anomalous | Metadata, json, Platform |
+| Bridge | 10 | 0.0634 | Anomalous | Metadata, Platform, run |
 
 #### Top anomalies with their local contributing features (via SHAP)
 
 | Name | Contained in | Anomaly Score | Archetypes | Top Feature 1 | Top Feature 1 SHAP | Top Feature 2 | Top Feature 2 SHAP | Top Feature 3 | Top Feature 3 SHAP | Model Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| hyperfine | hyperfine | 0.07 | Bridge, Outlier | betweenness | -0.2018 | articleRank | -0.1271 | pageRank | -0.1194 | Anomalous |
-| Metadata | hyperfine | 0.0525 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.1492 | nodeEmbeddingPCA_15 | -0.1398 | pageToArticleRankDifference | -0.0891 | Anomalous |
-| json | hyperfine | 0.0496 | Bridge, Outlier | pageToArticleRankDifference | -0.2605 | pageRank | -0.1494 | betweenness | -0.0709 | Anomalous |
-| Platform | hyperfine | 0.0478 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.1592 | nodeEmbeddingPCA_15 | -0.1503 | nodeEmbeddingPCA_19 | -0.0893 | Anomalous |
-| metric | hyperfine | 0.0385 | Bridge, Outlier | nodeEmbeddingPCA_19 | -0.1348 | betweenness | -0.1008 | incomingDependencies | -0.0496 | Anomalous |
-| Unit | hyperfine | 0.0385 | Bridge, Outlier | pageToArticleRankDifference | -0.1785 | pageRank | -0.1592 | articleRank | -0.1172 | Anomalous |
-| Command | hyperfine | 0.035 | Bridge, Outlier | pageToArticleRankDifference | -0.287 | pageRank | -0.1591 | articleRank | -0.1276 | Anomalous |
-| metadata | hyperfine | 0.0331 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.1735 | nodeEmbeddingPCA_15 | -0.1612 | nodeEmbeddingPCA_19 | -0.0807 | Anomalous |
-| export | hyperfine | 0.0275 | Bridge, Outlier | nodeEmbeddingPCA_1 | -0.0774 | betweenness | -0.0728 | nodeEmbeddingPCA_3 | -0.0533 | Anomalous |
-| MetricSelection | hyperfine | 0.0227 | Bridge, Outlier | pageToArticleRankDifference | -0.2502 | pageRank | -0.1712 | articleRank | -0.1251 | Anomalous |
-| ParameterValue | hyperfine | 0.0224 | Bridge, Outlier | pageToArticleRankDifference | -0.2727 | pageRank | -0.174 | topologicalComponentLayer | -0.0584 | Anomalous |
-| run | hyperfine | 0.0163 | Bridge, Outlier | betweenness | -0.2719 | nodeEmbeddingPCA_13 | -0.0842 | nodeEmbeddingPCA_14 | -0.0564 | Anomalous |
-| num_outliers | hyperfine | 0.0145 | Bridge, Outlier | nodeEmbeddingPCA_21 | -0.1127 | nodeEmbeddingPCA_20 | -0.0676 | nodeEmbeddingPCA_13 | -0.059 | Anomalous |
-| Number | hyperfine | 0.0099 | Bridge, Outlier | pageRank | -0.0937 | nodeEmbeddingPCA_17 | -0.0877 | articleRank | -0.0861 | Anomalous |
-| benchmark | hyperfine | 0.0049 | Bridge, Outlier | betweenness | -0.215 | articleRank | -0.0765 | incomingDependencies | -0.0619 | Anomalous |
-| Metric | hyperfine | 0.0049 | Bridge, Outlier | pageToArticleRankDifference | -0.2832 | pageRank | -0.161 | articleRank | -0.1283 | Anomalous |
-| Shell | hyperfine | 0.0031 | Bridge, Outlier | pageToArticleRankDifference | -0.1774 | pageRank | -0.1761 | articleRank | -0.1135 | Anomalous |
+| hyperfine | hyperfine | 0.0825 | Bridge, Outlier | betweenness | -0.1591 | pageRank | -0.1513 | pageToArticleRankDifference | -0.1148 | Anomalous |
+| Metadata | hyperfine | 0.0634 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.1751 | pageToArticleRankDifference | -0.1152 | pageRank | -0.0898 | Anomalous |
+| Platform | hyperfine | 0.0578 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.2009 | nodeEmbeddingPCA_7 | -0.1598 | pageToArticleRankDifference | -0.0836 | Anomalous |
+| run | hyperfine | 0.0574 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.1845 | betweenness | -0.1784 | nodeEmbeddingPCA_12 | -0.1029 | Anomalous |
+| Command | hyperfine | 0.0522 | Bridge, Outlier | pageToArticleRankDifference | -0.2006 | pageRank | -0.1825 | articleRank | -0.1266 | Anomalous |
+| json | hyperfine | 0.0508 | Bridge, Outlier | pageToArticleRankDifference | -0.2277 | pageRank | -0.1555 | betweenness | -0.1158 | Anomalous |
+| command | hyperfine | 0.0412 | Bridge, Outlier | degree | -0.0795 | outgoingDependencies | -0.0786 | betweenness | -0.0633 | Anomalous |
+| benchmark | hyperfine | 0.0388 | Bridge, Outlier | betweenness | -0.2068 | outgoingDependencies | -0.0678 | degree | -0.0672 | Anomalous |
+| MetricSelection | hyperfine | 0.0244 | Bridge, Outlier | pageToArticleRankDifference | -0.1988 | pageRank | -0.1819 | articleRank | -0.116 | Anomalous |
+| Unit | hyperfine | 0.0195 | Bridge, Outlier | pageRank | -0.1452 | pageToArticleRankDifference | -0.1278 | nodeEmbeddingPCA_19 | -0.1104 | Anomalous |
+| export | hyperfine | 0.0163 | Bridge, Outlier | betweenness | -0.1132 | outgoingDependencies | -0.0886 | nodeEmbeddingPCA_2 | -0.0703 | Anomalous |
+| metric | hyperfine | 0.0161 | Bridge, Outlier | nodeEmbeddingPCA_19 | -0.1517 | betweenness | -0.1201 | nodeEmbeddingPCA_12 | -0.1142 | Anomalous |
+| metadata | hyperfine | 0.0159 | Bridge, Outlier | nodeEmbeddingPCA_11 | -0.2168 | nodeEmbeddingPCA_7 | -0.1803 | nodeEmbeddingPCA_19 | -0.0406 | Anomalous |
+| Number | hyperfine | 0.0156 | Bridge, Outlier | nodeEmbeddingPCA_19 | -0.1464 | pageRank | -0.1011 | pageToArticleRankDifference | -0.0691 | Anomalous |
+| statistics | hyperfine | 0.0133 | Bridge, Outlier | pageToArticleRankDifference | -0.1533 | pageRank | -0.1254 | outgoingDependencies | -0.0595 | Anomalous |
+| Metric | hyperfine | 0.0056 | Bridge, Outlier | pageToArticleRankDifference | -0.2197 | pageRank | -0.1726 | articleRank | -0.1115 | Anomalous |
+| Shell | hyperfine | 0.0047 | Bridge, Outlier | pageToArticleRankDifference | -0.1758 | pageRank | -0.162 | articleRank | -0.0942 | Anomalous |
 
 #### Visualizations
 

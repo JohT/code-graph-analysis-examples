@@ -1,7 +1,7 @@
 ---
 title: "Git History Report"
-generated: "2026-12-24"
-model_version: "v6.0.6"
+generated: "2026-12-27"
+model_version: "v6.0.7"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -131,7 +131,7 @@ Commit overlap counts and dependency info between file pairs.
 
 | firstFileName | secondFileName | filePairLineBreak | filePairWithRelativePathLineBreak | filePair | filePairWithRelativePath | firstFileExtension | secondFileExtension | fileExtensionPair | updateCommitCount | updateCommitMinConfidence | updateCommitSupport | updateCommitLift | updateCommitJaccardSimilarity |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| doc/execution-order.png | doc/execution-order.svg | execution-order<br>execution-order | doc/execution-order.png<br>doc/execution-order.svg | execution-order↔execution-order | doc/execution-order.png↔doc/execution-order.svg | png | svg | png↔svg | 5 | 1 | 0.005512679162072767 | 151.16666666666669 | 0.8333333333333334 |
+| doc/execution-order.png | doc/execution-order.svg | execution-order<br>execution-order | doc/execution-order.png<br>doc/execution-order.svg | execution-order↔execution-order | doc/execution-order.png↔doc/execution-order.svg | png | svg | png↔svg | 5 | 1.0 | 0.005512679162072767 | 151.16666666666669 | 0.8333333333333334 |
 | src/hyperfine/shell.rs | src/hyperfine/timer/mod.rs | shell<br>mod | src/hyperfine/shell.rs<br>src/hyperfine/timer/mod.rs | shell↔mod | src/hyperfine/shell.rs↔src/hyperfine/timer/mod.rs | rs | rs | rs↔rs | 3 | 0.6 | 0.0033076074972436605 | 36.28 | 0.17647058823529413 |
 | ci/before_deploy.bash | .travis.yml | before_deploy<br>.travis | ci/before_deploy.bash<br>.travis.yml | before_deploy↔.travis | ci/before_deploy.bash↔.travis.yml | bash | yml | bash↔yml | 3 | 0.5 | 0.0033076074972436605 | 30.233333333333334 | 0.16666666666666666 |
 | src/hyperfine/timer/unix_timer.rs | src/hyperfine/timer/windows_timer.rs | unix_timer<br>windows_timer | src/hyperfine/timer/unix_timer.rs<br>src/hyperfine/timer/windows_timer.rs | unix_timer↔windows_timer | src/hyperfine/timer/unix_timer.rs↔src/hyperfine/timer/windows_timer.rs | rs | rs | rs↔rs | 3 | 0.375 | 0.0033076074972436605 | 28.34375 | 0.17647058823529413 |

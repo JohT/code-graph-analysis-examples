@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-24"
-model_version: "v6.0.6"
+generated: "2026-12-27"
+model_version: "v6.0.7"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -59,7 +59,7 @@ Shows the number of nodes carrying each individual label, sorted by count descen
 | Git | 1505 | 50.08319467554077 |
 | Log | 1504 | 50.04991680532446 |
 | Commit | 1211 | 40.29950083194676 |
-| SCIP | 1202 | 40 |
+| SCIP | 1202 | 40.0 |
 | SemanticCodeIndexExternalSymbol | 697 | 23.19467554076539 |
 | SemanticCodeIndexExternalType | 697 | 23.19467554076539 |
 | SemanticCodeIndexInternalSymbol | 416 | 13.843594009983363 |

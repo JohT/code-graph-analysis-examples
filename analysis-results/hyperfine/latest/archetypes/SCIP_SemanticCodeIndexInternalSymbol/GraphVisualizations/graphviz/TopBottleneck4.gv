@@ -14,46 +14,46 @@ strict digraph TopBottleneck4 {
 
 	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bottleneck\nimpl#[Scheduler<'a>]run_benchmarks()\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #4\nimpl#[Scheduler<'a>]run_benchmarks()"];
-	"generate_results_637"  [label = "generate_results\n(1210.93)"; penwidth = 2; ]; "generate_results_637" -> central [label=1; weight=1; penwidth=0.5];
-	"run_768"  [label = "run\n(5288.05)"; penwidth = 5; ]; "run_768" -> central [label=1; weight=1; penwidth=0.5];
-	"options_641"  [label = "options\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "options_641" [label=4; weight=4; penwidth=0.7; color = 5];
-	"ExecutorKind_821"  [label = "ExecutorKind\n(49.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind_821" [label=3; weight=3; penwidth=0.7; color = 5];
-	"results_642"  [label = "results\n(4.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "results_642" [label=3; weight=3; penwidth=0.7; color = 5];
-	"Benchmark_620"  [label = "Benchmark\n(0.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Benchmark_620" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Executor_564"  [label = "Executor\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Executor_564" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Executor#calibrate()_566"  [label = "Executor#calibrate()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Executor#calibrate()_566" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ExecutorKind#Mock_822"  [label = "ExecutorKind#Mock\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind#Mock_822" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ExecutorKind#Raw_823"  [label = "ExecutorKind#Raw\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind#Raw_823" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ExecutorKind#Shell_824"  [label = "ExecutorKind#Shell\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind#Shell_824" [label=1; weight=1; penwidth=0.5; color = 5];
-	"MockExecutor_570"  [label = "MockExecutor\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "MockExecutor_570" [label=1; weight=1; penwidth=0.5; color = 5];
-	"RawExecutor_572"  [label = "RawExecutor\n(0.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RawExecutor_572" [label=1; weight=1; penwidth=0.5; color = 5];
-	"ShellExecutor_574"  [label = "ShellExecutor\n(5.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ShellExecutor_574" [label=1; weight=1; penwidth=0.5; color = 5];
-	"commands_635"  [label = "commands\n(1.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "commands_635" [label=1; weight=1; penwidth=0.5; color = 5];
-	"executor_kind_839"  [label = "executor_kind\n(0.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "executor_kind_839" [label=1; weight=1; penwidth=0.5; color = 5];
-	"export_manager_636"  [label = "export_manager\n(3.84)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "export_manager_636" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Benchmark<'a>]new()_624"  [label = "impl#[Benchmark<'a>]new()\n(0.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Benchmark<'a>]new()_624" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Benchmark<'a>]run()_625"  [label = "impl#[Benchmark<'a>]run()\n(2974.88)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "impl#[Benchmark<'a>]run()_625" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[Commands<'a>]iter()_669"  [label = "impl#[Commands<'a>]iter()\n(0.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Commands<'a>]iter()_669" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[ExportManager]write_results()_750"  [label = "impl#[ExportManager]write_results()\n(67.01)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[ExportManager]write_results()_750" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[MockExecutor]new()_579"  [label = "impl#[MockExecutor]new()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[MockExecutor]new()_579" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[RawExecutor<'a>]new()_582"  [label = "impl#[RawExecutor<'a>]new()\n(0.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[RawExecutor<'a>]new()_582" [label=1; weight=1; penwidth=0.5; color = 5];
-	"impl#[ShellExecutor<'a>]new()_586"  [label = "impl#[ShellExecutor<'a>]new()\n(1.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[ShellExecutor<'a>]new()_586" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Benchmark_620" -> "Executor_564" [label=1; weight=1; penwidth=0.3; color = 3]
-	"executor_kind_839" -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generate_results_637" -> "executor_kind_839" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generate_results_637" -> "ExecutorKind#Mock_822" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generate_results_637" -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generate_results_637" -> "results_642" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]new()_624" -> "Executor_564" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]new()_624" -> "Benchmark_620" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_625" -> "executor_kind_839" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_625" -> "ExecutorKind#Shell_824" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_625" -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[MockExecutor]new()_579" -> "MockExecutor_570" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[RawExecutor<'a>]new()_582" -> "RawExecutor_572" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[ShellExecutor<'a>]new()_586" -> "ShellExecutor_574" [label=1; weight=1; penwidth=0.3; color = 3]
-	"run_768" -> "impl#[Commands<'a>]iter()_669" [label=1; weight=1; penwidth=0.3; color = 3]
-	"run_768" -> "ExecutorKind_821" [label=1; weight=1; penwidth=0.3; color = 3]
-	"run_768" -> "ExecutorKind#Raw_823" [label=1; weight=1; penwidth=0.3; color = 3]
-	"run_768" -> "executor_kind_839" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generate_results_91"  [label = "generate_results\n(1210.93)"; penwidth = 2; ]; "generate_results_91" -> central [label=1; weight=1; penwidth=0.5];
+	"run_222"  [label = "run\n(5288.05)"; penwidth = 5; ]; "run_222" -> central [label=1; weight=1; penwidth=0.5];
+	"options_95"  [label = "options\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "options_95" [label=4; weight=4; penwidth=0.7; color = 5];
+	"ExecutorKind_275"  [label = "ExecutorKind\n(49.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind_275" [label=3; weight=3; penwidth=0.7; color = 5];
+	"results_96"  [label = "results\n(4.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "results_96" [label=3; weight=3; penwidth=0.7; color = 5];
+	"Benchmark_74"  [label = "Benchmark\n(0.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Benchmark_74" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Executor_18"  [label = "Executor\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Executor_18" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Executor#calibrate()_20"  [label = "Executor#calibrate()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Executor#calibrate()_20" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ExecutorKind#Mock_276"  [label = "ExecutorKind#Mock\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind#Mock_276" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ExecutorKind#Raw_277"  [label = "ExecutorKind#Raw\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind#Raw_277" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ExecutorKind#Shell_278"  [label = "ExecutorKind#Shell\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ExecutorKind#Shell_278" [label=1; weight=1; penwidth=0.5; color = 5];
+	"MockExecutor_24"  [label = "MockExecutor\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "MockExecutor_24" [label=1; weight=1; penwidth=0.5; color = 5];
+	"RawExecutor_26"  [label = "RawExecutor\n(0.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RawExecutor_26" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ShellExecutor_28"  [label = "ShellExecutor\n(5.33)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ShellExecutor_28" [label=1; weight=1; penwidth=0.5; color = 5];
+	"commands_89"  [label = "commands\n(1.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "commands_89" [label=1; weight=1; penwidth=0.5; color = 5];
+	"executor_kind_293"  [label = "executor_kind\n(0.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "executor_kind_293" [label=1; weight=1; penwidth=0.5; color = 5];
+	"export_manager_90"  [label = "export_manager\n(3.84)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "export_manager_90" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Benchmark<'a>]new()_78"  [label = "impl#[Benchmark<'a>]new()\n(0.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Benchmark<'a>]new()_78" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Benchmark<'a>]run()_79"  [label = "impl#[Benchmark<'a>]run()\n(2974.88)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "impl#[Benchmark<'a>]run()_79" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[Commands<'a>]iter()_123"  [label = "impl#[Commands<'a>]iter()\n(0.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[Commands<'a>]iter()_123" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[ExportManager]write_results()_204"  [label = "impl#[ExportManager]write_results()\n(67.01)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[ExportManager]write_results()_204" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[MockExecutor]new()_33"  [label = "impl#[MockExecutor]new()\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[MockExecutor]new()_33" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[RawExecutor<'a>]new()_36"  [label = "impl#[RawExecutor<'a>]new()\n(0.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[RawExecutor<'a>]new()_36" [label=1; weight=1; penwidth=0.5; color = 5];
+	"impl#[ShellExecutor<'a>]new()_40"  [label = "impl#[ShellExecutor<'a>]new()\n(1.17)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "impl#[ShellExecutor<'a>]new()_40" [label=1; weight=1; penwidth=0.5; color = 5];
+	"Benchmark_74" -> "Executor_18" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_kind_293" -> "ExecutorKind_275" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generate_results_91" -> "executor_kind_293" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generate_results_91" -> "ExecutorKind#Mock_276" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generate_results_91" -> "ExecutorKind_275" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generate_results_91" -> "results_96" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]new()_78" -> "Executor_18" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]new()_78" -> "Benchmark_74" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_79" -> "executor_kind_293" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_79" -> "ExecutorKind#Shell_278" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Benchmark<'a>]run()_79" -> "ExecutorKind_275" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[MockExecutor]new()_33" -> "MockExecutor_24" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[RawExecutor<'a>]new()_36" -> "RawExecutor_26" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[ShellExecutor<'a>]new()_40" -> "ShellExecutor_28" [label=1; weight=1; penwidth=0.3; color = 3]
+	"run_222" -> "impl#[Commands<'a>]iter()_123" [label=1; weight=1; penwidth=0.3; color = 3]
+	"run_222" -> "ExecutorKind_275" [label=1; weight=1; penwidth=0.3; color = 3]
+	"run_222" -> "ExecutorKind#Raw_277" [label=1; weight=1; penwidth=0.3; color = 3]
+	"run_222" -> "executor_kind_293" [label=1; weight=1; penwidth=0.3; color = 3]
 }

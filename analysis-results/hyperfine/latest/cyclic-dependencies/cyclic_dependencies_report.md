@@ -1,7 +1,7 @@
 ---
 title: "Cyclic Dependencies Report"
-generated: "2026-12-24"
-model_version: "v6.0.6"
+generated: "2026-12-27"
+model_version: "v6.0.7"
 dataset: "hyperfine-2.0.0"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -219,7 +219,7 @@ SCIP Semantic Index directory cycles — cyclic dependencies between directories
 | src/timer | src | true | 0.6 | 4 | 1 | ["linux_counters.rs->main.rs","mod.rs->main.rs","unix_timer.rs->main.rs","wall_clock_timer.rs->main.rs"] | ["mod.rs<-main.rs"] |
 | src/benchmark | src/output | false | 0.2 | 6 | 4 | ["executor.rs->mod.rs","executor.rs->progress_bar.rs","mod.rs->report.rs","mod.rs->warnings.rs","mod.rs->mod.rs","mod.rs->progress_bar.rs"] | ["mod.rs<-report.rs","measurement.rs<-report.rs","benchmark_result.rs<-report.rs","mod.rs<-warnings.rs"] |
 | src | src/parameter | true | 0.14285714285714285 | 4 | 3 | ["command.rs->range_step.rs","command.rs->mod.rs","command.rs->tokenize.rs","main.rs->mod.rs"] | ["main.rs<-mod.rs","error.rs<-range_step.rs","main.rs<-range_step.rs"] |
-| src/export/json | src/export | true | 0 | 1 | 1 | ["metadata.rs->json.rs"] | ["metadata.rs<-json.rs"] |
+| src/export/json | src/export | true | 0.0 | 1 | 1 | ["metadata.rs->json.rs"] | ["metadata.rs<-json.rs"] |
 
 [Full data](./SCIP_Semantic_Index_Directory/Cyclic_Dependencies_for_SCIP_Directory.csv)
 
