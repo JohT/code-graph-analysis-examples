@@ -141,4 +141,4 @@
 "axon-messaging-5.4.3.jar","org.axonframework.messaging.eventhandling.processing.streaming.pooled","pooled",6,26,0.23076923076923078,""
 "axon-eventsourcing-5.4.3.jar","org.axonframework.eventsourcing.eventstore.inmemory","inmemory",1,6,0.16666666666666666,""
 "axon-messaging-5.4.3.jar","org.axonframework.messaging.tracing.annotation","annotation",1,6,0.16666666666666666,""
-"axon-eventsourcing-5.4.3.jar","org.axonframework.eventsourcing.tracing","tracing",0,1,0,""
+"axon-eventsourcing-5.4.3.jar","org.axonframework.eventsourcing.tracing","tracing",0,1,0.0,""

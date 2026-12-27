@@ -12,21 +12,101 @@ strict digraph TopOutlier3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 Java Package Outlier\norg.axonframework.eventsourcing.snapshot.inmemory\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #3\ninmemory"];
-	"api_43613"  [shape = "circle"; height=1.8; label = "api\n(49.08%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "api_43613" [label=23; weight=23; penwidth=0.7; color = 5];
-	"conversion_33161"  [shape = "circle"; height=1.8; label = "conversion\n(21.53%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "conversion_33161" [label=10; weight=10; penwidth=0.5; color = 5];
-	"core_1035"  [label = "core\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "core_1035" [label=4; weight=4; penwidth=0.5; color = 5];
-	"unitofwork_1044"  [label = "unitofwork\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_1044" [label=1; weight=1; penwidth=0.4; color = 5];
-	"infra_35715"  [label = "infra\n(75.57%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_35715" [label=0; weight=0; penwidth=0.4; color = 5];
-	"store_43611"  [shape = "circle"; height=1.8; label = "store\n(49.08%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "store_43611" [label=0; weight=0; penwidth=0.4; color = 5];
-	"unitofwork_1044" -> "core_1035" [label=50; weight=50; penwidth=0.3; color = 3]
-	"store_43611" -> "api_43613" [label=18; weight=18; penwidth=0.3; color = 3]
-	"core_1035" -> "conversion_33161" [label=14; weight=14; penwidth=0.3; color = 3]
-	"api_43613" -> "core_1035" [label=6; weight=6; penwidth=0.3; color = 3]
-	"core_1035" -> "unitofwork_1044" [label=5; weight=5; penwidth=0.3; color = 3]
-	"store_43611" -> "core_1035" [label=2; weight=2; penwidth=0.3; color = 3]
-	"conversion_33161" -> "infra_35715" [label=1; weight=1; penwidth=0.3; color = 3]
-	"store_43611" -> "unitofwork_1044" [label=1; weight=1; penwidth=0.3; color = 3]
-	"store_43611" -> "infra_35715" [label=0; weight=0; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 Java Package Outlier\norg.axonframework.eventsourcing.handler\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #3\nhandler"];
+	"configuration_48191"  [shape = "circle"; height=1.8; label = "configuration\n(52.73%)"; penwidth = 5; ]; "configuration_48191" -> central [label=6; weight=6; penwidth=0.5];
+	"eventsourcing_48173"  [shape = "circle"; height=1.8; label = "eventsourcing\n(66.67%)"; penwidth = 2; ]; "eventsourcing_48173" -> central [label=5; weight=5; penwidth=0.5];
+	"tracing_48182"  [shape = "circle"; height=1.8; label = "tracing\n(60.01%)"; penwidth = 5; ]; "tracing_48182" -> central [label=2; weight=2; penwidth=0.4];
+	"eventstore_48184"  [label = "eventstore\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventstore_48184" [label=16; weight=16; penwidth=0.6; color = 5];
+	"api_48180"  [label = "api\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "api_48180" [label=12; weight=12; penwidth=0.6; color = 5];
+	"core_2794"  [label = "core\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "core_2794" [label=8; weight=8; penwidth=0.5; color = 5];
+	"eventsourcing_48173"  [shape = "circle"; height=1.8; label = "eventsourcing\n(66.67%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventsourcing_48173" [label=7; weight=7; penwidth=0.5; color = 5];
+	"repository_26755"  [label = "repository\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "repository_26755" [label=7; weight=7; penwidth=0.5; color = 5];
+	"infra_37115"  [label = "infra\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_37115" [label=5; weight=5; penwidth=0.5; color = 5];
+	"unitofwork_2803"  [label = "unitofwork\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_2803" [label=5; weight=5; penwidth=0.5; color = 5];
+	"annotation_37107"  [shape = "circle"; height=1.8; label = "annotation\n(44.46%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "annotation_37107" [label=4; weight=4; penwidth=0.5; color = 5];
+	"eventhandling_2762"  [shape = "circle"; height=1.8; label = "eventhandling\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventhandling_2762" [label=3; weight=3; penwidth=0.4; color = 5];
+	"common_37105"  [label = "common\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_37105" [label=1; weight=1; penwidth=0.4; color = 5];
+	"conversion_43118"  [shape = "circle"; height=1.8; label = "conversion\n(3.2%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "conversion_43118" [label=1; weight=1; penwidth=0.4; color = 5];
+	"eventstreaming_2786"  [label = "eventstreaming\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventstreaming_2786" [label=1; weight=1; penwidth=0.4; color = 5];
+	"modelling_26747"  [label = "modelling\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "modelling_26747" [label=1; weight=1; penwidth=0.4; color = 5];
+	"store_48178"  [label = "store\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "store_48178" [label=1; weight=1; penwidth=0.4; color = 5];
+	"eventstore_48184" -> "eventstreaming_2786" [label=63; weight=63; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "core_2794" [label=62; weight=62; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "core_2794" [label=61; weight=61; penwidth=0.3; color = 3]
+	"unitofwork_2803" -> "core_2794" [label=50; weight=50; penwidth=0.3; color = 3]
+	"core_2794" -> "common_37105" [label=48; weight=48; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "eventhandling_2762" [label=29; weight=29; penwidth=0.3; color = 3]
+	"eventstreaming_2786" -> "core_2794" [label=25; weight=25; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "unitofwork_2803" [label=24; weight=24; penwidth=0.3; color = 3]
+	"configuration_48191" -> "common_37105" [label=23; weight=23; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "api_48180" [label=23; weight=23; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "common_37105" [label=21; weight=21; penwidth=0.3; color = 3]
+	"store_48178" -> "api_48180" [label=18; weight=18; penwidth=0.3; color = 3]
+	"modelling_26747" -> "repository_26755" [label=16; weight=16; penwidth=0.3; color = 3]
+	"configuration_48191" -> "eventstore_48184" [label=15; weight=15; penwidth=0.3; color = 3]
+	"core_2794" -> "conversion_43118" [label=14; weight=14; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "unitofwork_2803" [label=14; weight=14; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "common_37105" [label=12; weight=12; penwidth=0.3; color = 3]
+	"unitofwork_2803" -> "common_37105" [label=12; weight=12; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "annotation_37107" [label=11; weight=11; penwidth=0.3; color = 3]
+	"configuration_48191" -> "core_2794" [label=9; weight=9; penwidth=0.3; color = 3]
+	"core_2794" -> "annotation_37107" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_48191" -> "eventsourcing_48173" [label=8; weight=8; penwidth=0.3; color = 3]
+	"modelling_26747" -> "core_2794" [label=8; weight=8; penwidth=0.3; color = 3]
+	"modelling_26747" -> "common_37105" [label=8; weight=8; penwidth=0.3; color = 3]
+	"api_48180" -> "core_2794" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_48191" -> "modelling_26747" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_48191" -> "annotation_37107" [label=6; weight=6; penwidth=0.3; color = 3]
+	"conversion_43118" -> "common_37105" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "infra_37115" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "annotation_37107" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "unitofwork_2803" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "repository_26755" [label=6; weight=6; penwidth=0.3; color = 3]
+	"repository_26755" -> "unitofwork_2803" [label=6; weight=6; penwidth=0.3; color = 3]
+	"annotation_37107" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
+	"core_2794" -> "unitofwork_2803" [label=5; weight=5; penwidth=0.3; color = 3]
+	"modelling_26747" -> "infra_37115" [label=5; weight=5; penwidth=0.3; color = 3]
+	"repository_26755" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
+	"configuration_48191" -> "api_48180" [label=4; weight=4; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "conversion_43118" [label=4; weight=4; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "core_2794" [label=3; weight=3; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "infra_37115" [label=3; weight=3; penwidth=0.3; color = 3]
+	"infra_37115" -> "common_37105" [label=3; weight=3; penwidth=0.3; color = 3]
+	"modelling_26747" -> "unitofwork_2803" [label=3; weight=3; penwidth=0.3; color = 3]
+	"repository_26755" -> "core_2794" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_48191" -> "eventhandling_2762" [label=2; weight=2; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "eventstore_48184" [label=2; weight=2; penwidth=0.3; color = 3]
+	"eventstreaming_2786" -> "common_37105" [label=2; weight=2; penwidth=0.3; color = 3]
+	"repository_26755" -> "infra_37115" [label=2; weight=2; penwidth=0.3; color = 3]
+	"store_48178" -> "core_2794" [label=2; weight=2; penwidth=0.3; color = 3]
+	"unitofwork_2803" -> "annotation_37107" [label=2; weight=2; penwidth=0.3; color = 3]
+	"api_48180" -> "eventstore_48184" [label=1; weight=1; penwidth=0.3; color = 3]
+	"api_48180" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"api_48180" -> "eventhandling_2762" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_48191" -> "store_48178" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_48191" -> "infra_37115" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_48191" -> "repository_26755" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_43118" -> "infra_37115" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_43118" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "infra_37115" [label=1; weight=1; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "eventhandling_2762" [label=1; weight=1; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "store_48178" [label=1; weight=1; penwidth=0.3; color = 3]
+	"eventstreaming_2786" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"eventstreaming_2786" -> "unitofwork_2803" [label=1; weight=1; penwidth=0.3; color = 3]
+	"modelling_26747" -> "conversion_43118" [label=1; weight=1; penwidth=0.3; color = 3]
+	"modelling_26747" -> "eventhandling_2762" [label=1; weight=1; penwidth=0.3; color = 3]
+	"store_48178" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"store_48178" -> "unitofwork_2803" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tracing_48182" -> "unitofwork_2803" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tracing_48182" -> "infra_37115" [label=1; weight=1; penwidth=0.3; color = 3]
+	"tracing_48182" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_48191" -> "unitofwork_2803" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_48191" -> "conversion_43118" [label=0; weight=0; penwidth=0.3; color = 3]
+	"core_2794" -> "eventhandling_2762" [label=0; weight=0; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "modelling_26747" [label=0; weight=0; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "eventstreaming_2786" [label=0; weight=0; penwidth=0.3; color = 3]
+	"eventstreaming_2786" -> "eventhandling_2762" [label=0; weight=0; penwidth=0.3; color = 3]
+	"store_48178" -> "infra_37115" [label=0; weight=0; penwidth=0.3; color = 3]
+	"tracing_48182" -> "repository_26755" [label=0; weight=0; penwidth=0.3; color = 3]
 }

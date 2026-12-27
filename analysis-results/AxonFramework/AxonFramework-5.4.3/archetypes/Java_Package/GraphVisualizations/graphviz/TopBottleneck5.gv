@@ -14,188 +14,188 @@ strict digraph TopBottleneck5 {
 
 	graph   [label="Top Rank #5 Java Package Bottleneck\norg.axonframework.messaging.core.unitofwork\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Betweenness centrality\nthick outline: > 90% percentile of Betweenness centrality\n\n"];
 	central [label="🔒 bottleneck #5\nunitofwork"];
-	"pooled_1019"  [label = "pooled\n(122.0)"; penwidth = 2; ]; "pooled_1019" -> central [label=56; weight=56; penwidth=1.2];
-	"eventstore_43616"  [label = "eventstore\n(268.07)"; penwidth = 5; ]; "eventstore_43616" -> central [label=24; weight=24; penwidth=0.7];
-	"timeout_1049"  [label = "timeout\n(0.0)"; penwidth = 2; ]; "timeout_1049" -> central [label=18; weight=18; penwidth=0.7];
-	"annotation_1039"  [label = "annotation\n(19.83)"; penwidth = 2; ]; "annotation_1039" -> central [label=15; weight=15; penwidth=0.6];
-	"event_25037"  [label = "event\n(32.0)"; penwidth = 2; ]; "event_25037" -> central [label=15; weight=15; penwidth=0.6];
-	"eventhandling_1003"  [label = "eventhandling\n(92.33)"; penwidth = 2; ]; "eventhandling_1003" -> central [label=14; weight=14; penwidth=0.6];
-	"interception_993"  [label = "interception\n(0.0)"; penwidth = 2; ]; "interception_993" -> central [label=12; weight=12; penwidth=0.6];
-	"tracing_1052"  [label = "tracing\n(14.78)"; penwidth = 2; ]; "tracing_1052" -> central [label=12; weight=12; penwidth=0.6];
-	"fixture_40877"  [label = "fixture\n(45.0)"; penwidth = 2; ]; "fixture_40877" -> central [label=11; weight=11; penwidth=0.6];
-	"queryhandling_1028"  [label = "queryhandling\n(275.83)"; penwidth = 5; ]; "queryhandling_1028" -> central [label=11; weight=11; penwidth=0.6];
-	"threadlocal_49813"  [label = "threadlocal\n(1.0)"; penwidth = 2; ]; "threadlocal_49813" -> central [label=10; weight=10; penwidth=0.5];
-	"annotation_1036"  [label = "annotation\n(1687.37)"; penwidth = 5; ]; "annotation_1036" -> central [label=8; weight=8; penwidth=0.5];
-	"configuration_1050"  [label = "configuration\n(142.5)"; penwidth = 2; ]; "configuration_1050" -> central [label=8; weight=8; penwidth=0.5];
-	"gateway_1032"  [label = "gateway\n(0.0)"; penwidth = 2; ]; "gateway_1032" -> central [label=7; weight=7; penwidth=0.5];
-	"micrometer_49812"  [label = "micrometer\n(33.5)"; penwidth = 2; ]; "micrometer_49812" -> central [label=7; weight=7; penwidth=0.5];
-	"configuration_1026"  [label = "configuration\n(271.0)"; penwidth = 5; ]; "configuration_1026" -> central [label=6; weight=6; penwidth=0.5];
-	"entity_51437"  [label = "entity\n(82.9)"; penwidth = 2; ]; "entity_51437" -> central [label=6; weight=6; penwidth=0.5];
-	"eventsourcing_43605"  [label = "eventsourcing\n(74.62)"; penwidth = 2; ]; "eventsourcing_43605" -> central [label=6; weight=6; penwidth=0.5];
-	"interception_1030"  [label = "interception\n(0.0)"; penwidth = 2; ]; "interception_1030" -> central [label=6; weight=6; penwidth=0.5];
-	"interception_1038"  [label = "interception\n(21.33)"; penwidth = 2; ]; "interception_1038" -> central [label=6; weight=6; penwidth=0.5];
-	"repository_51443"  [label = "repository\n(76.5)"; penwidth = 2; ]; "repository_51443" -> central [label=6; weight=6; penwidth=0.5];
-	"core_1035"  [label = "core\n(1407.45)"; penwidth = 5; ]; "core_1035" -> central [label=5; weight=5; penwidth=0.5];
-	"handler_43613"  [label = "handler\n(19.5)"; penwidth = 2; ]; "handler_43613" -> central [label=5; weight=5; penwidth=0.5];
-	"tracing_1033"  [label = "tracing\n(0.0)"; penwidth = 2; ]; "tracing_1033" -> central [label=5; weight=5; penwidth=0.5];
-	"annotation_1004"  [label = "annotation\n(354.92)"; penwidth = 5; ]; "annotation_1004" -> central [label=4; weight=4; penwidth=0.5];
-	"commandhandling_995"  [label = "commandhandling\n(48.01)"; penwidth = 2; ]; "commandhandling_995" -> central [label=4; weight=4; penwidth=0.5];
-	"interception_997"  [label = "interception\n(0.0)"; penwidth = 2; ]; "interception_997" -> central [label=4; weight=4; penwidth=0.5];
-	"reflection_43607"  [label = "reflection\n(11.95)"; penwidth = 2; ]; "reflection_43607" -> central [label=4; weight=4; penwidth=0.5];
-	"sequencing_1041"  [label = "sequencing\n(477.96)"; penwidth = 5; ]; "sequencing_1041" -> central [label=4; weight=4; penwidth=0.5];
-	"subscribing_1023"  [label = "subscribing\n(41.0)"; penwidth = 2; ]; "subscribing_1023" -> central [label=4; weight=4; penwidth=0.5];
-	"transaction_1046"  [label = "transaction\n(216.12)"; penwidth = 2; ]; "transaction_1046" -> central [label=4; weight=4; penwidth=0.5];
-	"annotation_51438"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_51438" -> central [label=3; weight=3; penwidth=0.4];
-	"gateway_999"  [label = "gateway\n(0.33)"; penwidth = 2; ]; "gateway_999" -> central [label=3; weight=3; penwidth=0.4];
-	"inmemory_1016"  [label = "inmemory\n(0.0)"; penwidth = 2; ]; "inmemory_1016" -> central [label=3; weight=3; penwidth=0.4];
-	"jdbc_1017"  [label = "jdbc\n(0.0)"; penwidth = 2; ]; "jdbc_1017" -> central [label=3; weight=3; penwidth=0.4];
-	"jpa_1048"  [label = "jpa\n(1.5)"; penwidth = 2; ]; "jpa_1048" -> central [label=3; weight=3; penwidth=0.4];
-	"jpa_1018"  [label = "jpa\n(0.0)"; penwidth = 2; ]; "jpa_1018" -> central [label=3; weight=3; penwidth=0.4];
-	"modelling_51435"  [label = "modelling\n(91.42)"; penwidth = 2; ]; "modelling_51435" -> central [label=3; weight=3; penwidth=0.4];
-	"segmenting_1021"  [label = "segmenting\n(53.5)"; penwidth = 2; ]; "segmenting_1021" -> central [label=3; weight=3; penwidth=0.4];
-	"store_1015"  [label = "store\n(1.0)"; penwidth = 2; ]; "store_1015" -> central [label=3; weight=3; penwidth=0.4];
-	"core_1035"  [label = "core\n(1407.45)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "core_1035" [label=50; weight=50; penwidth=1.1; color = 5];
-	"common_35705"  [label = "common\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "common_35705" [label=12; weight=12; penwidth=0.6; color = 5];
-	"configuration_35719"  [label = "configuration\n(66.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "configuration_35719" [label=3; weight=3; penwidth=0.4; color = 5];
-	"annotation_35707"  [label = "annotation\n(12.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_35707" [label=2; weight=2; penwidth=0.4; color = 5];
-	"transaction_1046"  [label = "transaction\n(216.12)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "transaction_1046" [label=1; weight=1; penwidth=0.4; color = 5];
-	"pooled_1019" -> "segmenting_1021" [label=174; weight=174; penwidth=0.3; color = 3]
-	"queryhandling_1028" -> "core_1035" [label=137; weight=137; penwidth=0.3; color = 3]
-	"event_25037" -> "eventstore_43616" [label=95; weight=95; penwidth=0.3; color = 3]
-	"annotation_1036" -> "core_1035" [label=90; weight=90; penwidth=0.3; color = 3]
-	"entity_51437" -> "core_1035" [label=73; weight=73; penwidth=0.3; color = 3]
-	"commandhandling_995" -> "core_1035" [label=72; weight=72; penwidth=0.3; color = 3]
-	"event_25037" -> "core_1035" [label=72; weight=72; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "core_1035" [label=62; weight=62; penwidth=0.3; color = 3]
-	"interception_1038" -> "core_1035" [label=62; weight=62; penwidth=0.3; color = 3]
-	"configuration_1050" -> "configuration_35719" [label=61; weight=61; penwidth=0.3; color = 3]
-	"eventstore_43616" -> "core_1035" [label=61; weight=61; penwidth=0.3; color = 3]
-	"pooled_1019" -> "common_35705" [label=61; weight=61; penwidth=0.3; color = 3]
-	"annotation_1004" -> "annotation_1036" [label=56; weight=56; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "store_1015" [label=55; weight=55; penwidth=0.3; color = 3]
-	"core_1035" -> "common_35705" [label=48; weight=48; penwidth=0.3; color = 3]
-	"pooled_1019" -> "core_1035" [label=47; weight=47; penwidth=0.3; color = 3]
-	"configuration_35719" -> "common_35705" [label=43; weight=43; penwidth=0.3; color = 3]
-	"queryhandling_1028" -> "common_35705" [label=40; weight=40; penwidth=0.3; color = 3]
-	"jpa_1018" -> "store_1015" [label=39; weight=39; penwidth=0.3; color = 3]
-	"entity_51437" -> "commandhandling_995" [label=36; weight=36; penwidth=0.3; color = 3]
-	"fixture_40877" -> "core_1035" [label=36; weight=36; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "segmenting_1021" [label=36; weight=36; penwidth=0.3; color = 3]
-	"annotation_51438" -> "common_35705" [label=35; weight=35; penwidth=0.3; color = 3]
-	"reflection_43607" -> "common_35705" [label=34; weight=34; penwidth=0.3; color = 3]
-	"annotation_51438" -> "core_1035" [label=32; weight=32; penwidth=0.3; color = 3]
-	"interception_1030" -> "core_1035" [label=32; weight=32; penwidth=0.3; color = 3]
-	"jpa_1018" -> "segmenting_1021" [label=31; weight=31; penwidth=0.3; color = 3]
-	"pooled_1019" -> "configuration_1026" [label=30; weight=30; penwidth=0.3; color = 3]
-	"subscribing_1023" -> "configuration_1026" [label=30; weight=30; penwidth=0.3; color = 3]
-	"configuration_1026" -> "configuration_35719" [label=29; weight=29; penwidth=0.3; color = 3]
-	"eventstore_43616" -> "eventhandling_1003" [label=29; weight=29; penwidth=0.3; color = 3]
-	"interception_1038" -> "common_35705" [label=29; weight=29; penwidth=0.3; color = 3]
-	"interception_1038" -> "configuration_35719" [label=29; weight=29; penwidth=0.3; color = 3]
-	"interception_1030" -> "queryhandling_1028" [label=26; weight=26; penwidth=0.3; color = 3]
-	"configuration_1050" -> "interception_1038" [label=25; weight=25; penwidth=0.3; color = 3]
-	"fixture_40877" -> "commandhandling_995" [label=25; weight=25; penwidth=0.3; color = 3]
-	"fixture_40877" -> "eventhandling_1003" [label=25; weight=25; penwidth=0.3; color = 3]
-	"pooled_1019" -> "configuration_35719" [label=25; weight=25; penwidth=0.3; color = 3]
-	"event_25037" -> "eventhandling_1003" [label=24; weight=24; penwidth=0.3; color = 3]
-	"annotation_1039" -> "core_1035" [label=23; weight=23; penwidth=0.3; color = 3]
-	"gateway_999" -> "core_1035" [label=23; weight=23; penwidth=0.3; color = 3]
-	"jpa_1018" -> "common_35705" [label=23; weight=23; penwidth=0.3; color = 3]
-	"gateway_1032" -> "core_1035" [label=22; weight=22; penwidth=0.3; color = 3]
-	"gateway_1032" -> "queryhandling_1028" [label=22; weight=22; penwidth=0.3; color = 3]
-	"interception_997" -> "core_1035" [label=22; weight=22; penwidth=0.3; color = 3]
-	"tracing_1052" -> "core_1035" [label=22; weight=22; penwidth=0.3; color = 3]
-	"eventstore_43616" -> "common_35705" [label=21; weight=21; penwidth=0.3; color = 3]
-	"annotation_1039" -> "annotation_1036" [label=20; weight=20; penwidth=0.3; color = 3]
-	"annotation_1036" -> "common_35705" [label=20; weight=20; penwidth=0.3; color = 3]
-	"annotation_1004" -> "eventhandling_1003" [label=20; weight=20; penwidth=0.3; color = 3]
-	"annotation_51438" -> "annotation_1036" [label=19; weight=19; penwidth=0.3; color = 3]
-	"subscribing_1023" -> "configuration_35719" [label=19; weight=19; penwidth=0.3; color = 3]
-	"pooled_1019" -> "eventhandling_1003" [label=18; weight=18; penwidth=0.3; color = 3]
-	"tracing_1033" -> "core_1035" [label=18; weight=18; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "common_35705" [label=17; weight=17; penwidth=0.3; color = 3]
-	"annotation_1036" -> "annotation_35707" [label=16; weight=16; penwidth=0.3; color = 3]
-	"annotation_1004" -> "core_1035" [label=16; weight=16; penwidth=0.3; color = 3]
-	"gateway_999" -> "commandhandling_995" [label=16; weight=16; penwidth=0.3; color = 3]
-	"handler_43613" -> "eventstore_43616" [label=16; weight=16; penwidth=0.3; color = 3]
-	"interception_997" -> "commandhandling_995" [label=16; weight=16; penwidth=0.3; color = 3]
-	"modelling_51435" -> "repository_51443" [label=16; weight=16; penwidth=0.3; color = 3]
-	"reflection_43607" -> "core_1035" [label=16; weight=16; penwidth=0.3; color = 3]
-	"segmenting_1021" -> "core_1035" [label=16; weight=16; penwidth=0.3; color = 3]
-	"commandhandling_995" -> "common_35705" [label=15; weight=15; penwidth=0.3; color = 3]
-	"tracing_1033" -> "queryhandling_1028" [label=15; weight=15; penwidth=0.3; color = 3]
-	"configuration_35719" -> "annotation_35707" [label=14; weight=14; penwidth=0.3; color = 3]
-	"inmemory_1016" -> "segmenting_1021" [label=14; weight=14; penwidth=0.3; color = 3]
-	"inmemory_1016" -> "store_1015" [label=14; weight=14; penwidth=0.3; color = 3]
-	"annotation_1039" -> "common_35705" [label=13; weight=13; penwidth=0.3; color = 3]
-	"annotation_51438" -> "commandhandling_995" [label=13; weight=13; penwidth=0.3; color = 3]
-	"fixture_40877" -> "configuration_35719" [label=13; weight=13; penwidth=0.3; color = 3]
-	"configuration_1026" -> "eventhandling_1003" [label=12; weight=12; penwidth=0.3; color = 3]
-	"event_25037" -> "configuration_35719" [label=12; weight=12; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "common_35705" [label=12; weight=12; penwidth=0.3; color = 3]
-	"pooled_1019" -> "store_1015" [label=12; weight=12; penwidth=0.3; color = 3]
-	"segmenting_1021" -> "eventhandling_1003" [label=12; weight=12; penwidth=0.3; color = 3]
-	"eventstore_43616" -> "annotation_35707" [label=11; weight=11; penwidth=0.3; color = 3]
-	"annotation_51438" -> "entity_51437" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_1050" -> "queryhandling_1028" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_1050" -> "interception_993" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_1050" -> "commandhandling_995" [label=10; weight=10; penwidth=0.3; color = 3]
-	"event_25037" -> "annotation_35707" [label=10; weight=10; penwidth=0.3; color = 3]
-	"reflection_43607" -> "annotation_1036" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_1050" -> "core_1035" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_1026" -> "subscribing_1023" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_1026" -> "common_35705" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_1026" -> "pooled_1019" [label=9; weight=9; penwidth=0.3; color = 3]
-	"core_1035" -> "annotation_35707" [label=9; weight=9; penwidth=0.3; color = 3]
-	"interception_993" -> "core_1035" [label=9; weight=9; penwidth=0.3; color = 3]
-	"store_1015" -> "common_35705" [label=9; weight=9; penwidth=0.3; color = 3]
-	"subscribing_1023" -> "core_1035" [label=9; weight=9; penwidth=0.3; color = 3]
-	"tracing_1033" -> "tracing_1052" [label=9; weight=9; penwidth=0.3; color = 3]
-	"annotation_51438" -> "annotation_35707" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_1026" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
-	"handler_43613" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
-	"interception_1038" -> "queryhandling_1028" [label=8; weight=8; penwidth=0.3; color = 3]
-	"modelling_51435" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
-	"modelling_51435" -> "common_35705" [label=8; weight=8; penwidth=0.3; color = 3]
-	"pooled_1019" -> "annotation_35707" [label=8; weight=8; penwidth=0.3; color = 3]
-	"sequencing_1041" -> "core_1035" [label=8; weight=8; penwidth=0.3; color = 3]
-	"subscribing_1023" -> "common_35705" [label=8; weight=8; penwidth=0.3; color = 3]
-	"timeout_1049" -> "configuration_35719" [label=8; weight=8; penwidth=0.3; color = 3]
-	"configuration_1050" -> "configuration_1026" [label=7; weight=7; penwidth=0.3; color = 3]
-	"entity_51437" -> "modelling_51435" [label=7; weight=7; penwidth=0.3; color = 3]
-	"event_25037" -> "common_35705" [label=7; weight=7; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "sequencing_1041" [label=7; weight=7; penwidth=0.3; color = 3]
-	"handler_43613" -> "repository_51443" [label=7; weight=7; penwidth=0.3; color = 3]
-	"handler_43613" -> "eventsourcing_43605" [label=7; weight=7; penwidth=0.3; color = 3]
-	"micrometer_49812" -> "tracing_1052" [label=7; weight=7; penwidth=0.3; color = 3]
-	"micrometer_49812" -> "core_1035" [label=7; weight=7; penwidth=0.3; color = 3]
-	"store_1015" -> "segmenting_1021" [label=7; weight=7; penwidth=0.3; color = 3]
-	"subscribing_1023" -> "eventhandling_1003" [label=7; weight=7; penwidth=0.3; color = 3]
-	"timeout_1049" -> "configuration_1026" [label=7; weight=7; penwidth=0.3; color = 3]
-	"annotation_51438" -> "annotation_1039" [label=6; weight=6; penwidth=0.3; color = 3]
-	"eventhandling_1003" -> "annotation_35707" [label=6; weight=6; penwidth=0.3; color = 3]
-	"eventsourcing_43605" -> "repository_51443" [label=6; weight=6; penwidth=0.3; color = 3]
-	"fixture_40877" -> "annotation_35707" [label=6; weight=6; penwidth=0.3; color = 3]
-	"segmenting_1021" -> "annotation_35707" [label=6; weight=6; penwidth=0.3; color = 3]
-	"timeout_1049" -> "annotation_1036" [label=6; weight=6; penwidth=0.3; color = 3]
-	"annotation_35707" -> "common_35705" [label=5; weight=5; penwidth=0.3; color = 3]
-	"configuration_1050" -> "gateway_999" [label=5; weight=5; penwidth=0.3; color = 3]
-	"event_25037" -> "subscribing_1023" [label=5; weight=5; penwidth=0.3; color = 3]
-	"eventsourcing_43605" -> "handler_43613" [label=5; weight=5; penwidth=0.3; color = 3]
-	"inmemory_1016" -> "common_35705" [label=5; weight=5; penwidth=0.3; color = 3]
-	"interception_1038" -> "eventhandling_1003" [label=5; weight=5; penwidth=0.3; color = 3]
-	"interception_1038" -> "annotation_35707" [label=5; weight=5; penwidth=0.3; color = 3]
-	"interception_1038" -> "commandhandling_995" [label=5; weight=5; penwidth=0.3; color = 3]
-	"reflection_43607" -> "annotation_35707" [label=5; weight=5; penwidth=0.3; color = 3]
-	"repository_51443" -> "common_35705" [label=5; weight=5; penwidth=0.3; color = 3]
-	"timeout_1049" -> "common_35705" [label=5; weight=5; penwidth=0.3; color = 3]
-	"annotation_1036" -> "annotation_1039" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_1004" -> "annotation_35707" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_1004" -> "common_35705" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_1050" -> "interception_997" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_1026" -> "configuration_1050" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_1026" -> "annotation_1004" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_1026" -> "annotation_35707" [label=4; weight=4; penwidth=0.3; color = 3]
-	"entity_51437" -> "repository_51443" [label=4; weight=4; penwidth=0.3; color = 3]
-	"event_25037" -> "segmenting_1021" [label=4; weight=4; penwidth=0.3; color = 3]
+	"pooled_2778"  [label = "pooled\n(122.0)"; penwidth = 2; ]; "pooled_2778" -> central [label=56; weight=56; penwidth=1.2];
+	"eventstore_48184"  [label = "eventstore\n(267.07)"; penwidth = 5; ]; "eventstore_48184" -> central [label=24; weight=24; penwidth=0.7];
+	"timeout_2808"  [label = "timeout\n(0.0)"; penwidth = 2; ]; "timeout_2808" -> central [label=18; weight=18; penwidth=0.7];
+	"annotation_2798"  [label = "annotation\n(19.83)"; penwidth = 2; ]; "annotation_2798" -> central [label=15; weight=15; penwidth=0.6];
+	"event_31539"  [label = "event\n(32.0)"; penwidth = 2; ]; "event_31539" -> central [label=15; weight=15; penwidth=0.6];
+	"eventhandling_2762"  [label = "eventhandling\n(92.83)"; penwidth = 2; ]; "eventhandling_2762" -> central [label=14; weight=14; penwidth=0.6];
+	"interception_2752"  [label = "interception\n(0.0)"; penwidth = 2; ]; "interception_2752" -> central [label=12; weight=12; penwidth=0.6];
+	"tracing_2811"  [label = "tracing\n(14.78)"; penwidth = 2; ]; "tracing_2811" -> central [label=12; weight=12; penwidth=0.6];
+	"fixture_20"  [label = "fixture\n(45.0)"; penwidth = 2; ]; "fixture_20" -> central [label=11; weight=11; penwidth=0.6];
+	"queryhandling_2787"  [label = "queryhandling\n(273.17)"; penwidth = 5; ]; "queryhandling_2787" -> central [label=11; weight=11; penwidth=0.6];
+	"threadlocal_45027"  [label = "threadlocal\n(1.0)"; penwidth = 2; ]; "threadlocal_45027" -> central [label=10; weight=10; penwidth=0.5];
+	"annotation_2795"  [label = "annotation\n(1687.53)"; penwidth = 5; ]; "annotation_2795" -> central [label=8; weight=8; penwidth=0.5];
+	"configuration_2809"  [label = "configuration\n(142.5)"; penwidth = 2; ]; "configuration_2809" -> central [label=8; weight=8; penwidth=0.5];
+	"gateway_2791"  [label = "gateway\n(0.0)"; penwidth = 2; ]; "gateway_2791" -> central [label=7; weight=7; penwidth=0.5];
+	"micrometer_45026"  [label = "micrometer\n(33.5)"; penwidth = 2; ]; "micrometer_45026" -> central [label=7; weight=7; penwidth=0.5];
+	"configuration_2785"  [label = "configuration\n(271.0)"; penwidth = 5; ]; "configuration_2785" -> central [label=6; weight=6; penwidth=0.5];
+	"entity_26749"  [label = "entity\n(82.4)"; penwidth = 2; ]; "entity_26749" -> central [label=6; weight=6; penwidth=0.5];
+	"eventsourcing_48173"  [label = "eventsourcing\n(76.57)"; penwidth = 2; ]; "eventsourcing_48173" -> central [label=6; weight=6; penwidth=0.5];
+	"interception_2789"  [label = "interception\n(0.0)"; penwidth = 2; ]; "interception_2789" -> central [label=6; weight=6; penwidth=0.5];
+	"interception_2797"  [label = "interception\n(21.33)"; penwidth = 2; ]; "interception_2797" -> central [label=6; weight=6; penwidth=0.5];
+	"repository_26755"  [label = "repository\n(76.0)"; penwidth = 2; ]; "repository_26755" -> central [label=6; weight=6; penwidth=0.5];
+	"core_2794"  [label = "core\n(1407.62)"; penwidth = 5; ]; "core_2794" -> central [label=5; weight=5; penwidth=0.5];
+	"handler_48181"  [label = "handler\n(19.5)"; penwidth = 2; ]; "handler_48181" -> central [label=5; weight=5; penwidth=0.5];
+	"tracing_2792"  [label = "tracing\n(0.0)"; penwidth = 2; ]; "tracing_2792" -> central [label=5; weight=5; penwidth=0.5];
+	"annotation_2763"  [label = "annotation\n(354.8)"; penwidth = 5; ]; "annotation_2763" -> central [label=4; weight=4; penwidth=0.5];
+	"commandhandling_2754"  [label = "commandhandling\n(48.07)"; penwidth = 2; ]; "commandhandling_2754" -> central [label=4; weight=4; penwidth=0.5];
+	"interception_2756"  [label = "interception\n(0.0)"; penwidth = 2; ]; "interception_2756" -> central [label=4; weight=4; penwidth=0.5];
+	"reflection_48175"  [label = "reflection\n(28.32)"; penwidth = 2; ]; "reflection_48175" -> central [label=4; weight=4; penwidth=0.5];
+	"sequencing_2800"  [label = "sequencing\n(482.51)"; penwidth = 5; ]; "sequencing_2800" -> central [label=4; weight=4; penwidth=0.5];
+	"subscribing_2782"  [label = "subscribing\n(41.0)"; penwidth = 2; ]; "subscribing_2782" -> central [label=4; weight=4; penwidth=0.5];
+	"transaction_2805"  [label = "transaction\n(216.12)"; penwidth = 2; ]; "transaction_2805" -> central [label=4; weight=4; penwidth=0.5];
+	"annotation_26750"  [label = "annotation\n(0.0)"; penwidth = 2; ]; "annotation_26750" -> central [label=3; weight=3; penwidth=0.4];
+	"gateway_2758"  [label = "gateway\n(0.33)"; penwidth = 2; ]; "gateway_2758" -> central [label=3; weight=3; penwidth=0.4];
+	"inmemory_2775"  [label = "inmemory\n(0.0)"; penwidth = 2; ]; "inmemory_2775" -> central [label=3; weight=3; penwidth=0.4];
+	"jdbc_2776"  [label = "jdbc\n(0.0)"; penwidth = 2; ]; "jdbc_2776" -> central [label=3; weight=3; penwidth=0.4];
+	"jpa_2777"  [label = "jpa\n(0.0)"; penwidth = 2; ]; "jpa_2777" -> central [label=3; weight=3; penwidth=0.4];
+	"jpa_2807"  [label = "jpa\n(1.5)"; penwidth = 2; ]; "jpa_2807" -> central [label=3; weight=3; penwidth=0.4];
+	"modelling_26747"  [label = "modelling\n(92.62)"; penwidth = 2; ]; "modelling_26747" -> central [label=3; weight=3; penwidth=0.4];
+	"segmenting_2780"  [label = "segmenting\n(53.5)"; penwidth = 2; ]; "segmenting_2780" -> central [label=3; weight=3; penwidth=0.4];
+	"store_2774"  [label = "store\n(1.0)"; penwidth = 2; ]; "store_2774" -> central [label=3; weight=3; penwidth=0.4];
+	"core_2794"  [label = "core\n(1407.62)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "core_2794" [label=50; weight=50; penwidth=1.1; color = 5];
+	"common_37105"  [label = "common\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "common_37105" [label=12; weight=12; penwidth=0.6; color = 5];
+	"configuration_37119"  [label = "configuration\n(66.67)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "configuration_37119" [label=3; weight=3; penwidth=0.4; color = 5];
+	"annotation_37107"  [label = "annotation\n(12.5)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_37107" [label=2; weight=2; penwidth=0.4; color = 5];
+	"transaction_2805"  [label = "transaction\n(216.12)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "transaction_2805" [label=1; weight=1; penwidth=0.4; color = 5];
+	"pooled_2778" -> "segmenting_2780" [label=174; weight=174; penwidth=0.3; color = 3]
+	"queryhandling_2787" -> "core_2794" [label=137; weight=137; penwidth=0.3; color = 3]
+	"event_31539" -> "eventstore_48184" [label=95; weight=95; penwidth=0.3; color = 3]
+	"annotation_2795" -> "core_2794" [label=90; weight=90; penwidth=0.3; color = 3]
+	"entity_26749" -> "core_2794" [label=73; weight=73; penwidth=0.3; color = 3]
+	"commandhandling_2754" -> "core_2794" [label=72; weight=72; penwidth=0.3; color = 3]
+	"event_31539" -> "core_2794" [label=72; weight=72; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "core_2794" [label=62; weight=62; penwidth=0.3; color = 3]
+	"interception_2797" -> "core_2794" [label=62; weight=62; penwidth=0.3; color = 3]
+	"configuration_2809" -> "configuration_37119" [label=61; weight=61; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "core_2794" [label=61; weight=61; penwidth=0.3; color = 3]
+	"pooled_2778" -> "common_37105" [label=61; weight=61; penwidth=0.3; color = 3]
+	"annotation_2763" -> "annotation_2795" [label=56; weight=56; penwidth=0.3; color = 3]
+	"jdbc_2776" -> "store_2774" [label=55; weight=55; penwidth=0.3; color = 3]
+	"core_2794" -> "common_37105" [label=48; weight=48; penwidth=0.3; color = 3]
+	"pooled_2778" -> "core_2794" [label=47; weight=47; penwidth=0.3; color = 3]
+	"configuration_37119" -> "common_37105" [label=43; weight=43; penwidth=0.3; color = 3]
+	"queryhandling_2787" -> "common_37105" [label=40; weight=40; penwidth=0.3; color = 3]
+	"jpa_2777" -> "store_2774" [label=39; weight=39; penwidth=0.3; color = 3]
+	"entity_26749" -> "commandhandling_2754" [label=36; weight=36; penwidth=0.3; color = 3]
+	"fixture_20" -> "core_2794" [label=36; weight=36; penwidth=0.3; color = 3]
+	"jdbc_2776" -> "segmenting_2780" [label=36; weight=36; penwidth=0.3; color = 3]
+	"annotation_26750" -> "common_37105" [label=35; weight=35; penwidth=0.3; color = 3]
+	"reflection_48175" -> "common_37105" [label=34; weight=34; penwidth=0.3; color = 3]
+	"annotation_26750" -> "core_2794" [label=32; weight=32; penwidth=0.3; color = 3]
+	"interception_2789" -> "core_2794" [label=32; weight=32; penwidth=0.3; color = 3]
+	"jpa_2777" -> "segmenting_2780" [label=31; weight=31; penwidth=0.3; color = 3]
+	"pooled_2778" -> "configuration_2785" [label=30; weight=30; penwidth=0.3; color = 3]
+	"subscribing_2782" -> "configuration_2785" [label=30; weight=30; penwidth=0.3; color = 3]
+	"configuration_2785" -> "configuration_37119" [label=29; weight=29; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "eventhandling_2762" [label=29; weight=29; penwidth=0.3; color = 3]
+	"interception_2797" -> "configuration_37119" [label=29; weight=29; penwidth=0.3; color = 3]
+	"interception_2797" -> "common_37105" [label=29; weight=29; penwidth=0.3; color = 3]
+	"interception_2789" -> "queryhandling_2787" [label=26; weight=26; penwidth=0.3; color = 3]
+	"configuration_2809" -> "interception_2797" [label=25; weight=25; penwidth=0.3; color = 3]
+	"fixture_20" -> "eventhandling_2762" [label=25; weight=25; penwidth=0.3; color = 3]
+	"fixture_20" -> "commandhandling_2754" [label=25; weight=25; penwidth=0.3; color = 3]
+	"pooled_2778" -> "configuration_37119" [label=25; weight=25; penwidth=0.3; color = 3]
+	"event_31539" -> "eventhandling_2762" [label=24; weight=24; penwidth=0.3; color = 3]
+	"annotation_2798" -> "core_2794" [label=23; weight=23; penwidth=0.3; color = 3]
+	"gateway_2758" -> "core_2794" [label=23; weight=23; penwidth=0.3; color = 3]
+	"jpa_2777" -> "common_37105" [label=23; weight=23; penwidth=0.3; color = 3]
+	"gateway_2791" -> "core_2794" [label=22; weight=22; penwidth=0.3; color = 3]
+	"gateway_2791" -> "queryhandling_2787" [label=22; weight=22; penwidth=0.3; color = 3]
+	"interception_2756" -> "core_2794" [label=22; weight=22; penwidth=0.3; color = 3]
+	"tracing_2811" -> "core_2794" [label=22; weight=22; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "common_37105" [label=21; weight=21; penwidth=0.3; color = 3]
+	"annotation_2798" -> "annotation_2795" [label=20; weight=20; penwidth=0.3; color = 3]
+	"annotation_2795" -> "common_37105" [label=20; weight=20; penwidth=0.3; color = 3]
+	"annotation_2763" -> "eventhandling_2762" [label=20; weight=20; penwidth=0.3; color = 3]
+	"annotation_26750" -> "annotation_2795" [label=19; weight=19; penwidth=0.3; color = 3]
+	"subscribing_2782" -> "configuration_37119" [label=19; weight=19; penwidth=0.3; color = 3]
+	"pooled_2778" -> "eventhandling_2762" [label=18; weight=18; penwidth=0.3; color = 3]
+	"tracing_2792" -> "core_2794" [label=18; weight=18; penwidth=0.3; color = 3]
+	"jdbc_2776" -> "common_37105" [label=17; weight=17; penwidth=0.3; color = 3]
+	"annotation_2795" -> "annotation_37107" [label=16; weight=16; penwidth=0.3; color = 3]
+	"annotation_2763" -> "core_2794" [label=16; weight=16; penwidth=0.3; color = 3]
+	"gateway_2758" -> "commandhandling_2754" [label=16; weight=16; penwidth=0.3; color = 3]
+	"handler_48181" -> "eventstore_48184" [label=16; weight=16; penwidth=0.3; color = 3]
+	"interception_2756" -> "commandhandling_2754" [label=16; weight=16; penwidth=0.3; color = 3]
+	"modelling_26747" -> "repository_26755" [label=16; weight=16; penwidth=0.3; color = 3]
+	"reflection_48175" -> "core_2794" [label=16; weight=16; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "core_2794" [label=16; weight=16; penwidth=0.3; color = 3]
+	"commandhandling_2754" -> "common_37105" [label=15; weight=15; penwidth=0.3; color = 3]
+	"tracing_2792" -> "queryhandling_2787" [label=15; weight=15; penwidth=0.3; color = 3]
+	"configuration_37119" -> "annotation_37107" [label=14; weight=14; penwidth=0.3; color = 3]
+	"inmemory_2775" -> "segmenting_2780" [label=14; weight=14; penwidth=0.3; color = 3]
+	"inmemory_2775" -> "store_2774" [label=14; weight=14; penwidth=0.3; color = 3]
+	"annotation_2798" -> "common_37105" [label=13; weight=13; penwidth=0.3; color = 3]
+	"annotation_26750" -> "commandhandling_2754" [label=13; weight=13; penwidth=0.3; color = 3]
+	"fixture_20" -> "configuration_37119" [label=13; weight=13; penwidth=0.3; color = 3]
+	"configuration_2785" -> "eventhandling_2762" [label=12; weight=12; penwidth=0.3; color = 3]
+	"event_31539" -> "configuration_37119" [label=12; weight=12; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "common_37105" [label=12; weight=12; penwidth=0.3; color = 3]
+	"pooled_2778" -> "store_2774" [label=12; weight=12; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "eventhandling_2762" [label=12; weight=12; penwidth=0.3; color = 3]
+	"eventstore_48184" -> "annotation_37107" [label=11; weight=11; penwidth=0.3; color = 3]
+	"annotation_26750" -> "entity_26749" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_2809" -> "commandhandling_2754" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_2809" -> "interception_2752" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_2809" -> "queryhandling_2787" [label=10; weight=10; penwidth=0.3; color = 3]
+	"event_31539" -> "annotation_37107" [label=10; weight=10; penwidth=0.3; color = 3]
+	"reflection_48175" -> "annotation_2795" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_2809" -> "core_2794" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_2785" -> "subscribing_2782" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_2785" -> "common_37105" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_2785" -> "pooled_2778" [label=9; weight=9; penwidth=0.3; color = 3]
+	"core_2794" -> "annotation_37107" [label=9; weight=9; penwidth=0.3; color = 3]
+	"interception_2752" -> "core_2794" [label=9; weight=9; penwidth=0.3; color = 3]
+	"store_2774" -> "common_37105" [label=9; weight=9; penwidth=0.3; color = 3]
+	"subscribing_2782" -> "core_2794" [label=9; weight=9; penwidth=0.3; color = 3]
+	"tracing_2792" -> "tracing_2811" [label=9; weight=9; penwidth=0.3; color = 3]
+	"annotation_26750" -> "annotation_37107" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_2785" -> "core_2794" [label=8; weight=8; penwidth=0.3; color = 3]
+	"handler_48181" -> "core_2794" [label=8; weight=8; penwidth=0.3; color = 3]
+	"interception_2797" -> "queryhandling_2787" [label=8; weight=8; penwidth=0.3; color = 3]
+	"modelling_26747" -> "core_2794" [label=8; weight=8; penwidth=0.3; color = 3]
+	"modelling_26747" -> "common_37105" [label=8; weight=8; penwidth=0.3; color = 3]
+	"pooled_2778" -> "annotation_37107" [label=8; weight=8; penwidth=0.3; color = 3]
+	"sequencing_2800" -> "core_2794" [label=8; weight=8; penwidth=0.3; color = 3]
+	"subscribing_2782" -> "common_37105" [label=8; weight=8; penwidth=0.3; color = 3]
+	"timeout_2808" -> "configuration_37119" [label=8; weight=8; penwidth=0.3; color = 3]
+	"configuration_2809" -> "configuration_2785" [label=7; weight=7; penwidth=0.3; color = 3]
+	"entity_26749" -> "modelling_26747" [label=7; weight=7; penwidth=0.3; color = 3]
+	"event_31539" -> "common_37105" [label=7; weight=7; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "sequencing_2800" [label=7; weight=7; penwidth=0.3; color = 3]
+	"handler_48181" -> "repository_26755" [label=7; weight=7; penwidth=0.3; color = 3]
+	"handler_48181" -> "eventsourcing_48173" [label=7; weight=7; penwidth=0.3; color = 3]
+	"micrometer_45026" -> "tracing_2811" [label=7; weight=7; penwidth=0.3; color = 3]
+	"micrometer_45026" -> "core_2794" [label=7; weight=7; penwidth=0.3; color = 3]
+	"store_2774" -> "segmenting_2780" [label=7; weight=7; penwidth=0.3; color = 3]
+	"subscribing_2782" -> "eventhandling_2762" [label=7; weight=7; penwidth=0.3; color = 3]
+	"timeout_2808" -> "configuration_2785" [label=7; weight=7; penwidth=0.3; color = 3]
+	"annotation_26750" -> "annotation_2798" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "annotation_37107" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "repository_26755" [label=6; weight=6; penwidth=0.3; color = 3]
+	"fixture_20" -> "annotation_37107" [label=6; weight=6; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "annotation_37107" [label=6; weight=6; penwidth=0.3; color = 3]
+	"timeout_2808" -> "annotation_2795" [label=6; weight=6; penwidth=0.3; color = 3]
+	"annotation_37107" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
+	"configuration_2809" -> "gateway_2758" [label=5; weight=5; penwidth=0.3; color = 3]
+	"event_31539" -> "subscribing_2782" [label=5; weight=5; penwidth=0.3; color = 3]
+	"eventsourcing_48173" -> "handler_48181" [label=5; weight=5; penwidth=0.3; color = 3]
+	"inmemory_2775" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
+	"interception_2797" -> "eventhandling_2762" [label=5; weight=5; penwidth=0.3; color = 3]
+	"interception_2797" -> "annotation_37107" [label=5; weight=5; penwidth=0.3; color = 3]
+	"interception_2797" -> "commandhandling_2754" [label=5; weight=5; penwidth=0.3; color = 3]
+	"reflection_48175" -> "annotation_37107" [label=5; weight=5; penwidth=0.3; color = 3]
+	"repository_26755" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
+	"timeout_2808" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
+	"annotation_2795" -> "annotation_2798" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_2763" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_2763" -> "common_37105" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_2809" -> "interception_2756" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_2785" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_2785" -> "annotation_2763" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_2785" -> "configuration_2809" [label=4; weight=4; penwidth=0.3; color = 3]
+	"entity_26749" -> "repository_26755" [label=4; weight=4; penwidth=0.3; color = 3]
+	"event_31539" -> "segmenting_2780" [label=4; weight=4; penwidth=0.3; color = 3]
 }

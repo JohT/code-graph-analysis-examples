@@ -14,133 +14,133 @@ strict digraph TopAuthority1 {
 
 	graph   [label="Top Rank #1 Java Type Authority\norg.axonframework.common.TypeReference\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #1\nTypeReference"];
-	"Component$Identifier_37554"  [label = "Component$\nIdentifier\n(6.38%)"; penwidth = 2; ]; "Component$Identifier_37554" -> central [label=11; weight=11; penwidth=0.5];
-	"Configuration_38286"  [shape = "circle"; height=2; label = "Configuration\n(21.63%)"; penwidth = 2; ]; "Configuration_38286" -> central [label=7; weight=7; penwidth=0.5];
-	"Message_1664"  [shape = "circle"; height=2; label = "Message\n(47.8%)"; penwidth = 2; ]; "Message_1664" -> central [label=7; weight=7; penwidth=0.5];
-	"DefaultDispatchInterceptorRegistry_17395"  [label = "DefaultDispatchInterceptorRegistry\n(0.37%)"; penwidth = 2; ]; "DefaultDispatchInterceptorRegistry_17395" -> central [label=5; weight=5; penwidth=0.5];
-	"DefaultMessageMonitorRegistry_2002"  [label = "DefaultMessageMonitorRegistry\n(0.37%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry_2002" -> central [label=5; weight=5; penwidth=0.5];
-	"SubscriptionQueryUpdateMessage_1679"  [label = "SubscriptionQueryUpdateMessage\n(0.76%)"; penwidth = 2; ]; "SubscriptionQueryUpdateMessage_1679" -> central [label=5; weight=5; penwidth=0.5];
-	"AggregateBasedJpaEventStorageEngine_48074"  [label = "AggregateBasedJpaEventStorageEngine\n(0.29%)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_48074" -> central [label=4; weight=4; penwidth=0.5];
-	"CommandResultMessage_1986"  [label = "CommandResultMessage\n(3.79%)"; penwidth = 2; ]; "CommandResultMessage_1986" -> central [label=4; weight=4; penwidth=0.5];
-	"DefaultAxonApplication$AxonConfigurationImpl_38278"  [label = "DefaultAxonApplication$\nAxonConfigurationImpl\n(0.04%)"; penwidth = 2; ]; "DefaultAxonApplication$AxonConfigurationImpl_38278" -> central [label=4; weight=4; penwidth=0.5];
-	"DefaultHandlerInterceptorRegistry_17394"  [label = "DefaultHandlerInterceptorRegistry\n(0.3%)"; penwidth = 2; ]; "DefaultHandlerInterceptorRegistry_17394" -> central [label=4; weight=4; penwidth=0.5];
-	"GenericMessage_4113"  [label = "GenericMessage\n(0.93%)"; penwidth = 2; ]; "GenericMessage_4113" -> central [label=4; weight=4; penwidth=0.5];
-	"QueryResponseMessage_12498"  [label = "QueryResponseMessage\n(1.52%)"; penwidth = 2; ]; "QueryResponseMessage_12498" -> central [label=4; weight=4; penwidth=0.5];
-	"CommandMessage_1681"  [label = "CommandMessage\n(8.17%)"; penwidth = 2; ]; "CommandMessage_1681" -> central [label=3; weight=3; penwidth=0.4];
-	"ComponentNotFoundException_39513"  [label = "ComponentNotFoundException\n(6.39%)"; penwidth = 2; ]; "ComponentNotFoundException_39513" -> central [label=3; weight=3; penwidth=0.4];
-	"DefaultComponentRegistry$LocalConfiguration_38424"  [label = "DefaultComponentRegistry$\nLocalConfiguration\n(0.02%)"; penwidth = 2; ]; "DefaultComponentRegistry$LocalConfiguration_38424" -> central [label=3; weight=3; penwidth=0.4];
-	"EventMessage_1671"  [label = "EventMessage\n(13.61%)"; penwidth = 2; ]; "EventMessage_1671" -> central [label=3; weight=3; penwidth=0.4];
-	"HandlerExecutionException_2930"  [label = "HandlerExecutionException\n(0.72%)"; penwidth = 2; ]; "HandlerExecutionException_2930" -> central [label=3; weight=3; penwidth=0.4];
-	"QueryMessage_1677"  [label = "QueryMessage\n(3.38%)"; penwidth = 2; ]; "QueryMessage_1677" -> central [label=3; weight=3; penwidth=0.4];
-	"ReplayStatusChanged_4133"  [label = "ReplayStatusChanged\n(0.34%)"; penwidth = 2; ]; "ReplayStatusChanged_4133" -> central [label=3; weight=3; penwidth=0.4];
-	"ResetContext_4132"  [label = "ResetContext\n(0.46%)"; penwidth = 2; ]; "ResetContext_4132" -> central [label=3; weight=3; penwidth=0.4];
-	"ResultMessage_1707"  [label = "ResultMessage\n(1.63%)"; penwidth = 2; ]; "ResultMessage_1707" -> central [label=3; weight=3; penwidth=0.4];
-	"TypeReference$1_37112"  [shape = "circle"; height=2; label = "TypeReference$\n1\n(34.13%)"; penwidth = 5; ]; "TypeReference$1_37112" -> central [label=3; weight=3; penwidth=0.4];
-	"TypeReference$2_37225"  [shape = "circle"; height=2; label = "TypeReference$\n2\n(34.13%)"; penwidth = 5; ]; "TypeReference$2_37225" -> central [label=3; weight=3; penwidth=0.4];
-	"AggregateBasedJpaEventStorageEngine$1_48073"  [label = "AggregateBasedJpaEventStorageEngine$\n1\n(0.0%)"; penwidth = 5; ]; "AggregateBasedJpaEventStorageEngine$1_48073" -> central [label=2; weight=2; penwidth=0.4];
-	"AggregateBasedJpaEventStorageEngine$2_48079"  [label = "AggregateBasedJpaEventStorageEngine$\n2\n(0.0%)"; penwidth = 5; ]; "AggregateBasedJpaEventStorageEngine$2_48079" -> central [label=2; weight=2; penwidth=0.4];
-	"ComponentDefinition_38403"  [label = "ComponentDefinition\n(4.5%)"; penwidth = 2; ]; "ComponentDefinition_38403" -> central [label=2; weight=2; penwidth=0.4];
-	"ComponentDefinition$2_38106"  [label = "ComponentDefinition$\n2\n(0.42%)"; penwidth = 2; ]; "ComponentDefinition$2_38106" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultDispatchInterceptorRegistry$1_18735"  [label = "DefaultDispatchInterceptorRegistry$\n1\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$1_18735" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultDispatchInterceptorRegistry$2_18733"  [label = "DefaultDispatchInterceptorRegistry$\n2\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$2_18733" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultDispatchInterceptorRegistry$3_17797"  [label = "DefaultDispatchInterceptorRegistry$\n3\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$3_17797" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultDispatchInterceptorRegistry$4_18736"  [label = "DefaultDispatchInterceptorRegistry$\n4\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$4_18736" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultDispatchInterceptorRegistry$5_17802"  [label = "DefaultDispatchInterceptorRegistry$\n5\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$5_17802" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultHandlerInterceptorRegistry$1_17799"  [label = "DefaultHandlerInterceptorRegistry$\n1\n(0.01%)"; penwidth = 5; ]; "DefaultHandlerInterceptorRegistry$1_17799" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultHandlerInterceptorRegistry$2_18734"  [label = "DefaultHandlerInterceptorRegistry$\n2\n(0.01%)"; penwidth = 5; ]; "DefaultHandlerInterceptorRegistry$2_18734" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultHandlerInterceptorRegistry$3_17796"  [label = "DefaultHandlerInterceptorRegistry$\n3\n(0.01%)"; penwidth = 5; ]; "DefaultHandlerInterceptorRegistry$3_17796" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultHandlerInterceptorRegistry$4_17798"  [label = "DefaultHandlerInterceptorRegistry$\n4\n(0.01%)"; penwidth = 5; ]; "DefaultHandlerInterceptorRegistry$4_17798" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultMessageMonitorRegistry$1_2004"  [label = "DefaultMessageMonitorRegistry$\n1\n(0.01%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry$1_2004" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultMessageMonitorRegistry$2_2005"  [label = "DefaultMessageMonitorRegistry$\n2\n(0.01%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry$2_2005" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultMessageMonitorRegistry$3_2006"  [label = "DefaultMessageMonitorRegistry$\n3\n(0.01%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry$3_2006" -> central [label=2; weight=2; penwidth=0.4];
-	"DefaultMessageMonitorRegistry$4_2007"  [label = "DefaultMessageMonitorRegistry$\n4\n(0.01%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry$4_2007" -> central [label=2; weight=2; penwidth=0.4];
-	"TypeReference$1_37112"  [shape = "circle"; height=2; label = "TypeReference$\n1\n(34.13%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReference$1_37112" [label=2; weight=2; penwidth=0.4; color = 5];
-	"TypeReference$2_37225"  [shape = "circle"; height=2; label = "TypeReference$\n2\n(34.13%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReference$2_37225" [label=2; weight=2; penwidth=0.4; color = 5];
-	"TypeReflectionUtils_36270"  [shape = "circle"; height=2; label = "TypeReflectionUtils\n(28.31%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReflectionUtils_36270" [label=1; weight=1; penwidth=0.4; color = 5];
-	"DefaultAxonApplication$AxonConfigurationImpl_38278" -> "Configuration_38286" [label=18; weight=18; penwidth=0.3; color = 3]
-	"DefaultComponentRegistry$LocalConfiguration_38424" -> "Component$Identifier_37554" [label=18; weight=18; penwidth=0.3; color = 3]
-	"DefaultComponentRegistry$LocalConfiguration_38424" -> "Configuration_38286" [label=13; weight=13; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "Configuration_38286" [label=10; weight=10; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "Message_1664" [label=9; weight=9; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine_48074" -> "EventMessage_1671" [label=8; weight=8; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "Configuration_38286" [label=8; weight=8; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "Message_1664" [label=8; weight=8; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "SubscriptionQueryUpdateMessage_1679" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "EventMessage_1671" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "CommandMessage_1681" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "QueryMessage_1677" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "EventMessage_1671" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "CommandMessage_1681" [label=7; weight=7; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "QueryMessage_1677" [label=7; weight=7; penwidth=0.3; color = 3]
-	"CommandMessage_1681" -> "Message_1664" [label=6; weight=6; penwidth=0.3; color = 3]
-	"CommandResultMessage_1986" -> "ResultMessage_1707" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ComponentDefinition_38403" -> "Configuration_38286" [label=6; weight=6; penwidth=0.3; color = 3]
-	"Configuration_38286" -> "ComponentNotFoundException_39513" [label=6; weight=6; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "Configuration_38286" [label=6; weight=6; penwidth=0.3; color = 3]
-	"EventMessage_1671" -> "Message_1664" [label=6; weight=6; penwidth=0.3; color = 3]
-	"QueryMessage_1677" -> "Message_1664" [label=6; weight=6; penwidth=0.3; color = 3]
-	"QueryResponseMessage_12498" -> "ResultMessage_1707" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ReplayStatusChanged_4133" -> "Message_1664" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ResetContext_4132" -> "Message_1664" [label=6; weight=6; penwidth=0.3; color = 3]
-	"ResultMessage_1707" -> "Message_1664" [label=6; weight=6; penwidth=0.3; color = 3]
-	"SubscriptionQueryUpdateMessage_1679" -> "QueryResponseMessage_12498" [label=6; weight=6; penwidth=0.3; color = 3]
-	"CommandResultMessage_1986" -> "Message_1664" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "ComponentDefinition_38403" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "ComponentDefinition_38403" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "EventMessage_1671" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "Message_1664" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "CommandMessage_1681" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "QueryMessage_1677" [label=5; weight=5; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "SubscriptionQueryUpdateMessage_1679" [label=5; weight=5; penwidth=0.3; color = 3]
-	"QueryResponseMessage_12498" -> "Message_1664" [label=5; weight=5; penwidth=0.3; color = 3]
-	"SubscriptionQueryUpdateMessage_1679" -> "Message_1664" [label=5; weight=5; penwidth=0.3; color = 3]
-	"SubscriptionQueryUpdateMessage_1679" -> "ResultMessage_1707" [label=5; weight=5; penwidth=0.3; color = 3]
-	"ComponentDefinition$2_38106" -> "Component$Identifier_37554" [label=4; weight=4; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "ComponentDefinition_38403" [label=4; weight=4; penwidth=0.3; color = 3]
-	"ComponentDefinition$2_38106" -> "ComponentDefinition_38403" [label=3; weight=3; penwidth=0.3; color = 3]
-	"GenericMessage_4113" -> "Message_1664" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine_48074" -> "AggregateBasedJpaEventStorageEngine$1_48073" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine_48074" -> "AggregateBasedJpaEventStorageEngine$2_48079" [label=2; weight=2; penwidth=0.3; color = 3]
-	"ComponentDefinition_38403" -> "ComponentDefinition$2_38106" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "DefaultDispatchInterceptorRegistry$3_17797" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "DefaultDispatchInterceptorRegistry$4_18736" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "DefaultDispatchInterceptorRegistry$5_17802" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "DefaultDispatchInterceptorRegistry$2_18733" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry_17395" -> "DefaultDispatchInterceptorRegistry$1_18735" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "DefaultHandlerInterceptorRegistry$1_17799" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "DefaultHandlerInterceptorRegistry$2_18734" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "DefaultHandlerInterceptorRegistry$3_17796" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry_17394" -> "DefaultHandlerInterceptorRegistry$4_17798" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "DefaultMessageMonitorRegistry$4_2007" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "DefaultMessageMonitorRegistry$1_2004" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "DefaultMessageMonitorRegistry$3_2006" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry_2002" -> "DefaultMessageMonitorRegistry$2_2005" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine$1_48073" -> "AggregateBasedJpaEventStorageEngine_48074" [label=1; weight=1; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine$2_48079" -> "AggregateBasedJpaEventStorageEngine_48074" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$1_18735" -> "Message_1664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$1_18735" -> "DefaultDispatchInterceptorRegistry_17395" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$2_18733" -> "CommandMessage_1681" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$2_18733" -> "DefaultDispatchInterceptorRegistry_17395" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$3_17797" -> "EventMessage_1671" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$3_17797" -> "DefaultDispatchInterceptorRegistry_17395" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$4_18736" -> "QueryMessage_1677" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$4_18736" -> "DefaultDispatchInterceptorRegistry_17395" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$5_17802" -> "DefaultDispatchInterceptorRegistry_17395" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultDispatchInterceptorRegistry$5_17802" -> "SubscriptionQueryUpdateMessage_1679" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry$1_17799" -> "Message_1664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry$1_17799" -> "DefaultHandlerInterceptorRegistry_17394" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry$2_18734" -> "CommandMessage_1681" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry$2_18734" -> "DefaultHandlerInterceptorRegistry_17394" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry$3_17796" -> "EventMessage_1671" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry$3_17796" -> "DefaultHandlerInterceptorRegistry_17394" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry$4_17798" -> "QueryMessage_1677" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultHandlerInterceptorRegistry$4_17798" -> "DefaultHandlerInterceptorRegistry_17394" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry$1_2004" -> "Message_1664" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry$1_2004" -> "DefaultMessageMonitorRegistry_2002" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry$2_2005" -> "CommandMessage_1681" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry$2_2005" -> "DefaultMessageMonitorRegistry_2002" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry$3_2006" -> "EventMessage_1671" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry$3_2006" -> "DefaultMessageMonitorRegistry_2002" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry$4_2007" -> "QueryMessage_1677" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DefaultMessageMonitorRegistry$4_2007" -> "DefaultMessageMonitorRegistry_2002" [label=1; weight=1; penwidth=0.3; color = 3]
+	"Component$Identifier_39741"  [label = "Component$\nIdentifier\n(6.38%)"; penwidth = 2; ]; "Component$Identifier_39741" -> central [label=11; weight=11; penwidth=0.5];
+	"Configuration_40095"  [shape = "circle"; height=2; label = "Configuration\n(21.63%)"; penwidth = 2; ]; "Configuration_40095" -> central [label=7; weight=7; penwidth=0.5];
+	"Message_2827"  [shape = "circle"; height=2; label = "Message\n(47.8%)"; penwidth = 2; ]; "Message_2827" -> central [label=7; weight=7; penwidth=0.5];
+	"DefaultDispatchInterceptorRegistry_19777"  [label = "DefaultDispatchInterceptorRegistry\n(0.37%)"; penwidth = 2; ]; "DefaultDispatchInterceptorRegistry_19777" -> central [label=5; weight=5; penwidth=0.5];
+	"DefaultMessageMonitorRegistry_4148"  [label = "DefaultMessageMonitorRegistry\n(0.37%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry_4148" -> central [label=5; weight=5; penwidth=0.5];
+	"SubscriptionQueryUpdateMessage_2842"  [label = "SubscriptionQueryUpdateMessage\n(0.76%)"; penwidth = 2; ]; "SubscriptionQueryUpdateMessage_2842" -> central [label=5; weight=5; penwidth=0.5];
+	"AggregateBasedJpaEventStorageEngine_52410"  [label = "AggregateBasedJpaEventStorageEngine\n(0.29%)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_52410" -> central [label=4; weight=4; penwidth=0.5];
+	"CommandResultMessage_2825"  [label = "CommandResultMessage\n(3.79%)"; penwidth = 2; ]; "CommandResultMessage_2825" -> central [label=4; weight=4; penwidth=0.5];
+	"DefaultAxonApplication$AxonConfigurationImpl_40087"  [label = "DefaultAxonApplication$\nAxonConfigurationImpl\n(0.04%)"; penwidth = 2; ]; "DefaultAxonApplication$AxonConfigurationImpl_40087" -> central [label=4; weight=4; penwidth=0.5];
+	"DefaultHandlerInterceptorRegistry_19891"  [label = "DefaultHandlerInterceptorRegistry\n(0.3%)"; penwidth = 2; ]; "DefaultHandlerInterceptorRegistry_19891" -> central [label=4; weight=4; penwidth=0.5];
+	"GenericMessage_5152"  [label = "GenericMessage\n(0.93%)"; penwidth = 2; ]; "GenericMessage_5152" -> central [label=4; weight=4; penwidth=0.5];
+	"QueryResponseMessage_13568"  [label = "QueryResponseMessage\n(1.52%)"; penwidth = 2; ]; "QueryResponseMessage_13568" -> central [label=4; weight=4; penwidth=0.5];
+	"CommandMessage_2844"  [label = "CommandMessage\n(8.17%)"; penwidth = 2; ]; "CommandMessage_2844" -> central [label=3; weight=3; penwidth=0.4];
+	"ComponentNotFoundException_41757"  [label = "ComponentNotFoundException\n(6.39%)"; penwidth = 2; ]; "ComponentNotFoundException_41757" -> central [label=3; weight=3; penwidth=0.4];
+	"DefaultComponentRegistry$LocalConfiguration_40668"  [label = "DefaultComponentRegistry$\nLocalConfiguration\n(0.02%)"; penwidth = 2; ]; "DefaultComponentRegistry$LocalConfiguration_40668" -> central [label=3; weight=3; penwidth=0.4];
+	"EventMessage_2834"  [label = "EventMessage\n(13.61%)"; penwidth = 2; ]; "EventMessage_2834" -> central [label=3; weight=3; penwidth=0.4];
+	"HandlerExecutionException_5145"  [label = "HandlerExecutionException\n(0.72%)"; penwidth = 2; ]; "HandlerExecutionException_5145" -> central [label=3; weight=3; penwidth=0.4];
+	"QueryMessage_2840"  [label = "QueryMessage\n(3.38%)"; penwidth = 2; ]; "QueryMessage_2840" -> central [label=3; weight=3; penwidth=0.4];
+	"ReplayStatusChanged_6167"  [label = "ReplayStatusChanged\n(0.34%)"; penwidth = 2; ]; "ReplayStatusChanged_6167" -> central [label=3; weight=3; penwidth=0.4];
+	"ResetContext_6166"  [label = "ResetContext\n(0.46%)"; penwidth = 2; ]; "ResetContext_6166" -> central [label=3; weight=3; penwidth=0.4];
+	"ResultMessage_3179"  [label = "ResultMessage\n(1.63%)"; penwidth = 2; ]; "ResultMessage_3179" -> central [label=3; weight=3; penwidth=0.4];
+	"TypeReference$1_38856"  [shape = "circle"; height=2; label = "TypeReference$\n1\n(34.13%)"; penwidth = 5; ]; "TypeReference$1_38856" -> central [label=3; weight=3; penwidth=0.4];
+	"TypeReference$2_39053"  [shape = "circle"; height=2; label = "TypeReference$\n2\n(34.13%)"; penwidth = 5; ]; "TypeReference$2_39053" -> central [label=3; weight=3; penwidth=0.4];
+	"AggregateBasedJpaEventStorageEngine$1_52409"  [label = "AggregateBasedJpaEventStorageEngine$\n1\n(0.0%)"; penwidth = 5; ]; "AggregateBasedJpaEventStorageEngine$1_52409" -> central [label=2; weight=2; penwidth=0.4];
+	"AggregateBasedJpaEventStorageEngine$2_52414"  [label = "AggregateBasedJpaEventStorageEngine$\n2\n(0.0%)"; penwidth = 5; ]; "AggregateBasedJpaEventStorageEngine$2_52414" -> central [label=2; weight=2; penwidth=0.4];
+	"ComponentDefinition_40647"  [label = "ComponentDefinition\n(4.5%)"; penwidth = 2; ]; "ComponentDefinition_40647" -> central [label=2; weight=2; penwidth=0.4];
+	"ComponentDefinition$2_40431"  [label = "ComponentDefinition$\n2\n(0.42%)"; penwidth = 2; ]; "ComponentDefinition$2_40431" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultDispatchInterceptorRegistry$1_19785"  [label = "DefaultDispatchInterceptorRegistry$\n1\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$1_19785" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultDispatchInterceptorRegistry$2_19783"  [label = "DefaultDispatchInterceptorRegistry$\n2\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$2_19783" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultDispatchInterceptorRegistry$3_19776"  [label = "DefaultDispatchInterceptorRegistry$\n3\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$3_19776" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultDispatchInterceptorRegistry$4_19786"  [label = "DefaultDispatchInterceptorRegistry$\n4\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$4_19786" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultDispatchInterceptorRegistry$5_19782"  [label = "DefaultDispatchInterceptorRegistry$\n5\n(0.01%)"; penwidth = 5; ]; "DefaultDispatchInterceptorRegistry$5_19782" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultHandlerInterceptorRegistry$1_19779"  [label = "DefaultHandlerInterceptorRegistry$\n1\n(0.01%)"; penwidth = 5; ]; "DefaultHandlerInterceptorRegistry$1_19779" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultHandlerInterceptorRegistry$2_19784"  [label = "DefaultHandlerInterceptorRegistry$\n2\n(0.01%)"; penwidth = 5; ]; "DefaultHandlerInterceptorRegistry$2_19784" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultHandlerInterceptorRegistry$3_19775"  [label = "DefaultHandlerInterceptorRegistry$\n3\n(0.01%)"; penwidth = 5; ]; "DefaultHandlerInterceptorRegistry$3_19775" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultHandlerInterceptorRegistry$4_19778"  [label = "DefaultHandlerInterceptorRegistry$\n4\n(0.01%)"; penwidth = 5; ]; "DefaultHandlerInterceptorRegistry$4_19778" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultMessageMonitorRegistry$1_4150"  [label = "DefaultMessageMonitorRegistry$\n1\n(0.01%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry$1_4150" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultMessageMonitorRegistry$2_4151"  [label = "DefaultMessageMonitorRegistry$\n2\n(0.01%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry$2_4151" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultMessageMonitorRegistry$3_4152"  [label = "DefaultMessageMonitorRegistry$\n3\n(0.01%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry$3_4152" -> central [label=2; weight=2; penwidth=0.4];
+	"DefaultMessageMonitorRegistry$4_4153"  [label = "DefaultMessageMonitorRegistry$\n4\n(0.01%)"; penwidth = 2; ]; "DefaultMessageMonitorRegistry$4_4153" -> central [label=2; weight=2; penwidth=0.4];
+	"TypeReference$1_38856"  [shape = "circle"; height=2; label = "TypeReference$\n1\n(34.13%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReference$1_38856" [label=2; weight=2; penwidth=0.4; color = 5];
+	"TypeReference$2_39053"  [shape = "circle"; height=2; label = "TypeReference$\n2\n(34.13%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReference$2_39053" [label=2; weight=2; penwidth=0.4; color = 5];
+	"TypeReflectionUtils_38344"  [shape = "circle"; height=2; label = "TypeReflectionUtils\n(28.31%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "TypeReflectionUtils_38344" [label=1; weight=1; penwidth=0.4; color = 5];
+	"DefaultAxonApplication$AxonConfigurationImpl_40087" -> "Configuration_40095" [label=18; weight=18; penwidth=0.3; color = 3]
+	"DefaultComponentRegistry$LocalConfiguration_40668" -> "Component$Identifier_39741" [label=18; weight=18; penwidth=0.3; color = 3]
+	"DefaultComponentRegistry$LocalConfiguration_40668" -> "Configuration_40095" [label=13; weight=13; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "Configuration_40095" [label=10; weight=10; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "Message_2827" [label=9; weight=9; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_52410" -> "EventMessage_2834" [label=8; weight=8; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "Configuration_40095" [label=8; weight=8; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "Message_2827" [label=8; weight=8; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "QueryMessage_2840" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "SubscriptionQueryUpdateMessage_2842" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "CommandMessage_2844" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "EventMessage_2834" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "EventMessage_2834" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "QueryMessage_2840" [label=7; weight=7; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "CommandMessage_2844" [label=7; weight=7; penwidth=0.3; color = 3]
+	"CommandMessage_2844" -> "Message_2827" [label=6; weight=6; penwidth=0.3; color = 3]
+	"CommandResultMessage_2825" -> "ResultMessage_3179" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ComponentDefinition_40647" -> "Configuration_40095" [label=6; weight=6; penwidth=0.3; color = 3]
+	"Configuration_40095" -> "ComponentNotFoundException_41757" [label=6; weight=6; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "Configuration_40095" [label=6; weight=6; penwidth=0.3; color = 3]
+	"EventMessage_2834" -> "Message_2827" [label=6; weight=6; penwidth=0.3; color = 3]
+	"QueryMessage_2840" -> "Message_2827" [label=6; weight=6; penwidth=0.3; color = 3]
+	"QueryResponseMessage_13568" -> "ResultMessage_3179" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ReplayStatusChanged_6167" -> "Message_2827" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ResetContext_6166" -> "Message_2827" [label=6; weight=6; penwidth=0.3; color = 3]
+	"ResultMessage_3179" -> "Message_2827" [label=6; weight=6; penwidth=0.3; color = 3]
+	"SubscriptionQueryUpdateMessage_2842" -> "QueryResponseMessage_13568" [label=6; weight=6; penwidth=0.3; color = 3]
+	"CommandResultMessage_2825" -> "Message_2827" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "ComponentDefinition_40647" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "ComponentDefinition_40647" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "CommandMessage_2844" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "SubscriptionQueryUpdateMessage_2842" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "Message_2827" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "EventMessage_2834" [label=5; weight=5; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "QueryMessage_2840" [label=5; weight=5; penwidth=0.3; color = 3]
+	"QueryResponseMessage_13568" -> "Message_2827" [label=5; weight=5; penwidth=0.3; color = 3]
+	"SubscriptionQueryUpdateMessage_2842" -> "Message_2827" [label=5; weight=5; penwidth=0.3; color = 3]
+	"SubscriptionQueryUpdateMessage_2842" -> "ResultMessage_3179" [label=5; weight=5; penwidth=0.3; color = 3]
+	"ComponentDefinition$2_40431" -> "Component$Identifier_39741" [label=4; weight=4; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "ComponentDefinition_40647" [label=4; weight=4; penwidth=0.3; color = 3]
+	"ComponentDefinition$2_40431" -> "ComponentDefinition_40647" [label=3; weight=3; penwidth=0.3; color = 3]
+	"GenericMessage_5152" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_52410" -> "AggregateBasedJpaEventStorageEngine$2_52414" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_52410" -> "AggregateBasedJpaEventStorageEngine$1_52409" [label=2; weight=2; penwidth=0.3; color = 3]
+	"ComponentDefinition_40647" -> "ComponentDefinition$2_40431" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "DefaultDispatchInterceptorRegistry$4_19786" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "DefaultDispatchInterceptorRegistry$5_19782" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "DefaultDispatchInterceptorRegistry$1_19785" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "DefaultDispatchInterceptorRegistry$3_19776" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry_19777" -> "DefaultDispatchInterceptorRegistry$2_19783" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "DefaultHandlerInterceptorRegistry$1_19779" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "DefaultHandlerInterceptorRegistry$3_19775" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "DefaultHandlerInterceptorRegistry$2_19784" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry_19891" -> "DefaultHandlerInterceptorRegistry$4_19778" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "DefaultMessageMonitorRegistry$1_4150" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "DefaultMessageMonitorRegistry$3_4152" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "DefaultMessageMonitorRegistry$4_4153" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry_4148" -> "DefaultMessageMonitorRegistry$2_4151" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine$1_52409" -> "AggregateBasedJpaEventStorageEngine_52410" [label=1; weight=1; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine$2_52414" -> "AggregateBasedJpaEventStorageEngine_52410" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$1_19785" -> "Message_2827" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$1_19785" -> "DefaultDispatchInterceptorRegistry_19777" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$2_19783" -> "CommandMessage_2844" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$2_19783" -> "DefaultDispatchInterceptorRegistry_19777" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$3_19776" -> "DefaultDispatchInterceptorRegistry_19777" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$3_19776" -> "EventMessage_2834" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$4_19786" -> "DefaultDispatchInterceptorRegistry_19777" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$4_19786" -> "QueryMessage_2840" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$5_19782" -> "DefaultDispatchInterceptorRegistry_19777" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultDispatchInterceptorRegistry$5_19782" -> "SubscriptionQueryUpdateMessage_2842" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry$1_19779" -> "Message_2827" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry$1_19779" -> "DefaultHandlerInterceptorRegistry_19891" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry$2_19784" -> "DefaultHandlerInterceptorRegistry_19891" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry$2_19784" -> "CommandMessage_2844" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry$3_19775" -> "DefaultHandlerInterceptorRegistry_19891" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry$3_19775" -> "EventMessage_2834" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry$4_19778" -> "QueryMessage_2840" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultHandlerInterceptorRegistry$4_19778" -> "DefaultHandlerInterceptorRegistry_19891" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry$1_4150" -> "DefaultMessageMonitorRegistry_4148" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry$1_4150" -> "Message_2827" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry$2_4151" -> "DefaultMessageMonitorRegistry_4148" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry$2_4151" -> "CommandMessage_2844" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry$3_4152" -> "EventMessage_2834" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry$3_4152" -> "DefaultMessageMonitorRegistry_4148" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry$4_4153" -> "DefaultMessageMonitorRegistry_4148" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DefaultMessageMonitorRegistry$4_4153" -> "QueryMessage_2840" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -12,12 +12,33 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Type Bridge\nio.axoniq.framework.axonserver.connector.util.GrpcMessageSizeInterceptor\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nGrpcMessageSizeInterceptor"];
-	"GrpcMessageSizeInterceptor$1_25597" [label = "GrpcMessageSizeInterceptor$\n1"; ]; "GrpcMessageSizeInterceptor$1_25597" -> central [label=11; weight=11; penwidth=0.5];
-	"GrpcMessageSizeInterceptor$1$1_25908" [label = "GrpcMessageSizeInterceptor$\n1$\n1"; ]; "GrpcMessageSizeInterceptor$1$1_25908" -> central [label=6; weight=6; penwidth=0.5];
-	"AxonServerConnectionManager$Builder_27265" [label = "AxonServerConnectionManager$\nBuilder"; ]; "AxonServerConnectionManager$Builder_27265" -> central [label=2; weight=2; penwidth=0.4];
-	"GrpcMessageSizeInterceptor$1_25597" [label = "GrpcMessageSizeInterceptor$\n1"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeInterceptor$1_25597" [label=2; weight=2; penwidth=0.4; color = 5];
-	"GrpcMessageSizeInterceptor$1$1_25908" -> "GrpcMessageSizeInterceptor$1_25597" [label=9; weight=9; penwidth=0.3; color = 3]
-	"GrpcMessageSizeInterceptor$1_25597" -> "GrpcMessageSizeInterceptor$1$1_25908" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Type Bridge\norg.axonframework.test.util.RecordingMessageMonitor$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nRecordingMessageMonitor$1"];
+	"RecordingMessageMonitor_2071" [label = "RecordingMessageMonitor"; ]; "RecordingMessageMonitor_2071" -> central [label=2; weight=2; penwidth=0.4];
+	"RecordingMessageMonitor_2071" [label = "RecordingMessageMonitor"; color = 5; fillcolor = 1; ]; central -> "RecordingMessageMonitor_2071" [label=8; weight=8; penwidth=0.5; color = 5];
+	"MessageMonitorReport_2070" [label = "MessageMonitorReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport_2070" [label=6; weight=6; penwidth=0.5; color = 5];
+	"MessageMonitor$MonitorCallback_2816" [label = "MessageMonitor$\nMonitorCallback"; color = 5; fillcolor = 1; ]; central -> "MessageMonitor$MonitorCallback_2816" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Message_2827" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_2827" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report_2063" [label = "MessageMonitorReport$\nReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report_2063" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Failure_2090" [label = "MessageMonitorReport$\nReport$\nFailure"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Failure_2090" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Ignored_2089" [label = "MessageMonitorReport$\nReport$\nIgnored"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Ignored_2089" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport$Report$Success_2088" [label = "MessageMonitorReport$\nReport$\nSuccess"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Success_2088" [label=1; weight=1; penwidth=0.4; color = 5];
+	"MessageMonitorReport_2070" -> "MessageMonitorReport$Report_2063" [label=8; weight=8; penwidth=0.3; color = 3]
+	"MessageMonitorReport_2070" -> "MessageMonitorReport$Report$Failure_2090" [label=7; weight=7; penwidth=0.3; color = 3]
+	"MessageMonitorReport_2070" -> "MessageMonitorReport$Report$Success_2088" [label=7; weight=7; penwidth=0.3; color = 3]
+	"MessageMonitorReport_2070" -> "MessageMonitorReport$Report$Ignored_2089" [label=7; weight=7; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor_2071" -> "Message_2827" [label=5; weight=5; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor_2071" -> "MessageMonitorReport_2070" [label=5; weight=5; penwidth=0.3; color = 3]
+	"MessageMonitorReport_2070" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Failure_2090" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Ignored_2089" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Success_2088" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Failure_2090" -> "MessageMonitorReport$Report_2063" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Ignored_2089" -> "MessageMonitorReport$Report_2063" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report$Success_2088" -> "MessageMonitorReport$Report_2063" [label=2; weight=2; penwidth=0.3; color = 3]
+	"RecordingMessageMonitor_2071" -> "MessageMonitor$MonitorCallback_2816" [label=2; weight=2; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report_2063" -> "Message_2827" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report_2063" -> "MessageMonitorReport$Report$Success_2088" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report_2063" -> "MessageMonitorReport$Report$Ignored_2089" [label=1; weight=1; penwidth=0.3; color = 3]
+	"MessageMonitorReport$Report_2063" -> "MessageMonitorReport$Report$Failure_2090" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -14,35 +14,35 @@ strict digraph TopAuthority2 {
 
 	graph   [label="Top Rank #2 Java Package Authority\norg.axonframework.common.tx\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #2\ntx"];
-	"jdbc_35708"  [label = "jdbc\n(0.51%)"; penwidth = 2; ]; "jdbc_35708" -> central [label=5; weight=5; penwidth=0.5];
-	"jpa_35718"  [label = "jpa\n(0.35%)"; penwidth = 2; ]; "jpa_35718" -> central [label=5; weight=5; penwidth=0.5];
-	"jdbc_1017"  [label = "jdbc\n(0.0%)"; penwidth = 5; ]; "jdbc_1017" -> central [label=3; weight=3; penwidth=0.4];
-	"transaction_1046"  [label = "transaction\n(0.33%)"; penwidth = 2; ]; "transaction_1046" -> central [label=3; weight=3; penwidth=0.4];
-	"jdbc_1047"  [label = "jdbc\n(0.02%)"; penwidth = 2; ]; "jdbc_1047" -> central [label=1; weight=1; penwidth=0.4];
-	"jpa_43620"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_43620" -> central [label=1; weight=1; penwidth=0.4];
-	"jpa_1048"  [label = "jpa\n(0.02%)"; penwidth = 2; ]; "jpa_1048" -> central [label=1; weight=1; penwidth=0.4];
-	"jpa_1018"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_1018" -> central [label=0; weight=0; penwidth=0.4];
-	"annotation_35707"  [shape = "circle"; height=2; label = "annotation\n(25.49%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_35707" [label=2; weight=2; penwidth=0.4; color = 5];
-	"function_35720"  [label = "function\n(1.22%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "function_35720" [label=1; weight=1; penwidth=0.4; color = 5];
-	"jdbc_1017" -> "jdbc_35708" [label=36; weight=36; penwidth=0.3; color = 3]
-	"jpa_1048" -> "jpa_35718" [label=6; weight=6; penwidth=0.3; color = 3]
-	"jdbc_1047" -> "jdbc_35708" [label=2; weight=2; penwidth=0.3; color = 3]
-	"jpa_43620" -> "annotation_35707" [label=2; weight=2; penwidth=0.3; color = 3]
-	"jpa_43620" -> "jdbc_35708" [label=2; weight=2; penwidth=0.3; color = 3]
-	"jpa_1048" -> "transaction_1046" [label=2; weight=2; penwidth=0.3; color = 3]
-	"jdbc_35708" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jdbc_1017" -> "transaction_1046" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jdbc_1047" -> "function_35720" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_43620" -> "transaction_1046" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_43620" -> "jpa_35718" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_1018" -> "transaction_1046" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_1018" -> "function_35720" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jpa_1018" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"transaction_1046" -> "annotation_35707" [label=1; weight=1; penwidth=0.3; color = 3]
-	"jdbc_35708" -> "function_35720" [label=0; weight=0; penwidth=0.3; color = 3]
-	"jdbc_1047" -> "transaction_1046" [label=0; weight=0; penwidth=0.3; color = 3]
-	"jpa_35718" -> "function_35720" [label=0; weight=0; penwidth=0.3; color = 3]
-	"jpa_1048" -> "function_35720" [label=0; weight=0; penwidth=0.3; color = 3]
-	"transaction_1046" -> "function_35720" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jdbc_37108"  [label = "jdbc\n(0.51%)"; penwidth = 2; ]; "jdbc_37108" -> central [label=5; weight=5; penwidth=0.5];
+	"jpa_37118"  [label = "jpa\n(0.35%)"; penwidth = 2; ]; "jpa_37118" -> central [label=5; weight=5; penwidth=0.5];
+	"jdbc_2776"  [label = "jdbc\n(0.0%)"; penwidth = 5; ]; "jdbc_2776" -> central [label=3; weight=3; penwidth=0.4];
+	"transaction_2805"  [label = "transaction\n(0.33%)"; penwidth = 2; ]; "transaction_2805" -> central [label=3; weight=3; penwidth=0.4];
+	"jdbc_2806"  [label = "jdbc\n(0.02%)"; penwidth = 2; ]; "jdbc_2806" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_2807"  [label = "jpa\n(0.02%)"; penwidth = 2; ]; "jpa_2807" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_48188"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_48188" -> central [label=1; weight=1; penwidth=0.4];
+	"jpa_2777"  [label = "jpa\n(0.0%)"; penwidth = 5; ]; "jpa_2777" -> central [label=0; weight=0; penwidth=0.4];
+	"annotation_37107"  [shape = "circle"; height=2; label = "annotation\n(25.49%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_37107" [label=2; weight=2; penwidth=0.4; color = 5];
+	"function_37120"  [label = "function\n(1.22%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "function_37120" [label=1; weight=1; penwidth=0.4; color = 5];
+	"jdbc_2776" -> "jdbc_37108" [label=36; weight=36; penwidth=0.3; color = 3]
+	"jpa_2807" -> "jpa_37118" [label=6; weight=6; penwidth=0.3; color = 3]
+	"jdbc_2806" -> "jdbc_37108" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_2807" -> "transaction_2805" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_48188" -> "jdbc_37108" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jpa_48188" -> "annotation_37107" [label=2; weight=2; penwidth=0.3; color = 3]
+	"jdbc_37108" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_2776" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_2776" -> "transaction_2805" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_2806" -> "function_37120" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_48188" -> "jpa_37118" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_48188" -> "transaction_2805" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_2777" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_2777" -> "function_37120" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jpa_2777" -> "transaction_2805" [label=1; weight=1; penwidth=0.3; color = 3]
+	"transaction_2805" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"jdbc_37108" -> "function_37120" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jdbc_2806" -> "transaction_2805" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jpa_37118" -> "function_37120" [label=0; weight=0; penwidth=0.3; color = 3]
+	"jpa_2807" -> "function_37120" [label=0; weight=0; penwidth=0.3; color = 3]
+	"transaction_2805" -> "function_37120" [label=0; weight=0; penwidth=0.3; color = 3]
 }

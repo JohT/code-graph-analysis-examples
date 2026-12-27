@@ -9,6 +9,7 @@
 "axon-messaging-5.4.3.jar","Field","org.axonframework.messaging.eventhandling.processing.streaming.pooled.Coordinator$CoordinationTask.run","java.time.Clock clock",""
 "axon-messaging-5.4.3.jar","Field","org.axonframework.messaging.eventhandling.processing.streaming.pooled.Coordinator.<init>","java.time.Clock clock",""
 "axon-messaging-5.4.3.jar","Field","org.axonframework.messaging.eventhandling.processing.streaming.pooled.Coordinator.mergeSegment","java.time.Clock clock",""
+"axon-messaging-5.4.3.jar","Parameter","org.axonframework.messaging.eventhandling.processing.streaming.pooled.Coordinator.mergeSegment",,""
 "axon-messaging-5.4.3.jar","Field","org.axonframework.messaging.eventhandling.processing.streaming.pooled.Coordinator.splitSegment","java.time.Clock clock",""
 "axon-messaging-5.4.3.jar","Parameter","org.axonframework.messaging.eventhandling.processing.streaming.pooled.Coordinator.splitSegment",,""
 "axon-messaging-5.4.3.jar","Field","org.axonframework.messaging.eventhandling.processing.streaming.pooled.MergeTask.tokenFor","java.time.Clock clock",""

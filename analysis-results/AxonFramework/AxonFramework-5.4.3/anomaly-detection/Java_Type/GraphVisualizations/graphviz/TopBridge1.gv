@@ -12,13 +12,10 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Type Bridge\nio.axoniq.framework.axonserver.connector.util.GrpcMessageSizeInterceptor$1$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nGrpcMessageSizeInterceptor$1$1"];
-	"GrpcMessageSizeInterceptor$1_25597" [label = "GrpcMessageSizeInterceptor$\n1"; ]; "GrpcMessageSizeInterceptor$1_25597" -> central [label=2; weight=2; penwidth=0.4];
-	"GrpcMessageSizeInterceptor$1_25597" [label = "GrpcMessageSizeInterceptor$\n1"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeInterceptor$1_25597" [label=9; weight=9; penwidth=0.5; color = 5];
-	"GrpcMessageSizeInterceptor_25771" [label = "GrpcMessageSizeInterceptor"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeInterceptor_25771" [label=6; weight=6; penwidth=0.5; color = 5];
-	"GrpcMessageSizeWarningThresholdReachedException_25786" [label = "GrpcMessageSizeWarningThresholdReachedException"; color = 5; fillcolor = 1; ]; central -> "GrpcMessageSizeWarningThresholdReachedException_25786" [label=2; weight=2; penwidth=0.4; color = 5];
-	"GrpcMessageSizeInterceptor$1_25597" -> "GrpcMessageSizeInterceptor_25771" [label=11; weight=11; penwidth=0.3; color = 3]
-	"GrpcMessageSizeInterceptor_25771" -> "GrpcMessageSizeInterceptor$1_25597" [label=2; weight=2; penwidth=0.3; color = 3]
-	"GrpcMessageSizeInterceptor$1_25597" -> "GrpcMessageSizeWarningThresholdReachedException_25786" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Type Bridge\nio.axoniq.framework.axonserver.connector.util.GrpcMessageSizeWarningThresholdReachedException\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nGrpcMessageSizeWarningThresholdReachedException"];
+	"GrpcMessageSizeInterceptor$1_31550" [label = "GrpcMessageSizeInterceptor$\n1"; ]; "GrpcMessageSizeInterceptor$1_31550" -> central [label=2; weight=2; penwidth=0.4];
+	"GrpcMessageSizeInterceptor$1$1_32391" [label = "GrpcMessageSizeInterceptor$\n1$\n1"; ]; "GrpcMessageSizeInterceptor$1$1_32391" -> central [label=2; weight=2; penwidth=0.4];
+	"GrpcMessageSizeInterceptor$1$1_32391" -> "GrpcMessageSizeInterceptor$1_31550" [label=9; weight=9; penwidth=0.3; color = 3]
+	"GrpcMessageSizeInterceptor$1_31550" -> "GrpcMessageSizeInterceptor$1$1_32391" [label=2; weight=2; penwidth=0.3; color = 3]
 }
