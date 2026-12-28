@@ -1,0 +1,7 @@
+"codeUnitName","shortCodeUnitName","projectName","outlierClassification","betweenness","pageRank","degree","incomingDependencies","outgoingDependencies","betweennessTukeyFenceStrengthIQRs","pageRankTukeyFenceStrengthIQRs","Source Cypher File: domains/archetypes/queries/AnomalyDetectionPopularBottlenecks.cypher"
+"create-react-router 8.5.5","create-react-router","react-router-8.5.5","Light outlier",0.0,0.17125,1,1,0,0,0,""
+"@react-router/express 8.5.5","express","react-router-8.5.5","Light outlier",0.0,0.17125,1,1,0,0,0,""
+"@react-router/fs-routes 8.5.5","fs-routes","react-router-8.5.5","Light outlier",0.0,0.17125,1,1,0,0,0,""
+"@react-router/node 8.5.5","node","react-router-8.5.5","Light outlier",0.0,0.17125,1,1,0,0,0,""
+"@react-router/remix-routes-option-adapter 8.5.5","remix-routes-option-adapter","react-router-8.5.5","Light outlier",0.0,0.17125,1,1,0,0,0,""
+"react-router 8.5.5","react-router","react-router-8.5.5","Light outlier",0.0,0.17125,1,1,0,0,0,""

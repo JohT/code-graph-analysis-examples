@@ -12,14 +12,17 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nroute\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nroute"];
-	"routes.ts_1016" [label = "routes.ts"; ]; "routes.ts_1016" -> central [label=2; weight=2; penwidth=0.4];
-	"relative_1014" [label = "relative"; ]; "relative_1014" -> central [label=1; weight=1; penwidth=0.4];
-	"routes.ts_1056" [label = "routes.ts"; ]; "routes.ts_1056" -> central [label=1; weight=1; penwidth=0.4];
-	"RouteConfigEntry_993" [label = "RouteConfigEntry"; color = 5; fillcolor = 1; ]; central -> "RouteConfigEntry_993" [label=2; weight=2; penwidth=0.4; color = 5];
-	"routes.ts_1016" -> "RouteConfigEntry_993" [label=20; weight=20; penwidth=0.3; color = 3]
-	"routes.ts_1056" -> "routes.ts_1016" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_1056" -> "relative_1014" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes.ts_1056" -> "RouteConfigEntry_993" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nindex\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nindex"];
+	"routes.ts_473" [label = "routes.ts"; ]; "routes.ts_473" -> central [label=2; weight=2; penwidth=0.4];
+	"relative_471" [label = "relative"; ]; "relative_471" -> central [label=1; weight=1; penwidth=0.4];
+	"routes.ts_513" [label = "routes.ts"; ]; "routes.ts_513" -> central [label=1; weight=1; penwidth=0.4];
+	"RouteConfigEntry_450" [label = "RouteConfigEntry"; color = 5; fillcolor = 1; ]; central -> "RouteConfigEntry_450" [label=1; weight=1; penwidth=0.4; color = 5];
+	"file_458" [label = "file"; color = 5; fillcolor = 1; ]; central -> "file_458" [label=1; weight=1; penwidth=0.4; color = 5];
+	"index_463" [label = "index"; color = 5; fillcolor = 1; ]; central -> "index_463" [label=1; weight=1; penwidth=0.4; color = 5];
+	"routes.ts_473" -> "RouteConfigEntry_450" [label=20; weight=20; penwidth=0.3; color = 3]
+	"routes.ts_473" -> "file_458" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_513" -> "routes.ts_473" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_513" -> "relative_471" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routes.ts_513" -> "RouteConfigEntry_450" [label=1; weight=1; penwidth=0.3; color = 3]
 }

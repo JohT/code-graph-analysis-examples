@@ -16,24 +16,28 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 | Analyzed Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- |
-| 4989 | 19 | 20 | 0 |
+| 5177 | 25 | 27 | 7 |
 
 ### 1.2 Overview of Analyzed Structures
 
 | Abstraction Level | Units | Authorities | Bottlenecks | Hubs |
 | --- | --- | --- | --- | --- |
 | SCIP,SemanticCodeIndexModule | 124 | 9 | 10 | 0 |
+| SCIP,SemanticCodeIndexArtifact | 112 | 6 | 7 | 7 |
 | SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexInterface | 106 | 4 | 1 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 545 | 2 | 1 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexTypeAlias,_SemanticCodeIndexTypeAlias | 193 | 2 | 0 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexUnknown | 792 | 1 | 8 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 547 | 2 | 1 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexTypeAlias,_SemanticCodeIndexTypeAlias | 201 | 2 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexProperty | 443 | 1 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexClass | 15 | 1 | 0 | 0 |
-| SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 2140 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 2310 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexFile | 677 | 0 | 8 | 0 |
 | SCIP,SemanticCodeIndexInternalFile | 447 | 0 | 0 | 0 |
-| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexFile | 436 | 0 | 0 | 0 |
-| SCIP,SemanticCodeIndexArtifact | 124 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexVariable,_SemanticCodeIndexVariable | 107 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexMethod,SemanticCodeIndexInternalExecutable | 64 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexConstructor,SemanticCodeIndexInternalExecutable | 9 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexEnumMember | 9 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexEnum | 3 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexGetter,SemanticCodeIndexInternalExecutable | 3 | 0 | 0 | 0 |
 
 ### 1.3 Overview Charts
 
@@ -51,6 +55,62 @@ The goal is to identify code that plays a distinctive structural role — such a
 
 ## 2. Deep Dives by Abstraction Level
 
+### 2.3 SCIP SemanticCodeIndexArtifact
+
+#### Archetype Distribution
+
+| Archetype | Count | Max. Rank | Examples |
+| --- | --- | --- | --- |
+| Authority | 6 | 6 | create-react-router 8.5.5, @react-router/express 8.5.5, @react-router/fs-routes 8.5.5 |
+| Bottleneck | 7 | 7 | create-react-router 8.5.5, @react-router/cloudflare 8.5.5, @react-router/express 8.5.5 |
+| Hub | 7 | 7 | @react-router/cloudflare 8.5.5, create-react-router 8.5.5, @react-router/express 8.5.5 |
+
+#### Graph Visualizations
+
+#### Graph Visualizations
+
+##### TopHub Graph Visualizations
+
+![TopHub 1](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopHub1.svg)
+
+![TopHub 2](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopHub2.svg)
+
+![TopHub 3](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopHub3.svg)
+
+![TopHub 4](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopHub4.svg)
+
+![TopHub 5](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopHub5.svg)
+
+---
+
+##### TopBottleneck Graph Visualizations
+
+![TopBottleneck 1](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopBottleneck1.svg)
+
+![TopBottleneck 2](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopBottleneck2.svg)
+
+![TopBottleneck 3](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopBottleneck3.svg)
+
+![TopBottleneck 4](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopBottleneck4.svg)
+
+![TopBottleneck 5](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopBottleneck5.svg)
+
+---
+
+##### TopAuthority Graph Visualizations
+
+![TopAuthority 1](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopAuthority1.svg)
+
+![TopAuthority 2](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopAuthority2.svg)
+
+![TopAuthority 3](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopAuthority3.svg)
+
+![TopAuthority 4](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopAuthority4.svg)
+
+![TopAuthority 5](./SCIP_SemanticCodeIndexArtifact/GraphVisualizations/TopAuthority5.svg)
+
+--
+
 ### 2.1 SCIP SemanticCodeIndexInternalSymbol
 
 #### Archetype Distribution
@@ -58,7 +118,7 @@ The goal is to identify code that plays a distinctive structural role — such a
 | Archetype | Count | Max. Rank | Examples |
 | --- | --- | --- | --- |
 | Authority | 10 | 10 | RouteManifestEntry, invariant, Path |
-| Bottleneck | 10 | 10 | router.ts, server.ts, instrumentation.ts |
+| Bottleneck | 10 | 10 | router.ts, instrumentation.ts, server.ts |
 
 #### Graph Visualizations
 

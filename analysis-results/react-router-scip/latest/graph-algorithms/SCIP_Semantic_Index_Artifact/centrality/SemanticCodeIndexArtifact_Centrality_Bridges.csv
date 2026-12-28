@@ -1,0 +1,7 @@
+"fromMemberName","toMemberName","fromIncomingDependencies","fromOutgoingDependencies","toIncomingDependencies","toOutgoingDependencies","Source Cypher File: domains/graph-algorithms/queries/centrality/Centrality_10d_Bridges_Stream.cypher"
+"@react-router/cloudflare 8.5.5","react-router 8.5.5",0,7,1,0,""
+"@react-router/cloudflare 8.5.5","@react-router/remix-routes-option-adapter 8.5.5",0,7,1,0,""
+"@react-router/cloudflare 8.5.5","@react-router/node 8.5.5",0,7,1,0,""
+"@react-router/cloudflare 8.5.5","@react-router/fs-routes 8.5.5",0,7,1,0,""
+"@react-router/cloudflare 8.5.5","@react-router/express 8.5.5",0,7,1,0,""
+"create-react-router 8.5.5","@react-router/cloudflare 8.5.5",1,0,0,7,""

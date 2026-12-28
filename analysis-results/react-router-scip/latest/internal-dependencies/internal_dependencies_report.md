@@ -1,6 +1,6 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-27"
+generated: "2026-12-28"
 model_version: "v6.0.7"
 dataset: "react-router-scip-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
@@ -115,14 +115,14 @@ Modules by type count and dependency connectivity. High incoming = widely import
 
 | projectName | moduleFqn | moduleName | numberOfTypes | numberOfFunctions | incomingDependencies | outgoingDependencies | isTest |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| react-router-8.5.5 | packages/react-router/lib/router | router | 0 | 0 | 717 | 21 | false |
+| react-router-8.5.5 | packages/react-router/lib/router | router | 0 | 0 | 750 | 21 | false |
 | react-router-8.5.5 | packages/react-router-dev/config | config | 0 | 0 | 280 | 15 | false |
-| react-router-8.5.5 | scripts/utils | utils | 0 | 0 | 180 | 0 | false |
-| react-router-8.5.5 | packages/react-router/lib/server-runtime | server-runtime | 0 | 0 | 150 | 299 | false |
-| react-router-8.5.5 | packages/react-router/lib/dom/ssr | ssr | 0 | 0 | 146 | 220 | false |
+| react-router-8.5.5 | scripts/utils | utils | 0 | 0 | 181 | 0 | false |
+| react-router-8.5.5 | packages/react-router/lib/server-runtime | server-runtime | 0 | 0 | 150 | 324 | false |
+| react-router-8.5.5 | packages/react-router/lib/dom/ssr | ssr | 0 | 0 | 149 | 220 | false |
 | react-router-8.5.5 | packages/react-router-dev/vite | vite | 0 | 0 | 114 | 282 | false |
-| react-router-8.5.5 | packages/react-router-dev | react-router-dev | 0 | 0 | 97 | 21 | false |
-| react-router-8.5.5 | packages/react-router/lib/rsc | rsc | 0 | 0 | 45 | 172 | false |
+| react-router-8.5.5 | packages/react-router-dev | react-router-dev | 0 | 0 | 97 | 22 | false |
+| react-router-8.5.5 | packages/react-router/lib/rsc | rsc | 0 | 0 | 45 | 187 | false |
 | react-router-8.5.5 | packages/react-router/lib | lib | 0 | 0 | 39 | 56 | false |
 | react-router-8.5.5 | packages/react-router-dev/vite/plugins | plugins | 0 | 0 | 39 | 3 | false |
 
@@ -134,16 +134,16 @@ Artifacts (package + version) by dependency count. `isExternal = true` = no inte
 
 | projectName | artifactName | version | incomingDependencies | outgoingDependencies | isExternal |
 | --- | --- | --- | --- | --- | --- |
-| null |  | . | 0 | 0 | true |
-| null | ConnectedPayload | . | 0 | 0 | true |
-| null | CustomPayload | . | 0 | 0 | true |
-| null | ErrorPayload | . | 0 | 0 | true |
-| null | FullReloadPayload | . | 0 | 0 | true |
-| null | ImportMeta | . | 0 | 0 | true |
-| null | ImportMeta | . | 0 | 0 | true |
-| null | ImportMeta | . | 0 | 0 | true |
-| null | ImportMeta | . | 0 | 0 | true |
-| null | ImportMetaEnv | . | 0 | 0 | true |
+| react-router-8.5.5 | architect | 8.5.5 | 1 | 0 | false |
+| react-router-8.5.5 | create-react-router | 8.5.5 | 1 | 0 | false |
+| react-router-8.5.5 | express | 8.5.5 | 1 | 0 | false |
+| react-router-8.5.5 | fs-routes | 8.5.5 | 1 | 0 | false |
+| react-router-8.5.5 | node | 8.5.5 | 1 | 0 | false |
+| react-router-8.5.5 | react-router | 8.5.5 | 1 | 0 | false |
+| react-router-8.5.5 | remix-routes-option-adapter | 8.5.5 | 1 | 0 | false |
+| react-router-8.5.5 | cloudflare | 8.5.5 | 0 | 7 | false |
+| null | aws-lambda | 8.10.161 | 0 | 0 | true |
+| null | babel-dead-code-elimination | 1.0.12 | 0 | 0 | true |
 
 [Full data](./SCIP_Semantic_Index_Artifact/List_all_SCIP_artifacts.csv)
 
@@ -239,9 +239,9 @@ Graph diameter over SCIP modules. Higher = deeper transitive dependency chains.
 | --- | --- | --- | --- | --- |
 | 5 | 1 | 1 | 1 | [] |
 | 4 | 10 | 5 | 4 | [] |
-| 3 | 21 | 10 | 11 | [] |
-| 2 | 77 | 21 | 25 | [] |
-| 1 | 89 | 39 | 38 | [] |
+| 3 | 22 | 11 | 11 | [] |
+| 2 | 88 | 22 | 27 | [] |
+| 1 | 96 | 39 | 44 | [] |
 
 [Full data per project](./SCIP_Semantic_Index_Module/SemanticCodeIndexModule_all_pairs_shortest_paths_distribution_per_project.csv)
 
@@ -279,9 +279,16 @@ Longest path through the condensed module DAG. Pre-computed from CSV — SCC pro
 
 Artifact-level graph diameter.
 
+| distance | pairCount | sourceNodeCount | targetNodeCount | examples |
+| --- | --- | --- | --- | --- |
+| 1 | 6 | 1 | 6 | ["@react-router/cloudflare ->create-react-router","@react-router/cloudflare ->@react-router/express"] |
+
+[Full data per project](./SCIP_Semantic_Index_Artifact/SemanticCodeIndexArtifact_all_pairs_shortest_paths_distribution_per_project.csv)
 
 
+![SCIP_Semantic_Index_Artifact_AllPairsShortestPath_Bar](./SCIP_Semantic_Index_Artifact/SCIP_Semantic_Index_Artifact_AllPairsShortestPath_Bar.svg)
 
+![SCIP_Semantic_Index_Artifact_AllPairsShortestPath_Pie](./SCIP_Semantic_Index_Artifact/SCIP_Semantic_Index_Artifact_AllPairsShortestPath_Pie.svg)
 
 #### 4.4.2.2 SCC Longest Path
 
@@ -290,6 +297,9 @@ Longest path through the condensed artifact DAG.
 
 
 
+![SCIP_Semantic_Index_Artifact_LongestPath_Bar](./SCIP_Semantic_Index_Artifact/SCIP_Semantic_Index_Artifact_LongestPath_Bar.svg)
+
+![SCIP_Semantic_Index_Artifact_LongestPath_Pie](./SCIP_Semantic_Index_Artifact/SCIP_Semantic_Index_Artifact_LongestPath_Pie.svg)
 
 ---
 
@@ -305,7 +315,8 @@ Max build level per abstraction. Higher = deeper sequential chain.
 
 | abstractionLevel | nodeCount | maxBuildLevel |
 | --- | --- | --- |
-| SCIP Module | 55 | 1 |
+| SCIP Artifact | 7 | 1 |
+| SCIP Module | 59 | 2 |
 
 Full topological sort results (node-level build order and level assignments) are in the abstraction-level CSV files under each subdirectory of `reports/internal-dependencies/`.
 
@@ -352,6 +363,15 @@ Types are excluded: at the type granularity the graph becomes too large and deta
 
 
 ![SCIP Module Longest Paths (with contributors)](./SCIP_Semantic_Index_Module/Graph_Visualizations/ScipModuleLongestPaths.svg)
+
+
+![SCIP Artifact Build Levels](./SCIP_Semantic_Index_Artifact/Graph_Visualizations/ScipArtifactBuildLevels.svg)
+
+
+![SCIP Artifact Longest Paths (Isolated)](./SCIP_Semantic_Index_Artifact/Graph_Visualizations/ScipArtifactLongestPathsIsolated.svg)
+
+
+![SCIP Artifact Longest Paths (with contributors)](./SCIP_Semantic_Index_Artifact/Graph_Visualizations/ScipArtifactLongestPaths.svg)
 
 
 ---

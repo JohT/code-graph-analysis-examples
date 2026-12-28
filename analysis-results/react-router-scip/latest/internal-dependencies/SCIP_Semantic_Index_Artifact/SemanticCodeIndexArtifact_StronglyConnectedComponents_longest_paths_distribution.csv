@@ -1,0 +1,2 @@
+"sourceProject","isDifferentTargetProject","distance","distanceTotalPairCount","distanceTotalSourceCount","distanceTotalTargetCount","pairCount","sourceNodeCount","targetNodeCount","examples","exampleProjects","Source Cypher File: domains/internal-dependencies/queries/path-finding/SCC_Longest_paths_distribution_per_project.cypher"
+"react-router-8.5.5",false,1,6,1,6,6,1,6,"Component cloudflare -> Component node,Component cloudflare -> Component fs-routes,Component cloudflare -> Component react-router,Component cloudflare -> Component express","react-router-8.5.5",""

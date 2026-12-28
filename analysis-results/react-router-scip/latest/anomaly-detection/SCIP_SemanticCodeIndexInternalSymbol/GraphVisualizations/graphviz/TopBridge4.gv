@@ -12,11 +12,16 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nvirtual-route-config.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nvirtual-route-config.ts"];
-	"plugin.ts_2346" [label = "plugin.ts"; ]; "plugin.ts_2346" -> central [label=1; weight=1; penwidth=0.4];
-	"RouteConfigEntry_993" [label = "RouteConfigEntry"; color = 5; fillcolor = 1; ]; central -> "RouteConfigEntry_993" [label=1; weight=1; penwidth=0.4; color = 5];
-	"createRouteId_1000" [label = "createRouteId"; color = 5; fillcolor = 1; ]; central -> "createRouteId_1000" [label=1; weight=1; penwidth=0.4; color = 5];
-	"routes.ts_1016" [label = "routes.ts"; color = 5; fillcolor = 1; ]; central -> "routes.ts_1016" [label=1; weight=1; penwidth=0.4; color = 5];
-	"routes.ts_1016" -> "RouteConfigEntry_993" [label=20; weight=20; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nconfig.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nconfig.ts"];
+	"ReactRouterConfig_399" [label = "ReactRouterConfig"; color = 5; fillcolor = 1; ]; central -> "ReactRouterConfig_399" [label=2; weight=2; penwidth=0.4; color = 5];
+	"BuildManifest_394" [label = "BuildManifest"; color = 5; fillcolor = 1; ]; central -> "BuildManifest_394" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Preset_398" [label = "Preset"; color = 5; fillcolor = 1; ]; central -> "Preset_398" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ServerBundlesFunction_418" [label = "ServerBundlesFunction"; color = 5; fillcolor = 1; ]; central -> "ServerBundlesFunction_418" [label=1; weight=1; penwidth=0.4; color = 5];
+	"config.ts_419" [label = "config.ts"; color = 5; fillcolor = 1; ]; central -> "config.ts_419" [label=1; weight=1; penwidth=0.4; color = 5];
+	"config.ts_419" -> "ReactRouterConfig_399" [label=8; weight=8; penwidth=0.3; color = 3]
+	"Preset_398" -> "ReactRouterConfig_399" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ReactRouterConfig_399" -> "ServerBundlesFunction_418" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ReactRouterConfig_399" -> "Preset_398" [label=1; weight=1; penwidth=0.3; color = 3]
+	"config.ts_419" -> "BuildManifest_394" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -20,7 +20,7 @@ strict digraph TopBottleneck5 {
 	"config_1567"  [label = "config\n(0.0)"; penwidth = 2; ]; "config_1567" -> central [label=3; weight=3; penwidth=0.4];
 	"plugins_1570"  [label = "plugins\n(7.0)"; penwidth = 2; ]; "plugins_1570" -> central [label=3; weight=3; penwidth=0.4];
 	"config_1567"  [label = "config\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "config_1567" [label=16; weight=16; penwidth=0.5; color = 5];
-	"cli_1565"  [label = "cli\n(1.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cli_1565" [label=4; weight=4; penwidth=0.4; color = 5];
+	"cli_1565"  [label = "cli\n(1.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "cli_1565" [label=5; weight=5; penwidth=0.4; color = 5];
 	"rsc_1571"  [label = "rsc\n(4.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "rsc_1571" [label=3; weight=3; penwidth=0.4; color = 5];
 	"vite_1569"  [label = "vite\n(5.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "vite_1569" [label=3; weight=3; penwidth=0.4; color = 5];
 	"vite_1569" -> "config_1567" [label=234; weight=234; penwidth=0.3; color = 3]

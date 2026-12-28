@@ -14,55 +14,55 @@ strict digraph TopAuthority1 {
 
 	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Authority\nRouteManifestEntry\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: Page Rank (normalized)\nlarge circle: > 80% percentile of Page Rank\nthick outline: > 80% percentile of Page Rank to Article Rank Difference\n\n"];
 	central [label="🏛️ authority #1\nRouteManifestEntry"];
-	"lineage_2191"  [label = "lineage\n(0.24%)"; penwidth = 2; ]; "lineage_2191" -> central [label=3; weight=3; penwidth=0.5];
-	"getRouteBranch_2260"  [label = "getRouteBranch\n(1.32%)"; penwidth = 2; ]; "getRouteBranch_2260" -> central [label=2; weight=2; penwidth=0.4];
-	"BranchRoute_936"  [shape = "circle"; height=2; label = "BranchRoute\n(25.41%)"; penwidth = 5; ]; "BranchRoute_936" -> central [label=1; weight=1; penwidth=0.4];
-	"ConfigPreset_939"  [label = "ConfigPreset\n(6.51%)"; penwidth = 5; ]; "ConfigPreset_939" -> central [label=1; weight=1; penwidth=0.4];
-	"GenericRouteManifest_2235"  [label = "GenericRouteManifest\n(3.84%)"; penwidth = 2; ]; "GenericRouteManifest_2235" -> central [label=1; weight=1; penwidth=0.4];
-	"RouteManifest_994"  [shape = "circle"; height=2; label = "RouteManifest\n(33.78%)"; penwidth = 2; ]; "RouteManifest_994" -> central [label=1; weight=1; penwidth=0.4];
-	"RouteManifestEntryWithChildren_2365"  [label = "RouteManifestEntryWithChildren\n(1.06%)"; penwidth = 2; ]; "RouteManifestEntryWithChildren_2365" -> central [label=1; weight=1; penwidth=0.4];
-	"config.ts_962"  [label = "config.ts\n(5.11%)"; penwidth = 2; ]; "config.ts_962" -> central [label=1; weight=1; penwidth=0.4];
-	"configRouteToBranchRoute_964"  [label = "configRouteToBranchRoute\n(0.34%)"; penwidth = 2; ]; "configRouteToBranchRoute_964" -> central [label=1; weight=1; penwidth=0.4];
-	"configRoutesToRouteManifest_999"  [label = "configRoutesToRouteManifest\n(0.4%)"; penwidth = 2; ]; "configRoutesToRouteManifest_999" -> central [label=1; weight=1; penwidth=0.4];
-	"fullpath_2190"  [label = "fullpath\n(0.24%)"; penwidth = 2; ]; "fullpath_2190" -> central [label=1; weight=1; penwidth=0.4];
-	"generate.ts_1070"  [label = "generate.ts\n(0.68%)"; penwidth = 2; ]; "generate.ts_1070" -> central [label=1; weight=1; penwidth=0.4];
-	"generateRoutes_1072"  [label = "generateRoutes\n(1.92%)"; penwidth = 2; ]; "generateRoutes_1072" -> central [label=1; weight=1; penwidth=0.4];
-	"getAddressableRoutes_2248"  [label = "getAddressableRoutes\n(0.29%)"; penwidth = 2; ]; "getAddressableRoutes_2248" -> central [label=1; weight=1; penwidth=0.4];
-	"getReactRouterManifestBuildAssets_2258"  [label = "getReactRouterManifestBuildAssets\n(0.04%)"; penwidth = 5; ]; "getReactRouterManifestBuildAssets_2258" -> central [label=1; weight=1; penwidth=0.4];
-	"getRoute_2259"  [label = "getRoute\n(4.09%)"; penwidth = 2; ]; "getRoute_2259" -> central [label=1; weight=1; penwidth=0.4];
-	"getRouteAnnotations_1074"  [label = "getRouteAnnotations\n(0.24%)"; penwidth = 2; ]; "getRouteAnnotations_1074" -> central [label=1; weight=1; penwidth=0.4];
-	"getRouteMetadata_2263"  [label = "getRouteMetadata\n(0.02%)"; penwidth = 5; ]; "getRouteMetadata_2263" -> central [label=1; weight=1; penwidth=0.4];
-	"groupRoutesByParentId_2370"  [label = "groupRoutesByParentId\n(1.06%)"; penwidth = 2; ]; "groupRoutesByParentId_2370" -> central [label=1; weight=1; penwidth=0.4];
-	"groupRoutesByParentId_2267"  [label = "groupRoutesByParentId\n(1.17%)"; penwidth = 2; ]; "groupRoutesByParentId_2267" -> central [label=1; weight=1; penwidth=0.4];
-	"plugin.ts_2277"  [label = "plugin.ts\n(1.36%)"; penwidth = 2; ]; "plugin.ts_2277" -> central [label=1; weight=1; penwidth=0.4];
-	"resolve-relative-route-file-path.ts_2317"  [label = "resolve-relative-route-file-path.ts\n(1.0%)"; penwidth = 2; ]; "resolve-relative-route-file-path.ts_2317" -> central [label=1; weight=1; penwidth=0.4];
-	"resolveRelativeRouteFilePath_2319"  [label = "resolveRelativeRouteFilePath\n(2.18%)"; penwidth = 2; ]; "resolveRelativeRouteFilePath_2319" -> central [label=1; weight=1; penwidth=0.4];
-	"route.ts_2192"  [label = "route.ts\n(1.46%)"; penwidth = 2; ]; "route.ts_2192" -> central [label=1; weight=1; penwidth=0.4];
-	"styles.ts_2372"  [label = "styles.ts\n(0.06%)"; penwidth = 2; ]; "styles.ts_2372" -> central [label=1; weight=1; penwidth=0.4];
-	"configRoutesToRouteManifest_999" -> "RouteManifest_994" [label=2; weight=2; penwidth=0.3; color = 3]
-	"generate.ts_1070" -> "route.ts_2192" [label=2; weight=2; penwidth=0.3; color = 3]
-	"generateRoutes_1072" -> "route.ts_2192" [label=2; weight=2; penwidth=0.3; color = 3]
-	"getRouteMetadata_2263" -> "resolveRelativeRouteFilePath_2319" [label=2; weight=2; penwidth=0.3; color = 3]
-	"config.ts_962" -> "configRoutesToRouteManifest_999" [label=1; weight=1; penwidth=0.3; color = 3]
-	"config.ts_962" -> "RouteManifest_994" [label=1; weight=1; penwidth=0.3; color = 3]
-	"configRouteToBranchRoute_964" -> "BranchRoute_936" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generateRoutes_1072" -> "lineage_2191" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generateRoutes_1072" -> "fullpath_2190" [label=1; weight=1; penwidth=0.3; color = 3]
-	"generateRoutes_1072" -> "getRouteAnnotations_1074" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getAddressableRoutes_2248" -> "RouteManifest_994" [label=1; weight=1; penwidth=0.3; color = 3]
-	"getRouteBranch_2260" -> "RouteManifest_994" [label=1; weight=1; penwidth=0.3; color = 3]
-	"groupRoutesByParentId_2370" -> "RouteManifest_994" [label=1; weight=1; penwidth=0.3; color = 3]
-	"groupRoutesByParentId_2267" -> "GenericRouteManifest_2235" [label=1; weight=1; penwidth=0.3; color = 3]
-	"lineage_2191" -> "RouteManifest_994" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2277" -> "styles.ts_2372" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2277" -> "resolveRelativeRouteFilePath_2319" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2277" -> "resolve-relative-route-file-path.ts_2317" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2277" -> "RouteManifest_994" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2277" -> "configRouteToBranchRoute_964" [label=1; weight=1; penwidth=0.3; color = 3]
-	"plugin.ts_2277" -> "config.ts_962" [label=1; weight=1; penwidth=0.3; color = 3]
-	"resolve-relative-route-file-path.ts_2317" -> "config.ts_962" [label=1; weight=1; penwidth=0.3; color = 3]
-	"route.ts_2192" -> "RouteManifest_994" [label=1; weight=1; penwidth=0.3; color = 3]
-	"styles.ts_2372" -> "plugin.ts_2277" [label=1; weight=1; penwidth=0.3; color = 3]
-	"styles.ts_2372" -> "RouteManifest_994" [label=1; weight=1; penwidth=0.3; color = 3]
-	"styles.ts_2372" -> "config.ts_962" [label=1; weight=1; penwidth=0.3; color = 3]
+	"lineage_2194"  [label = "lineage\n(0.24%)"; penwidth = 2; ]; "lineage_2194" -> central [label=3; weight=3; penwidth=0.5];
+	"getRouteBranch_2263"  [label = "getRouteBranch\n(1.32%)"; penwidth = 2; ]; "getRouteBranch_2263" -> central [label=2; weight=2; penwidth=0.4];
+	"BranchRoute_393"  [shape = "circle"; height=2; label = "BranchRoute\n(25.41%)"; penwidth = 5; ]; "BranchRoute_393" -> central [label=1; weight=1; penwidth=0.4];
+	"ConfigPreset_396"  [label = "ConfigPreset\n(6.51%)"; penwidth = 5; ]; "ConfigPreset_396" -> central [label=1; weight=1; penwidth=0.4];
+	"GenericRouteManifest_2238"  [label = "GenericRouteManifest\n(3.85%)"; penwidth = 2; ]; "GenericRouteManifest_2238" -> central [label=1; weight=1; penwidth=0.4];
+	"RouteManifest_451"  [shape = "circle"; height=2; label = "RouteManifest\n(33.76%)"; penwidth = 2; ]; "RouteManifest_451" -> central [label=1; weight=1; penwidth=0.4];
+	"RouteManifestEntryWithChildren_2368"  [label = "RouteManifestEntryWithChildren\n(1.06%)"; penwidth = 2; ]; "RouteManifestEntryWithChildren_2368" -> central [label=1; weight=1; penwidth=0.4];
+	"config.ts_419"  [label = "config.ts\n(5.09%)"; penwidth = 2; ]; "config.ts_419" -> central [label=1; weight=1; penwidth=0.4];
+	"configRouteToBranchRoute_421"  [label = "configRouteToBranchRoute\n(0.34%)"; penwidth = 2; ]; "configRouteToBranchRoute_421" -> central [label=1; weight=1; penwidth=0.4];
+	"configRoutesToRouteManifest_456"  [label = "configRoutesToRouteManifest\n(0.4%)"; penwidth = 2; ]; "configRoutesToRouteManifest_456" -> central [label=1; weight=1; penwidth=0.4];
+	"fullpath_2193"  [label = "fullpath\n(0.24%)"; penwidth = 2; ]; "fullpath_2193" -> central [label=1; weight=1; penwidth=0.4];
+	"generate.ts_527"  [label = "generate.ts\n(0.68%)"; penwidth = 2; ]; "generate.ts_527" -> central [label=1; weight=1; penwidth=0.4];
+	"generateRoutes_529"  [label = "generateRoutes\n(1.91%)"; penwidth = 2; ]; "generateRoutes_529" -> central [label=1; weight=1; penwidth=0.4];
+	"getAddressableRoutes_2251"  [label = "getAddressableRoutes\n(0.29%)"; penwidth = 2; ]; "getAddressableRoutes_2251" -> central [label=1; weight=1; penwidth=0.4];
+	"getReactRouterManifestBuildAssets_2261"  [label = "getReactRouterManifestBuildAssets\n(0.04%)"; penwidth = 5; ]; "getReactRouterManifestBuildAssets_2261" -> central [label=1; weight=1; penwidth=0.4];
+	"getRoute_2262"  [label = "getRoute\n(4.09%)"; penwidth = 2; ]; "getRoute_2262" -> central [label=1; weight=1; penwidth=0.4];
+	"getRouteAnnotations_531"  [label = "getRouteAnnotations\n(0.24%)"; penwidth = 2; ]; "getRouteAnnotations_531" -> central [label=1; weight=1; penwidth=0.4];
+	"getRouteMetadata_2266"  [label = "getRouteMetadata\n(0.02%)"; penwidth = 5; ]; "getRouteMetadata_2266" -> central [label=1; weight=1; penwidth=0.4];
+	"groupRoutesByParentId_2373"  [label = "groupRoutesByParentId\n(1.06%)"; penwidth = 2; ]; "groupRoutesByParentId_2373" -> central [label=1; weight=1; penwidth=0.4];
+	"groupRoutesByParentId_2270"  [label = "groupRoutesByParentId\n(1.17%)"; penwidth = 2; ]; "groupRoutesByParentId_2270" -> central [label=1; weight=1; penwidth=0.4];
+	"plugin.ts_2280"  [label = "plugin.ts\n(1.36%)"; penwidth = 2; ]; "plugin.ts_2280" -> central [label=1; weight=1; penwidth=0.4];
+	"resolve-relative-route-file-path.ts_2320"  [label = "resolve-relative-route-file-path.ts\n(1.0%)"; penwidth = 2; ]; "resolve-relative-route-file-path.ts_2320" -> central [label=1; weight=1; penwidth=0.4];
+	"resolveRelativeRouteFilePath_2322"  [label = "resolveRelativeRouteFilePath\n(2.18%)"; penwidth = 2; ]; "resolveRelativeRouteFilePath_2322" -> central [label=1; weight=1; penwidth=0.4];
+	"route.ts_2195"  [label = "route.ts\n(1.46%)"; penwidth = 2; ]; "route.ts_2195" -> central [label=1; weight=1; penwidth=0.4];
+	"styles.ts_2375"  [label = "styles.ts\n(0.06%)"; penwidth = 2; ]; "styles.ts_2375" -> central [label=1; weight=1; penwidth=0.4];
+	"configRoutesToRouteManifest_456" -> "RouteManifest_451" [label=2; weight=2; penwidth=0.3; color = 3]
+	"generate.ts_527" -> "route.ts_2195" [label=2; weight=2; penwidth=0.3; color = 3]
+	"generateRoutes_529" -> "route.ts_2195" [label=2; weight=2; penwidth=0.3; color = 3]
+	"getRouteMetadata_2266" -> "resolveRelativeRouteFilePath_2322" [label=2; weight=2; penwidth=0.3; color = 3]
+	"config.ts_419" -> "configRoutesToRouteManifest_456" [label=1; weight=1; penwidth=0.3; color = 3]
+	"config.ts_419" -> "RouteManifest_451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configRouteToBranchRoute_421" -> "BranchRoute_393" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generateRoutes_529" -> "lineage_2194" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generateRoutes_529" -> "fullpath_2193" [label=1; weight=1; penwidth=0.3; color = 3]
+	"generateRoutes_529" -> "getRouteAnnotations_531" [label=1; weight=1; penwidth=0.3; color = 3]
+	"getAddressableRoutes_2251" -> "RouteManifest_451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"getRouteBranch_2263" -> "RouteManifest_451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"groupRoutesByParentId_2373" -> "RouteManifest_451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"groupRoutesByParentId_2270" -> "GenericRouteManifest_2238" [label=1; weight=1; penwidth=0.3; color = 3]
+	"lineage_2194" -> "RouteManifest_451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2280" -> "styles.ts_2375" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2280" -> "resolveRelativeRouteFilePath_2322" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2280" -> "resolve-relative-route-file-path.ts_2320" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2280" -> "RouteManifest_451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2280" -> "configRouteToBranchRoute_421" [label=1; weight=1; penwidth=0.3; color = 3]
+	"plugin.ts_2280" -> "config.ts_419" [label=1; weight=1; penwidth=0.3; color = 3]
+	"resolve-relative-route-file-path.ts_2320" -> "config.ts_419" [label=1; weight=1; penwidth=0.3; color = 3]
+	"route.ts_2195" -> "RouteManifest_451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"styles.ts_2375" -> "plugin.ts_2280" [label=1; weight=1; penwidth=0.3; color = 3]
+	"styles.ts_2375" -> "RouteManifest_451" [label=1; weight=1; penwidth=0.3; color = 3]
+	"styles.ts_2375" -> "config.ts_419" [label=1; weight=1; penwidth=0.3; color = 3]
 }

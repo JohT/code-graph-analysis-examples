@@ -14,24 +14,25 @@ strict digraph TopBridge3 {
 
 	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Bridge\nroutes.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
 	central [label="🌉 bridge #3\nroutes.ts"];
-	"routes.ts_1016" [label = "routes.ts"; color = 5; fillcolor = 1; ]; central -> "routes.ts_1016" [label=2; weight=2; penwidth=0.4; color = 5];
-	"RouteConfig_992" [label = "RouteConfig"; color = 5; fillcolor = 1; ]; central -> "RouteConfig_992" [label=1; weight=1; penwidth=0.4; color = 5];
-	"RouteConfigEntry_993" [label = "RouteConfigEntry"; color = 5; fillcolor = 1; ]; central -> "RouteConfigEntry_993" [label=1; weight=1; penwidth=0.4; color = 5];
-	"getAppDirectory_1003" [label = "getAppDirectory"; color = 5; fillcolor = 1; ]; central -> "getAppDirectory_1003" [label=1; weight=1; penwidth=0.4; color = 5];
-	"index_1008" [label = "index"; color = 5; fillcolor = 1; ]; central -> "index_1008" [label=1; weight=1; penwidth=0.4; color = 5];
-	"layout_1009" [label = "layout"; color = 5; fillcolor = 1; ]; central -> "layout_1009" [label=1; weight=1; penwidth=0.4; color = 5];
-	"prefix_1013" [label = "prefix"; color = 5; fillcolor = 1; ]; central -> "prefix_1013" [label=1; weight=1; penwidth=0.4; color = 5];
-	"relative_1014" [label = "relative"; color = 5; fillcolor = 1; ]; central -> "relative_1014" [label=1; weight=1; penwidth=0.4; color = 5];
-	"route_1015" [label = "route"; color = 5; fillcolor = 1; ]; central -> "route_1015" [label=1; weight=1; penwidth=0.4; color = 5];
-	"routes.ts_1016" -> "RouteConfigEntry_993" [label=20; weight=20; penwidth=0.3; color = 3]
-	"prefix_1013" -> "RouteConfigEntry_993" [label=2; weight=2; penwidth=0.3; color = 3]
-	"route_1015" -> "RouteConfigEntry_993" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_1016" -> "index_1008" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_1016" -> "layout_1009" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_1016" -> "prefix_1013" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_1016" -> "route_1015" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index_1008" -> "RouteConfigEntry_993" [label=1; weight=1; penwidth=0.3; color = 3]
-	"relative_1014" -> "route_1015" [label=1; weight=1; penwidth=0.3; color = 3]
-	"relative_1014" -> "layout_1009" [label=1; weight=1; penwidth=0.3; color = 3]
-	"relative_1014" -> "index_1008" [label=1; weight=1; penwidth=0.3; color = 3]
+	"routes.ts_473" [label = "routes.ts"; color = 5; fillcolor = 1; ]; central -> "routes.ts_473" [label=2; weight=2; penwidth=0.4; color = 5];
+	"RouteConfig_449" [label = "RouteConfig"; color = 5; fillcolor = 1; ]; central -> "RouteConfig_449" [label=1; weight=1; penwidth=0.4; color = 5];
+	"RouteConfigEntry_450" [label = "RouteConfigEntry"; color = 5; fillcolor = 1; ]; central -> "RouteConfigEntry_450" [label=1; weight=1; penwidth=0.4; color = 5];
+	"getAppDirectory_460" [label = "getAppDirectory"; color = 5; fillcolor = 1; ]; central -> "getAppDirectory_460" [label=1; weight=1; penwidth=0.4; color = 5];
+	"index_465" [label = "index"; color = 5; fillcolor = 1; ]; central -> "index_465" [label=1; weight=1; penwidth=0.4; color = 5];
+	"layout_466" [label = "layout"; color = 5; fillcolor = 1; ]; central -> "layout_466" [label=1; weight=1; penwidth=0.4; color = 5];
+	"prefix_470" [label = "prefix"; color = 5; fillcolor = 1; ]; central -> "prefix_470" [label=1; weight=1; penwidth=0.4; color = 5];
+	"relative_471" [label = "relative"; color = 5; fillcolor = 1; ]; central -> "relative_471" [label=1; weight=1; penwidth=0.4; color = 5];
+	"route_472" [label = "route"; color = 5; fillcolor = 1; ]; central -> "route_472" [label=1; weight=1; penwidth=0.4; color = 5];
+	"routes.ts_473" -> "RouteConfigEntry_450" [label=20; weight=20; penwidth=0.3; color = 3]
+	"prefix_470" -> "RouteConfigEntry_450" [label=2; weight=2; penwidth=0.3; color = 3]
+	"route_472" -> "RouteConfigEntry_450" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_473" -> "index_465" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_473" -> "layout_466" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_473" -> "prefix_470" [label=2; weight=2; penwidth=0.3; color = 3]
+	"routes.ts_473" -> "route_472" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index_465" -> "RouteConfigEntry_450" [label=1; weight=1; penwidth=0.3; color = 3]
+	"relative_471" -> "route_472" [label=1; weight=1; penwidth=0.3; color = 3]
+	"relative_471" -> "prefix_470" [label=1; weight=1; penwidth=0.3; color = 3]
+	"relative_471" -> "layout_466" [label=1; weight=1; penwidth=0.3; color = 3]
+	"relative_471" -> "index_465" [label=1; weight=1; penwidth=0.3; color = 3]
 }

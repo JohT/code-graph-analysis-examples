@@ -1,0 +1,8 @@
+"name","shortName","louvainId","louvainIntermediateIds","leidenId","leidenIntermediateIds","leidenModularity","stronglyConnectedComponentId","weaklyConnectedComponentId","labelPropagationId","kCoreDecompositionValue","maximumKCutId","communityFastRpHdbscanLabel","incomingDependencies","outgoingDependencies","Source Cypher File: domains/graph-algorithms/queries/community-detection/Community_Detection_Summary.cypher"
+"create-react-router 8.5.5","create-react-router",0,"1",0,"1",,0,0,0,1,48,,1,0,""
+"@react-router/cloudflare 8.5.5","cloudflare",0,"1",0,"1",,1,0,0,1,0,,0,7,""
+"@react-router/express 8.5.5","express",0,"1",0,"1",,2,0,0,1,9,,1,0,""
+"@react-router/fs-routes 8.5.5","fs-routes",0,"1",0,"1",,3,0,0,1,25,,1,0,""
+"@react-router/node 8.5.5","node",0,"1",0,"1",,4,0,0,1,22,,1,0,""
+"@react-router/remix-routes-option-adapter 8.5.5","remix-routes-option-adapter",0,"1",0,"1",,5,0,0,1,39,,1,0,""
+"react-router 8.5.5","react-router",0,"1",0,"1",,6,0,0,1,32,,1,0,""

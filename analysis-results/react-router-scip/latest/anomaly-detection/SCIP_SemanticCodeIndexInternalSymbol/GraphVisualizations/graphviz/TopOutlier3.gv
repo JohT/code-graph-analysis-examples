@@ -12,9 +12,22 @@ strict digraph TopOutlier3 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Outlier\ngetSession\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #3\ngetSession"];
-	"dev_2190"  [label = "dev\n(33.01%)"; penwidth = 5; ]; "dev_2190" -> central [label=1; weight=1; penwidth=0.4];
-	"stop_2285"  [label = "stop\n(33.01%)"; penwidth = 5; ]; "stop_2285" -> central [label=1; weight=1; penwidth=0.4];
-	"dev_2190" -> "stop_2285" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #3 SCIP SemanticCodeIndexInternalSymbol Outlier\nCounter\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #3\nCounter"];
+	"AboutRoute_4705"  [shape = "circle"; height=1.8; label = "AboutRoute\n(0.0%)"; penwidth = 2; ]; "AboutRoute_4705" -> central [label=1; weight=1; penwidth=0.4];
+	"Home_4717"  [shape = "circle"; height=1.8; label = "Home\n(0.0%)"; penwidth = 5; ]; "Home_4717" -> central [label=1; weight=1; penwidth=0.4];
+	"HomeRoute_4725"  [shape = "circle"; height=1.8; label = "HomeRoute\n(0.0%)"; penwidth = 5; ]; "HomeRoute_4725" -> central [label=1; weight=1; penwidth=0.4];
+	"Layout_4737"  [shape = "circle"; height=1.8; label = "Layout\n(0.0%)"; penwidth = 5; ]; "Layout_4737" -> central [label=1; weight=1; penwidth=0.4];
+	"about.client.tsx_4707"  [shape = "circle"; height=1.8; label = "about.client.tsx\n(0.0%)"; penwidth = 2; ]; "about.client.tsx_4707" -> central [label=1; weight=1; penwidth=0.4];
+	"home.client.tsx_4723"  [shape = "circle"; height=1.8; label = "home.client.tsx\n(0.0%)"; penwidth = 5; ]; "home.client.tsx_4723" -> central [label=1; weight=1; penwidth=0.4];
+	"home.tsx_4726"  [shape = "circle"; height=1.8; label = "home.tsx\n(0.0%)"; penwidth = 5; ]; "home.tsx_4726" -> central [label=1; weight=1; penwidth=0.4];
+	"loader_4743"  [shape = "circle"; height=1.8; label = "loader\n(0.0%)"; penwidth = 5; ]; "loader_4743" -> central [label=1; weight=1; penwidth=0.4];
+	"root.client.tsx_4739"  [shape = "circle"; height=1.8; label = "root.client.tsx\n(0.0%)"; penwidth = 5; ]; "root.client.tsx_4739" -> central [label=1; weight=1; penwidth=0.4];
+	"root.tsx_4745"  [shape = "circle"; height=1.8; label = "root.tsx\n(0.0%)"; penwidth = 5; ]; "root.tsx_4745" -> central [label=1; weight=1; penwidth=0.4];
+	"home.tsx_4726" -> "home.client.tsx_4723" [label=2; weight=2; penwidth=0.3; color = 3]
+	"home.client.tsx_4723" -> "home.tsx_4726" [label=1; weight=1; penwidth=0.3; color = 3]
+	"root.client.tsx_4739" -> "loader_4743" [label=1; weight=1; penwidth=0.3; color = 3]
+	"root.client.tsx_4739" -> "root.tsx_4745" [label=1; weight=1; penwidth=0.3; color = 3]
+	"root.tsx_4745" -> "Layout_4737" [label=1; weight=1; penwidth=0.3; color = 3]
+	"root.tsx_4745" -> "root.client.tsx_4739" [label=1; weight=1; penwidth=0.3; color = 3]
 }
