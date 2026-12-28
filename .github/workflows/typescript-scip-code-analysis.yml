@@ -98,7 +98,7 @@ jobs:
         # react-router is a pnpm workspace monorepo; --pnpm-workspaces is required
         # npx version is tracked by the existing renovate.json npx customManager
         working-directory: ${{ env.SOURCE_PATH }}
-        run: npx --yes @sourcegraph/scip-typescript@0.4.0 index --pnpm-workspaces
+        run: npx --yes @sourcegraph/scip-typescript@0.6.2 index --pnpm-workspaces
 
       - name: (Generate SCIP Index) Convert SCIP index to JSON format
         run: ./scip print --json ${{ env.SOURCE_PATH }}/index.scip > ${{ env.SOURCE_PATH }}/index.scip.json
