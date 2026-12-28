@@ -133,6 +133,7 @@ Report | Analysis | Description
 | [overview_report.md](./hyperfine/latest/overview/overview_report.md) | latest | Overview Report |
 | [GraphVisualizationsReferenceForSummary.md](./react-router-scip/latest/anomaly-detection/SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
 | [anomaly_detection_report.md](./react-router-scip/latest/anomaly-detection/anomaly_detection_report.md) | latest | 📊 Anomaly Detection Report |
+| [GraphVisualizationsReferenceForSummary.md](./react-router-scip/latest/archetypes/SCIP_SemanticCodeIndexArtifact/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
 | [GraphVisualizationsReferenceForSummary.md](./react-router-scip/latest/archetypes/SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
 | [GraphVisualizationsReferenceForSummary.md](./react-router-scip/latest/archetypes/SCIP_SemanticCodeIndexModule/GraphVisualizations/GraphVisualizationsReferenceForSummary.md) | latest | Graph Visualizations |
 | [archetypes_report.md](./react-router-scip/latest/archetypes/archetypes_report.md) | latest | 📊 Archetypes Report |
