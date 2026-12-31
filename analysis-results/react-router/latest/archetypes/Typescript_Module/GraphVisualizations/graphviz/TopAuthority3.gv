@@ -25,7 +25,7 @@ strict digraph TopAuthority3 {
 	"plugin_9542" -> "routes_9523" [label=1776; weight=1776; penwidth=0.3; color = 3]
 	"plugin_9559" -> "routes_9523" [label=30; weight=30; penwidth=0.3; color = 3]
 	"plugin_9542" -> "optimize-deps-entries_9541" [label=11; weight=11; penwidth=0.3; color = 3]
-	"plugin_9559" -> "optimize-deps-entries_9541" [label=11; weight=11; penwidth=0.3; color = 3]
 	"plugin_9559" -> "plugin_9542" [label=11; weight=11; penwidth=0.3; color = 3]
+	"plugin_9559" -> "optimize-deps-entries_9541" [label=11; weight=11; penwidth=0.3; color = 3]
 	"plugin_9542" -> "config_9505" [label=5; weight=5; penwidth=0.3; color = 3]
 }

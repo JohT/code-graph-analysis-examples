@@ -17,8 +17,8 @@ strict digraph TopBottleneck3 {
 	"server_94780"  [label = "server\n(144.0)"; penwidth = 2; ]; "server_94780" -> central [label=585; weight=585; penwidth=0.6];
 	"route-discovery_94765"  [label = "route-discovery\n(0.0)"; penwidth = 2; ]; "route-discovery_94765" -> central [label=110; weight=110; penwidth=0.4];
 	"fog-of-war_94761"  [label = "fog-of-war\n(0.0)"; penwidth = 2; ]; "fog-of-war_94761" -> central [label=30; weight=30; penwidth=0.4];
-	"react-router_94744"  [label = "react-router\n(798.0)"; penwidth = 5; ]; "react-router_94744" -> central [label=1; weight=1; penwidth=0.4];
 	"react-router_94745"  [label = "react-router\n(1458.0)"; penwidth = 5; ]; "react-router_94745" -> central [label=1; weight=1; penwidth=0.4];
+	"react-router_94744"  [label = "react-router\n(798.0)"; penwidth = 5; ]; "react-router_94744" -> central [label=1; weight=1; penwidth=0.4];
 	"browser_94781"  [label = "browser\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "browser_94781" [label=1; weight=1; penwidth=0.4; color = 5];
 	"react-router_94744"  [label = "react-router\n(798.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_94744" [label=1; weight=1; penwidth=0.4; color = 5];
 	"react-router_94745"  [label = "react-router\n(1458.0)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "react-router_94745" [label=1; weight=1; penwidth=0.4; color = 5];

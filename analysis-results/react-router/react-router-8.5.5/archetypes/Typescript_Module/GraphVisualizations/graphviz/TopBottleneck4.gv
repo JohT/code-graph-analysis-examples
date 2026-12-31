@@ -102,9 +102,9 @@ strict digraph TopBottleneck4 {
 	"serverHandoff_94798" -> "entry_94760" [label=2; weight=2; penwidth=0.3; color = 3]
 	"urls_94801" -> "react-router_94745" [label=2; weight=2; penwidth=0.3; color = 3]
 	"urls_94801" -> "history_94767" [label=2; weight=2; penwidth=0.3; color = 3]
-	"react-router_94745" -> "mode_94794" [label=1; weight=1; penwidth=0.3; color = 3]
-	"react-router_94745" -> "build_94784" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_94745" -> "dev_94789" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_94745" -> "build_94784" [label=1; weight=1; penwidth=0.3; color = 3]
+	"react-router_94745" -> "mode_94794" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_94744" -> "router_94775" [label=1; weight=1; penwidth=0.3; color = 3]
 	"react-router_94745" -> "entry_94760" [label=0; weight=0; penwidth=0.3; color = 3]
 }

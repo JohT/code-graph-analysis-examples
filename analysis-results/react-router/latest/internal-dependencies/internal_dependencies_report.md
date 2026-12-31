@@ -1,7 +1,7 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-27"
-model_version: "v6.0.7"
+generated: "2026-12-31"
+model_version: "v6.1.0"
 dataset: "react-router-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -83,7 +83,7 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 | --- | --- | --- | --- | --- | --- |
 | 0 | 162 | 42.19 | 73 | 92 | ["./server.ts uses ./index.ts","./index.ts uses ./server.ts","./cli/run.ts uses ./cli/commands.ts","./config/format.ts uses ./config/routes.ts"] |
 | 3 | 50 | 13.02 | 26 | 38 | ["./vite/plugin.ts uses ./config.ts","./config/config.ts uses ./config.ts","./vite/plugin.ts uses ./manifest.ts","./cli/commands.ts uses ./restart-with-conditions.ts"] |
-| 4 | 118 | 30.73 | 44 | 42 | ["./vite/rsc/virtual-route-config.ts uses ./routes.ts","./config/config.ts uses ./cli/detectPackageManager.ts","./cli/commands.ts uses ./config/config.ts","./vite/plugin.ts uses ./config/config.ts"] |
+| 4 | 118 | 30.73 | 44 | 42 | ["./vite/rsc/virtual-route-config.ts uses ./routes.ts","./config/config.ts uses ./cli/detectPackageManager.ts","./cli/commands.ts uses ./config/config.ts","./typegen/context.ts uses ./config/config.ts"] |
 | 5 | 51 | 13.28 | 21 | 19 | ["./vite/rsc/plugin.ts uses ./config/config.ts","./vite/rsc/plugin.ts uses ./config/routes.ts","./vite/rsc/virtual-route-config.ts uses ./config/routes.ts","./vite/rsc/plugin.ts uses ./typegen/index.ts"] |
 | 6 | 3 | 0.78 | 3 | 3 | ["./lib/rsc/html-stream/server.ts uses ./lib/dom/ssr/markup.ts","./vendor/turbo-stream-v2/unflatten.ts uses ./lib/router/utils.ts","./lib/server-runtime/single-fetch.ts uses ./vendor/turbo-stream-v2/turbo-stream.ts"] |
 
@@ -240,7 +240,7 @@ Graph diameter = longest shortest path among module pairs. Higher = deeper trans
 | 4 | 256 | 48 | 56 | ["./cli/run.ts ->./routes.ts","./config.ts ->./config/is-react-router-repo.ts"] |
 | 3 | 702 | 54 | 69 | ["./cli/run.ts ->./config.ts","./typegen/generate.ts ->./config.ts"] |
 | 2 | 1070 | 69 | 104 | ["./server.ts ->./stream.ts","./server.ts ->./sessions/fileStorage.ts"] |
-| 1 | 367 | 94 | 127 | ["./prompts-select.ts ->./prompts-prompt-base.ts","./prompts-text.ts ->./prompts-prompt-base.ts"] |
+| 1 | 367 | 94 | 127 | ["./prompts-select.ts ->./prompts-prompt-base.ts","./server.ts ->./index.ts"] |
 
 [Full data per project](./Typescript_Module/Module_all_pairs_shortest_paths_distribution_per_project.csv)
 

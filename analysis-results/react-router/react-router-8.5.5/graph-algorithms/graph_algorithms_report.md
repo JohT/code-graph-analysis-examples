@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-27"
-model_version: "v6.0.7"
+generated: "2026-12-31"
+model_version: "v6.1.0"
 dataset: "react-router-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -87,8 +87,8 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 | communityId | communitySize |
 | --- | --- |
 | 2 | 35 |
-| 4 | 32 |
-| 5 | 13 |
+| 4 | 31 |
+| 5 | 14 |
 | 1 | 11 |
 | 18 | 10 |
 | 10 | 4 |

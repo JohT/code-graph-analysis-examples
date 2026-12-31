@@ -28,7 +28,7 @@ strict digraph TopAuthority1 {
 	"plugin_9542" -> "config_9519" [label=52; weight=52; penwidth=0.3; color = 3]
 	"plugin_9559" -> "config_9519" [label=25; weight=25; penwidth=0.3; color = 3]
 	"plugin_9559" -> "plugin_9542" [label=11; weight=11; penwidth=0.3; color = 3]
-	"plugin_9559" -> "virtual-route-config_9561" [label=11; weight=11; penwidth=0.3; color = 3]
 	"plugin_9559" -> "resolve-relative-route-file-path_9547" [label=11; weight=11; penwidth=0.3; color = 3]
+	"plugin_9559" -> "virtual-route-config_9561" [label=11; weight=11; penwidth=0.3; color = 3]
 	"styles_9550" -> "plugin_9542" [label=11; weight=11; penwidth=0.3; color = 3]
 }
