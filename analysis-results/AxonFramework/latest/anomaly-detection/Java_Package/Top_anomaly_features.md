@@ -1,13 +1,13 @@
 | Feature | Mean absolute SHAP value |
 | --- | --- |
-| *Node embeddings aggregated* | 0.035565 |
-| pageToArticleRankDifference | 0.018494 |
-| pageRank | 0.012238 |
-| incomingDependencies | 0.009752 |
-| articleRank | 0.008197 |
-| topologicalComponentLayer | 0.007473 |
-| localClusteringCoefficient | 0.006686 |
-| degree | 0.004678 |
-| nodeEmbeddingPCA_10 | 0.004068 |
-| nodeEmbeddingPCA_12 | 0.003500 |
-| nodeEmbeddingPCA_19 | 0.003208 |
+| *Node embeddings aggregated* | 0.043081 |
+| pageToArticleRankDifference | 0.015039 |
+| pageRank | 0.013355 |
+| topologicalComponentLayer | 0.012934 |
+| articleRank | 0.010085 |
+| nodeEmbeddingPCA_17 | 0.007213 |
+| localClusteringCoefficient | 0.006814 |
+| incomingDependencies | 0.006052 |
+| nodeEmbeddingPCA_15 | 0.004425 |
+| betweenness | 0.003683 |
+| nodeEmbeddingPCA_8 | 0.003464 |

@@ -1,7 +1,7 @@
 ---
 title: "Internal Dependencies Report"
-generated: "2026-12-27"
-model_version: "v6.0.7"
+generated: "2026-12-31"
+model_version: "v6.1.0"
 dataset: "AxonFramework-5.4.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -130,10 +130,10 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 | axon-eventsourcing-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.eventsourcing.eventstore.tracing.attributes | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Message"] |
 | axon-test-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.test.matchers | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Message"] |
 | axoniq-tracing-micrometer-5.4.3.jar | axon-messaging-5.4.3.jar | io.axoniq.framework.tracing.micrometer.propagator | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Metadata"] |
-| axon-eventsourcing-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.eventsourcing.snapshot.inmemory | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
-| axon-eventsourcing-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.eventsourcing.snapshot.store | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
-| axon-server-connector-5.4.3.jar | axon-messaging-5.4.3.jar | io.axoniq.framework.axonserver.connector.snapshot | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
 | axon-eventsourcing-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.eventsourcing.snapshot.api | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
+| axon-server-connector-5.4.3.jar | axon-messaging-5.4.3.jar | io.axoniq.framework.axonserver.connector.snapshot | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
+| axon-eventsourcing-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.eventsourcing.snapshot.store | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
+| axon-eventsourcing-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.eventsourcing.snapshot.inmemory | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
 | axon-eventsourcing-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.eventsourcing.snapshot.store.tracing | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.QualifiedName"] |
 | axon-modelling-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.modelling.repository | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Context$ResourceKey"] |
 | axon-eventsourcing-5.4.3.jar | axon-messaging-5.4.3.jar | org.axonframework.eventsourcing | org.axonframework.messaging.core | 1 | 95 | 0.0105 | ["org.axonframework.messaging.core.Context$ResourceKey"] |
@@ -146,8 +146,8 @@ Classes used across artifacts — extraction candidates. High reuse = type grown
 
 | directoryDistance | numberOfDependencies | percentageOfDependencies | numberOfDependencyUsers | numberOfDependencyProviders | examples |
 | --- | --- | --- | --- | --- | --- |
-| 0 | 5027 | 65.37 | 1221 | 1242 | ["/org/axonframework/test/fixture uses /org/axonframework/test","/org/axonframework/test/matchers uses /org/axonframework/test","/org/axonframework/test/extension uses /org/axonframework/test","/org/axonframework/test/extension uses /org/axonframework/test/fixture"] |
-| 4 | 2663 | 34.63 | 775 | 324 | ["/org/axonframework/test/util uses /org/axonframework/messaging/monitoring","/org/axonframework/modelling/configuration uses /org/axonframework/messaging/commandhandling","/io/axoniq/framework/axonserver/connector/shared uses /org/axonframework/messaging/commandhandling","/org/axonframework/modelling/entity/annotation uses /org/axonframework/messaging/commandhandling"] |
+| 0 | 5027 | 65.37 | 1221 | 1242 | ["/org/axonframework/test/matchers uses /org/axonframework/test","/org/axonframework/test/fixture uses /org/axonframework/test","/org/axonframework/test/extension uses /org/axonframework/test","/org/axonframework/test/extension uses /org/axonframework/test/fixture"] |
+| 4 | 2663 | 34.63 | 775 | 324 | ["/org/axonframework/test/util uses /org/axonframework/messaging/monitoring","/org/axonframework/test/matchers uses /org/axonframework/messaging/commandhandling","/org/axonframework/eventsourcing/configuration uses /org/axonframework/messaging/commandhandling","/org/axonframework/modelling/entity/child uses /org/axonframework/messaging/commandhandling"] |
 
 [Full data](./Distance_distribution_between_dependent_files.csv)
 
@@ -217,11 +217,11 @@ Graph diameter = longest shortest path. Higher = deeper transitive dependencies.
 
 | distance | pairCount | sourceNodeCount | targetNodeCount | examples |
 | --- | --- | --- | --- | --- |
-| 5 | 103 | 27 | 25 | ["/org/axonframework/messaging/eventhandling/conversion ->/org/axonframework/messaging/commandhandling/gateway","/org/axonframework/messaging/eventhandling/processing/streaming ->/org/axonframework/messaging/commandhandling/gateway"] |
-| 4 | 710 | 101 | 53 | ["/org/axonframework/messaging/core/unitofwork/transaction ->/org/axonframework/messaging/commandhandling","/org/axonframework/messaging/eventhandling/conversion ->/org/axonframework/messaging/commandhandling/annotation"] |
-| 3 | 1318 | 118 | 70 | ["/org/axonframework/test/extension ->/org/axonframework/messaging/monitoring","/org/axonframework/messaging/eventhandling/processing/streaming/pooled ->/org/axonframework/messaging/monitoring/interception"] |
+| 5 | 103 | 27 | 25 | ["/org/axonframework/eventsourcing/handler/tracing/annotation ->/org/axonframework/messaging/monitoring/interception","/org/axonframework/eventsourcing/handler/tracing/annotation ->/org/axonframework/messaging/commandhandling/interception"] |
+| 4 | 710 | 101 | 53 | ["/org/axonframework/eventsourcing/handler/tracing/annotation ->/org/axonframework/messaging/monitoring","/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/messaging/monitoring/interception"] |
+| 3 | 1318 | 118 | 70 | ["/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/messaging/monitoring","/org/axonframework/eventsourcing/tracing/configuration ->/org/axonframework/messaging/monitoring/configuration"] |
 | 2 | 1243 | 127 | 92 | ["/org/axonframework/test/extension ->/org/axonframework/test/util","/org/axonframework/test/extension ->/org/axonframework/test/matchers"] |
-| 1 | 971 | 137 | 114 | ["/org/axonframework/test/fixture ->/org/axonframework/test","/org/axonframework/test/extension ->/org/axonframework/test"] |
+| 1 | 971 | 137 | 114 | ["/org/axonframework/eventsourcing/configuration ->/org/axonframework/messaging/commandhandling","/org/axonframework/eventsourcing/configuration ->/org/axonframework/messaging/commandhandling/configuration"] |
 
 [Full data per project](./Java_Package/Package_all_pairs_shortest_paths_distribution_per_project.csv)
 

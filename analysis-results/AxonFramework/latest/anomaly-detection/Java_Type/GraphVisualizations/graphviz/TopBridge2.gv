@@ -12,33 +12,13 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Type Bridge\norg.axonframework.test.util.RecordingMessageMonitor$1\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nRecordingMessageMonitor$1"];
-	"RecordingMessageMonitor_2071" [label = "RecordingMessageMonitor"; ]; "RecordingMessageMonitor_2071" -> central [label=2; weight=2; penwidth=0.4];
-	"RecordingMessageMonitor_2071" [label = "RecordingMessageMonitor"; color = 5; fillcolor = 1; ]; central -> "RecordingMessageMonitor_2071" [label=8; weight=8; penwidth=0.5; color = 5];
-	"MessageMonitorReport_2070" [label = "MessageMonitorReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport_2070" [label=6; weight=6; penwidth=0.5; color = 5];
-	"MessageMonitor$MonitorCallback_2816" [label = "MessageMonitor$\nMonitorCallback"; color = 5; fillcolor = 1; ]; central -> "MessageMonitor$MonitorCallback_2816" [label=2; weight=2; penwidth=0.4; color = 5];
-	"Message_2827" [label = "Message"; color = 5; fillcolor = 1; ]; central -> "Message_2827" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report_2063" [label = "MessageMonitorReport$\nReport"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report_2063" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Failure_2090" [label = "MessageMonitorReport$\nReport$\nFailure"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Failure_2090" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Ignored_2089" [label = "MessageMonitorReport$\nReport$\nIgnored"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Ignored_2089" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport$Report$Success_2088" [label = "MessageMonitorReport$\nReport$\nSuccess"; color = 5; fillcolor = 1; ]; central -> "MessageMonitorReport$Report$Success_2088" [label=1; weight=1; penwidth=0.4; color = 5];
-	"MessageMonitorReport_2070" -> "MessageMonitorReport$Report_2063" [label=8; weight=8; penwidth=0.3; color = 3]
-	"MessageMonitorReport_2070" -> "MessageMonitorReport$Report$Failure_2090" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MessageMonitorReport_2070" -> "MessageMonitorReport$Report$Success_2088" [label=7; weight=7; penwidth=0.3; color = 3]
-	"MessageMonitorReport_2070" -> "MessageMonitorReport$Report$Ignored_2089" [label=7; weight=7; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_2071" -> "Message_2827" [label=5; weight=5; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_2071" -> "MessageMonitorReport_2070" [label=5; weight=5; penwidth=0.3; color = 3]
-	"MessageMonitorReport_2070" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_2090" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_2089" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_2088" -> "Message_2827" [label=3; weight=3; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Failure_2090" -> "MessageMonitorReport$Report_2063" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Ignored_2089" -> "MessageMonitorReport$Report_2063" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report$Success_2088" -> "MessageMonitorReport$Report_2063" [label=2; weight=2; penwidth=0.3; color = 3]
-	"RecordingMessageMonitor_2071" -> "MessageMonitor$MonitorCallback_2816" [label=2; weight=2; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_2063" -> "Message_2827" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_2063" -> "MessageMonitorReport$Report$Success_2088" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_2063" -> "MessageMonitorReport$Report$Ignored_2089" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MessageMonitorReport$Report_2063" -> "MessageMonitorReport$Report$Failure_2090" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Type Bridge\norg.axonframework.common.caching.JCacheAdapter\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nJCacheAdapter"];
+	"Cache$EntryListener_38402" [label = "Cache$\nEntryListener"; color = 5; fillcolor = 1; ]; central -> "Cache$EntryListener_38402" [label=3; weight=3; penwidth=0.4; color = 5];
+	"JCacheAdapter$JCacheListenerAdapter_39519" [label = "JCacheAdapter$\nJCacheListenerAdapter"; color = 5; fillcolor = 1; ]; central -> "JCacheAdapter$JCacheListenerAdapter_39519" [label=3; weight=3; penwidth=0.4; color = 5];
+	"AbstractCacheAdapter_39518" [label = "AbstractCacheAdapter"; color = 5; fillcolor = 1; ]; central -> "AbstractCacheAdapter_39518" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Registration_38401" [label = "Registration"; color = 5; fillcolor = 1; ]; central -> "Registration_38401" [label=2; weight=2; penwidth=0.4; color = 5];
+	"JCacheAdapter$JCacheListenerAdapter_39519" -> "Cache$EntryListener_38402" [label=7; weight=7; penwidth=0.3; color = 3]
+	"AbstractCacheAdapter_39518" -> "Cache$EntryListener_38402" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AbstractCacheAdapter_39518" -> "Registration_38401" [label=4; weight=4; penwidth=0.3; color = 3]
 }

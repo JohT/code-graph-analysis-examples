@@ -40,11 +40,11 @@ strict digraph TopBottleneck4 {
 	"GenericSubscriptionQueryUpdateMessage_15706"  [label = "GenericSubscriptionQueryUpdateMessage\n(90.82)"; penwidth = 2; ]; "GenericSubscriptionQueryUpdateMessage_15706" -> central [label=3; weight=3; penwidth=0.4];
 	"NamespaceMessageTypeResolver$Builder_26037"  [label = "NamespaceMessageTypeResolver$\nBuilder\n(1.0)"; penwidth = 2; ]; "NamespaceMessageTypeResolver$Builder_26037" -> central [label=3; weight=3; penwidth=0.4];
 	"SimpleCommandBus_4729"  [label = "SimpleCommandBus\n(46.5)"; penwidth = 2; ]; "SimpleCommandBus_4729" -> central [label=3; weight=3; penwidth=0.4];
-	"SimpleEventSourcedEntityModule_53363"  [label = "SimpleEventSourcedEntityModule\n(2079.07)"; penwidth = 5; ]; "SimpleEventSourcedEntityModule_53363" -> central [label=3; weight=3; penwidth=0.4];
+	"SimpleEventSourcedEntityModule_53364"  [label = "SimpleEventSourcedEntityModule\n(2079.07)"; penwidth = 5; ]; "SimpleEventSourcedEntityModule_53364" -> central [label=3; weight=3; penwidth=0.4];
 	"SimpleQueryUpdateEmitter_15705"  [label = "SimpleQueryUpdateEmitter\n(60.33)"; penwidth = 2; ]; "SimpleQueryUpdateEmitter_15705" -> central [label=3; weight=3; penwidth=0.4];
-	"SnapshotEventMessage_50196"  [label = "SnapshotEventMessage\n(103.67)"; penwidth = 2; ]; "SnapshotEventMessage_50196" -> central [label=3; weight=3; penwidth=0.4];
+	"SnapshotEventMessage_50197"  [label = "SnapshotEventMessage\n(103.67)"; penwidth = 2; ]; "SnapshotEventMessage_50197" -> central [label=3; weight=3; penwidth=0.4];
 	"TracingQueryBus_16091"  [label = "TracingQueryBus\n(5.7)"; penwidth = 2; ]; "TracingQueryBus_16091" -> central [label=3; weight=3; penwidth=0.4];
-	"AggregateBasedJpaEventStorageEngine_52410"  [label = "AggregateBasedJpaEventStorageEngine\n(454.08)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_52410" -> central [label=2; weight=2; penwidth=0.4];
+	"AggregateBasedJpaEventStorageEngine_52411"  [label = "AggregateBasedJpaEventStorageEngine\n(454.08)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_52411" -> central [label=2; weight=2; penwidth=0.4];
 	"AnnotatedEntityIdResolver_27923"  [label = "AnnotatedEntityIdResolver\n(1.33)"; penwidth = 2; ]; "AnnotatedEntityIdResolver_27923" -> central [label=2; weight=2; penwidth=0.4];
 	"AnnotationBasedEntityEvolvingComponent_27268"  [label = "AnnotationBasedEntityEvolvingComponent\n(389.83)"; penwidth = 2; ]; "AnnotationBasedEntityEvolvingComponent_27268" -> central [label=2; weight=2; penwidth=0.4];
 	"AnnotationMessageTypeResolver$1_17641"  [label = "AnnotationMessageTypeResolver$\n1\n(4.0)"; penwidth = 2; ]; "AnnotationMessageTypeResolver$1_17641" -> central [label=2; weight=2; penwidth=0.4];
@@ -85,7 +85,7 @@ strict digraph TopBottleneck4 {
 	"SimpleQueryUpdateEmitter_15705" -> "MessageTypeResolver_3220" [label=5; weight=5; penwidth=0.3; color = 3]
 	"SimpleVersionedType_18790" -> "VersionedType_18805" [label=5; weight=5; penwidth=0.3; color = 3]
 	"TracingQueryBus_16091" -> "QualifiedName_3224" [label=5; weight=5; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine_52410" -> "GenericEventMessage_7302" [label=4; weight=4; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_52411" -> "GenericEventMessage_7302" [label=4; weight=4; penwidth=0.3; color = 3]
 	"AnnotatedEntityIdResolver_27923" -> "AnnotatedEntityMetamodel_28337" [label=4; weight=4; penwidth=0.3; color = 3]
 	"AnnotatedEntityMetamodel_28337" -> "GenericCommandResultMessage_3225" [label=4; weight=4; penwidth=0.3; color = 3]
 	"AnnotationMessageTypeResolver$1_17641" -> "AnnotationMessageTypeResolver_17642" [label=4; weight=4; penwidth=0.3; color = 3]
@@ -107,15 +107,15 @@ strict digraph TopBottleneck4 {
 	"GenericMessage_5152" -> "AbstractMessage_20901" [label=3; weight=3; penwidth=0.3; color = 3]
 	"GenericSubscriptionQueryUpdateMessage_15706" -> "GenericResultMessage_5149" [label=3; weight=3; penwidth=0.3; color = 3]
 	"NamespaceMessageTypeResolver$Builder_26037" -> "MessageTypeResolver_3220" [label=3; weight=3; penwidth=0.3; color = 3]
-	"QueryConverter_33191" -> "GenericQueryResponseMessage_13592" [label=3; weight=3; penwidth=0.3; color = 3]
 	"QueryConverter_33191" -> "GenericSubscriptionQueryUpdateMessage_15706" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SimpleEventSourcedEntityModule_53363" -> "VersionedType_18805" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SimpleEventSourcedEntityModule_53363" -> "MessageTypeResolver_3220" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SnapshotEventMessage_50196" -> "VersionedType_18805" [label=3; weight=3; penwidth=0.3; color = 3]
-	"SnapshotEventMessage_50196" -> "GenericEventMessage_7302" [label=3; weight=3; penwidth=0.3; color = 3]
+	"QueryConverter_33191" -> "GenericQueryResponseMessage_13592" [label=3; weight=3; penwidth=0.3; color = 3]
+	"SimpleEventSourcedEntityModule_53364" -> "VersionedType_18805" [label=3; weight=3; penwidth=0.3; color = 3]
+	"SimpleEventSourcedEntityModule_53364" -> "MessageTypeResolver_3220" [label=3; weight=3; penwidth=0.3; color = 3]
+	"SnapshotEventMessage_50197" -> "GenericEventMessage_7302" [label=3; weight=3; penwidth=0.3; color = 3]
+	"SnapshotEventMessage_50197" -> "VersionedType_18805" [label=3; weight=3; penwidth=0.3; color = 3]
 	"VersionedType_18805" -> "QualifiedName_3224" [label=3; weight=3; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine_52410" -> "QualifiedName_3224" [label=2; weight=2; penwidth=0.3; color = 3]
-	"AggregateBasedJpaEventStorageEngine_52410" -> "EventTypeResolver_51272" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_52411" -> "QualifiedName_3224" [label=2; weight=2; penwidth=0.3; color = 3]
+	"AggregateBasedJpaEventStorageEngine_52411" -> "EventTypeResolver_51272" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AggregatingResponseSender_33190" -> "QualifiedName_3224" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AnnotatedEntityMetamodel_28337" -> "AnnotationBasedEntityEvolvingComponent_27268" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AnnotationMessageTypeResolver_17642" -> "AnnotationMessageTypeResolver$1_17641" [label=2; weight=2; penwidth=0.3; color = 3]
@@ -125,7 +125,7 @@ strict digraph TopBottleneck4 {
 	"PooledStreamingEventProcessor_9011" -> "DefaultWorkPackageEventFilter_9739" [label=2; weight=2; penwidth=0.3; color = 3]
 	"PooledStreamingEventProcessor_9011" -> "GenericResetContext_7298" [label=2; weight=2; penwidth=0.3; color = 3]
 	"SimpleCommandBus_4729" -> "GenericCommandResultMessage_3225" [label=2; weight=2; penwidth=0.3; color = 3]
-	"SnapshotEventMessage_50196" -> "QualifiedName_3224" [label=2; weight=2; penwidth=0.3; color = 3]
+	"SnapshotEventMessage_50197" -> "QualifiedName_3224" [label=2; weight=2; penwidth=0.3; color = 3]
 	"AnnotatedEntityMetamodel_28337" -> "PolymorphicEntityMetamodel_27937" [label=1; weight=1; penwidth=0.3; color = 3]
 	"AnnotationBasedEventSourcedEntityFactory_48450" -> "QualifiedName_3224" [label=1; weight=1; penwidth=0.3; color = 3]
 	"ClassBasedMessageTypeResolver_17573" -> "MessageTypeResolver_3220" [label=1; weight=1; penwidth=0.3; color = 3]

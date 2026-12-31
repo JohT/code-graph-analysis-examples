@@ -12,10 +12,19 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 Java Type Bridge\nio.axoniq.framework.axonserver.connector.util.GrpcMessageSizeWarningThresholdReachedException\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nGrpcMessageSizeWarningThresholdReachedException"];
-	"GrpcMessageSizeInterceptor$1_31550" [label = "GrpcMessageSizeInterceptor$\n1"; ]; "GrpcMessageSizeInterceptor$1_31550" -> central [label=2; weight=2; penwidth=0.4];
-	"GrpcMessageSizeInterceptor$1$1_32391" [label = "GrpcMessageSizeInterceptor$\n1$\n1"; ]; "GrpcMessageSizeInterceptor$1$1_32391" -> central [label=2; weight=2; penwidth=0.4];
-	"GrpcMessageSizeInterceptor$1$1_32391" -> "GrpcMessageSizeInterceptor$1_31550" [label=9; weight=9; penwidth=0.3; color = 3]
-	"GrpcMessageSizeInterceptor$1_31550" -> "GrpcMessageSizeInterceptor$1$1_32391" [label=2; weight=2; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 Java Type Bridge\norg.axonframework.common.caching.Cache\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nCache"];
+	"AbstractCacheAdapter_39518" [label = "AbstractCacheAdapter"; ]; "AbstractCacheAdapter_39518" -> central [label=1; weight=1; penwidth=0.4];
+	"NoCache_38854" [label = "NoCache"; ]; "NoCache_38854" -> central [label=1; weight=1; penwidth=0.4];
+	"WeakReferenceCache_38852" [label = "WeakReferenceCache"; ]; "WeakReferenceCache_38852" -> central [label=1; weight=1; penwidth=0.4];
+	"Cache$EntryListener_38402" [label = "Cache$\nEntryListener"; color = 5; fillcolor = 1; ]; central -> "Cache$EntryListener_38402" [label=2; weight=2; penwidth=0.4; color = 5];
+	"Cache$EntryListenerAdapter_38420" [label = "Cache$\nEntryListenerAdapter"; color = 5; fillcolor = 1; ]; central -> "Cache$EntryListenerAdapter_38420" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Registration_38401" [label = "Registration"; color = 5; fillcolor = 1; ]; central -> "Registration_38401" [label=1; weight=1; penwidth=0.4; color = 5];
+	"WeakReferenceCache_38852" -> "Cache$EntryListener_38402" [label=24; weight=24; penwidth=0.3; color = 3]
+	"AbstractCacheAdapter_39518" -> "Cache$EntryListener_38402" [label=5; weight=5; penwidth=0.3; color = 3]
+	"AbstractCacheAdapter_39518" -> "Registration_38401" [label=4; weight=4; penwidth=0.3; color = 3]
+	"Cache$EntryListenerAdapter_38420" -> "Cache$EntryListener_38402" [label=2; weight=2; penwidth=0.3; color = 3]
+	"NoCache_38854" -> "Cache$EntryListener_38402" [label=2; weight=2; penwidth=0.3; color = 3]
+	"NoCache_38854" -> "Registration_38401" [label=1; weight=1; penwidth=0.3; color = 3]
+	"WeakReferenceCache_38852" -> "Registration_38401" [label=1; weight=1; penwidth=0.3; color = 3]
 }

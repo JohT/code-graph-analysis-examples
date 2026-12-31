@@ -22,7 +22,7 @@ strict digraph TopAuthority5 {
 	"FieldChildEntityFieldDefinition_28636"  [label = "FieldChildEntityFieldDefinition\n(1.0%)"; penwidth = 5; ]; "FieldChildEntityFieldDefinition_28636" -> central [label=6; weight=6; penwidth=0.5];
 	"SimpleEventHandlingComponent_6202"  [label = "SimpleEventHandlingComponent\n(0.06%)"; penwidth = 2; ]; "SimpleEventHandlingComponent_6202" -> central [label=6; weight=6; penwidth=0.5];
 	"SubscribingEventProcessor_12579"  [label = "SubscribingEventProcessor\n(0.09%)"; penwidth = 2; ]; "SubscribingEventProcessor_12579" -> central [label=6; weight=6; penwidth=0.5];
-	"AggregateBasedJpaEventStorageEngine_52410"  [label = "AggregateBasedJpaEventStorageEngine\n(0.29%)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_52410" -> central [label=5; weight=5; penwidth=0.5];
+	"AggregateBasedJpaEventStorageEngine_52411"  [label = "AggregateBasedJpaEventStorageEngine\n(0.29%)"; penwidth = 2; ]; "AggregateBasedJpaEventStorageEngine_52411" -> central [label=5; weight=5; penwidth=0.5];
 	"AnnotatedCommandHandlingComponent_4203"  [label = "AnnotatedCommandHandlingComponent\n(0.03%)"; penwidth = 2; ]; "AnnotatedCommandHandlingComponent_4203" -> central [label=5; weight=5; penwidth=0.5];
 	"AnnotatedEntityIdResolver_27923"  [label = "AnnotatedEntityIdResolver\n(0.05%)"; penwidth = 2; ]; "AnnotatedEntityIdResolver_27923" -> central [label=5; weight=5; penwidth=0.5];
 	"AnnotatedEventHandlingComponent_6068"  [label = "AnnotatedEventHandlingComponent\n(0.09%)"; penwidth = 2; ]; "AnnotatedEventHandlingComponent_6068" -> central [label=5; weight=5; penwidth=0.5];

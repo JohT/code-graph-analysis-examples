@@ -32,8 +32,8 @@ strict digraph TopBottleneck5 {
 	"configuration_2785"  [label = "configuration\n(271.0)"; penwidth = 5; ]; "configuration_2785" -> central [label=6; weight=6; penwidth=0.5];
 	"entity_26749"  [label = "entity\n(82.4)"; penwidth = 2; ]; "entity_26749" -> central [label=6; weight=6; penwidth=0.5];
 	"eventsourcing_48173"  [label = "eventsourcing\n(76.57)"; penwidth = 2; ]; "eventsourcing_48173" -> central [label=6; weight=6; penwidth=0.5];
-	"interception_2789"  [label = "interception\n(0.0)"; penwidth = 2; ]; "interception_2789" -> central [label=6; weight=6; penwidth=0.5];
 	"interception_2797"  [label = "interception\n(21.33)"; penwidth = 2; ]; "interception_2797" -> central [label=6; weight=6; penwidth=0.5];
+	"interception_2789"  [label = "interception\n(0.0)"; penwidth = 2; ]; "interception_2789" -> central [label=6; weight=6; penwidth=0.5];
 	"repository_26755"  [label = "repository\n(76.0)"; penwidth = 2; ]; "repository_26755" -> central [label=6; weight=6; penwidth=0.5];
 	"core_2794"  [label = "core\n(1407.62)"; penwidth = 5; ]; "core_2794" -> central [label=5; weight=5; penwidth=0.5];
 	"handler_48181"  [label = "handler\n(19.5)"; penwidth = 2; ]; "handler_48181" -> central [label=5; weight=5; penwidth=0.5];
@@ -94,8 +94,8 @@ strict digraph TopBottleneck5 {
 	"interception_2797" -> "common_37105" [label=29; weight=29; penwidth=0.3; color = 3]
 	"interception_2789" -> "queryhandling_2787" [label=26; weight=26; penwidth=0.3; color = 3]
 	"configuration_2809" -> "interception_2797" [label=25; weight=25; penwidth=0.3; color = 3]
-	"fixture_20" -> "eventhandling_2762" [label=25; weight=25; penwidth=0.3; color = 3]
 	"fixture_20" -> "commandhandling_2754" [label=25; weight=25; penwidth=0.3; color = 3]
+	"fixture_20" -> "eventhandling_2762" [label=25; weight=25; penwidth=0.3; color = 3]
 	"pooled_2778" -> "configuration_37119" [label=25; weight=25; penwidth=0.3; color = 3]
 	"event_31539" -> "eventhandling_2762" [label=24; weight=24; penwidth=0.3; color = 3]
 	"annotation_2798" -> "core_2794" [label=23; weight=23; penwidth=0.3; color = 3]
@@ -138,14 +138,14 @@ strict digraph TopBottleneck5 {
 	"eventstore_48184" -> "annotation_37107" [label=11; weight=11; penwidth=0.3; color = 3]
 	"annotation_26750" -> "entity_26749" [label=10; weight=10; penwidth=0.3; color = 3]
 	"configuration_2809" -> "commandhandling_2754" [label=10; weight=10; penwidth=0.3; color = 3]
-	"configuration_2809" -> "interception_2752" [label=10; weight=10; penwidth=0.3; color = 3]
 	"configuration_2809" -> "queryhandling_2787" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_2809" -> "interception_2752" [label=10; weight=10; penwidth=0.3; color = 3]
 	"event_31539" -> "annotation_37107" [label=10; weight=10; penwidth=0.3; color = 3]
 	"reflection_48175" -> "annotation_2795" [label=10; weight=10; penwidth=0.3; color = 3]
 	"configuration_2809" -> "core_2794" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_2785" -> "pooled_2778" [label=9; weight=9; penwidth=0.3; color = 3]
 	"configuration_2785" -> "subscribing_2782" [label=9; weight=9; penwidth=0.3; color = 3]
 	"configuration_2785" -> "common_37105" [label=9; weight=9; penwidth=0.3; color = 3]
-	"configuration_2785" -> "pooled_2778" [label=9; weight=9; penwidth=0.3; color = 3]
 	"core_2794" -> "annotation_37107" [label=9; weight=9; penwidth=0.3; color = 3]
 	"interception_2752" -> "core_2794" [label=9; weight=9; penwidth=0.3; color = 3]
 	"store_2774" -> "common_37105" [label=9; weight=9; penwidth=0.3; color = 3]
@@ -165,8 +165,8 @@ strict digraph TopBottleneck5 {
 	"entity_26749" -> "modelling_26747" [label=7; weight=7; penwidth=0.3; color = 3]
 	"event_31539" -> "common_37105" [label=7; weight=7; penwidth=0.3; color = 3]
 	"eventhandling_2762" -> "sequencing_2800" [label=7; weight=7; penwidth=0.3; color = 3]
-	"handler_48181" -> "repository_26755" [label=7; weight=7; penwidth=0.3; color = 3]
 	"handler_48181" -> "eventsourcing_48173" [label=7; weight=7; penwidth=0.3; color = 3]
+	"handler_48181" -> "repository_26755" [label=7; weight=7; penwidth=0.3; color = 3]
 	"micrometer_45026" -> "tracing_2811" [label=7; weight=7; penwidth=0.3; color = 3]
 	"micrometer_45026" -> "core_2794" [label=7; weight=7; penwidth=0.3; color = 3]
 	"store_2774" -> "segmenting_2780" [label=7; weight=7; penwidth=0.3; color = 3]
@@ -183,18 +183,18 @@ strict digraph TopBottleneck5 {
 	"event_31539" -> "subscribing_2782" [label=5; weight=5; penwidth=0.3; color = 3]
 	"eventsourcing_48173" -> "handler_48181" [label=5; weight=5; penwidth=0.3; color = 3]
 	"inmemory_2775" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
-	"interception_2797" -> "eventhandling_2762" [label=5; weight=5; penwidth=0.3; color = 3]
-	"interception_2797" -> "annotation_37107" [label=5; weight=5; penwidth=0.3; color = 3]
 	"interception_2797" -> "commandhandling_2754" [label=5; weight=5; penwidth=0.3; color = 3]
+	"interception_2797" -> "annotation_37107" [label=5; weight=5; penwidth=0.3; color = 3]
+	"interception_2797" -> "eventhandling_2762" [label=5; weight=5; penwidth=0.3; color = 3]
 	"reflection_48175" -> "annotation_37107" [label=5; weight=5; penwidth=0.3; color = 3]
 	"repository_26755" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
 	"timeout_2808" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
 	"annotation_2795" -> "annotation_2798" [label=4; weight=4; penwidth=0.3; color = 3]
-	"annotation_2763" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
 	"annotation_2763" -> "common_37105" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_2763" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_2809" -> "interception_2756" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_2785" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_2785" -> "annotation_2763" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_2785" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_2785" -> "configuration_2809" [label=4; weight=4; penwidth=0.3; color = 3]
 	"entity_26749" -> "repository_26755" [label=4; weight=4; penwidth=0.3; color = 3]
 	"event_31539" -> "segmenting_2780" [label=4; weight=4; penwidth=0.3; color = 3]

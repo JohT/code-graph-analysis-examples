@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Report"
-generated: "2026-12-27"
-model_version: "v6.0.7"
+generated: "2026-12-31"
+model_version: "v6.1.0"
 dataset: "AxonFramework-5.4.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -35,16 +35,16 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | pageRankScore |
 | --- | --- | --- |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 38.0903495490841 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 25.674421957665636 |
+| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 38.090349549084095 |
+| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 25.67442195766564 |
 | ["Type","Java","Class"] | org.axonframework.common.TypeReflectionUtils$VarMap | 20.631265141318156 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 20.3572206320114 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 20.35722063201139 |
 | ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 18.28502751070223 |
 | ["Package","Java"] | org.axonframework.common | 13.258682052589506 |
-| ["Type","Java","Class"] | org.axonframework.common.TypeReference$1 | 13.10070831759679 |
-| ["Type","Java","Class"] | org.axonframework.common.TypeReference$2 | 13.10070831759679 |
+| ["Type","Java","Class"] | org.axonframework.common.TypeReference$1 | 13.100708317596789 |
+| ["Type","Java","Class"] | org.axonframework.common.TypeReference$2 | 13.100708317596789 |
 | ["Type","Java","Interface"] | org.axonframework.common.infra.ComponentDescriptor | 11.491984072991368 |
-| ["Type","Java","Interface"] | org.axonframework.common.infra.DescribableComponent | 11.123341952270172 |
+| ["Type","Java","Interface"] | org.axonframework.common.infra.DescribableComponent | 11.12334195227017 |
 
 [Full data](./Java_Package/centrality/Package_Centrality_Page_Rank.csv)
 
@@ -52,16 +52,16 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | articleRankScore |
 | --- | --- | --- |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 8.858609124777349 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 8.599065126241097 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 8.858609124777352 |
+| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.messaging.core.Context$ResourceKey | 8.599065126241099 |
 | ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 8.409377448271737 |
 | ["Package","Java"] | org.axonframework.common | 6.689955524278911 |
-| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 6.038256841784751 |
+| ["Type","Java","GenericDeclaration","Class"] | org.axonframework.common.TypeReference | 6.03825684178475 |
 | ["Package","Java"] | org.axonframework.messaging.core | 4.968935709351347 |
-| ["Type","Java","Interface"] | org.axonframework.conversion.Converter | 4.53870869436008 |
+| ["Type","Java","Interface"] | org.axonframework.conversion.Converter | 4.538708694360081 |
 | ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 4.0661917883341605 |
-| ["Type","Java","Interface"] | org.axonframework.messaging.core.Context | 3.5640483952501634 |
-| ["Type","Java","Interface"] | org.axonframework.common.configuration.Configuration | 3.1103108719575676 |
+| ["Type","Java","Interface"] | org.axonframework.messaging.core.Context | 3.564048395250164 |
+| ["Type","Java","Interface"] | org.axonframework.common.configuration.Configuration | 3.110310871957567 |
 
 [Full data](./Java_Package/centrality/Package_Centrality_Article_Rank.csv)
 
@@ -69,7 +69,7 @@ High PageRank = depended on by many important nodes. High betweenness = bridge b
 
 | nodeLabels | nodeName | betweennessScore |
 | --- | --- | --- |
-| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 15455.819738594735 |
+| ["Type","Java","Interface","GenericDeclaration"] | org.axonframework.messaging.core.MessageStream | 15455.819738594737 |
 | ["Type","Java","Interface"] | org.axonframework.messaging.core.Message | 10090.650099900098 |
 | ["Type","Java","Interface"] | org.axonframework.messaging.core.unitofwork.ProcessingContext | 7256.582936507938 |
 | ["Type","Java","Record"] | org.axonframework.messaging.core.MessageType | 4124.3166666666675 |
@@ -92,16 +92,16 @@ High community sizes may indicate monolithic modules; many small = well-modulari
 
 | communityId | communitySize |
 | --- | --- |
-| 5 | 245 |
-| 4 | 168 |
-| 1 | 145 |
-| 2 | 145 |
-| 3 | 131 |
-| 11 | 113 |
-| 0 | 96 |
-| 6 | 92 |
-| 8 | 90 |
-| 9 | 62 |
+| 5 | 189 |
+| 4 | 161 |
+| 3 | 138 |
+| 1 | 129 |
+| 12 | 108 |
+| 8 | 105 |
+| 0 | 95 |
+| 10 | 87 |
+| 7 | 84 |
+| 2 | 82 |
 
 [Full data](./Java_Package/communities/Package_Communities_Leiden.csv)
 

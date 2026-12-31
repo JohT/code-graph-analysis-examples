@@ -29,8 +29,8 @@ strict digraph TopBottleneck3 {
 	"commandhandling_2754"  [label = "commandhandling\n(48.07)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "commandhandling_2754" [label=1; weight=1; penwidth=0.4; color = 5];
 	"eventhandling_2762"  [label = "eventhandling\n(92.83)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "eventhandling_2762" [label=1; weight=1; penwidth=0.4; color = 5];
 	"property_37110"  [label = "property\n(0.45)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "property_37110" [label=1; weight=1; penwidth=0.4; color = 5];
-	"conversion_2769"  [label = "conversion\n(64.87)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_2769" [label=0; weight=0; penwidth=0.4; color = 5];
 	"conversion_43118"  [label = "conversion\n(39.49)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_43118" [label=0; weight=0; penwidth=0.4; color = 5];
+	"conversion_2769"  [label = "conversion\n(64.87)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "conversion_2769" [label=0; weight=0; penwidth=0.4; color = 5];
 	"conversion_2801"  [label = "conversion\n(425.12)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "conversion_2801" [label=0; weight=0; penwidth=0.4; color = 5];
 	"pooled_2778" -> "segmenting_2780" [label=174; weight=174; penwidth=0.3; color = 3]
 	"annotation_2795" -> "core_2794" [label=90; weight=90; penwidth=0.3; color = 3]
@@ -73,12 +73,12 @@ strict digraph TopBottleneck3 {
 	"annotation_37107" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
 	"configuration_2809" -> "conversion_2769" [label=5; weight=5; penwidth=0.3; color = 3]
 	"core_2794" -> "unitofwork_2803" [label=5; weight=5; penwidth=0.3; color = 3]
-	"annotation_2763" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
 	"annotation_2763" -> "unitofwork_2803" [label=4; weight=4; penwidth=0.3; color = 3]
 	"annotation_2763" -> "common_37105" [label=4; weight=4; penwidth=0.3; color = 3]
+	"annotation_2763" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
 	"commandhandling_2754" -> "unitofwork_2803" [label=4; weight=4; penwidth=0.3; color = 3]
-	"configuration_2809" -> "conversion_43118" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_2809" -> "conversion_2801" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_2809" -> "conversion_43118" [label=4; weight=4; penwidth=0.3; color = 3]
 	"configuration_2809" -> "interception_2756" [label=4; weight=4; penwidth=0.3; color = 3]
 	"conversion_2769" -> "conversion_2801" [label=4; weight=4; penwidth=0.3; color = 3]
 	"eventhandling_2762" -> "conversion_43118" [label=4; weight=4; penwidth=0.3; color = 3]
@@ -97,10 +97,10 @@ strict digraph TopBottleneck3 {
 	"annotation_2763" -> "conversion_2769" [label=1; weight=1; penwidth=0.3; color = 3]
 	"annotation_2795" -> "annotation_2763" [label=1; weight=1; penwidth=0.3; color = 3]
 	"commandhandling_2754" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_2769" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_43118" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
-	"conversion_2801" -> "conversion_43118" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_2769" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
 	"conversion_2801" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"conversion_2801" -> "conversion_43118" [label=1; weight=1; penwidth=0.3; color = 3]
 	"core_2794" -> "annotation_2795" [label=1; weight=1; penwidth=0.3; color = 3]
 	"interception_2756" -> "common_37105" [label=1; weight=1; penwidth=0.3; color = 3]
 	"pooled_2778" -> "conversion_43118" [label=1; weight=1; penwidth=0.3; color = 3]

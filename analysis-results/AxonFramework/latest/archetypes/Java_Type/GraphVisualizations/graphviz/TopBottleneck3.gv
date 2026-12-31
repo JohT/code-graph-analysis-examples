@@ -51,7 +51,7 @@ strict digraph TopBottleneck3 {
 	"TracingSnapshotStore_49234"  [label = "TracingSnapshotStore\n(3.5)"; penwidth = 2; ]; "TracingSnapshotStore_49234" -> central [label=8; weight=8; penwidth=0.5];
 	"AnnotatedEventHandlingComponent_6068"  [label = "AnnotatedEventHandlingComponent\n(354.3)"; penwidth = 2; ]; "AnnotatedEventHandlingComponent_6068" -> central [label=7; weight=7; penwidth=0.5];
 	"CommandGateway_5231"  [label = "CommandGateway\n(2.0)"; penwidth = 2; ]; "CommandGateway_5231" -> central [label=7; weight=7; penwidth=0.5];
-	"ConflictDiagnosingEventStorageEngine_50203"  [label = "ConflictDiagnosingEventStorageEngine\n(84.5)"; penwidth = 2; ]; "ConflictDiagnosingEventStorageEngine_50203" -> central [label=7; weight=7; penwidth=0.5];
+	"ConflictDiagnosingEventStorageEngine_50204"  [label = "ConflictDiagnosingEventStorageEngine\n(84.5)"; penwidth = 2; ]; "ConflictDiagnosingEventStorageEngine_50204" -> central [label=7; weight=7; penwidth=0.5];
 	"MonitoringCommandHandlerInterceptor_3135"  [label = "MonitoringCommandHandlerInterceptor\n(1.4)"; penwidth = 2; ]; "MonitoringCommandHandlerInterceptor_3135" -> central [label=7; weight=7; penwidth=0.5];
 	"MonitoringEventDispatchInterceptor_3136"  [label = "MonitoringEventDispatchInterceptor\n(1.57)"; penwidth = 2; ]; "MonitoringEventDispatchInterceptor_3136" -> central [label=7; weight=7; penwidth=0.5];
 	"Context$ResourceKey_6177"  [label = "Context$\nResourceKey\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Context$ResourceKey_6177" [label=9; weight=9; penwidth=0.5; color = 5];

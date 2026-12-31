@@ -20,7 +20,7 @@ strict digraph TopAuthority1 {
 	"axon-server-connector-5.4.3.jar_31511"  [label = "axon-server-connector-5.4.3.jar\n(2.19%)"; penwidth = 2; ]; "axon-server-connector-5.4.3.jar_31511" -> central [label=162; weight=162; penwidth=0.7];
 	"axoniq-spring-boot-autoconfigure-5.4.3.jar_45618"  [label = "axoniq-spring-boot-autoconfigure-5.4.3.jar\n(0.0%)"; penwidth = 5; ]; "axoniq-spring-boot-autoconfigure-5.4.3.jar_45618" -> central [label=98; weight=98; penwidth=0.6];
 	"axon-test-5.4.3.jar_1"  [label = "axon-test-5.4.3.jar\n(0.0%)"; penwidth = 5; ]; "axon-test-5.4.3.jar_1" -> central [label=86; weight=86; penwidth=0.6];
-	"axon-update-5.4.3.jar_54381"  [label = "axon-update-5.4.3.jar\n(0.0%)"; penwidth = 5; ]; "axon-update-5.4.3.jar_54381" -> central [label=58; weight=58; penwidth=0.5];
+	"axon-update-5.4.3.jar_54382"  [label = "axon-update-5.4.3.jar\n(0.0%)"; penwidth = 5; ]; "axon-update-5.4.3.jar_54382" -> central [label=58; weight=58; penwidth=0.5];
 	"axon-conversion-5.4.3.jar_43071"  [label = "axon-conversion-5.4.3.jar\n(4.53%)"; penwidth = 2; ]; "axon-conversion-5.4.3.jar_43071" -> central [label=34; weight=34; penwidth=0.5];
 	"axoniq-tracing-micrometer-5.4.3.jar_44799"  [label = "axoniq-tracing-micrometer-5.4.3.jar\n(0.44%)"; penwidth = 2; ]; "axoniq-tracing-micrometer-5.4.3.jar_44799" -> central [label=30; weight=30; penwidth=0.5];
 	"axon-eventsourcing-5.4.3.jar_48155" -> "axon-messaging-5.4.3.jar_2732" [label=578; weight=578; penwidth=0.3; color = 3]

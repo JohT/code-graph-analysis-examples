@@ -12,9 +12,91 @@ strict digraph TopOutlier2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 Java Package Outlier\norg.axonframework.common.nullability\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
-	central [label="🧩 outlier #2\nnullability"];
-	"annotation_26748"  [label = "annotation\n(100.0%)"; penwidth = 2; ]; "annotation_26748" -> central [label=0; weight=0; penwidth=0.4];
-	"annotation_37107"  [shape = "circle"; height=1.8; label = "annotation\n(44.46%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "annotation_37107" [label=6; weight=6; penwidth=0.5; color = 5];
-	"annotation_26748" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 Java Package Outlier\norg.axonframework.messaging.eventhandling.processing.subscribing\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\nnode value: cluster probability\nlarge circle: < 25% percentile of cluster probability\nthick outline: > 80% percentile of distance to cluster center\n\n"];
+	central [label="🧩 outlier #2\nsubscribing"];
+	"configuration_2785"  [label = "configuration\n(91.78%)"; penwidth = 2; ]; "configuration_2785" -> central [label=9; weight=9; penwidth=0.5];
+	"autoconfig_45642"  [label = "autoconfig\n(100.0%)"; penwidth = 2; ]; "autoconfig_45642" -> central [label=5; weight=5; penwidth=0.5];
+	"event_31539"  [shape = "circle"; height=1.8; label = "event\n(61.42%)"; penwidth = 2; ]; "event_31539" -> central [label=5; weight=5; penwidth=0.5];
+	"configuration_2785"  [label = "configuration\n(91.78%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "configuration_2785" [label=30; weight=30; penwidth=0.8; color = 5];
+	"configuration_37119"  [shape = "circle"; height=1.8; label = "configuration\n(53.19%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "configuration_37119" [label=19; weight=19; penwidth=0.7; color = 5];
+	"processing_2770"  [label = "processing\n(91.78%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "processing_2770" [label=12; weight=12; penwidth=0.6; color = 5];
+	"core_2794"  [label = "core\n(97.24%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "core_2794" [label=9; weight=9; penwidth=0.5; color = 5];
+	"common_37105"  [label = "common\n(99.77%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "common_37105" [label=8; weight=8; penwidth=0.5; color = 5];
+	"eventhandling_2762"  [label = "eventhandling\n(66.06%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "eventhandling_2762" [label=7; weight=7; penwidth=0.5; color = 5];
+	"annotation_37107"  [shape = "circle"; height=1.8; label = "annotation\n(0.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "annotation_37107" [label=4; weight=4; penwidth=0.5; color = 5];
+	"unitofwork_2803"  [label = "unitofwork\n(100.0%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "unitofwork_2803" [label=4; weight=4; penwidth=0.5; color = 5];
+	"errorhandling_2783"  [label = "errorhandling\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "errorhandling_2783" [label=3; weight=3; penwidth=0.4; color = 5];
+	"infra_37115"  [label = "infra\n(74.46%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "infra_37115" [label=2; weight=2; penwidth=0.4; color = 5];
+	"interception_2766"  [label = "interception\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "interception_2766" [label=2; weight=2; penwidth=0.4; color = 5];
+	"segmenting_2780"  [label = "segmenting\n(100.0%)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "segmenting_2780" [label=2; weight=2; penwidth=0.4; color = 5];
+	"monitoring_2751"  [label = "monitoring\n(78.04%)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "monitoring_2751" [label=1; weight=1; penwidth=0.4; color = 5];
+	"event_31539" -> "core_2794" [label=72; weight=72; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "core_2794" [label=62; weight=62; penwidth=0.3; color = 3]
+	"unitofwork_2803" -> "core_2794" [label=50; weight=50; penwidth=0.3; color = 3]
+	"core_2794" -> "common_37105" [label=48; weight=48; penwidth=0.3; color = 3]
+	"configuration_37119" -> "common_37105" [label=43; weight=43; penwidth=0.3; color = 3]
+	"configuration_2785" -> "configuration_37119" [label=29; weight=29; penwidth=0.3; color = 3]
+	"event_31539" -> "eventhandling_2762" [label=24; weight=24; penwidth=0.3; color = 3]
+	"autoconfig_45642" -> "configuration_37119" [label=18; weight=18; penwidth=0.3; color = 3]
+	"processing_2770" -> "core_2794" [label=16; weight=16; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "core_2794" [label=16; weight=16; penwidth=0.3; color = 3]
+	"event_31539" -> "unitofwork_2803" [label=15; weight=15; penwidth=0.3; color = 3]
+	"configuration_37119" -> "annotation_37107" [label=14; weight=14; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "unitofwork_2803" [label=14; weight=14; penwidth=0.3; color = 3]
+	"configuration_2785" -> "eventhandling_2762" [label=12; weight=12; penwidth=0.3; color = 3]
+	"event_31539" -> "configuration_37119" [label=12; weight=12; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "common_37105" [label=12; weight=12; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "eventhandling_2762" [label=12; weight=12; penwidth=0.3; color = 3]
+	"unitofwork_2803" -> "common_37105" [label=12; weight=12; penwidth=0.3; color = 3]
+	"event_31539" -> "annotation_37107" [label=10; weight=10; penwidth=0.3; color = 3]
+	"configuration_2785" -> "common_37105" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_37119" -> "infra_37115" [label=9; weight=9; penwidth=0.3; color = 3]
+	"core_2794" -> "annotation_37107" [label=9; weight=9; penwidth=0.3; color = 3]
+	"interception_2766" -> "eventhandling_2762" [label=9; weight=9; penwidth=0.3; color = 3]
+	"configuration_2785" -> "core_2794" [label=8; weight=8; penwidth=0.3; color = 3]
+	"processing_2770" -> "eventhandling_2762" [label=8; weight=8; penwidth=0.3; color = 3]
+	"event_31539" -> "common_37105" [label=7; weight=7; penwidth=0.3; color = 3]
+	"interception_2766" -> "core_2794" [label=7; weight=7; penwidth=0.3; color = 3]
+	"processing_2770" -> "segmenting_2780" [label=7; weight=7; penwidth=0.3; color = 3]
+	"autoconfig_45642" -> "common_37105" [label=6; weight=6; penwidth=0.3; color = 3]
+	"configuration_2785" -> "unitofwork_2803" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "annotation_37107" [label=6; weight=6; penwidth=0.3; color = 3]
+	"eventhandling_2762" -> "infra_37115" [label=6; weight=6; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "annotation_37107" [label=6; weight=6; penwidth=0.3; color = 3]
+	"annotation_37107" -> "common_37105" [label=5; weight=5; penwidth=0.3; color = 3]
+	"core_2794" -> "unitofwork_2803" [label=5; weight=5; penwidth=0.3; color = 3]
+	"infra_37115" -> "configuration_37119" [label=5; weight=5; penwidth=0.3; color = 3]
+	"autoconfig_45642" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
+	"autoconfig_45642" -> "event_31539" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_2785" -> "annotation_37107" [label=4; weight=4; penwidth=0.3; color = 3]
+	"event_31539" -> "segmenting_2780" [label=4; weight=4; penwidth=0.3; color = 3]
+	"event_31539" -> "infra_37115" [label=4; weight=4; penwidth=0.3; color = 3]
+	"processing_2770" -> "common_37105" [label=4; weight=4; penwidth=0.3; color = 3]
+	"configuration_2785" -> "errorhandling_2783" [label=3; weight=3; penwidth=0.3; color = 3]
+	"errorhandling_2783" -> "processing_2770" [label=3; weight=3; penwidth=0.3; color = 3]
+	"event_31539" -> "processing_2770" [label=3; weight=3; penwidth=0.3; color = 3]
+	"infra_37115" -> "common_37105" [label=3; weight=3; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "unitofwork_2803" [label=3; weight=3; penwidth=0.3; color = 3]
+	"unitofwork_2803" -> "configuration_37119" [label=3; weight=3; penwidth=0.3; color = 3]
+	"configuration_2785" -> "monitoring_2751" [label=2; weight=2; penwidth=0.3; color = 3]
+	"configuration_2785" -> "interception_2766" [label=2; weight=2; penwidth=0.3; color = 3]
+	"interception_2766" -> "annotation_37107" [label=2; weight=2; penwidth=0.3; color = 3]
+	"monitoring_2751" -> "core_2794" [label=2; weight=2; penwidth=0.3; color = 3]
+	"processing_2770" -> "unitofwork_2803" [label=2; weight=2; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "common_37105" [label=2; weight=2; penwidth=0.3; color = 3]
+	"unitofwork_2803" -> "annotation_37107" [label=2; weight=2; penwidth=0.3; color = 3]
+	"autoconfig_45642" -> "core_2794" [label=1; weight=1; penwidth=0.3; color = 3]
+	"configuration_2785" -> "infra_37115" [label=1; weight=1; penwidth=0.3; color = 3]
+	"core_2794" -> "configuration_37119" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errorhandling_2783" -> "eventhandling_2762" [label=1; weight=1; penwidth=0.3; color = 3]
+	"errorhandling_2783" -> "core_2794" [label=1; weight=1; penwidth=0.3; color = 3]
+	"interception_2766" -> "unitofwork_2803" [label=1; weight=1; penwidth=0.3; color = 3]
+	"monitoring_2751" -> "common_37105" [label=1; weight=1; penwidth=0.3; color = 3]
+	"processing_2770" -> "infra_37115" [label=1; weight=1; penwidth=0.3; color = 3]
+	"processing_2770" -> "annotation_37107" [label=1; weight=1; penwidth=0.3; color = 3]
+	"segmenting_2780" -> "infra_37115" [label=1; weight=1; penwidth=0.3; color = 3]
+	"autoconfig_45642" -> "processing_2770" [label=0; weight=0; penwidth=0.3; color = 3]
+	"configuration_2785" -> "processing_2770" [label=0; weight=0; penwidth=0.3; color = 3]
+	"core_2794" -> "eventhandling_2762" [label=0; weight=0; penwidth=0.3; color = 3]
+	"interception_2766" -> "infra_37115" [label=0; weight=0; penwidth=0.3; color = 3]
 }

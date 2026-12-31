@@ -1,7 +1,7 @@
 ---
 title: "Overview Report"
-generated: "2026-12-27"
-model_version: "v6.0.7"
+generated: "2026-12-31"
+model_version: "v6.1.0"
 dataset: "AxonFramework-5.4.3"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -30,16 +30,16 @@ Shows how many nodes carry each combination of labels and their share of the tot
 
 | nodeLabels | nodesWithThatLabels | nodesWithThatLabelsPercent |
 | --- | --- | --- |
-| ["Git","Update","Change"] | 332203 | 50.20940548792008 |
-| ["Git","Change","Create"] | 125962 | 19.037989223665615 |
-| ["Git","Change","Delete"] | 76229 | 11.521307065073644 |
-| ["Git","Change","Rename"] | 29095 | 4.397439675954265 |
-| ["File","Git"] | 19838 | 2.998329894881619 |
-| ["Commit","Git"] | 19443 | 2.93862930467705 |
-| ["Java","ByteCode","Parameter"] | 11342 | 1.7142382129119529 |
-| ["Java","ByteCode","Member","Method"] | 10356 | 1.5652134485025733 |
-| ["Java","ByteCode","Bound"] | 7693 | 1.1627256720094916 |
-| ["Java","ByteCode","Bound","ParameterizedType"] | 5942 | 0.8980782455583517 |
+| ["Git","Update","Change"] | 332203 | 50.209329601170424 |
+| ["Git","Change","Create"] | 125962 | 19.037960449552322 |
+| ["Git","Change","Delete"] | 76229 | 11.521289651711818 |
+| ["Git","Change","Rename"] | 29095 | 4.397433029641676 |
+| ["File","Git"] | 19838 | 2.9983253631906366 |
+| ["Commit","Git"] | 19443 | 2.9386248632178416 |
+| ["Java","ByteCode","Parameter"] | 11342 | 1.7142356220036397 |
+| ["Java","ByteCode","Member","Method"] | 10358 | 1.5655133638435637 |
+| ["Java","ByteCode","Bound"] | 7693 | 1.1627239146600246 |
+| ["Java","ByteCode","Bound","ParameterizedType"] | 5942 | 0.8980768881983446 |
 
 [Full data](./Node_label_combination_count.csv)
 
@@ -56,16 +56,16 @@ Shows the number of nodes carrying each individual label, sorted by count descen
 
 | nodeLabel | nodesWithThatLabel | nodesWithThatLabelPercent |
 | --- | --- | --- |
-| Git | 605121 | 91.45843251944048 |
-| Change | 565092 | 85.40842005032987 |
-| Update | 332203 | 50.20940548792008 |
-| Create | 125962 | 19.037989223665615 |
-| Delete | 76229 | 11.521307065073644 |
-| Java | 49987 | 7.555071905204532 |
-| ByteCode | 49758 | 7.520460676959351 |
-| Rename | 29095 | 4.397439675954265 |
-| File | 23420 | 3.5397160065595084 |
-| Commit | 19443 | 2.93862930467705 |
+| Git | 605121 | 91.45829428870255 |
+| Change | 565092 | 85.4082909636114 |
+| Update | 332203 | 50.209329601170424 |
+| Create | 125962 | 19.037960449552322 |
+| Delete | 76229 | 11.521289651711818 |
+| Java | 49988 | 7.555211626936866 |
+| ByteCode | 49759 | 7.52060045100327 |
+| Rename | 29095 | 4.397433029641676 |
+| File | 23420 | 3.5397106566148153 |
+| Commit | 19443 | 2.9386248632178416 |
 
 [Full data](./Node_label_count.csv)
 
@@ -79,16 +79,16 @@ Shows the number of relationships for each type and their share of the total rel
 
 | relationshipType | nodesWithThatRelationshipType | nodesWithThatRelationshipTypePercent |
 | --- | --- | --- |
-| CONTAINS_CHANGE | 565092 | 27.412621335674753 |
-| MODIFIES | 565092 | 27.412621335674753 |
-| UPDATES | 332203 | 16.11517247735795 |
-| CREATES | 156660 | 7.599578933070733 |
-| DELETES | 105324 | 5.109268808545524 |
-| COMMITTED | 38886 | 1.8863604391126547 |
-| RENAMES | 29095 | 1.4113988832994573 |
-| INVOKES | 27382 | 1.328301227788477 |
-| DEPENDS_ON | 26331 | 1.277317202136381 |
-| HAS_PARENT | 23683 | 1.1488626827008437 |
+| CONTAINS_CHANGE | 565092 | 27.412608037814508 |
+| MODIFIES | 565092 | 27.412608037814508 |
+| UPDATES | 332203 | 16.115164659889174 |
+| CREATES | 156660 | 7.5995752465156485 |
+| DELETES | 105324 | 5.109266330039667 |
+| COMMITTED | 38886 | 1.886359524039369 |
+| RENAMES | 29095 | 1.4113981986299808 |
+| INVOKES | 27382 | 1.3283005834296662 |
+| DEPENDS_ON | 26331 | 1.2773165825099166 |
+| HAS_PARENT | 23683 | 1.1488621253876554 |
 
 [Full data](./Relationship_type_count.csv)
 
@@ -156,7 +156,7 @@ Overview of scanned Java artifacts: number of packages, types, methods, and line
 
 | nodeCount | relationshipCount | artifactCount | packageCount | typeCount | methodCount | memberCount |
 | --- | --- | --- | --- | --- | --- | --- |
-| 661635 | 2061430 | 10 | 154 | 2125 | 6606 | 8290 |
+| 661636 | 2061431 | 10 | 154 | 2125 | 6606 | 8290 |
 
 [Full data](./Overview_size.csv)
 
