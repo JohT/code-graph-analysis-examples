@@ -12,11 +12,22 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nmaxDialTimeout\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nmaxDialTimeout"];
-	"TestYieldAfterStop_5922" [label = "TestYieldAfterStop"; ]; "TestYieldAfterStop_5922" -> central [label=5; weight=5; penwidth=0.5];
-	"truncateResponse_5829" [label = "truncateResponse"; ]; "truncateResponse_5829" -> central [label=1; weight=1; penwidth=0.4];
-	"used_5921" [label = "used"; ]; "used_5921" -> central [label=1; weight=1; penwidth=0.4];
-	"TestYieldAfterStop_5922" -> "used_5921" [label=5; weight=5; penwidth=0.3; color = 3]
-	"truncateResponse_5829" -> "used_5921" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nsendNotify\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\nsendNotify"];
+	"rcode_6024" [label = "rcode"; color = 5; fillcolor = 1; ]; central -> "rcode_6024" [label=2; weight=2; penwidth=0.4; color = 5];
+	"source_6822" [label = "source"; color = 5; fillcolor = 1; ]; central -> "source_6822" [label=2; weight=2; penwidth=0.4; color = 5];
+	"to_6823" [label = "to"; color = 5; fillcolor = 1; ]; central -> "to_6823" [label=2; weight=2; penwidth=0.4; color = 5];
+	"P#Debugf()_5784" [label = "P#Debugf()"; color = 5; fillcolor = 1; ]; central -> "P#Debugf()_5784" [label=1; weight=1; penwidth=0.4; color = 5];
+	"ToString_6021" [label = "ToString"; color = 5; fillcolor = 1; ]; central -> "ToString_6021" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Transfer_6815" [label = "Transfer"; color = 5; fillcolor = 1; ]; central -> "Transfer_6815" [label=1; weight=1; penwidth=0.4; color = 5];
+	"log_6820" [label = "log"; color = 5; fillcolor = 1; ]; central -> "log_6820" [label=1; weight=1; penwidth=0.4; color = 5];
+	"longestMatch_6821" [label = "longestMatch"; color = 5; fillcolor = 1; ]; central -> "longestMatch_6821" [label=1; weight=1; penwidth=0.4; color = 5];
+	"notifyClient_6802" [label = "notifyClient"; color = 5; fillcolor = 1; ]; central -> "notifyClient_6802" [label=1; weight=1; penwidth=0.4; color = 5];
+	"xfr_6826" [label = "xfr"; color = 5; fillcolor = 1; ]; central -> "xfr_6826" [label=1; weight=1; penwidth=0.4; color = 5];
+	"xfrs_6827" [label = "xfrs"; color = 5; fillcolor = 1; ]; central -> "xfrs_6827" [label=1; weight=1; penwidth=0.4; color = 5];
+	"to_6823" -> "xfr_6826" [label=5; weight=5; penwidth=0.3; color = 3]
+	"to_6823" -> "log_6820" [label=2; weight=2; penwidth=0.3; color = 3]
+	"to_6823" -> "Transfer_6815" [label=2; weight=2; penwidth=0.3; color = 3]
+	"to_6823" -> "longestMatch_6821" [label=1; weight=1; penwidth=0.3; color = 3]
+	"to_6823" -> "xfrs_6827" [label=1; weight=1; penwidth=0.3; color = 3]
 }

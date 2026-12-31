@@ -20,3 +20,5 @@
 
 ![TopOutlier 2](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier2.svg)
 
+![TopOutlier 3](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier3.svg)
+

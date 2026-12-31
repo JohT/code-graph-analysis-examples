@@ -12,9 +12,9 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\ntlsConfig\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\ntlsConfig"];
-	"truncateResponse_5829" [label = "truncateResponse"; ]; "truncateResponse_5829" -> central [label=2; weight=2; penwidth=0.4];
-	"used_5921" [label = "used"; ]; "used_5921" -> central [label=2; weight=2; penwidth=0.4];
-	"truncateResponse_5829" -> "used_5921" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nlog\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nlog"];
+	"to_6823" [label = "to"; ]; "to_6823" -> central [label=2; weight=2; penwidth=0.4];
+	"sendNotify_6803" [label = "sendNotify"; ]; "sendNotify_6803" -> central [label=1; weight=1; penwidth=0.4];
+	"sendNotify_6803" -> "to_6823" [label=2; weight=2; penwidth=0.3; color = 3]
 }
