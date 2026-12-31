@@ -16,9 +16,9 @@ strict digraph TopBottleneck4 {
 	central [label="🔒 bottleneck #4\ncontext.ts"];
 	"index.ts_2489"  [label = "index.ts\n(2228.01)"; penwidth = 5; ]; "index.ts_2489" -> central [label=3; weight=3; penwidth=0.5];
 	"index-react-server-client.ts_2485"  [label = "index-react-server-client.ts\n(100.08)"; penwidth = 2; ]; "index-react-server-client.ts_2485" -> central [label=1; weight=1; penwidth=0.4];
-	"navigation.ts_3321"  [label = "navigation.ts\n(4439.52)"; penwidth = 5; ]; "navigation.ts_3321" -> central [label=1; weight=1; penwidth=0.4];
+	"navigation.ts_2775"  [label = "navigation.ts\n(4439.52)"; penwidth = 5; ]; "navigation.ts_2775" -> central [label=1; weight=1; penwidth=0.4];
 	"Action_2658"  [label = "Action\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Action_2658" [label=2; weight=2; penwidth=0.4; color = 5];
-	"TrackedPromise_3532"  [label = "TrackedPromise\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "TrackedPromise_3532" [label=2; weight=2; penwidth=0.4; color = 5];
+	"TrackedPromise_2986"  [label = "TrackedPromise\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "TrackedPromise_2986" [label=2; weight=2; penwidth=0.4; color = 5];
 	"DataRouterContext_2495"  [label = "DataRouterContext\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouterContext_2495" [label=1; weight=1; penwidth=0.4; color = 5];
 	"DataRouterContextObject_2496"  [label = "DataRouterContextObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouterContextObject_2496" [label=1; weight=1; penwidth=0.4; color = 5];
 	"DataRouterDataContext_2497"  [label = "DataRouterDataContext\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "DataRouterDataContext_2497" [label=1; weight=1; penwidth=0.4; color = 5];
@@ -35,31 +35,31 @@ strict digraph TopBottleneck4 {
 	"LocationContextObject_2506"  [label = "LocationContextObject\n(0.75)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "LocationContextObject_2506" [label=1; weight=1; penwidth=0.4; color = 5];
 	"NavigationContext_2508"  [label = "NavigationContext\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "NavigationContext_2508" [label=1; weight=1; penwidth=0.4; color = 5];
 	"Navigator_2509"  [label = "Navigator\n(217.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "Navigator_2509" [label=1; weight=1; penwidth=0.4; color = 5];
-	"RelativeRoutingType_3347"  [label = "RelativeRoutingType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RelativeRoutingType_3347" [label=1; weight=1; penwidth=0.4; color = 5];
+	"RelativeRoutingType_2801"  [label = "RelativeRoutingType\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RelativeRoutingType_2801" [label=1; weight=1; penwidth=0.4; color = 5];
 	"RouteContext_2510"  [label = "RouteContext\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteContext_2510" [label=1; weight=1; penwidth=0.4; color = 5];
 	"RouteContextObject_2511"  [label = "RouteContextObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteContextObject_2511" [label=1; weight=1; penwidth=0.4; color = 5];
-	"RouteMatch_3519"  [label = "RouteMatch\n(103.72)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteMatch_3519" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Router_3350"  [label = "Router\n(2536.47)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Router_3350" [label=1; weight=1; penwidth=0.4; color = 5];
-	"StaticHandlerContext_3376"  [label = "StaticHandlerContext\n(1753.58)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StaticHandlerContext_3376" [label=1; weight=1; penwidth=0.4; color = 5];
+	"RouteMatch_2973"  [label = "RouteMatch\n(103.72)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "RouteMatch_2973" [label=1; weight=1; penwidth=0.4; color = 5];
+	"Router_2804"  [label = "Router\n(2536.47)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "Router_2804" [label=1; weight=1; penwidth=0.4; color = 5];
+	"StaticHandlerContext_2830"  [label = "StaticHandlerContext\n(1753.58)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "StaticHandlerContext_2830" [label=1; weight=1; penwidth=0.4; color = 5];
 	"To_2673"  [label = "To\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "To_2673" [label=1; weight=1; penwidth=0.4; color = 5];
 	"ViewTransitionContext_2512"  [label = "ViewTransitionContext\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ViewTransitionContext_2512" [label=1; weight=1; penwidth=0.4; color = 5];
 	"ViewTransitionContextObject_2513"  [label = "ViewTransitionContextObject\n(0.0)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "ViewTransitionContextObject_2513" [label=1; weight=1; penwidth=0.4; color = 5];
 	"history.ts_2687"  [label = "history.ts\n(260.62)"; penwidth = 2; color = 5; fillcolor = 1; ]; central -> "history.ts_2687" [label=1; weight=1; penwidth=0.4; color = 5];
-	"router.ts_3458"  [label = "router.ts\n(10094.15)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "router.ts_3458" [label=1; weight=1; penwidth=0.4; color = 5];
-	"utils.ts_3655"  [label = "utils.ts\n(5104.26)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "utils.ts_3655" [label=1; weight=1; penwidth=0.4; color = 5];
+	"router.ts_2912"  [label = "router.ts\n(10094.15)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "router.ts_2912" [label=1; weight=1; penwidth=0.4; color = 5];
+	"utils.ts_3109"  [label = "utils.ts\n(5104.26)"; penwidth = 5; color = 5; fillcolor = 1; ]; central -> "utils.ts_3109" [label=1; weight=1; penwidth=0.4; color = 5];
 	"History_2659" -> "To_2673" [label=5; weight=5; penwidth=0.3; color = 3]
 	"Navigator_2509" -> "History_2659" [label=4; weight=4; penwidth=0.3; color = 3]
 	"history.ts_2687" -> "Location_2668" [label=4; weight=4; penwidth=0.3; color = 3]
-	"index.ts_2489" -> "utils.ts_3655" [label=4; weight=4; penwidth=0.3; color = 3]
-	"Router_3350" -> "To_2673" [label=3; weight=3; penwidth=0.3; color = 3]
-	"index.ts_2489" -> "router.ts_3458" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_2489" -> "utils.ts_3109" [label=4; weight=4; penwidth=0.3; color = 3]
+	"Router_2804" -> "To_2673" [label=3; weight=3; penwidth=0.3; color = 3]
+	"index.ts_2489" -> "router.ts_2912" [label=3; weight=3; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "history.ts_2687" [label=3; weight=3; penwidth=0.3; color = 3]
-	"utils.ts_3655" -> "RouteMatch_3519" [label=3; weight=3; penwidth=0.3; color = 3]
+	"utils.ts_3109" -> "RouteMatch_2973" [label=3; weight=3; penwidth=0.3; color = 3]
 	"Navigator_2509" -> "To_2673" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Router_3350" -> "Location_2668" [label=2; weight=2; penwidth=0.3; color = 3]
+	"Router_2804" -> "Location_2668" [label=2; weight=2; penwidth=0.3; color = 3]
 	"ViewTransitionContextObject_2513" -> "Location_2668" [label=2; weight=2; penwidth=0.3; color = 3]
 	"history.ts_2687" -> "History_2659" [label=2; weight=2; penwidth=0.3; color = 3]
-	"index.ts_2489" -> "Router_3350" [label=2; weight=2; penwidth=0.3; color = 3]
+	"index.ts_2489" -> "Router_2804" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "Action_2658" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "ViewTransitionContext_2512" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "RouteContext_2510" [label=2; weight=2; penwidth=0.3; color = 3]
@@ -70,39 +70,39 @@ strict digraph TopBottleneck4 {
 	"index.ts_2489" -> "DataRouterNavigationContext_2499" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "DataRouterDataContext_2497" [label=2; weight=2; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "DataRouterContext_2495" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3458" -> "utils.ts_3655" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3458" -> "Action_2658" [label=2; weight=2; penwidth=0.3; color = 3]
-	"router.ts_3458" -> "history.ts_2687" [label=2; weight=2; penwidth=0.3; color = 3]
-	"utils.ts_3655" -> "Action_2658" [label=2; weight=2; penwidth=0.3; color = 3]
-	"utils.ts_3655" -> "history.ts_2687" [label=2; weight=2; penwidth=0.3; color = 3]
-	"DataRouterContextObject_2496" -> "StaticHandlerContext_3376" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataRouterContextObject_2496" -> "Router_3350" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataRouterDataContextObject_2498" -> "Router_3350" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataRouterNavigationContextObject_2500" -> "Router_3350" [label=1; weight=1; penwidth=0.3; color = 3]
-	"DataRouterStateContextObject_2502" -> "Router_3350" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2912" -> "utils.ts_3109" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_2912" -> "Action_2658" [label=2; weight=2; penwidth=0.3; color = 3]
+	"router.ts_2912" -> "history.ts_2687" [label=2; weight=2; penwidth=0.3; color = 3]
+	"utils.ts_3109" -> "Action_2658" [label=2; weight=2; penwidth=0.3; color = 3]
+	"utils.ts_3109" -> "history.ts_2687" [label=2; weight=2; penwidth=0.3; color = 3]
+	"DataRouterContextObject_2496" -> "StaticHandlerContext_2830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataRouterContextObject_2496" -> "Router_2804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataRouterDataContextObject_2498" -> "Router_2804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataRouterNavigationContextObject_2500" -> "Router_2804" [label=1; weight=1; penwidth=0.3; color = 3]
+	"DataRouterStateContextObject_2502" -> "Router_2804" [label=1; weight=1; penwidth=0.3; color = 3]
 	"DataRouterStateContextObject_2502" -> "DataRouterNavigationContextObject_2500" [label=1; weight=1; penwidth=0.3; color = 3]
 	"DataRouterStateContextObject_2502" -> "DataRouterDataContextObject_2498" [label=1; weight=1; penwidth=0.3; color = 3]
-	"FetchersContextObject_2504" -> "Router_3350" [label=1; weight=1; penwidth=0.3; color = 3]
+	"FetchersContextObject_2504" -> "Router_2804" [label=1; weight=1; penwidth=0.3; color = 3]
 	"History_2659" -> "Location_2668" [label=1; weight=1; penwidth=0.3; color = 3]
 	"History_2659" -> "Action_2658" [label=1; weight=1; penwidth=0.3; color = 3]
 	"LocationContextObject_2506" -> "Location_2668" [label=1; weight=1; penwidth=0.3; color = 3]
 	"LocationContextObject_2506" -> "Action_2658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"RouteContextObject_2511" -> "RouteMatch_3519" [label=1; weight=1; penwidth=0.3; color = 3]
-	"StaticHandlerContext_3376" -> "Router_3350" [label=1; weight=1; penwidth=0.3; color = 3]
+	"RouteContextObject_2511" -> "RouteMatch_2973" [label=1; weight=1; penwidth=0.3; color = 3]
+	"StaticHandlerContext_2830" -> "Router_2804" [label=1; weight=1; penwidth=0.3; color = 3]
 	"history.ts_2687" -> "Action_2658" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2489" -> "RouteMatch_3519" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2489" -> "StaticHandlerContext_3376" [label=1; weight=1; penwidth=0.3; color = 3]
-	"index.ts_2489" -> "RelativeRoutingType_3347" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2489" -> "RouteMatch_2973" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2489" -> "StaticHandlerContext_2830" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2489" -> "RelativeRoutingType_2801" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "To_2673" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "Location_2668" [label=1; weight=1; penwidth=0.3; color = 3]
 	"index.ts_2489" -> "Navigator_2509" [label=1; weight=1; penwidth=0.3; color = 3]
-	"navigation.ts_3321" -> "Navigator_2509" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3458" -> "RelativeRoutingType_3347" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3458" -> "navigation.ts_3321" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3458" -> "To_2673" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3458" -> "Location_2668" [label=1; weight=1; penwidth=0.3; color = 3]
-	"router.ts_3458" -> "History_2659" [label=1; weight=1; penwidth=0.3; color = 3]
-	"utils.ts_3655" -> "navigation.ts_3321" [label=1; weight=1; penwidth=0.3; color = 3]
-	"utils.ts_3655" -> "To_2673" [label=1; weight=1; penwidth=0.3; color = 3]
-	"utils.ts_3655" -> "Location_2668" [label=1; weight=1; penwidth=0.3; color = 3]
+	"navigation.ts_2775" -> "Navigator_2509" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2912" -> "RelativeRoutingType_2801" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2912" -> "navigation.ts_2775" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2912" -> "To_2673" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2912" -> "Location_2668" [label=1; weight=1; penwidth=0.3; color = 3]
+	"router.ts_2912" -> "History_2659" [label=1; weight=1; penwidth=0.3; color = 3]
+	"utils.ts_3109" -> "navigation.ts_2775" [label=1; weight=1; penwidth=0.3; color = 3]
+	"utils.ts_3109" -> "To_2673" [label=1; weight=1; penwidth=0.3; color = 3]
+	"utils.ts_3109" -> "Location_2668" [label=1; weight=1; penwidth=0.3; color = 3]
 }

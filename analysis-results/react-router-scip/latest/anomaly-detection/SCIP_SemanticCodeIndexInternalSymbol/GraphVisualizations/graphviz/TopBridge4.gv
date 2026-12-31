@@ -12,16 +12,9 @@ strict digraph TopBridge4 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\nconfig.ts\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #4\nconfig.ts"];
-	"ReactRouterConfig_399" [label = "ReactRouterConfig"; color = 5; fillcolor = 1; ]; central -> "ReactRouterConfig_399" [label=2; weight=2; penwidth=0.4; color = 5];
-	"BuildManifest_394" [label = "BuildManifest"; color = 5; fillcolor = 1; ]; central -> "BuildManifest_394" [label=1; weight=1; penwidth=0.4; color = 5];
-	"Preset_398" [label = "Preset"; color = 5; fillcolor = 1; ]; central -> "Preset_398" [label=1; weight=1; penwidth=0.4; color = 5];
-	"ServerBundlesFunction_418" [label = "ServerBundlesFunction"; color = 5; fillcolor = 1; ]; central -> "ServerBundlesFunction_418" [label=1; weight=1; penwidth=0.4; color = 5];
-	"config.ts_419" [label = "config.ts"; color = 5; fillcolor = 1; ]; central -> "config.ts_419" [label=1; weight=1; penwidth=0.4; color = 5];
-	"config.ts_419" -> "ReactRouterConfig_399" [label=8; weight=8; penwidth=0.3; color = 3]
-	"Preset_398" -> "ReactRouterConfig_399" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ReactRouterConfig_399" -> "ServerBundlesFunction_418" [label=1; weight=1; penwidth=0.3; color = 3]
-	"ReactRouterConfig_399" -> "Preset_398" [label=1; weight=1; penwidth=0.3; color = 3]
-	"config.ts_419" -> "BuildManifest_394" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #4 SCIP SemanticCodeIndexInternalSymbol Bridge\ngetIssueLabels\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #4\ngetIssueLabels"];
+	"commentOnIssue_4301" [label = "commentOnIssue"; ]; "commentOnIssue_4301" -> central [label=1; weight=1; penwidth=0.4];
+	"logAndExec_4365" [label = "logAndExec"; color = 5; fillcolor = 1; ]; central -> "logAndExec_4365" [label=1; weight=1; penwidth=0.4; color = 5];
+	"commentOnIssue_4301" -> "logAndExec_4365" [label=3; weight=3; penwidth=0.3; color = 3]
 }

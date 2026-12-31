@@ -1,7 +1,7 @@
 ---
 title: "Anomaly Detection Report"
-generated: "2026-12-28"
-model_version: "v6.0.7"
+generated: "2026-12-31"
+model_version: "v6.1.0"
 dataset: "react-router-scip-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---
@@ -34,21 +34,21 @@ The goal is to detect potential **software quality, design, and architecture iss
 
 | Abstraction Level | Units | Anomalies | Bridges | Outliers |
 | --- | --- | --- | --- | --- |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexTypeAlias,_SemanticCodeIndexTypeAlias | 201 | 27 | 2 | 0 |
-| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexInterface | 106 | 26 | 1 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 547 | 18 | 4 | 5 |
-| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexFile | 677 | 13 | 3 | 1 |
-| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexProperty | 443 | 6 | 0 | 4 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexVariable,_SemanticCodeIndexVariable | 107 | 3 | 0 | 0 |
-| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexMethod,SemanticCodeIndexInternalExecutable | 64 | 3 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexInterface | 106 | 29 | 3 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexTypeAlias,_SemanticCodeIndexTypeAlias | 201 | 26 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexFunction,SemanticCodeIndexInternalExecutable | 547 | 18 | 5 | 1 |
+| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexFile | 677 | 12 | 2 | 6 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexVariable,_SemanticCodeIndexVariable | 107 | 7 | 0 | 3 |
+| SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexProperty | 443 | 3 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalSymbol,SemanticCodeIndexFunction,_SemanticCodeIndexMethod,SemanticCodeIndexInternalExecutable | 64 | 2 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexClass | 15 | 1 | 0 | 0 |
-| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexEnum | 3 | 1 | 0 | 0 |
 | SCIP,SemanticCodeIndexExternalSymbol,SemanticCodeIndexExternalType | 2310 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalFile | 447 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexModule | 124 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexArtifact | 112 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexConstructor,SemanticCodeIndexInternalExecutable | 9 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexEnumMember | 9 | 0 | 0 | 0 |
+| SCIP,SemanticCodeIndexInternalType,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexEnum | 3 | 0 | 0 | 0 |
 | SCIP,SemanticCodeIndexInternalSymbol,_SemanticCodeIndexGetter,SemanticCodeIndexInternalExecutable | 3 | 0 | 0 | 0 |
 
 ### 1.3 Overview Charts
@@ -83,50 +83,49 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 
 | Feature | Mean absolute SHAP value |
 | --- | --- |
-| *Node embeddings aggregated* | 0.053170 |
-| pageRank | 0.016032 |
-| articleRank | 0.013953 |
-| pageToArticleRankDifference | 0.013279 |
-| incomingDependencies | 0.007453 |
-| nodeEmbeddingPCA_10 | 0.004170 |
-| clusterDistanceToMedoid | 0.003527 |
-| nodeEmbeddingPCA_17 | 0.003116 |
-| nodeEmbeddingPCA_23 | 0.003068 |
-| nodeEmbeddingPCA_26 | 0.002980 |
-| betweenness | 0.002481 |
+| *Node embeddings aggregated* | 0.045771 |
+| articleRank | 0.014849 |
+| pageToArticleRankDifference | 0.012783 |
+| pageRank | 0.012241 |
+| incomingDependencies | 0.005211 |
+| nodeEmbeddingPCA_18 | 0.003781 |
+| nodeEmbeddingPCA_23 | 0.003775 |
+| abstractness | 0.003364 |
+| nodeEmbeddingPCA_19 | 0.003285 |
+| nodeEmbeddingPCA_22 | 0.003100 |
+| nodeEmbeddingPCA_10 | 0.002276 |
 
 #### Archetype Distribution
 
 | Archetype | Count | Max. Score | Model Status | Examples |
 | --- | --- | --- | --- | --- |
-| Bridge | 10 | 0.064 | Anomalous | Preset, ConfigPreset, config.ts |
-| Outlier | 2 | 0.0201 | Anomalous | Counter, relative |
-| Outlier | 8 | -0.0017 | Typical | RedirectForm().({, run().({, HomeForm().({ |
+| Bridge | 10 | 0.0456 | Anomalous | DefineRouteFunction, RouteManifestEntry, RouteManifest |
+| Outlier | 10 | -0.0195 | Typical | rsc-data-suffix-test.ts, rsc-action-id-header-test.ts, basename.ts |
 
 #### Top anomalies with their local contributing features (via SHAP)
 
 | Name | Contained in | Anomaly Score | Archetypes | Top Feature 1 | Top Feature 1 SHAP | Top Feature 2 | Top Feature 2 SHAP | Top Feature 3 | Top Feature 3 SHAP | Model Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ReactRouterConfig | @react-router/dev | 0.084 | Bridge, Outlier | pageRank | -0.1871 | pageToArticleRankDifference | -0.1862 | articleRank | -0.1516 | Anomalous |
-| RouteObject | react-router | 0.0829 | Bridge, Outlier | pageRank | -0.2696 | articleRank | -0.228 | pageToArticleRankDifference | -0.2232 | Anomalous |
-| ResolvedReactRouterConfig | @react-router/dev | 0.079 | Bridge, Outlier | pageRank | -0.2504 | pageToArticleRankDifference | -0.2435 | articleRank | -0.2167 | Anomalous |
-| RouteManifestEntry | @react-router/dev | 0.0773 | Bridge, Outlier | pageRank | -0.2713 | pageToArticleRankDifference | -0.2472 | articleRank | -0.2168 | Anomalous |
-| utils.ts | react-router | 0.0706 | Bridge, Outlier | articleRank | -0.2365 | incomingDependencies | -0.1566 | betweenness | -0.0893 | Anomalous |
-| logAndExec | react-router-scripts | 0.0694 | Bridge, Outlier | pageRank | -0.2568 | pageToArticleRankDifference | -0.2385 | articleRank | -0.2219 | Anomalous |
-| Preset | @react-router/dev | 0.064 | Bridge, Outlier | nodeEmbeddingPCA_23 | -0.1864 | nodeEmbeddingPCA_10 | -0.1832 | nodeEmbeddingPCA_20 | -0.1034 | Anomalous |
-| color | create-react-router | 0.0626 | Bridge, Outlier | pageRank | -0.2739 | pageToArticleRankDifference | -0.2619 | articleRank | -0.2297 | Anomalous |
-| Path | react-router | 0.0611 | Bridge, Outlier | pageRank | -0.2629 | pageToArticleRankDifference | -0.2475 | articleRank | -0.2224 | Anomalous |
-| ServerBundlesFunction | @react-router/dev | 0.0599 | Bridge, Outlier | nodeEmbeddingPCA_10 | -0.1652 | pageToArticleRankDifference | -0.1332 | nodeEmbeddingPCA_23 | -0.1131 | Anomalous |
-| DataRouteObject | react-router | 0.0596 | Bridge, Outlier | pageRank | -0.2712 | articleRank | -0.2301 | pageToArticleRankDifference | -0.2262 | Anomalous |
-| Prompt#fire() | create-react-router | 0.0587 | Bridge, Outlier | pageRank | -0.2621 | pageToArticleRankDifference | -0.2472 | articleRank | -0.2232 | Anomalous |
-| ConfigPreset | @react-router/dev | 0.0572 | Bridge, Outlier | nodeEmbeddingPCA_10 | -0.1953 | nodeEmbeddingPCA_23 | -0.1941 | nodeEmbeddingPCA_20 | -0.1102 | Anomalous |
-| LoaderFunctionArgs | react-router | 0.057 | Bridge, Outlier | pageRank | -0.2543 | pageToArticleRankDifference | -0.2287 | articleRank | -0.212 | Anomalous |
-| aborted | create-react-router | 0.0476 | Bridge, Outlier | pageRank | -0.281 | pageToArticleRankDifference | -0.2531 | articleRank | -0.1916 | Anomalous |
-| router.ts | react-router | 0.0423 | Bridge, Outlier | betweenness | -0.3036 | incomingDependencies | -0.1189 | stronglyConnectedComponentSizeRatio | -0.0522 | Anomalous |
-| Router | react-router | 0.0417 | Bridge, Outlier | pageRank | -0.2044 | articleRank | -0.2032 | incomingDependencies | -0.0961 | Anomalous |
-| RouteConfigEntry | @react-router/dev | 0.0411 | Bridge, Outlier | pageRank | -0.227 | pageToArticleRankDifference | -0.2056 | articleRank | -0.1952 | Anomalous |
-| Location | react-router | 0.041 | Bridge, Outlier | pageRank | -0.2695 | pageToArticleRankDifference | -0.2649 | articleRank | -0.2257 | Anomalous |
-| instrumentation.ts | react-router | 0.0361 | Bridge, Outlier | betweenness | -0.2853 | nodeEmbeddingPCA_19 | -0.0912 | stronglyConnectedComponentSizeRatio | -0.0429 | Anomalous |
+| ResolvedReactRouterConfig | @react-router/dev | 0.0744 | Bridge, Outlier | pageRank | -0.2485 | pageToArticleRankDifference | -0.2439 | articleRank | -0.2428 | Anomalous |
+| logAndExec | react-router-scripts | 0.0624 | Bridge, Outlier | pageRank | -0.256 | pageToArticleRankDifference | -0.2471 | articleRank | -0.244 | Anomalous |
+| RouteManifestEntry | @react-router/dev | 0.0604 | Bridge, Outlier | pageRank | -0.258 | pageToArticleRankDifference | -0.2502 | articleRank | -0.248 | Anomalous |
+| utils.ts | react-router | 0.0574 | Bridge, Outlier | articleRank | -0.2601 | incomingDependencies | -0.1295 | betweenness | -0.0891 | Anomalous |
+| LoaderFunctionArgs | react-router | 0.0574 | Bridge, Outlier | pageToArticleRankDifference | -0.2577 | pageRank | -0.2519 | articleRank | -0.2433 | Anomalous |
+| ReactRouterConfig | @react-router/dev | 0.0567 | Bridge, Outlier | pageToArticleRankDifference | -0.2492 | articleRank | -0.2065 | pageRank | -0.2049 | Anomalous |
+| RouteObject | react-router | 0.0523 | Bridge, Outlier | articleRank | -0.2583 | pageRank | -0.2558 | pageToArticleRankDifference | -0.2355 | Anomalous |
+| router.ts | react-router | 0.0517 | Bridge, Outlier | betweenness | -0.2612 | incomingDependencies | -0.0844 | stronglyConnectedComponentSizeRatio | -0.0331 | Anomalous |
+| Path | react-router | 0.0503 | Bridge, Outlier | pageRank | -0.2694 | pageToArticleRankDifference | -0.251 | articleRank | -0.2469 | Anomalous |
+| color | create-react-router | 0.0484 | Bridge, Outlier | pageRank | -0.2621 | pageToArticleRankDifference | -0.2618 | articleRank | -0.2418 | Anomalous |
+| DataRouteObject | react-router | 0.0478 | Bridge, Outlier | articleRank | -0.2567 | pageToArticleRankDifference | -0.2471 | pageRank | -0.2425 | Anomalous |
+| RouteConfigEntry | @react-router/dev | 0.0459 | Bridge, Outlier | pageRank | -0.2453 | articleRank | -0.2311 | pageToArticleRankDifference | -0.2182 | Anomalous |
+| DefineRouteFunction | @react-router/remix-routes-option-adapter | 0.0456 | Bridge, Outlier | nodeEmbeddingPCA_26 | -0.2212 | nodeEmbeddingPCA_14 | -0.0912 | nodeEmbeddingPCA_19 | -0.0848 | Anomalous |
+| Router | react-router | 0.0451 | Bridge, Outlier | articleRank | -0.2638 | pageRank | -0.1275 | incomingDependencies | -0.1076 | Anomalous |
+| RouteManifestEntry | @react-router/remix-routes-option-adapter | 0.0422 | Bridge, Outlier | nodeEmbeddingPCA_19 | -0.079 | nodeEmbeddingPCA_26 | -0.0788 | nodeEmbeddingPCA_12 | -0.0736 | Anomalous |
+| Counter | @playground/rsc-vite | 0.0386 | Bridge, Outlier | nodeEmbeddingPCA_19 | -0.1022 | pageToArticleRankDifference | -0.1001 | articleRank | -0.0775 | Anomalous |
+| RouteManifest | @react-router/remix-routes-option-adapter | 0.0372 | Bridge, Outlier | nodeEmbeddingPCA_26 | -0.1493 | nodeEmbeddingPCA_12 | -0.1019 | nodeEmbeddingPCA_19 | -0.0959 | Anomalous |
+| ServerBuild | react-router | 0.0364 | Bridge, Outlier | articleRank | -0.2888 | incomingDependencies | -0.1224 | betweenness | -0.0658 | Anomalous |
+| ServerBundlesFunction | @react-router/dev | 0.0329 | Bridge, Outlier | nodeEmbeddingPCA_10 | -0.1625 | nodeEmbeddingPCA_18 | -0.1222 | pageToArticleRankDifference | -0.1018 | Anomalous |
+| LoaderFunction | react-router | 0.0323 | Bridge, Outlier | articleRank | -0.2118 | pageToArticleRankDifference | -0.1571 | pageRank | -0.1382 | Anomalous |
 
 #### Visualizations
 
@@ -204,20 +203,6 @@ Each abstraction level includes anomaly statistics, SHAP feature importance, arc
 ![TopBridge 4](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBridge4.svg)
 
 ![TopBridge 5](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopBridge5.svg)
-
----
-
-##### TopOutlier Graph Visualizations
-
-![TopOutlier 1](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier1.svg)
-
-![TopOutlier 2](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier2.svg)
-
-![TopOutlier 3](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier3.svg)
-
-![TopOutlier 4](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier4.svg)
-
-![TopOutlier 5](./SCIP_SemanticCodeIndexInternalSymbol/GraphVisualizations/TopOutlier5.svg)
 
 --
 

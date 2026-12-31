@@ -1,7 +1,7 @@
 ---
 title: "Cyclic Dependencies Report"
-generated: "2026-12-28"
-model_version: "v6.0.7"
+generated: "2026-12-31"
+model_version: "v6.1.0"
 dataset: "react-router-scip-8.5.5"
 authors: ["JohT/code-graph-analysis-pipeline"]
 ---

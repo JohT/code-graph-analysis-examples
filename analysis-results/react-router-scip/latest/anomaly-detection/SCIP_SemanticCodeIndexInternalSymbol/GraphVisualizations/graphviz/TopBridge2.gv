@@ -12,14 +12,14 @@ strict digraph TopBridge2 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nroute\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #2\nroute"];
-	"routes.ts_473" [label = "routes.ts"; ]; "routes.ts_473" -> central [label=2; weight=2; penwidth=0.4];
-	"relative_471" [label = "relative"; ]; "relative_471" -> central [label=1; weight=1; penwidth=0.4];
-	"routes.ts_513" [label = "routes.ts"; ]; "routes.ts_513" -> central [label=1; weight=1; penwidth=0.4];
-	"RouteConfigEntry_450" [label = "RouteConfigEntry"; color = 5; fillcolor = 1; ]; central -> "RouteConfigEntry_450" [label=2; weight=2; penwidth=0.4; color = 5];
-	"routes.ts_473" -> "RouteConfigEntry_450" [label=20; weight=20; penwidth=0.3; color = 3]
-	"routes.ts_513" -> "routes.ts_473" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_513" -> "relative_471" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes.ts_513" -> "RouteConfigEntry_450" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #2 SCIP SemanticCodeIndexInternalSymbol Bridge\nRouteManifest\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #2\nRouteManifest"];
+	"DefineRoutesFunction_2457" [label = "DefineRoutesFunction"; ]; "DefineRoutesFunction_2457" -> central [label=1; weight=1; penwidth=0.4];
+	"defineRoutes_2459" [label = "defineRoutes"; ]; "defineRoutes_2459" -> central [label=1; weight=1; penwidth=0.4];
+	"defineRoutes.ts_2460" [label = "defineRoutes.ts"; ]; "defineRoutes.ts_2460" -> central [label=1; weight=1; penwidth=0.4];
+	"routeManifestToRouteConfig_2475" [label = "routeManifestToRouteConfig"; ]; "routeManifestToRouteConfig_2475" -> central [label=1; weight=1; penwidth=0.4];
+	"RouteManifestEntry_2466" [label = "RouteManifestEntry"; color = 5; fillcolor = 1; ]; central -> "RouteManifestEntry_2466" [label=1; weight=1; penwidth=0.4; color = 5];
+	"defineRoutes_2459" -> "RouteManifestEntry_2466" [label=2; weight=2; penwidth=0.3; color = 3]
+	"defineRoutes_2459" -> "DefineRoutesFunction_2457" [label=1; weight=1; penwidth=0.3; color = 3]
+	"defineRoutes.ts_2460" -> "RouteManifestEntry_2466" [label=1; weight=1; penwidth=0.3; color = 3]
 }

@@ -12,17 +12,12 @@ strict digraph TopBridge1 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nindex\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #1\nindex"];
-	"routes.ts_473" [label = "routes.ts"; ]; "routes.ts_473" -> central [label=2; weight=2; penwidth=0.4];
-	"relative_471" [label = "relative"; ]; "relative_471" -> central [label=1; weight=1; penwidth=0.4];
-	"routes.ts_513" [label = "routes.ts"; ]; "routes.ts_513" -> central [label=1; weight=1; penwidth=0.4];
-	"RouteConfigEntry_450" [label = "RouteConfigEntry"; color = 5; fillcolor = 1; ]; central -> "RouteConfigEntry_450" [label=1; weight=1; penwidth=0.4; color = 5];
-	"file_458" [label = "file"; color = 5; fillcolor = 1; ]; central -> "file_458" [label=1; weight=1; penwidth=0.4; color = 5];
-	"index_463" [label = "index"; color = 5; fillcolor = 1; ]; central -> "index_463" [label=1; weight=1; penwidth=0.4; color = 5];
-	"routes.ts_473" -> "RouteConfigEntry_450" [label=20; weight=20; penwidth=0.3; color = 3]
-	"routes.ts_473" -> "file_458" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_513" -> "routes.ts_473" [label=2; weight=2; penwidth=0.3; color = 3]
-	"routes.ts_513" -> "relative_471" [label=1; weight=1; penwidth=0.3; color = 3]
-	"routes.ts_513" -> "RouteConfigEntry_450" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #1 SCIP SemanticCodeIndexInternalSymbol Bridge\nDefineRouteFunction\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #1\nDefineRouteFunction"];
+	"index.ts_2462" [label = "index.ts"; ]; "index.ts_2462" -> central [label=2; weight=2; penwidth=0.4];
+	"DefineRoutesFunction_2457" [label = "DefineRoutesFunction"; ]; "DefineRoutesFunction_2457" -> central [label=1; weight=1; penwidth=0.4];
+	"defineRoutes_2459" [label = "defineRoutes"; ]; "defineRoutes_2459" -> central [label=1; weight=1; penwidth=0.4];
+	"index.ts_2462" -> "DefineRoutesFunction_2457" [label=2; weight=2; penwidth=0.3; color = 3]
+	"defineRoutes_2459" -> "DefineRoutesFunction_2457" [label=1; weight=1; penwidth=0.3; color = 3]
+	"index.ts_2462" -> "defineRoutes_2459" [label=1; weight=1; penwidth=0.3; color = 3]
 }
