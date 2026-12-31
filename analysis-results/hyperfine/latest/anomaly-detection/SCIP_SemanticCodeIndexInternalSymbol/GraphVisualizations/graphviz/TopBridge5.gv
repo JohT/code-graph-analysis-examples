@@ -12,125 +12,74 @@ strict digraph TopBridge5 {
     central [fontsize = 16;];
     central [color = 7; fillcolor = 5; penwidth = 3;];
 
-	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\nmetric\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
-	central [label="🌉 bridge #5\nmetric"];
-	"csv_163" [label = "csv"; ]; "csv_163" -> central [label=1; weight=1; penwidth=0.5];
-	"export_201" [label = "export"; ]; "export_201" -> central [label=1; weight=1; penwidth=0.5];
-	"hyperfine_220" [label = "hyperfine"; ]; "hyperfine_220" -> central [label=1; weight=1; penwidth=0.5];
-	"impl#[Benchmark<'a>]run()_79" [label = "impl#[Benchmark<'a>]run()"; ]; "impl#[Benchmark<'a>]run()_79" -> central [label=1; weight=1; penwidth=0.5];
-	"json_172" [label = "json"; ]; "json_172" -> central [label=1; weight=1; penwidth=0.5];
-	"markup_195" [label = "markup"; ]; "markup_195" -> central [label=1; weight=1; penwidth=0.5];
-	"measurement_62" [label = "measurement"; ]; "measurement_62" -> central [label=1; weight=1; penwidth=0.5];
-	"options_308" [label = "options"; ]; "options_308" -> central [label=1; weight=1; penwidth=0.5];
-	"report_331" [label = "report"; ]; "report_331" -> central [label=1; weight=1; penwidth=0.5];
-	"tests_266" [label = "tests"; ]; "tests_266" -> central [label=1; weight=1; penwidth=0.5];
-	"tests_217" [label = "tests"; ]; "tests_217" -> central [label=1; weight=1; penwidth=0.5];
-	"warnings_341" [label = "warnings"; ]; "warnings_341" -> central [label=1; weight=1; penwidth=0.5];
-	"Unit_235" [label = "Unit"; color = 5; fillcolor = 1; ]; central -> "Unit_235" [label=30; weight=30; penwidth=2.9; color = 5];
-	"hyperfine_220" [label = "hyperfine"; color = 5; fillcolor = 1; ]; central -> "hyperfine_220" [label=3; weight=3; penwidth=0.7; color = 5];
-	"mean_256" [label = "mean"; color = 5; fillcolor = 1; ]; central -> "mean_256" [label=3; weight=3; penwidth=0.7; color = 5];
-	"MetricSelection_231" [label = "MetricSelection"; color = 5; fillcolor = 1; ]; central -> "MetricSelection_231" [label=2; weight=2; penwidth=0.6; color = 5];
-	"quantity_362" [label = "quantity"; color = 5; fillcolor = 1; ]; central -> "quantity_362" [label=2; weight=2; penwidth=0.6; color = 5];
-	"Measurement_43" [label = "Measurement"; color = 5; fillcolor = 1; ]; central -> "Measurement_43" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Measurements_44" [label = "Measurements"; color = 5; fillcolor = 1; ]; central -> "Measurements_44" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Metric#MemoryPeakResident_226" [label = "Metric#MemoryPeakResident"; color = 5; fillcolor = 1; ]; central -> "Metric#MemoryPeakResident_226" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Metric#TimeCpu_227" [label = "Metric#TimeCpu"; color = 5; fillcolor = 1; ]; central -> "Metric#TimeCpu_227" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Metric#TimeSystem_228" [label = "Metric#TimeSystem"; color = 5; fillcolor = 1; ]; central -> "Metric#TimeSystem_228" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Metric#TimeUser_229" [label = "Metric#TimeUser"; color = 5; fillcolor = 1; ]; central -> "Metric#TimeUser_229" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Metric#TimeWallClock_230" [label = "Metric#TimeWallClock"; color = 5; fillcolor = 1; ]; central -> "Metric#TimeWallClock_230" [label=1; weight=1; penwidth=0.5; color = 5];
-	"Stats_233" [label = "Stats"; color = 5; fillcolor = 1; ]; central -> "Stats_233" [label=1; weight=1; penwidth=0.5; color = 5];
-	"benchmark_77" [label = "benchmark"; color = 5; fillcolor = 1; ]; central -> "benchmark_77" [label=1; weight=1; penwidth=0.5; color = 5];
-	"max_366" [label = "max"; color = 5; fillcolor = 1; ]; central -> "max_366" [label=1; weight=1; penwidth=0.5; color = 5];
-	"mean_367" [label = "mean"; color = 5; fillcolor = 1; ]; central -> "mean_367" [label=1; weight=1; penwidth=0.5; color = 5];
-	"measurement_62" [label = "measurement"; color = 5; fillcolor = 1; ]; central -> "measurement_62" [label=1; weight=1; penwidth=0.5; color = 5];
-	"median_368" [label = "median"; color = 5; fillcolor = 1; ]; central -> "median_368" [label=1; weight=1; penwidth=0.5; color = 5];
-	"min_369" [label = "min"; color = 5; fillcolor = 1; ]; central -> "min_369" [label=1; weight=1; penwidth=0.5; color = 5];
-	"scale_262" [label = "scale"; color = 5; fillcolor = 1; ]; central -> "scale_262" [label=1; weight=1; penwidth=0.5; color = 5];
-	"standard_deviation_371" [label = "standard_deviation"; color = 5; fillcolor = 1; ]; central -> "standard_deviation_371" [label=1; weight=1; penwidth=0.5; color = 5];
-	"statistics_372" [label = "statistics"; color = 5; fillcolor = 1; ]; central -> "statistics_372" [label=1; weight=1; penwidth=0.5; color = 5];
-	"symbol_265" [label = "symbol"; color = 5; fillcolor = 1; ]; central -> "symbol_265" [label=1; weight=1; penwidth=0.5; color = 5];
-	"benchmark_77" -> "hyperfine_220" [label=12; weight=12; penwidth=0.3; color = 3]
-	"tests_217" -> "hyperfine_220" [label=7; weight=7; penwidth=0.3; color = 3]
-	"statistics_372" -> "min_369" [label=6; weight=6; penwidth=0.3; color = 3]
-	"statistics_372" -> "max_366" [label=6; weight=6; penwidth=0.3; color = 3]
-	"measurement_62" -> "hyperfine_220" [label=4; weight=4; penwidth=0.3; color = 3]
-	"options_308" -> "hyperfine_220" [label=4; weight=4; penwidth=0.3; color = 3]
-	"statistics_372" -> "median_368" [label=4; weight=4; penwidth=0.3; color = 3]
-	"statistics_372" -> "mean_367" [label=4; weight=4; penwidth=0.3; color = 3]
-	"tests_217" -> "export_201" [label=4; weight=4; penwidth=0.3; color = 3]
-	"export_201" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
-	"report_331" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
-	"tests_266" -> "mean_256" [label=3; weight=3; penwidth=0.3; color = 3]
-	"tests_266" -> "Stats_233" [label=3; weight=3; penwidth=0.3; color = 3]
-	"tests_266" -> "MetricSelection_231" [label=3; weight=3; penwidth=0.3; color = 3]
-	"warnings_341" -> "hyperfine_220" [label=3; weight=3; penwidth=0.3; color = 3]
-	"benchmark_77" -> "quantity_362" [label=2; weight=2; penwidth=0.3; color = 3]
-	"benchmark_77" -> "measurement_62" [label=2; weight=2; penwidth=0.3; color = 3]
-	"csv_163" -> "hyperfine_220" [label=2; weight=2; penwidth=0.3; color = 3]
-	"export_201" -> "json_172" [label=2; weight=2; penwidth=0.3; color = 3]
-	"export_201" -> "csv_163" [label=2; weight=2; penwidth=0.3; color = 3]
-	"hyperfine_220" -> "options_308" [label=2; weight=2; penwidth=0.3; color = 3]
-	"hyperfine_220" -> "export_201" [label=2; weight=2; penwidth=0.3; color = 3]
-	"hyperfine_220" -> "benchmark_77" [label=2; weight=2; penwidth=0.3; color = 3]
-	"json_172" -> "hyperfine_220" [label=2; weight=2; penwidth=0.3; color = 3]
-	"markup_195" -> "hyperfine_220" [label=2; weight=2; penwidth=0.3; color = 3]
-	"measurement_62" -> "quantity_362" [label=2; weight=2; penwidth=0.3; color = 3]
-	"tests_266" -> "symbol_265" [label=2; weight=2; penwidth=0.3; color = 3]
-	"tests_266" -> "scale_262" [label=2; weight=2; penwidth=0.3; color = 3]
-	"tests_266" -> "Metric#TimeWallClock_230" [label=2; weight=2; penwidth=0.3; color = 3]
-	"tests_217" -> "benchmark_77" [label=2; weight=2; penwidth=0.3; color = 3]
-	"Measurements_44" -> "Measurement_43" [label=1; weight=1; penwidth=0.3; color = 3]
-	"MetricSelection_231" -> "Unit_235" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_77" -> "warnings_341" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_77" -> "report_331" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_77" -> "options_308" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_77" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
-	"benchmark_77" -> "Measurement_43" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_163" -> "MetricSelection_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_163" -> "export_201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"csv_163" -> "benchmark_77" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_201" -> "MetricSelection_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_201" -> "tests_217" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_201" -> "markup_195" [label=1; weight=1; penwidth=0.3; color = 3]
-	"export_201" -> "benchmark_77" [label=1; weight=1; penwidth=0.3; color = 3]
-	"hyperfine_220" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_79" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_79" -> "report_331" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_79" -> "Metric#TimeWallClock_230" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_79" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
-	"impl#[Benchmark<'a>]run()_79" -> "hyperfine_220" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_172" -> "Stats_233" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_172" -> "MetricSelection_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_172" -> "export_201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"json_172" -> "benchmark_77" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_195" -> "Unit_235" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_195" -> "Stats_233" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_195" -> "MetricSelection_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_195" -> "export_201" [label=1; weight=1; penwidth=0.3; color = 3]
-	"markup_195" -> "benchmark_77" [label=1; weight=1; penwidth=0.3; color = 3]
-	"measurement_62" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
-	"measurement_62" -> "statistics_372" [label=1; weight=1; penwidth=0.3; color = 3]
-	"measurement_62" -> "mean_367" [label=1; weight=1; penwidth=0.3; color = 3]
-	"options_308" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
-	"options_308" -> "MetricSelection_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"quantity_362" -> "statistics_372" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_331" -> "MetricSelection_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_331" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_331" -> "measurement_62" [label=1; weight=1; penwidth=0.3; color = 3]
-	"report_331" -> "benchmark_77" [label=1; weight=1; penwidth=0.3; color = 3]
-	"statistics_372" -> "standard_deviation_371" [label=1; weight=1; penwidth=0.3; color = 3]
-	"statistics_372" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_266" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_266" -> "Metric#TimeCpu_227" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_266" -> "Metric#MemoryPeakResident_226" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_266" -> "hyperfine_220" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_217" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_217" -> "Unit_235" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_217" -> "MetricSelection_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_217" -> "Measurements_44" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_217" -> "Measurement_43" [label=1; weight=1; penwidth=0.3; color = 3]
-	"tests_217" -> "measurement_62" [label=1; weight=1; penwidth=0.3; color = 3]
-	"warnings_341" -> "quantity_362" [label=1; weight=1; penwidth=0.3; color = 3]
-	"warnings_341" -> "MetricSelection_231" [label=1; weight=1; penwidth=0.3; color = 3]
-	"warnings_341" -> "benchmark_77" [label=1; weight=1; penwidth=0.3; color = 3]
+	graph   [label="Top Rank #5 SCIP SemanticCodeIndexInternalSymbol Bridge\ncommand\n\ndark nodes: incoming dependencies (limited max. 40)\nbright nodes: outgoing dependencies (limited max. 40)\n\n"];
+	central [label="🌉 bridge #5\ncommand"];
+	"hyperfine_766" [label = "hyperfine"; ]; "hyperfine_766" -> central [label=2; weight=2; penwidth=0.6];
+	"benchmark_623" [label = "benchmark"; ]; "benchmark_623" -> central [label=1; weight=1; penwidth=0.5];
+	"executor_576" [label = "executor"; ]; "executor_576" -> central [label=1; weight=1; penwidth=0.5];
+	"options_854" [label = "options"; ]; "options_854" -> central [label=1; weight=1; penwidth=0.5];
+	"scheduler_643" [label = "scheduler"; ]; "scheduler_643" -> central [label=1; weight=1; penwidth=0.5];
+	"Commands_651" [label = "Commands"; color = 5; fillcolor = 1; ]; central -> "Commands_651" [label=5; weight=5; penwidth=0.8; color = 5];
+	"impl#[Command<'a>]get_name()_658" [label = "impl#[Command<'a>]get_name()"; color = 5; fillcolor = 1; ]; central -> "impl#[Command<'a>]get_name()_658" [label=4; weight=4; penwidth=0.7; color = 5];
+	"impl#[Commands<'a>]build_parameter_scan_commands()_666" [label = "impl#[Commands<'a>]build_parameter_scan_commands()"; color = 5; fillcolor = 1; ]; central -> "impl#[Commands<'a>]build_parameter_scan_commands()_666" [label=4; weight=4; penwidth=0.7; color = 5];
+	"hyperfine_766" [label = "hyperfine"; color = 5; fillcolor = 1; ]; central -> "hyperfine_766" [label=3; weight=3; penwidth=0.7; color = 5];
+	"impl#[Command<'a>]get_command_line()_656" [label = "impl#[Command<'a>]get_command_line()"; color = 5; fillcolor = 1; ]; central -> "impl#[Command<'a>]get_command_line()_656" [label=3; weight=3; penwidth=0.7; color = 5];
+	"parameter_894" [label = "parameter"; color = 5; fillcolor = 1; ]; central -> "parameter_894" [label=3; weight=3; penwidth=0.7; color = 5];
+	"Command_649" [label = "Command"; color = 5; fillcolor = 1; ]; central -> "Command_649" [label=2; weight=2; penwidth=0.6; color = 5];
+	"Numeric_896" [label = "Numeric"; color = 5; fillcolor = 1; ]; central -> "Numeric_896" [label=1; weight=1; penwidth=0.5; color = 5];
+	"OptionsError_680" [label = "OptionsError"; color = 5; fillcolor = 1; ]; central -> "OptionsError_680" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ParameterNameAndValue_889" [label = "ParameterNameAndValue"; color = 5; fillcolor = 1; ]; central -> "ParameterNameAndValue_889" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ParameterScanError_691" [label = "ParameterScanError"; color = 5; fillcolor = 1; ]; central -> "ParameterScanError_691" [label=1; weight=1; penwidth=0.5; color = 5];
+	"ParameterValue_890" [label = "ParameterValue"; color = 5; fillcolor = 1; ]; central -> "ParameterValue_890" [label=1; weight=1; penwidth=0.5; color = 5];
+	"RangeStep_898" [label = "RangeStep"; color = 5; fillcolor = 1; ]; central -> "RangeStep_898" [label=1; weight=1; penwidth=0.5; color = 5];
+	"error_698" [label = "error"; color = 5; fillcolor = 1; ]; central -> "error_698" [label=1; weight=1; penwidth=0.5; color = 5];
+	"parameters_671" [label = "parameters"; color = 5; fillcolor = 1; ]; central -> "parameters_671" [label=1; weight=1; penwidth=0.5; color = 5];
+	"range_step_901" [label = "range_step"; color = 5; fillcolor = 1; ]; central -> "range_step_901" [label=1; weight=1; penwidth=0.5; color = 5];
+	"tokenize_904" [label = "tokenize"; color = 5; fillcolor = 1; ]; central -> "tokenize_904" [label=1; weight=1; penwidth=0.5; color = 5];
+	"tokenize_903" [label = "tokenize"; color = 5; fillcolor = 1; ]; central -> "tokenize_903" [label=1; weight=1; penwidth=0.5; color = 5];
+	"tokenize_903" -> "tokenize_904" [label=16; weight=16; penwidth=0.3; color = 3]
+	"benchmark_623" -> "hyperfine_766" [label=12; weight=12; penwidth=0.3; color = 3]
+	"range_step_901" -> "RangeStep_898" [label=11; weight=11; penwidth=0.3; color = 3]
+	"executor_576" -> "hyperfine_766" [label=8; weight=8; penwidth=0.3; color = 3]
+	"error_698" -> "ParameterScanError_691" [label=6; weight=6; penwidth=0.3; color = 3]
+	"options_854" -> "hyperfine_766" [label=4; weight=4; penwidth=0.3; color = 3]
+	"range_step_901" -> "Numeric_896" [label=4; weight=4; penwidth=0.3; color = 3]
+	"benchmark_623" -> "executor_576" [label=3; weight=3; penwidth=0.3; color = 3]
+	"scheduler_643" -> "benchmark_623" [label=3; weight=3; penwidth=0.3; color = 3]
+	"scheduler_643" -> "hyperfine_766" [label=3; weight=3; penwidth=0.3; color = 3]
+	"executor_576" -> "benchmark_623" [label=2; weight=2; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "options_854" [label=2; weight=2; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "error_698" [label=2; weight=2; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "benchmark_623" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Command<'a>]get_name()_658" -> "impl#[Command<'a>]get_command_line()_656" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_parameter_scan_commands()_666" -> "ParameterScanError_691" [label=2; weight=2; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_parameter_scan_commands()_666" -> "Command_649" [label=2; weight=2; penwidth=0.3; color = 3]
+	"range_step_901" -> "hyperfine_766" [label=2; weight=2; penwidth=0.3; color = 3]
+	"Commands_651" -> "Command_649" [label=1; weight=1; penwidth=0.3; color = 3]
+	"ParameterNameAndValue_889" -> "ParameterValue_890" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_623" -> "ParameterNameAndValue_889" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_623" -> "parameter_894" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_623" -> "options_854" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_623" -> "Command_649" [label=1; weight=1; penwidth=0.3; color = 3]
+	"benchmark_623" -> "scheduler_643" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_576" -> "options_854" [label=1; weight=1; penwidth=0.3; color = 3]
+	"executor_576" -> "Command_649" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "parameter_894" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "Commands_651" [label=1; weight=1; penwidth=0.3; color = 3]
+	"hyperfine_766" -> "scheduler_643" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_parameter_scan_commands()_666" -> "RangeStep_898" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_parameter_scan_commands()_666" -> "Numeric_896" [label=1; weight=1; penwidth=0.3; color = 3]
+	"impl#[Commands<'a>]build_parameter_scan_commands()_666" -> "ParameterValue_890" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_854" -> "OptionsError_680" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_854" -> "error_698" [label=1; weight=1; penwidth=0.3; color = 3]
+	"options_854" -> "Commands_651" [label=1; weight=1; penwidth=0.3; color = 3]
+	"parameter_894" -> "tokenize_903" [label=1; weight=1; penwidth=0.3; color = 3]
+	"parameter_894" -> "range_step_901" [label=1; weight=1; penwidth=0.3; color = 3]
+	"parameter_894" -> "hyperfine_766" [label=1; weight=1; penwidth=0.3; color = 3]
+	"parameters_671" -> "ParameterNameAndValue_889" [label=1; weight=1; penwidth=0.3; color = 3]
+	"range_step_901" -> "ParameterScanError_691" [label=1; weight=1; penwidth=0.3; color = 3]
+	"range_step_901" -> "error_698" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_643" -> "options_854" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_643" -> "Commands_651" [label=1; weight=1; penwidth=0.3; color = 3]
+	"scheduler_643" -> "executor_576" [label=1; weight=1; penwidth=0.3; color = 3]
 }
